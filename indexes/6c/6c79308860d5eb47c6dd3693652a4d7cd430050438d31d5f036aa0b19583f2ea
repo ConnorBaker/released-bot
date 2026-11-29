@@ -1,0 +1,7 @@
+100644 blob 8ffa571ac528b96771704467f4ba73e5f485f09e	libnvvm-linux-sbsa-13.5.37-archive/LICENSE
+100755 blob a011f6c1b568db78cf7ce31ba977ddb327cd3eb8	libnvvm-linux-sbsa-13.5.37-archive/nvvm/bin/cicc
+100644 blob 79d6fe2c9c223fe02ca5f4919bddddf0121001c5	libnvvm-linux-sbsa-13.5.37-archive/nvvm/include/nvvm.h
+120000 blob b6d7f46973439d665151d0b28c89a87f535ec259	libnvvm-linux-sbsa-13.5.37-archive/nvvm/lib64/libnvvm.so
+120000 blob 3052425a07adb945362134d2e9202a1f8df242b2	libnvvm-linux-sbsa-13.5.37-archive/nvvm/lib64/libnvvm.so.4
+100755 blob 60fe42fd58414cb5540203670ce2107638ae5f23	libnvvm-linux-sbsa-13.5.37-archive/nvvm/lib64/libnvvm.so.4.0.0
+100644 blob a5e08f89c381d12002ab11f134199cec298b9fa8	libnvvm-linux-sbsa-13.5.37-archive/nvvm/libdevice/libdevice.10.bc

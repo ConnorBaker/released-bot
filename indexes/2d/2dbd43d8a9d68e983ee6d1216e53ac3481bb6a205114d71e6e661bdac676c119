@@ -1,0 +1,7 @@
+100644 blob 87674129ba629f9f61c06f9a867c809342ab8662	cuda_nvprof-windows-x86_64-11.5.50-archive/LICENSE
+100644 blob 8963a50a9c65de5ccb65babc979df2f4072d2a9b	cuda_nvprof-windows-x86_64-11.5.50-archive/bin/nvprof.exe
+100644 blob 209de019039abb8831c0b50b3d86703937181aeb	cuda_nvprof-windows-x86_64-11.5.50-archive/include/cudaProfiler.h
+100644 lf f0cadf2f31372fa8eda2e2ad5a064d9a9270e95e	cuda_nvprof-windows-x86_64-11.5.50-archive/include/cudaProfiler.h
+100644 blob 2633311ced5b0bee15ad9d04aa0418051260f5f8	cuda_nvprof-windows-x86_64-11.5.50-archive/include/cuda_profiler_api.h
+100644 lf cdf97939024fca80d68fce1a9629af73998e942e	cuda_nvprof-windows-x86_64-11.5.50-archive/include/cuda_profiler_api.h
+100644 blob d6711a5b31bc3cd9f55349fe3bd92933e350d864	cuda_nvprof-windows-x86_64-11.5.50-archive/lib/cuinj64_115.dll

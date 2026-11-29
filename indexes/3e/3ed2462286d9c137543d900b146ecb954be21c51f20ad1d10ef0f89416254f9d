@@ -1,0 +1,6 @@
+100644 blob ac68c3ac3328e1b3a41a915e91a9caf15da56f67	libnvidia_nscq-linux-x86_64-575.51.03-archive/LICENSE
+100755 blob e40ef7d632165fbc421380a2694ec87b5d69fefe	libnvidia_nscq-linux-x86_64-575.51.03-archive/bin/nscq-cli
+120000 blob 384282881f676c3625f7890a57471e834cefcfb0	libnvidia_nscq-linux-x86_64-575.51.03-archive/lib/libnvidia-nscq.so
+120000 blob efad43762524de6b27916ae05a58abdf4f0dc72f	libnvidia_nscq-linux-x86_64-575.51.03-archive/lib/libnvidia-nscq.so.2
+120000 blob 872bb64d6579d9376dfabe268ea0b163b6260d9a	libnvidia_nscq-linux-x86_64-575.51.03-archive/lib/libnvidia-nscq.so.2.0
+100755 blob 3c1d1e879ac5a560405677e6cf3e6126bae55542	libnvidia_nscq-linux-x86_64-575.51.03-archive/lib/libnvidia-nscq.so.575.51.03

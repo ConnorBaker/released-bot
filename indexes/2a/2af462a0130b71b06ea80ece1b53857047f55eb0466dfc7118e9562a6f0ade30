@@ -1,0 +1,7 @@
+100644 blob b1c1f891b53aebccfb4bae04dbcd53c048a7ce85	libcudla-linux-aarch64-12.1.105-archive/LICENSE
+100644 blob 1c7f94375e6eb9ab6378f398c4ad95205e257ece	libcudla-linux-aarch64-12.1.105-archive/include/cudla.h
+120000 blob 9078f56a9d4f9b74fcc36cba0532af33e9c4bade	libcudla-linux-aarch64-12.1.105-archive/lib/libcudla.so
+120000 blob 90a428e3aad3bf68d4564fa0e9ce7e3538f7bf54	libcudla-linux-aarch64-12.1.105-archive/lib/libcudla.so.1
+100755 blob 6b74b092f0f410d0718a6110145baa83c46bfa7d	libcudla-linux-aarch64-12.1.105-archive/lib/libcudla.so.1.0.0
+100755 blob 9cb9726bdb2ca5c82a524650929efd29352452ad	libcudla-linux-aarch64-12.1.105-archive/lib/stubs/libcudla.so
+100644 blob 15ea610203acd91e67ecbca06a5d88e1224c5c47	libcudla-linux-aarch64-12.1.105-archive/pkg-config/libcudla-12.1.pc

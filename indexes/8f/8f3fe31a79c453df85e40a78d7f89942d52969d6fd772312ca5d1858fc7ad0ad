@@ -1,0 +1,5 @@
+100644 blob 8adfe2d83e41b976346dae5999f57c6ecbca00e5	cuda_sandbox_dev-linux-x86_64-13.2.82-archive/LICENSE
+100644 blob 1b722529cf058ecabea86bec797d9c48cd053736	cuda_sandbox_dev-linux-x86_64-13.2.82-archive/include/nvsandboxutils.h
+100644 blob d68ec796a13ce563d88a574e42a64a976b5c508a	cuda_sandbox_dev-linux-x86_64-13.2.82-archive/include/nvsandboxutils_loader.h
+100644 blob 238090b5348ed008a090c37ef58d92ad1876b2a3	cuda_sandbox_dev-linux-x86_64-13.2.82-archive/lib/stubs/libnvidia-sandboxutils_loader.a
+100644 blob 016f929890d312c6b29f7706e046824d5516283a	cuda_sandbox_dev-linux-x86_64-13.2.82-archive/pkg-config/nvsandboxutils-13.2.pc

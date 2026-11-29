@@ -1,0 +1,7 @@
+100644 blob 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	libnvsdm-linux-x86_64-595.45.04-archive/LICENSE
+100755 blob aadf0b0faec80e050f16e39407bd3b0175d3e5a8	libnvsdm-linux-x86_64-595.45.04-archive/bin/nvsdm_cli
+100644 blob e766c36f965e4ec1742365c51ddb1dba595014b2	libnvsdm-linux-x86_64-595.45.04-archive/include/nvsdm.h
+120000 blob c196701affeca0e50cdac876cdb13645911e14d7	libnvsdm-linux-x86_64-595.45.04-archive/lib/libnvsdm.so
+100755 blob 91e35ace08f6152a029ef56dcba11659838f6af9	libnvsdm-linux-x86_64-595.45.04-archive/lib/libnvsdm.so.1
+100644 blob 4eed5b67a3043066a1bd4fdd76af9582c4a5016f	libnvsdm-linux-x86_64-595.45.04-archive/usr/share/doc/README
+100644 blob 5cc5ff43a0f6a90e3a4c11ab4081f8e668f12c90	libnvsdm-linux-x86_64-595.45.04-archive/usr/share/doc/third-party-notices.txt

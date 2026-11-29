@@ -1,0 +1,6 @@
+100644 blob ac68c3ac3328e1b3a41a915e91a9caf15da56f67	nvidia-imex-linux-x86_64-580.126.20-archive/LICENSE
+100644 blob 248ef000b2d55d2d2c696e6ec174cf8ad282427c	nvidia-imex-linux-x86_64-580.126.20-archive/etc/nvidia-imex/config.cfg
+100644 blob 6192b6de46722e58bfbaecc174f13cb731fd43d0	nvidia-imex-linux-x86_64-580.126.20-archive/lib/systemd/system/nvidia-imex.service
+100755 blob cacc16a16f1cdf07b131b14fcd3eb6f7a4e09f4e	nvidia-imex-linux-x86_64-580.126.20-archive/usr/bin/nvidia-imex
+100755 blob 3c4070522bea595951aaba7eb20ab228a82de481	nvidia-imex-linux-x86_64-580.126.20-archive/usr/bin/nvidia-imex-ctl
+100644 blob 7ed4a08af05c13b609b13b6897cb456f13e79345	nvidia-imex-linux-x86_64-580.126.20-archive/usr/share/doc/third-party-notices.txt
