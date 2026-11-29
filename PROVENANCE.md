@@ -1,11 +1,11 @@
 # Provenance
 
-366 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
+367 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 204 |  |
-| fail | 120 | 120 |
+| pass | 188 |  |
+| fail | 137 | 137 |
 | unverified | 24 | 24 |
 | no-repo | 14 |  |
 | no-tag | 4 | 4 |
@@ -33,6 +33,8 @@ What `acknowledged.json` accepts, by reason.
   - [nccl4py](#nccl4py) 0.3.1.post1
 - the sdist's pyproject.toml differs from the tag's; three files uploaded 7 and 11 days after the first
   - [nemo-relay](#nemo-relay) 0.6.0
+- Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+  - [nemo-relay](#nemo-relay) 0.7.1, 0.7.2, 0.7.3, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.9.1, 0.9.2, 0.9.3, 0.9.4, 0.10.1, 0.10.2, 0.10.3, 0.10.4, 0.11.1, 0.11.2
 - left out, and loaded at run time: numba_cuda/numba/cuda/core/annotations/template.html
   - [numba-cuda](#numba-cuda) 0.20.0, 0.20.1, 0.21.1, 0.21.2, 0.21.3, 0.22.0, 0.22.1, 0.22.2, 0.23.0, 0.24.0, 0.26.0, 0.27.0, 0.28.0, 0.28.1, 0.28.2, 0.29.0, 0.30.0, 0.30.1, 0.30.2, 0.30.3, 0.30.4
 - no tag v0.2.2 exists
@@ -286,6 +288,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 12 artifacts (all): 47 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.0.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.0.1: fail
 
@@ -295,6 +298,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 12 artifacts (all): 47 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.0.1 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.1.0: fail
 
@@ -304,6 +308,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 12 artifacts (all): 50 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.1.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.2.0: fail
 
@@ -313,6 +318,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 12 artifacts (all): 56 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.2.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.3.0: fail
 
@@ -322,6 +328,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 12 artifacts (all): 65 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.3.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.4.0: fail
 
@@ -331,6 +338,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 18 artifacts (all): 67 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.4.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.5.0: fail
 
@@ -340,6 +348,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 18 artifacts (all): 75 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.5.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.6.0: fail
 
@@ -349,6 +358,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 18 artifacts (all): 81 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.6.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.7.0: fail
 
@@ -358,6 +368,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 23 artifacts (all): 85 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.7.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.8.0: fail
 
@@ -367,6 +378,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 28 artifacts (all): 84 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.8.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 #### 1.8.1: fail
 
@@ -376,6 +388,7 @@ What `acknowledged.json` accepts, by reason.
 
 - 28 artifacts (all): 84 same, 1 differ
   - differ: `cuda/tile/VERSION`
+- release problem: v1.8.1 declares 9.9.99 in src/cuda/tile/VERSION
 
 ### cupti-python
 
@@ -402,6 +415,7 @@ What `acknowledged.json` accepts, by reason.
 - `earth2studio-0.11.0.tar.gz`: 127 same, 1 differ, 1 missing
   - differ: `earth2studio-0.11.0/earth2studio/__init__.py`
   - missing: `earth2studio/data/msc_config.yaml`
+- release problem: 0.11.0 declares 0.11.0rc0 in earth2studio/__init__.py
 
 #### 0.12.0: fail
 
@@ -413,6 +427,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`
 - `earth2studio-0.12.0.tar.gz`: 133 same, 1 differ
   - differ: `earth2studio-0.12.0/earth2studio/__init__.py`
+- release problem: 0.12.0 declares 0.12.0rc0 in earth2studio/__init__.py
 
 #### 0.12.1: fail
 
@@ -424,6 +439,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`
 - `earth2studio-0.12.1.tar.gz`: 133 same, 1 differ
   - differ: `earth2studio-0.12.1/earth2studio/__init__.py`
+- release problem: 0.12.1 declares 0.12.1rc0 in earth2studio/__init__.py
 
 #### 0.13.0: fail
 
@@ -435,6 +451,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`
 - `earth2studio-0.13.0.tar.gz`: 159 same, 1 differ
   - differ: `earth2studio-0.13.0/earth2studio/__init__.py`
+- release problem: 0.13.0 declares 0.13.0rc0 in earth2studio/__init__.py
 
 #### 0.14.0: fail
 
@@ -446,6 +463,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`
 - `earth2studio-0.14.0.tar.gz`: 173 same, 1 differ
   - differ: `earth2studio-0.14.0/earth2studio/__init__.py`
+- release problem: 0.14.0 declares 0.14.0rc0 in earth2studio/__init__.py
 
 #### 0.15.0: fail
 
@@ -457,6 +475,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`
 - `earth2studio-0.15.0.tar.gz`: 188 same, 1 differ
   - differ: `earth2studio-0.15.0/earth2studio/__init__.py`
+- release problem: 0.15.0 declares 0.15.0rc0 in earth2studio/__init__.py
 
 #### 0.16.0: fail
 
@@ -468,6 +487,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`
 - `earth2studio-0.16.0.tar.gz`: 201 same, 1 differ
   - differ: `earth2studio-0.16.0/earth2studio/__init__.py`
+- release problem: 0.16.0 declares 0.16.0rc0 in earth2studio/__init__.py
 
 #### 0.17.0: fail
 
@@ -479,6 +499,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`, `earth2studio/models/px/stormcastconus.py`
 - `earth2studio-0.17.0.tar.gz`: 210 same, 2 differ
   - differ: `earth2studio-0.17.0/earth2studio/__init__.py`, `earth2studio-0.17.0/earth2studio/models/px/stormcastconus.py`
+- release problem: 0.17.0 declares 0.17.0rc0 in earth2studio/__init__.py
 
 #### 0.18.0: fail
 
@@ -490,6 +511,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`
 - `earth2studio-0.18.0.tar.gz`: 223 same, 1 differ
   - differ: `earth2studio-0.18.0/earth2studio/__init__.py`
+- release problem: 0.18.0 declares 0.18.0rc0 in earth2studio/__init__.py
 
 #### 0.19.0: fail
 
@@ -501,6 +523,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`
 - `earth2studio-0.19.0.tar.gz`: 233 same, 1 differ
   - differ: `earth2studio-0.19.0/earth2studio/__init__.py`
+- release problem: 0.19.0 declares 0.19.0rc0 in earth2studio/__init__.py
 
 #### 0.20.0: fail
 
@@ -512,6 +535,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`, `earth2studio/data/nnja.py`
 - `earth2studio-0.20.0.tar.gz`: 235 same, 2 differ
   - differ: `earth2studio-0.20.0/earth2studio/__init__.py`, `earth2studio-0.20.0/earth2studio/data/nnja.py`
+- release problem: 0.20.0 declares 0.20.0rc0 in earth2studio/__init__.py
 
 #### 1.0.0: fail
 
@@ -523,6 +547,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `earth2studio/__init__.py`
 - `earth2studio-1.0.0.tar.gz`: 254 same, 1 differ
   - differ: `earth2studio-1.0.0/earth2studio/__init__.py`
+- release problem: 1.0.0 declares 1.0.0a0 in earth2studio/__init__.py
 
 ### hpccm
 
@@ -550,8 +575,8 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/nemo-relay/) · [NVIDIA/nemo-relay](https://github.com/NVIDIA/nemo-relay)
 
-- pass: 0.3.0, 0.4.0, 0.5.0, 0.7.0, 0.7.1, 0.7.2, 0.7.3, 0.8.0, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.9.0, 0.9.1, 0.9.2, 0.9.3, 0.9.4, 0.10.0, 0.10.1, 0.10.2, 0.10.3, 0.10.4, 0.11.0, 0.11.1, 0.11.2
-- with findings: 0.6.0
+- pass: 0.3.0, 0.4.0, 0.5.0, 0.7.0, 0.8.0, 0.9.0, 0.10.0, 0.11.0
+- with findings: 0.6.0, 0.7.1, 0.7.2, 0.7.3, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.9.1, 0.9.2, 0.9.3, 0.9.4, 0.10.1, 0.10.2, 0.10.3, 0.10.4, 0.11.1, 0.11.2
 
 #### 0.6.0: fail
 
@@ -564,6 +589,142 @@ What `acknowledged.json` accepts, by reason.
 - release problem: uploaded 7 day(s) after the version's first file: nemo_relay-0.6.0-cp311-abi3-musllinux_1_2_aarch64.whl
 - release problem: uploaded 7 day(s) after the version's first file: nemo_relay-0.6.0-cp311-abi3-musllinux_1_2_x86_64.whl
 - release problem: uploaded 11 day(s) after the version's first file: nemo_relay-0.6.0.tar.gz
+
+#### 0.7.1: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.7.1](https://github.com/NVIDIA/nemo-relay/tree/0.7.1) at [`8986d525ee`](https://github.com/NVIDIA/nemo-relay/commit/8986d525ee6ed250395f6773f1462f134379530c).
+
+- release problem: 0.7.1 declares 0.7.0 in Cargo.toml
+
+#### 0.7.2: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.7.2](https://github.com/NVIDIA/nemo-relay/tree/0.7.2) at [`a6a8572ffc`](https://github.com/NVIDIA/nemo-relay/commit/a6a8572ffcaa3e40a747b96d9604aeb61e90b78a).
+
+- release problem: 0.7.2 declares 0.7.0 in Cargo.toml
+
+#### 0.7.3: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.7.3](https://github.com/NVIDIA/nemo-relay/tree/0.7.3) at [`fb65369e1c`](https://github.com/NVIDIA/nemo-relay/commit/fb65369e1c81e51c093357c7cbd8b001601e89eb).
+
+- release problem: 0.7.3 declares 0.7.0 in Cargo.toml
+
+#### 0.8.1: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.8.1](https://github.com/NVIDIA/nemo-relay/tree/0.8.1) at [`97466cd4cb`](https://github.com/NVIDIA/nemo-relay/commit/97466cd4cbe3147f28975453ac373b9a3033f5d6).
+
+- release problem: 0.8.1 declares 0.8.0 in Cargo.toml
+
+#### 0.8.2: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.8.2](https://github.com/NVIDIA/nemo-relay/tree/0.8.2) at [`3b60fdfc57`](https://github.com/NVIDIA/nemo-relay/commit/3b60fdfc57780ccd92a74b6cf1406aaa13d2f16c).
+
+- release problem: 0.8.2 declares 0.8.0 in Cargo.toml
+
+#### 0.8.3: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.8.3](https://github.com/NVIDIA/nemo-relay/tree/0.8.3) at [`843b6f60c3`](https://github.com/NVIDIA/nemo-relay/commit/843b6f60c39c4ab3767099a76c090063dd2e9920).
+
+- release problem: 0.8.3 declares 0.8.0 in Cargo.toml
+
+#### 0.8.4: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.8.4](https://github.com/NVIDIA/nemo-relay/tree/0.8.4) at [`6f0caf7aef`](https://github.com/NVIDIA/nemo-relay/commit/6f0caf7aefc1363943badf51a643d4c5e52f020a).
+
+- release problem: 0.8.4 declares 0.8.0 in Cargo.toml
+
+#### 0.9.1: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.9.1](https://github.com/NVIDIA/nemo-relay/tree/0.9.1) at [`f845d501ab`](https://github.com/NVIDIA/nemo-relay/commit/f845d501ab28ff0a37df2d529478f951addecc8c).
+
+- release problem: 0.9.1 declares 0.9.0 in Cargo.toml
+
+#### 0.9.2: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.9.2](https://github.com/NVIDIA/nemo-relay/tree/0.9.2) at [`046deb1203`](https://github.com/NVIDIA/nemo-relay/commit/046deb120385b59ad3da65f5df316c3e59bd187d).
+
+- release problem: 0.9.2 declares 0.9.0 in Cargo.toml
+
+#### 0.9.3: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.9.3](https://github.com/NVIDIA/nemo-relay/tree/0.9.3) at [`52ea6c06d9`](https://github.com/NVIDIA/nemo-relay/commit/52ea6c06d940342c8b20281389335bf60b70b6e0).
+
+- release problem: 0.9.3 declares 0.9.0 in Cargo.toml
+
+#### 0.9.4: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.9.4](https://github.com/NVIDIA/nemo-relay/tree/0.9.4) at [`6c18fd25b4`](https://github.com/NVIDIA/nemo-relay/commit/6c18fd25b442e26ee1d821e909a42a09ff072fee).
+
+- release problem: 0.9.4 declares 0.9.0 in Cargo.toml
+
+#### 0.10.1: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.10.1](https://github.com/NVIDIA/nemo-relay/tree/0.10.1) at [`005eb5bc88`](https://github.com/NVIDIA/nemo-relay/commit/005eb5bc88cb562764aa0d2dff9596e3e985078b).
+
+- release problem: 0.10.1 declares 0.10.0 in Cargo.toml
+
+#### 0.10.2: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.10.2](https://github.com/NVIDIA/nemo-relay/tree/0.10.2) at [`9ec4cd3187`](https://github.com/NVIDIA/nemo-relay/commit/9ec4cd3187c8a6746902b0f48245b55f5c1d237a).
+
+- release problem: 0.10.2 declares 0.10.0 in Cargo.toml
+
+#### 0.10.3: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.10.3](https://github.com/NVIDIA/nemo-relay/tree/0.10.3) at [`275ce381c0`](https://github.com/NVIDIA/nemo-relay/commit/275ce381c0db6077e7e95e2ed82eac79c8900681).
+
+- release problem: 0.10.3 declares 0.10.0 in Cargo.toml
+
+#### 0.10.4: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.10.4](https://github.com/NVIDIA/nemo-relay/tree/0.10.4) at [`538d116c2b`](https://github.com/NVIDIA/nemo-relay/commit/538d116c2bb016d1dc454569bb2ef1568a645eab).
+
+- release problem: 0.10.4 declares 0.10.0 in Cargo.toml
+
+#### 0.11.1: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.11.1](https://github.com/NVIDIA/nemo-relay/tree/0.11.1) at [`57184ba79b`](https://github.com/NVIDIA/nemo-relay/commit/57184ba79bf755c657adf994ec7fe7999107da4f).
+
+- release problem: 0.11.1 declares 0.11.0 in Cargo.toml
+
+#### 0.11.2: fail
+
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
+
+8 artifact(s) indexed, compared with [0.11.2](https://github.com/NVIDIA/nemo-relay/tree/0.11.2) at [`40f9191301`](https://github.com/NVIDIA/nemo-relay/commit/40f919130119ef9b5b161bf05fee454bf5ae07ba).
+
+- release problem: 0.11.2 declares 0.11.0 in Cargo.toml
 
 ### numba-cuda
 
@@ -809,6 +970,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `cudnn/QSA/_contract.py`, `cudnn/QSA/_forward.py`, `cudnn/QSA/_metadata.py`, `cudnn/QSA/api.py`, `cudnn/QSA/indexed/_metadata.py`, and 218 more
   - not in tag: `cudnn/linear_attention/frost/common/steep_scratch.py`, `cudnn/sdpa/bwd/kernels/sm80/staged_copy.py`, `cudnn/sdpa/bwd/staged_sm80.py`, `cudnn/sdpa/fwd/kernels/sm80/rope_table.py`, `cudnn/sdpa/fwd/kernels/sm80/staged_copy.py`, and 5 more
   - missing: `python/cudnn/QSA/_metadata_fast.py`, `python/cudnn/QSA/kernels/_fprop_n64_ops.py`, `python/cudnn/QSA/kernels/fprop_n64_sm107.py`, `python/cudnn/block_sparse_attention/_kpage_api.py`, `python/cudnn/block_sparse_attention/csrc/bwd/sm100_blk128/bsa_bwd_sm100_kpage.py`, and 57 more
+- release problem: v1.32.1 declares 1.33.0 in python/cudnn/__init__.py
 
 #### 1.32.2: fail
 
@@ -820,6 +982,7 @@ What `acknowledged.json` accepts, by reason.
   - differ: `cudnn/QSA/_contract.py`, `cudnn/QSA/_forward.py`, `cudnn/QSA/_metadata.py`, `cudnn/QSA/api.py`, `cudnn/QSA/indexed/_metadata.py`, and 372 more
   - not in tag: `cudnn/deepseek_sparse_attention/indexer_backward/indexer_backward_v2_sm100.py`, `cudnn/linear_attention/frost/common/steep_scratch.py`, `cudnn/moe_ep/_megamoe_backend/cutedsl_src/dgrad_config.py`, `cudnn/sdpa/bwd/kernels/sm80/staged_copy.py`, `cudnn/sdpa/bwd/staged_sm80.py`, and 7 more
   - missing: `python/cudnn/QSA/_metadata_fast.py`, `python/cudnn/QSA/kernels/_fprop_n64_ops.py`, `python/cudnn/QSA/kernels/fprop_n64_sm107.py`, `python/cudnn/block_sparse_attention/_kpage_api.py`, `python/cudnn/block_sparse_attention/csrc/bwd/sm100_blk128/bsa_bwd_sm100_kpage.py`, and 90 more
+- release problem: v1.32.2 declares 1.33.0 in python/cudnn/__init__.py
 
 ### nvidia-cutlass
 
@@ -1707,5 +1870,5 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/warp-nn/) · [NVIDIA/warp-nn](https://github.com/NVIDIA/warp-nn)
 
-- pass: 0.1.0, 0.2.0, 0.3.0, 0.3.1, 0.4.0, 0.4.1
+- pass: 0.1.0, 0.2.0, 0.3.0, 0.3.1, 0.4.0, 0.4.1, 0.5.0
 - no findings
