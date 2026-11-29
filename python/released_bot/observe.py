@@ -13,13 +13,15 @@ What a pass promises, per source:
           repositories go away.
 
 A source that fails changes none of its files and no other source's: every file is computed first and written
-atomically, and a failure in one source, of whatever kind, is reported and the pass goes on to the next.
+atomically, and a failure in one source, of whatever kind, is reported and the pass goes on with the rest. Sources are
+observed several at once (JOBS); what each reports is reported in the configured order.
 """
 
 import collections
 import os
 import re
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -51,19 +53,41 @@ class Run:
             f"{len(self.failures)} failed"
         )
 
+    def add(self, other: Run) -> None:
+        self.failures += other.failures
+        self.notes += other.notes
+        self.downloaded += other.downloaded
+        self.skipped += other.skipped
+        self.trees += other.trees
 
-def observe(root: Path, configured: list[sources.GitSource | sources.RedistSource | sources.PypiSource]) -> Run:
+
+# Sources observed at once. Each writes only its own files, into its own Run; what a pass spends is waiting on the
+# network (a redist source is one HEAD per version), so this many at once divides a pass's time by about as much while
+# asking no host for more than this many things at a time.
+JOBS = 8
+
+
+def observe(
+    root: Path, configured: list[sources.GitSource | sources.RedistSource | sources.PypiSource], jobs: int = JOBS
+) -> Run:
     run = Run(root)
-    for source in configured:
+
+    def one(source: sources.GitSource | sources.RedistSource | sources.PypiSource) -> Run:
+        part = Run(root, seen=run.seen)
         try:
             if isinstance(source, sources.GitSource):
-                observe_git(run, source)
+                observe_git(part, source)
             elif isinstance(source, sources.RedistSource):
-                observe_redist(run, source)
+                observe_redist(part, source)
             else:
-                observe_pypi(run, source)
+                observe_pypi(part, source)
         except Exception as error:  # noqa: BLE001  # isolation: every failure is the source's own, reported, and the pass goes on
-            run.fail(source.id, error)
+            part.fail(source.id, error)
+        return part
+
+    with ThreadPoolExecutor(max_workers=jobs) as pool:
+        for part in pool.map(one, configured):  # in the configured order, however they finish
+            run.add(part)
     # After the listings and refs: the commits to record follow from them.
     observe_releases(run, configured)
     return run

@@ -51,9 +51,9 @@ flake.
 | Command | What it does |
 |---|---|
 | `observe [--commit]` | One pass over every source in `sources.json` (see below). Exits non-zero if any source failed. |
-| `index [--source ID] [--retry-unavailable] [--dry-run [--json]] [--plan FILE] [--from DIR] [--jobs N] [--commit]` | Builds, with Nix, the index of every artifact that has none and was not found unavailable (`--retry-unavailable`: those too). One `nix build` per artifact, `--jobs` at a time (default 4); each archive is deleted from the store right after its own build. An artifact that cannot be fetched for good gets an `.unavailable` fact instead. `--dry-run --json` prints the plan; `--plan FILE` indexes exactly that plan; `--from DIR` writes the indexes and `.unavailable` facts another data root holds, each validated first. |
+| `index [--source ID] [--retry-unavailable] [--dry-run [--json]] [--plan FILE] [--from DIR] [--jobs N] [--commit]` | Builds, with Nix, the index of every artifact that has none and was not found unavailable (`--retry-unavailable`: those too). One `nix build` per artifact, `--jobs` at a time (default 4); each archive is deleted from the store right after its own build, and a line on stderr gives the artifact's size and how long its fetch and its index took. An artifact that cannot be fetched for good gets an `.unavailable` fact instead. `--dry-run --json` prints the plan; `--plan FILE` indexes exactly that plan; `--from DIR` writes the indexes and `.unavailable` facts another data root holds, each validated first. |
 | `diff <rev>:<path> <rev>:<path>` (or two files) | The archives added, removed and changed between two manifests. For a changed archive whose two indexes exist, it also gives the files added, removed and changed inside it. |
-| `verify [--json] [--raw] [--from FILE...] [--acknowledged FILE]` | For each PyPI source, checks every file of every version at or above the floor (including versions PyPI no longer lists) against the commit its tag names. It reads the data root alone: no network, no git history. Exits non-zero on a verdict other than `pass` or `no-repo` that `acknowledged.json` does not accept, and on an acknowledgment that no longer applies. `--raw` prints the results as JSON, acknowledges nothing and exits 0; `--from` takes results `--raw` wrote instead of verifying. |
+| `verify [--json] [--raw] [--from FILE...] [--acknowledged FILE] [--markdown FILE]` | For each PyPI source, checks every file of every version at or above the floor (including versions PyPI no longer lists) against the commit its tag names. It reads the data root alone: no network, no git history. Exits non-zero on a verdict other than `pass` or `no-repo` that `acknowledged.json` does not accept, and on an acknowledgment that no longer applies. `--raw` prints the results as JSON, acknowledges nothing and exits 0; `--from` takes results `--raw` wrote instead of verifying. `--markdown` also writes the report: every version's verdict, and each finding with the files it names, the tag and commit (linked), and the acknowledgment that accepts it. |
 | `check` | Validates the data root: the layout, every file's format (each manifest archive entry, each index and tree line, each `.unavailable` fact, each blob against its ID), and that every object `refs.json` names has a fact. |
 
 ## How a pass works
@@ -82,6 +82,8 @@ flake.
     disk means its record is whole.
 - **Writes:** every file is computed in full and written atomically (temporary file, then rename). `objects.json` is
   written before `refs.json`.
+- **Concurrency:** eight sources at a time, each writing only its own files; what they report is reported in
+  `sources.json`'s order. The trees come after, since the commits to record follow from the new listings and refs.
 - **Isolation:** any failure in a source or a version is reported and changes no other source's files. A failed
   version changes none of its own; a git source whose narHash prefetch fails still records its refs and facts, and
   the hash is tried again next pass; a commit whose tree fails is tried again next pass. The pass then goes on.
@@ -165,11 +167,13 @@ one branch replace each other's root. Everything in `observe.yml` reads it, read
     artifact, and its groups (the distinct first hex digits of the sha256s: the hash spreads the work evenly) are the
     matrix.
   - **index:** one job per group (at most 16), each in an empty data root of its own, runs
-    `index --plan group.json --jobs 4` and uploads what it built as an artifact. `nothing-but-nix` gives `/nix` room
+    `index --plan group.json --jobs 4`, largest artifact first, and uploads what it built as an artifact. Its log
+    names the runner's CPU and each artifact's size, fetch time and index time. `nothing-but-nix` gives `/nix` room
     for the archives in flight. These jobs never write to the cache, so no archive reaches its 10 GB.
   - **record:** `index --from` merges what the index jobs built, validated; that is committed and pushed. Then it
     builds `.#legacyPackages.x86_64-linux.verdicts.all` (with `--override-input data git+file://...?shallow=1`) and
-    runs `verify --from ... --acknowledged` on the results. The job fails at the end if any step of the run failed.
+    runs `verify --from ... --acknowledged` on the results, writing the report (`--markdown`) to the run's summary
+    page. The job fails at the end if any step of the run failed.
   - Measured on the runners: NVIDIA's CDN gives about 9 MB/s per connection, and indexing is CPU-bound, about 26 MB/s
     per 4-core runner. An index job's setup takes 10 to 40 s.
 - **`gc.yml`**, daily: hestia's garbage collection of its cache.
@@ -244,7 +248,8 @@ file (indexed or not), a yank, a moved tag or another failure changes the digest
 the old reason shown. So does an acknowledgment of a version that passes or no longer exists, so the file stays
 current.
 
-Findings on the real data (2026-11-28; 32 projects, 2,569 artifacts, 366 versions). A full `verify` takes about 20 s,
+Every run's summary page has the current report (`verify --markdown`): each version's verdict, and each finding with
+the files it names and the acknowledgment that accepts it. Findings on the real data (2026-11-28; 32 projects, 2,569 artifacts, 366 versions). A full `verify` takes about 20 s,
 offline, and its results are byte-identical, on all 366 versions, to those of the networked `verify` it replaced. Each
 finding was checked against the artifact's and the tag's actual files:
 - **Built from another commit than the tag:**

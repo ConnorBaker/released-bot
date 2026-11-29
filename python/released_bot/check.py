@@ -18,8 +18,19 @@ _LAYOUT = [
 ]
 
 
+# Outside the data paths, all a data branch holds.
+_ALSO = {"README.md"}
+
+
 def check(root: Path) -> list[str]:
     problems: list[str] = []
+    if (root / ".git").exists():  # what the branch holds outside the data paths: only what _ALSO names
+        tracked = git.run(["-C", str(root), "ls-files", "-z"]).decode(errors="replace").split("\0")
+        problems += [
+            f"{name}: tracked, and not a file the layout has"
+            for name in tracked
+            if name and name.split("/")[0] not in git.DATA_PATHS and name not in _ALSO
+        ]
     for data in git.DATA_PATHS:
         for path in sorted((root / data).rglob("*")) if (root / data).is_dir() else []:
             if path.is_dir():

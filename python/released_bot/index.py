@@ -7,7 +7,8 @@ history. That is what lets a diff name the files a re-publish changed after the 
 """
 
 import re
-from collections.abc import Iterable
+import time
+from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
@@ -119,36 +120,51 @@ def missing(root: Path, candidates: list[Wanted], retry_unavailable: bool = Fals
 _GONE = re.compile(r"returned error: (403|404|410)\b|hash mismatch in fixed-output derivation")
 
 
-def build(root: Path, chosen: list[Wanted], jobs: int = 4) -> tuple[list[str], list[str]]:
-    """Build and write the index of each chosen artifact, `jobs` at a time, each its own `nix build`. Its archive is
-    deleted once its index is built: a nix build keeps every path it realised alive until it exits, so one build of
-    many artifacts would hold all their archives at once. An index is validated before it is written. Returns the
-    sha256 of each index written, and a problem for each artifact not indexed: one that cannot be fetched for good gets
-    an .unavailable fact instead (see facts), and is not tried again unless asked; any other is tried again next time."""
+def build(
+    root: Path, chosen: list[Wanted], jobs: int = 4, progress: Callable[[str], None] = lambda _: None
+) -> tuple[list[str], list[str]]:
+    """Build and write the index of each chosen artifact, `jobs` at a time and in the order given, each its own `nix
+    build`. Its archive is deleted once its index is built: a nix build keeps every path it realised alive until it
+    exits, so one build of many artifacts would hold all their archives at once. An index is validated before it is
+    written. Returns the sha256 of each index written, and a problem for each artifact not indexed: one that cannot be
+    fetched for good gets an .unavailable fact instead (see facts), and is not tried again unless asked; any other is
+    tried again next time. `progress` is told each artifact's size and times as it finishes."""
     derivations = nix.index_derivations([nix.Artifact(w.url, w.sha256) for w in chosen])
 
     def one(w: Wanted, d: nix.Derivations) -> str | None:
+        start = time.monotonic()
+        fetched_at = start
+        problem: str | None = "stopped"  # what is reported if the build raises
         try:
             fetched, error = nix.build(d.fetch)
-            if fetched is None:
-                # Only what was seen of upstream: the rest of Nix's message names this machine and its builders.
-                if gone := _GONE.search(error):
-                    fact = facts.Unavailable(observed=facts.now(), error=gone.group(0))
-                    facts.write_json(facts.unavailable_path(root, w.sha256), facts.UNAVAILABLE, fact)
-                    return f"unavailable: {w.url}: {fact.error}"
-                return f"not fetched: {w.url}: {error}"
-            out, error = nix.build(d.index)
-            if out is None:
-                return f"not indexed: {w.url}: {error}"
-            text = Path(out).read_bytes().decode()
-            try:
-                indexer.parse(text)
-            except ValueError as invalid:  # an indexer bug: this index is not written, the others are
-                return f"index of {w.sha256} is invalid: {invalid}"
-            facts.write(facts.index_path(root, w.sha256), text.encode())
-            return None
+            fetched_at = time.monotonic()
+            problem = _indexed(w, d, fetched, error)
+            return problem
         finally:
             nix.delete(d.archive)
+            size = f"{w.size / 2**20:.0f} MiB" if w.size is not None else "size unknown"
+            spent = f"fetched in {fetched_at - start:.0f} s, indexed in {time.monotonic() - fetched_at:.0f} s"
+            progress(f"{'not indexed' if problem else 'indexed'} ({size}, {spent}): {w.url}")
+
+    def _indexed(w: Wanted, d: nix.Derivations, fetched: str | None, error: str) -> str | None:
+        """The problem, if any, with an artifact whose archive was fetched (or not: then `error` says why)."""
+        if fetched is None:
+            # Only what was seen of upstream: the rest of Nix's message names this machine and its builders.
+            if gone := _GONE.search(error):
+                fact = facts.Unavailable(observed=facts.now(), error=gone.group(0))
+                facts.write_json(facts.unavailable_path(root, w.sha256), facts.UNAVAILABLE, fact)
+                return f"unavailable: {w.url}: {fact.error}"
+            return f"not fetched: {w.url}: {error}"
+        out, error = nix.build(d.index)
+        if out is None:
+            return f"not indexed: {w.url}: {error}"
+        text = Path(out).read_bytes().decode()
+        try:
+            indexer.parse(text)
+        except ValueError as invalid:  # an indexer bug: this index is not written, the others are
+            return f"index of {w.sha256} is invalid: {invalid}"
+        facts.write(facts.index_path(root, w.sha256), text.encode())
+        return None
 
     with ThreadPoolExecutor(max_workers=jobs) as pool:
         problems = list(pool.map(one, chosen, derivations))
@@ -156,9 +172,11 @@ def build(root: Path, chosen: list[Wanted], jobs: int = 4) -> tuple[list[str], l
     return written, [p for p in problems if p is not None]
 
 
-def merge(root: Path, built: Path) -> list[str]:
+def merge(root: Path, built: Path) -> tuple[list[str], list[str]]:
     """Write the indexes and .unavailable facts another data root holds (built elsewhere: a matrix job), each validated
-    first. Returns the problems: a file that is not one of those, or is not valid, is left out."""
+    first. Returns the sha256 of each index written, and the problems: a file that is not one of those, or is not
+    valid, is left out."""
+    written: list[str] = []
     problems: list[str] = []
     for path in sorted((built / "indexes").rglob("*")) if (built / "indexes").is_dir() else []:
         if path.is_dir():
@@ -167,6 +185,7 @@ def merge(root: Path, built: Path) -> list[str]:
         try:
             if _INDEX.match(name):
                 indexer.parse(path.read_bytes().decode())
+                written.append(path.name)
             elif _UNAVAILABLE.match(name):
                 facts.UNAVAILABLE.validate_json(path.read_bytes())
             else:
@@ -174,7 +193,7 @@ def merge(root: Path, built: Path) -> list[str]:
             facts.write(root / name, path.read_bytes())
         except ValueError as error:
             problems.append(f"{name}: {error}")
-    return problems
+    return written, problems
 
 
 _INDEX = re.compile(r"^indexes/([0-9a-f]{2})/\1[0-9a-f]{62}$")

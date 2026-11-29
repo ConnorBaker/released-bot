@@ -3,6 +3,7 @@
 import contextlib
 import io
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -112,8 +113,12 @@ def test_build_writes_valid_indexes_and_records_what_is_gone(tmp_path: Path, mon
     monkeypatch.setattr(nix, "index_derivations", fake.derivations)
     monkeypatch.setattr(nix, "build", fake.build)
     monkeypatch.setattr(nix, "delete", fake.delete)
-    written, problems = index.build(root, index.wanted(root, [CUDA])[0], jobs=2)
+    told: list[str] = []
+    written, problems = index.build(root, index.wanted(root, [CUDA])[0], jobs=2, progress=told.append)
     assert written == ["a" * 64] and len(problems) == 4
+    # One line per artifact, as each finishes, with its size and times.
+    assert sorted(line.split(" (")[0] for line in told) == ["indexed"] + ["not indexed"] * 4
+    assert all(re.search(r"\([0-9]+ MiB, fetched in [0-9]+ s, indexed in [0-9]+ s\): https://", line) for line in told)
     assert facts.index_path(root, "a" * 64).read_text() == f"100644 blob {'1' * 40}\tf\n"
     # Gone for good: recorded, and not tried again. A transient failure, an invalid index, a failed index: nothing.
     gone = facts.UNAVAILABLE.validate_json(facts.unavailable_path(root, "b" * 64).read_bytes())
@@ -149,7 +154,7 @@ def test_index_plans_builds_elsewhere_and_merges(tmp_path: Path, monkeypatch: py
     assert cli.main([*run, "--from", str(elsewhere), "--commit"]) == 1
     assert facts.index_path(root, "a" * 64).is_file() and facts.unavailable_path(root, "b" * 64).is_file()
     assert not (root / "indexes/zz").exists()
-    assert git.run(["-C", str(root), "log", "--format=%s"]).decode().split("\n")[0] == "index"
+    assert git.run(["-C", str(root), "log", "--format=%s"]).decode().split("\n")[0] == "index 1 artifact(s)"
     with contextlib.redirect_stdout(io.StringIO()) as out:
         assert cli.main([*run, "--dry-run", "--json"]) == 0
     assert json.loads(out.getvalue()) == []  # nothing left: b is unavailable

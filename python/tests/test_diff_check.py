@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 from fakes import E
 from pydantic import JsonValue
-from released_bot import check, diff, facts, indexer, manifest
+from released_bot import check, diff, facts, git, indexer, manifest
 
 FIXTURES = Path(__file__).parents[2] / "tests/fixtures"
 
@@ -131,3 +131,13 @@ def test_check_reports_each_archive_entry_a_manifest_holds_that_is_not_one(tmp_p
         f"{rel}: a/linux/size: Input should be a valid string",
         f"{rel}: b/linux/sha256: Field required",
     ]
+
+
+def test_check_reports_what_the_branch_tracks_outside_the_layout(tmp_path: Path) -> None:
+    """A file the data paths do not hold is in the branch only if someone added it by hand (a dev shell's
+    .pre-commit-config.yaml, a symlink into the store, once was)."""
+    git.run(["init", "-q", str(tmp_path)])
+    (tmp_path / "README.md").write_text("data\n")
+    (tmp_path / ".pre-commit-config.yaml").symlink_to("/nix/store/x-pre-commit-config.json")
+    git.run(["-C", str(tmp_path), "add", "README.md", ".pre-commit-config.yaml"])
+    assert check.check(tmp_path) == [".pre-commit-config.yaml: tracked, and not a file the layout has"]

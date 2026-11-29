@@ -129,6 +129,11 @@ class VersionResult:
     stale_acknowledgment: str | None = None  # the reason, when it accepted other findings, or a good verdict
 
 
+def fails(result: VersionResult) -> bool:
+    """Whether a version fails the run: findings no acknowledgment accepts, or an acknowledgment of other findings."""
+    return (result.verdict not in GOOD and result.acknowledged is None) or result.stale_acknowledgment is not None
+
+
 def findings(result: VersionResult, listed: list[tuple[str, str]], unindexed: list[str]) -> str:
     """The digest of what a version's verdict rests on: the files PyPI lists for it (name and sha256) and which are
     not indexed yet, the tag and commit compared against, every failure of every artifact, the disagreements and the

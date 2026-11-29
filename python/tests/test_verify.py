@@ -488,3 +488,32 @@ def test_results_round_trip_through_json(tmp_path: Path, released: Upstream) -> 
     root, source, repo = published(tmp_path, released, {WHEEL: {"pkg/a.py": b"changed\n"}})
     results = [(source.id, r) for r in verified(root, source, repo)]
     assert results[0][1].verdict == "fail" and verify.from_json(verify.to_json(results)) == results
+
+
+def test_the_report_names_each_finding_and_what_accepts_it(tmp_path: Path, released: Upstream) -> None:
+    """verify --markdown: a version's findings with the tag and commit linked, the acknowledgment that accepts them,
+    and what fails the run."""
+    edited = {f"pkg/{n}.py": b"changed\n" for n in "abcdefg"}
+    root, source, repo = published(tmp_path, released, {WHEEL: edited})
+    config = sources_json(tmp_path, repo.model_dump() | {"url": "https://github.com/o/r"}, source)
+    [r] = verified(root, source, repo)
+    assert r.commit is not None
+    run = ["--data", str(root), "--sources", str(config), "verify", "--markdown", str(tmp_path / "report.md")]
+    acks = tmp_path / "acknowledged.json"
+    acks.write_text("[]")
+    assert cli.main([*run, "--acknowledged", str(acks)]) == 1
+    text = (tmp_path / "report.md").read_text()
+    assert "## Failing the run\n\n- pypi/pkg 1.0: fail\n" in text and "> **Fails the run:** not acknowledged." in text
+    assert f"compared with [v1.0](https://github.com/o/r/tree/v1.0) at [`{r.commit[:10]}`]" in text
+    assert (
+        "  - differ: `pkg/a.py`\n  - not in tag: `pkg/b.py`, `pkg/c.py`, `pkg/d.py`, `pkg/e.py`, `pkg/f.py`, and 1 more\n"
+        in text
+    )
+    acks.write_text(json.dumps([{"reason": "edited by hand", "versions": {source.id: {"1.0": r.findings}}}]))
+    assert cli.main([*run, "--acknowledged", str(acks)]) == 0
+    text = (tmp_path / "report.md").read_text()
+    assert "Failing the run" not in text and "> Acknowledged: edited by hand" in text
+    assert (
+        "## Acknowledgments\n\nWhat `acknowledged.json` accepts, by reason.\n\n- edited by hand\n  - [pkg](#pkg) 1.0\n"
+        in text
+    )

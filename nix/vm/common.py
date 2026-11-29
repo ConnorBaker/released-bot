@@ -78,10 +78,10 @@ def check_ok():
 
 
 def index_ok(sources, sha256s):
-    """`index --commit` builds and commits exactly the indexes of these artifacts."""
+    """`index --commit` builds and commits exactly the indexes of these artifacts, saying of each as it finishes."""
     n = len(sha256s)
     status, out, err = bot(sources, "index", "--commit")
-    assert status == 0 and err == "", (status, out, err)
+    assert status == 0 and [line.split(" (")[0] for line in err.splitlines()] == ["indexed"] * n, (status, out, err)
     assert out.splitlines() == [f"index: {n} written, 0 not", f"committed {n} changed file(s)"], out
     assert commit_body() == sorted(f"added {index_file(s)}" for s in sha256s) + ["tool: vm-test"], commit_body()
 

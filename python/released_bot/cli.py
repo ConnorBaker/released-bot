@@ -11,7 +11,7 @@ from pathlib import Path
 
 from pydantic import TypeAdapter
 
-from . import check, diff, git, index, observe, sources, verify
+from . import check, diff, git, index, observe, report, sources, verify
 
 _PLAN: TypeAdapter[list[index.Wanted]] = TypeAdapter(list[index.Wanted])
 
@@ -92,6 +92,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--json", action="store_true", help="the full report as JSON")
     p.add_argument("--raw", action="store_true", help="the results as JSON, nothing acknowledged, exit 0")
     p.add_argument("--from", dest="results", type=Path, nargs="+", help="results --raw wrote, instead of verifying")
+    p.add_argument("--markdown", type=Path, help="also write the report, in Markdown, to this file")
     p.add_argument(
         "--acknowledged",
         type=Path,
@@ -124,11 +125,12 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "index":
         if args.built is not None:
-            problems = index.merge(root, args.built)
+            written, problems = index.merge(root, args.built)
+            print(f"index: {len(written)} written, {len(problems)} not")
             for problem in problems:
                 print(f"not written: {problem}", file=sys.stderr)
             if args.commit:
-                _commit(root, "index", problems)
+                _commit(root, f"index {len(written)} artifact(s)", problems)
             return 1 if problems else 0
         if args.plan is not None:
             chosen, problems = _PLAN.validate_json(args.plan.read_bytes()), []
@@ -147,7 +149,7 @@ def main(argv: list[str] | None = None) -> int:
                 for w in chosen:
                     print(f"{w.sha256} {w.size or '?':>12} {w.url}")
             return 1 if problems else 0
-        written, failed = index.build(root, chosen, args.jobs)
+        written, failed = index.build(root, chosen, args.jobs, lambda line: print(line, file=sys.stderr, flush=True))
         print(f"index: {len(written)} written, {len(failed)} not")
         for line in failed:
             print(line, file=sys.stderr)
@@ -181,10 +183,9 @@ def main(argv: list[str] | None = None) -> int:
                 print(_summary(source_id, r))
         for line in unmatched:
             print(line, file=sys.stderr)
-        bad = sum(
-            (r.verdict not in verify.GOOD and r.acknowledged is None) or r.stale_acknowledgment is not None
-            for _, r in results
-        )
+        if args.markdown is not None:
+            args.markdown.write_text(report.markdown(results, configured, unmatched))
+        bad = sum(verify.fails(r) for _, r in results)
         return 1 if bad or unmatched else 0
 
     return 2
