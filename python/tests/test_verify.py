@@ -197,6 +197,56 @@ def test_a_version_no_declaring_tag_matches_fails_against_the_closest(tmp_path: 
     assert (r.verdict, r.tag) == ("no-tag", "no tag declares 0.9.0")
 
 
+# The version the tag declares
+
+PYPROJECT = "python/pyproject.toml"
+VERSIONED = sources.VersionFile(file=PYPROJECT, pattern=r'^version = "([^"]+)"')
+
+
+def _bumped(tmp_path: Path, declared: str | None) -> Upstream:
+    return tagged(
+        tmp_path / "up",
+        {"python/pkg/a.py": "release = True\n"}
+        | ({PYPROJECT: f'[project]\nversion = "{declared}"\n'} if declared is not None else {}),
+    )
+
+
+def test_a_tag_that_declares_its_version_passes(tmp_path: Path) -> None:
+    root, source, repo = published(tmp_path, _bumped(tmp_path, "1.0"), {WHEEL: {"pkg/a.py": b"release = True\n"}})
+    [r] = verified(root, source.model_copy(update={"version": VERSIONED}), repo)
+    assert r.verdict == "pass" and r.problems == []
+
+
+def test_a_tag_that_declares_another_version_fails_though_every_file_matches(tmp_path: Path) -> None:
+    """The repository forgot to bump it: built from the tag, 1.0 says it is 0.9 (the wheel ships no pyproject.toml, so
+    no file of it differs)."""
+    root, source, repo = published(tmp_path, _bumped(tmp_path, "0.9"), {WHEEL: {"pkg/a.py": b"release = True\n"}})
+    [r] = verified(root, source, repo)
+    assert r.verdict == "pass"  # unchecked, it passes
+    [r] = verified(root, source.model_copy(update={"version": VERSIONED}), repo)
+    assert r.verdict == "fail" and r.problems == ["v1.0 declares 0.9 in python/pyproject.toml"]
+    assert r.artifacts[0].failures() == 0
+
+
+@pytest.mark.parametrize("declared", [None, "dynamic"])
+def test_a_tag_that_declares_no_version_fails(tmp_path: Path, declared: str | None) -> None:
+    up = _bumped(tmp_path, declared)
+    root, source, repo = published(tmp_path, up, {WHEEL: {"pkg/a.py": b"release = True\n"}})
+    pattern = VERSIONED if declared is None else VERSIONED.model_copy(update={"pattern": r'^version = "([0-9.]+)"'})
+    [r] = verified(root, source.model_copy(update={"version": pattern}), repo)
+    assert r.verdict == "fail" and r.problems == ["v1.0 declares no version in python/pyproject.toml"]
+
+
+def test_a_tree_recorded_before_its_version_file_was_named_gets_its_content(tmp_path: Path) -> None:
+    root, source, repo = published(tmp_path, _bumped(tmp_path, "0.9"), {WHEEL: {"pkg/a.py": b"release = True\n"}})
+    verified(root, source, repo)  # the tree is recorded, without the file's content
+    blobs = root / repo.id / "blobs"
+    assert not blobs.exists() or not any(blobs.iterdir())
+    [r] = verified(root, source.model_copy(update={"version": VERSIONED}), repo)  # observe fetches it now
+    assert r.problems == ["v1.0 declares 0.9 in python/pyproject.toml"]
+    assert check.check(root) == []
+
+
 # Artifacts against each other
 
 

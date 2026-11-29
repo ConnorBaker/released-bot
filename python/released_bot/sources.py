@@ -54,11 +54,16 @@ class RedistSource(_Source):
     floor: Version
 
 
-class Declared(BaseModel):
+class VersionFile(BaseModel):
+    """The file of a tree that declares the version (the first group of `pattern`, a multi-line regular expression)."""
+
     model_config = ConfigDict(extra="forbid", frozen=True)
-    tags: Annotated[str, AfterValidator(_python_re)]
     file: Annotated[str, StringConstraints(pattern=r"^[^/].*[^/]$")]
     pattern: Annotated[str, AfterValidator(_python_re)]
+
+
+class Declared(VersionFile):
+    tags: Annotated[str, AfterValidator(_python_re)]
 
 
 class PypiSource(_Source):
@@ -77,6 +82,10 @@ class PypiSource(_Source):
     # group of `pattern`, a multi-line regular expression), for a subproject versioned on its own inside a repository
     # tagged for another (nvidia-cutlass-operators in cutlass).
     declared: Declared | None = None
+    # With `tag`: the file of the tag's tree that declares the version, which must be the version PyPI has (a repository
+    # that does not bump it releases a version that, built from its tag, says it is another). Not for a project whose
+    # version comes from git or the build (setuptools-scm): its tree declares none.
+    version: VersionFile | None = None
     # Files of versions below the floor are recorded but not indexed or verified; nor are pre-releases (a, b, rc, dev),
     # unless asked for.
     floor: Version
@@ -119,6 +128,7 @@ def _rules(sources: list[GitSource | RedistSource | PypiSource]) -> list[GitSour
         for s in pypi
         if (s.repo is None) != (not s.tag and s.declared is None) or (bool(s.tag) and s.declared is not None)
     ]
+    problems += [f"{s.id}: version goes with tag" for s in pypi if s.version is not None and not s.tag]
     groups: dict[str, list[PypiSource]] = {}
     for s in pypi:
         if s.group is not None:
@@ -126,8 +136,8 @@ def _rules(sources: list[GitSource | RedistSource | PypiSource]) -> list[GitSour
     for name, members in sorted(groups.items()):
         if len(members) < 2:
             problems.append(f"group {name} has one member")
-        if members[0].repo is None or len({(m.repo, tuple(m.tag), m.declared) for m in members}) > 1:
-            problems.append(f"group {name}: members must share one repo and its tags")
+        if members[0].repo is None or len({(m.repo, tuple(m.tag), m.declared, m.version) for m in members}) > 1:
+            problems.append(f"group {name}: members must share one repo, its tags and version")
     if problems:
         raise ValueError("; ".join(problems))
     return sources

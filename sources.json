@@ -542,6 +542,10 @@
     "tag": [
       "v{version}"
     ],
+    "version": {
+      "file": "src/cuda/tile/VERSION",
+      "pattern": "\\A\\s*(\\S+)\\s*\\Z"
+    },
     "floor": "1.0.0"
   },
   {
@@ -558,6 +562,10 @@
     "tag": [
       "{version}"
     ],
+    "version": {
+      "file": "earth2studio/__init__.py",
+      "pattern": "^__version__ = [\"\\']([^\"\\']+)[\"\\']"
+    },
     "floor": "0.11.0",
     "unshipped": [
       ".agents/**",
@@ -606,6 +614,10 @@
     "tag": [
       "v{version}"
     ],
+    "version": {
+      "file": "hpccm/version.py",
+      "pattern": "^__version__ = [\"\\']([^\"\\']+)[\"\\']"
+    },
     "floor": "26.1.0",
     "generated": [
       "hpccm-*/setup.cfg"
@@ -645,6 +657,10 @@
     "tag": [
       "{version}"
     ],
+    "version": {
+      "file": "Cargo.toml",
+      "pattern": "^\\[workspace\\.package\\][^\\[]*?^version = \"([^\"]+)\""
+    },
     "floor": "0.3.0",
     "generated": [
       "nemo_relay-0.[7-9].*/pyproject.toml",
@@ -718,6 +734,10 @@
     "tag": [
       "v{version}"
     ],
+    "version": {
+      "file": "numba_cuda/VERSION",
+      "pattern": "\\A\\s*(\\S+)\\s*\\Z"
+    },
     "floor": "0.19.2",
     "generated": [
       "numba_cuda-*/setup.cfg"
@@ -753,6 +773,10 @@
     "tag": [
       "v{version}"
     ],
+    "version": {
+      "file": "setup.py",
+      "pattern": "^\\s*version=[\"\\']([^\"\\']+)[\"\\']"
+    },
     "floor": "0.2.2"
   },
   {
@@ -763,6 +787,10 @@
     "tag": [
       "v{version}"
     ],
+    "version": {
+      "file": "python/cudnn/__init__.py",
+      "pattern": "^__version__ = [\"\\']([^\"\\']+)[\"\\']"
+    },
     "floor": "1.28.0",
     "unshipped": [
       "python/cudnn/**/*.md",
@@ -780,6 +808,10 @@
       "v{version}",
       "v{short}"
     ],
+    "version": {
+      "file": "pyproject.toml",
+      "pattern": "^version = \"([^\"]+)\""
+    },
     "floor": "4.2.0.0",
     "unshipped": [
       "include/**/*.py",
@@ -852,6 +884,10 @@
     "tag": [
       "v{version}"
     ],
+    "version": {
+      "file": "VERSION",
+      "pattern": "\\A\\s*(\\S+)\\s*\\Z"
+    },
     "floor": "1.53.0",
     "generated": [
       "nvidia/dali/.libs/libaws-c-s3-*.so.0unstable",
@@ -938,6 +974,10 @@
     "tag": [
       "v{version}"
     ],
+    "version": {
+      "file": "pyproject.toml",
+      "pattern": "^version = \"([^\"]+)\""
+    },
     "floor": "0.8.0",
     "unshipped": [
       "nvmath/**/*.pyx",
@@ -969,6 +1009,10 @@
       "v{version}",
       "v{short}"
     ],
+    "version": {
+      "file": "build_tools/VERSION.txt",
+      "pattern": "\\A[ \\t]*(\\S+)"
+    },
     "floor": "2.10.0",
     "group": "transformer-engine"
   },
@@ -981,6 +1025,10 @@
       "v{version}",
       "v{short}"
     ],
+    "version": {
+      "file": "build_tools/VERSION.txt",
+      "pattern": "\\A[ \\t]*(\\S+)"
+    },
     "floor": "2.10.0",
     "generated": [
       "transformer_engine/wheel_lib/nccl_ep/include/nccl_ep/config.h"
@@ -1015,6 +1063,10 @@
       "v{version}",
       "v{short}"
     ],
+    "version": {
+      "file": "build_tools/VERSION.txt",
+      "pattern": "\\A[ \\t]*(\\S+)"
+    },
     "floor": "2.10.0",
     "generated": [
       "transformer_engine_torch-*/setup.cfg"
@@ -1030,6 +1082,10 @@
       "v{version}",
       "v{short}"
     ],
+    "version": {
+      "file": "build_tools/VERSION.txt",
+      "pattern": "\\A[ \\t]*(\\S+)"
+    },
     "floor": "2.10.0",
     "generated": [
       "transformer_engine/wheel_lib/nccl_ep/include/nccl_ep/config.h"
@@ -1064,6 +1120,10 @@
       "v{version}",
       "v{short}"
     ],
+    "version": {
+      "file": "build_tools/VERSION.txt",
+      "pattern": "\\A[ \\t]*(\\S+)"
+    },
     "floor": "2.10.0",
     "generated": [
       "transformer_engine_jax-*/setup.cfg"
@@ -1078,6 +1138,10 @@
     "tag": [
       "v{version}"
     ],
+    "version": {
+      "file": "VERSION.md",
+      "pattern": "\\A\\s*(\\S+)\\s*\\Z"
+    },
     "floor": "1.10.1",
     "unshipped": [
       "warp/**/.gitignore",
@@ -1102,6 +1166,10 @@
     "tag": [
       "v{version}"
     ],
+    "version": {
+      "file": "pyproject.toml",
+      "pattern": "^version = \"([^\"]+)\""
+    },
     "floor": "0.1.0"
   }
 ]

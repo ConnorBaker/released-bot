@@ -9,7 +9,7 @@ What a pass promises, per source:
   pypi    pypi/<project>.json lists the project's files as PyPI's simple index does, and keeps those it listed before
           (see facts.PypiFile).
   trees   every commit a release may be verified against (verify.release_tags) has its tree recorded, with the
-          targets of its own symlinks and the file `declared` reads: once, at first sight, since tags move and
+          targets of its own symlinks and the file `declared` or `version` reads: once, at first sight, since tags move and
           repositories go away.
 
 A source that fails changes none of its files and no other source's: every file is computed first and written
@@ -198,12 +198,20 @@ def observe_pypi(run: Run, source: sources.PypiSource) -> None:
 
 def observe_trees(run: Run, repo: sources.GitSource, releases: list[list[sources.PypiSource]]) -> None:
     """Record the tree of each commit these releases may be verified against that has none yet, with the blobs verify
-    reads: the commit's own symlinks' targets, and the file a release's `declared` names. The blobs are written first:
-    a tree on disk means its record is whole. A commit that fails is reported, and tried again next pass."""
+    reads: the commit's own symlinks' targets, and the file a release's `declared` or `version` names. The blobs are
+    written first: a tree on disk means its record is whole. A commit that fails is reported, and tried again next
+    pass. A tree recorded before its release named a file is given that file's blob: a blob id names its content, so
+    it is the content the tree had, however late it is fetched."""
     wanted = {c for members in releases for c in verify.release_tags(run.root, members).values()}
     todo = sorted(c for c in wanted if not facts.tree_path(run.root, repo.id, c).is_file())
-    declared = {m[0].declared.file.encode() for m in releases if m[0].declared is not None}
-    if not todo:
+    named = {f.file.encode() for m in releases for f in (m[0].declared, m[0].version) if f is not None}
+    late: dict[str, str] = {}  # blob -> a recorded commit whose tree names it at one of those paths
+    for commit in sorted(wanted - set(todo)) if named else []:
+        tree = indexer.parse(facts.tree_path(run.root, repo.id, commit).read_bytes().decode())
+        for path in named:
+            if (e := tree.get(path)) is not None and not facts.blob_path(run.root, repo.id, e.blob).is_file():
+                late.setdefault(e.blob, commit)
+    if not todo and not late:
         return
     with tempfile.TemporaryDirectory() as tmp:
         bare = Path(tmp) / "repo.git"
@@ -212,10 +220,17 @@ def observe_trees(run: Run, repo: sources.GitSource, releases: list[list[sources
             git.fetch(bare, repo.url, todo)  # every commit in one fetch, rather than one each
         except RuntimeError:
             pass  # only a shortcut: each commit is then fetched on its own, and a failure there is reported as one
+        if late:
+            try:
+                git.fetch(bare, repo.url, set(late.values()))  # their trees first, as release_tree does
+                for oid, content in git.blobs(bare, repo.url, set(late)).items():
+                    facts.write(facts.blob_path(run.root, repo.id, oid), content)
+            except Exception as error:  # noqa: BLE001  # isolation: the trees still get recorded; tried again next pass
+                run.fail(f"{repo.id} blobs of recorded trees", error)
         for commit in todo:
             try:
                 files, links = git.release_tree(bare, repo.url, commit)
-                read = set(links.values()) | {files[p][1] for p in declared if p in files}
+                read = set(links.values()) | {files[p][1] for p in named if p in files}
                 for oid, content in git.blobs(bare, repo.url, read).items():
                     facts.write(facts.blob_path(run.root, repo.id, oid), content)
                 entries = [indexer.Entry(mode, oid, path) for path, (mode, oid) in sorted(files.items())]

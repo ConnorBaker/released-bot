@@ -15,6 +15,7 @@ Q = P | {"id": "pypi/q", "project": "q"}
 NO_TAG = {k: v for k, v in P.items() if k != "tag"}
 NO_REPO = {k: v for k, v in NO_TAG.items() if k != "repo"}  # a project with no public repository
 DECLARED = {"tags": "^v", "file": "a/b.py", "pattern": '"(.*)"'}
+VERSION = {"file": "pyproject.toml", "pattern": '^version = "(.*)"'}
 
 
 @pytest.mark.parametrize(
@@ -34,6 +35,9 @@ DECLARED = {"tags": "^v", "file": "a/b.py", "pattern": '"(.*)"'}
         [G, NO_TAG],
         [G, P | {"declared": DECLARED}],  # tags and declared, not both
         [G, NO_TAG | {"declared": DECLARED | {"tags": "("}}],
+        [G, NO_TAG | {"declared": DECLARED, "version": VERSION}],  # version goes with tag
+        [G, P | {"version": VERSION | {"pattern": "("}}],
+        [G, P | {"group": "x", "version": VERSION}, Q | {"group": "x"}],  # a group shares its version
         [G, G],  # one id twice
         [G, P | {"repo": "github/o/x"}],  # a repo no entry is
         [G, P | {"group": "x"}],  # a group of one
@@ -51,6 +55,7 @@ def test_sources_rejects(tmp_path: Path, entries: list[Mapping[str, object]]) ->
         [G | {"releaseTags": "^v2\\.3[0-9]\\."}, P],
         [G, NO_REPO],
         [G, NO_TAG | {"declared": DECLARED}],
+        [G, P | {"version": VERSION}],
         [G, P | {"group": "x"}, Q | {"group": "x"}],
     ],
 )

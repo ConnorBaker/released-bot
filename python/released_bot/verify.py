@@ -34,8 +34,10 @@ release problem of the others.
 
 The release itself, with or without a repository, fails on: a yanked file; a file uploaded more than a day after the
 version's first; a wheel with a build number (a rebuild uploaded under the same version); a file PyPI listed and no longer
-does, or listed with another sha256 (PyPI never reuses a file name: the listing keeps both, see facts.PypiFile); and a tree
-observe could not record. A version PyPI no longer lists at all is still verified, and fails so.
+does, or listed with another sha256 (PyPI never reuses a file name: the listing keeps both, see facts.PypiFile); a tree
+observe could not record; and, for a source with `version`, a tag whose tree declares another version than its own, or
+none (a repository that did not bump it: built from the tag, the release says it is another). A version PyPI no longer
+lists at all is still verified, and fails so.
 
 A version's verdict, the first that applies:
   no-tag      PyPI has the version and the repository has none of its tags (its artifacts are still compared with
@@ -519,6 +521,20 @@ def _listing(root: Path, source: sources.PypiSource) -> dict[str, facts.PypiFile
     return facts.read_json(root / f"{source.id}.json", facts.PYPI, {})
 
 
+def declaration(root: Path, repo: str, commit: str, file: sources.VersionFile) -> str | None:
+    """The version a commit's tree declares in `file` (the first group of its pattern); None if the tree has no such
+    file or it does not match. Raises LookupError if the tree, or the file's content, is not recorded."""
+    path = facts.tree_path(root, repo, commit)
+    if not path.is_file():
+        raise LookupError(f"tree not recorded: {commit}")
+    if (entry := indexer.parse(path.read_bytes().decode()).get(file.file.encode())) is None:
+        return None
+    if not (content := facts.blob_path(root, repo, entry.blob)).is_file():
+        raise LookupError(f"content not recorded: {file.file} of {commit}")
+    match = re.search(file.pattern, content.read_bytes().decode(errors="replace"), re.MULTILINE)
+    return match.group(1) if match else None
+
+
 def declared_tags(
     root: Path, repo: str, tags: dict[str, str], declared: sources.Declared
 ) -> tuple[dict[str, list[str]], list[str]]:
@@ -527,17 +543,23 @@ def declared_tags(
     found: dict[str, list[str]] = collections.defaultdict(list)
     unread: list[str] = []
     for tag in sorted(t for t in tags if re.search(declared.tags, t)):
-        path = facts.tree_path(root, repo, tags[tag])
-        if not path.is_file():
+        try:
+            if (version := declaration(root, repo, tags[tag], declared)) is not None:
+                found[version].append(tag)
+        except LookupError:
             unread.append(tag)
-            continue
-        if (entry := indexer.parse(path.read_bytes().decode()).get(declared.file.encode())) is None:
-            continue
-        if not (content := facts.blob_path(root, repo, entry.blob)).is_file():
-            unread.append(tag)
-        elif match := re.search(declared.pattern, content.read_bytes().decode(errors="replace"), re.MULTILINE):
-            found[match.group(1)].append(tag)
     return found, unread
+
+
+def _declares(root: Path, repo: str, tag: str, commit: str, version: str, file: sources.VersionFile) -> list[str]:
+    """The release problem, if any, of a tag whose tree does not declare the version it is the tag of."""
+    try:
+        declared = declaration(root, repo, commit, file)
+    except LookupError as unrecorded:
+        return [str(unrecorded)]
+    if declared is None:
+        return [f"{tag} declares no version in {file.file}"]
+    return [] if declared == version else [f"{tag} declares {declared} in {file.file}"]
 
 
 def _agreement(source: sources.PypiSource, artifacts: Artifacts) -> tuple[list[str], int]:
@@ -639,6 +661,8 @@ def _release(
         for i, source in present.items():
             disagreements, shared = _agreement(source, artifacts[i])
             problems = release_problems(version, listed[i], files[i]) + unrecorded
+            if lead.version is not None and repo is not None and commit is not None and tag is not None:
+                problems += _declares(root, repo, tag, commit, version, lead.version)
             problems += [f"not released as {o.project}" for o in members if o.id not in present]
             r = VersionResult(version, tag, "", commit, tried, compared[i], disagreements, problems, shared)
             r.verdict = next(

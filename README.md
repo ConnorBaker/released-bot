@@ -26,7 +26,7 @@ is derived from these files, by Nix or by the tool, and is not stored, but for o
 | `github/<o>/<r>/refs.json` | exactly what `git ls-remote --heads --tags` lists: ref → object ID, plus `<tag>^{}` → the peeled object for an annotated tag | ref name (changes) |
 | `github/<o>/<r>/objects.json` | a fact for every object `refs.json` has named: a commit's tree and its author and commit dates; a tag's target and date (a date git holds but a timestamp cannot is null); for a release commit, the narHash fetchzip verifies, and the export-subst files it was taken with (below) | object ID (keys append-only) |
 | `github/<o>/<r>/trees/<commit>` | a release commit's files as a build from a full checkout sees them (submodules included, Git LFS objects resolved), in index format; recorded at first sight for each commit `verify` may read (`verify.release_tags`) | commit ID (never changes) |
-| `github/<o>/<r>/blobs/<oid>` | a blob's content: the targets of those commits' own symlinks, and the file `declared` reads | blob ID (never changes) |
+| `github/<o>/<r>/blobs/<oid>` | a blob's content: the targets of those commits' own symlinks, and the file `declared` or `version` reads | blob ID (never changes) |
 | `redist/nvidia/<product>/<version>/manifest.json` | NVIDIA's manifest, the bytes as served | URL (changes) |
 | `pypi/<project>.json` | the files PyPI's simple index lists: sha256, size, upload time, yanked, URL; and those it listed before, kept with `removed` (when first seen gone); a file listed before with other sha256s keeps them in `previous` | file name (PyPI never reuses one) |
 | `indexes/<aa>/<sha256>` | the files inside the artifact with that sha256, in `git ls-tree -r` format, plus alternative IDs | artifact sha256 (never changes) |
@@ -79,8 +79,9 @@ flake.
   sight, since tags move and repositories go away.
   - The tree is read as a full checkout sees it: submodules from the commit's own `.gitmodules`, Git LFS pointers
     replaced by their objects, each checked against its pointer's sha256 and size.
-  - The targets of the commit's own symlinks, and the file `declared` reads, go to `blobs/`, written first: a tree on
-    disk means its record is whole.
+  - The targets of the commit's own symlinks, and the file `declared` or `version` reads, go to `blobs/`, written
+    first: a tree on disk means its record is whole. A tree recorded before its source named such a file gets that
+    file's blob later: the tree names it by its id, so it is the content the tree had.
 - **Writes:** every file is computed in full and written atomically (temporary file, then rename). `objects.json` is
   written before `refs.json`.
 - **Concurrency:** eight sources at a time, each writing only its own files; what they report is reported in
@@ -225,7 +226,9 @@ A release must hold exactly what its tag holds. `python/released_bot/verify.py`'
   - a wheel with a build number (a rebuild under the same version);
   - a file PyPI no longer lists (`removed`), or listed before with another sha256 (`previous`). A version PyPI no
     longer lists at all is still verified, and fails so;
-  - a tree observe could not record (`tree not recorded: ...`).
+  - a tree observe could not record (`tree not recorded: ...`);
+  - with `version`, a tag whose tree declares another version than its own (`v1.2.3 declares 1.2.2 in pyproject.toml`),
+    or none: a repository that did not bump its version string, so a build from the tag says it is another version.
 - **Which tag:** the first of `tag`'s templates that exists. With `declared` instead, every tag whose tree's file
   declares the version, for a subproject versioned on its own inside a repository tagged for another. The version
   passes if it matches one of them, and is otherwise reported against the closest.
@@ -311,12 +314,15 @@ Acknowledged: every finding above, in `acknowledged.json` (148 versions, 32 reas
 |---|---|
 | `git` | `id` (`github/<o>/<r>`), `url` (https, with no credentials, query or fragment), optional `releaseTags` |
 | `redist` | `id` (`redist/nvidia/<product>`), `product`, `floor` (versions below it are not discovered) |
-| `pypi` | `id` (`pypi/<project>`), `project`, `floor`, and optionally: `repo` (a git source's `id`) with either `tag` or `declared`; `generated`, `varies` and `unshipped` (globs; see Provenance); `group` (projects one release is split across, sharing `repo` and `tag`); `prereleases` (default false: a, b, rc and dev versions are not indexed or verified) |
+| `pypi` | `id` (`pypi/<project>`), `project`, `floor`, and optionally: `repo` (a git source's `id`) with either `tag` (and optionally `version`) or `declared`; `generated`, `varies` and `unshipped` (globs; see Provenance); `group` (projects one release is split across, sharing `repo` and `tag`); `prereleases` (default false: a, b, rc and dev versions are not indexed or verified) |
 
 - **`tag`:** the tags a version may have, tried in order (`["v{version}", "v{short}"]`). `{short}` drops one trailing
   `.0`, as Transformer Engine's and cutlass's tags do.
 - **`declared`:** `{"tags": <regex>, "file": <path>, "pattern": <regex with one group>}`. The release tags are those
   matching `tags` whose `file` declares the version.
+- **`version`:** `{"file": <path>, "pattern": <regex with one group>}`, with `tag`: the file the tag's tree declares
+  the version in, which must be the version. Left out where the version comes from git or the build (setuptools-scm's
+  `_version.py`, which `generated` names instead): the tree declares none.
 
 The PyPI sources are NVIDIA's Python projects that nixpkgs packages (30), plus transformer-engine-cu13 and
 transformer-engine-jax, the rest of the release nixpkgs builds Transformer Engine from. Each floor is the earliest

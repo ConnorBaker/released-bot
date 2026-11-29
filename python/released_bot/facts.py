@@ -12,7 +12,7 @@ Data branch layout (every file is written whole and atomically, as canonical JSO
                                         (submodules included, Git LFS objects resolved), in indexer.py's format.
                                         Recorded at first sight for the commits verify reads (see verify.release_tags).
     github/<owner>/<repo>/blobs/<id>    a blob's content, by its git blob id: the targets of those commits' own
-                                        symlinks, and the files a source's `declared` reads.
+                                        symlinks, and the files a source's `declared` or `version` reads.
     redist/nvidia/<product>/<version>/manifest.json
                                         NVIDIA's manifest: the bytes as served.
     pypi/<project>.json                 PyPI's files for the project, by file name: those it lists, and those it listed
