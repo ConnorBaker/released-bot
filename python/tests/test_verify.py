@@ -19,7 +19,7 @@ from fakes import (
     tagged,
     verified,
 )
-from released_bot import cli, facts, observe, sources, verify
+from released_bot import check, cli, facts, git, observe, sources, verify
 
 LATER = "2026-02-01T00:00:00Z"  # when a test's PyPI stopped listing a file
 WHEEL = "pkg-1.0-py3-none-any.whl"
@@ -517,3 +517,23 @@ def test_the_report_names_each_finding_and_what_accepts_it(tmp_path: Path, relea
         "## Acknowledgments\n\nWhat `acknowledged.json` accepts, by reason.\n\n- edited by hand\n  - [pkg](#pkg) 1.0\n"
         in text
     )
+
+
+def test_verify_commits_the_report_to_the_data_branch_only_when_it_changes(tmp_path: Path, released: Upstream) -> None:
+    root, source, repo = published(tmp_path, released, {WHEEL: {"pkg/a.py": b"changed\n"}})
+    git.run(["init", "-q", str(root)])
+    config = sources_json(tmp_path, repo.model_dump() | {"url": "https://github.com/o/r"}, source)
+    run = ["--data", str(root), "--sources", str(config), "verify", "--acknowledged", str(tmp_path / "none.json")]
+    (tmp_path / "none.json").write_text("[]")
+
+    def log() -> list[str]:
+        return git.run(["-C", str(root), "log", "--format=%s", "--", "PROVENANCE.md"]).decode().split()
+
+    assert cli.main([*run, "--commit"]) == 1  # the run fails, and the report says why
+    assert log() == ["provenance"] and "- pypi/pkg 1.0: fail" in (root / "PROVENANCE.md").read_text()
+    assert (
+        git.run(["-C", str(root), "show", "--format=%b", "--stat", "HEAD"]).decode().startswith("added PROVENANCE.md")
+    )
+    assert cli.main([*run, "--commit"]) == 1
+    assert log() == ["provenance"]  # the same findings: nothing to commit
+    assert check.check(root) == []  # the layout has it

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from . import facts, git, indexer, manifest, sources
+from . import facts, git, indexer, manifest, report, sources
 
 _LAYOUT = [
     (re.compile(r"^github/[^/]+/[^/]+/(refs|objects)\.json$"), "git"),
@@ -19,7 +19,7 @@ _LAYOUT = [
 
 
 # Outside the data paths, all a data branch holds.
-_ALSO = {"README.md"}
+_ALSO = {"README.md", report.FILE}
 
 
 def check(root: Path) -> list[str]:

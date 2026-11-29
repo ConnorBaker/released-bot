@@ -186,7 +186,8 @@ jobs:
 
       # Every release, one derivation each over the slice of the data it reads (nix/verdicts.nix); a failure fails
       # every run until it is fixed or acknowledged (in the tool's acknowledged.json). The report, every version's
-      # verdict and every finding with what accepts it, is the run's summary page.
+      # verdict and every finding with what accepts it, is committed to the data branch (PROVENANCE.md) when it
+      # changes, and is the run's summary page.
       - name: Verify provenance
         id: verify
         continue-on-error: true
@@ -194,8 +195,13 @@ jobs:
         run: |
           nix build .#legacyPackages.x86_64-linux.verdicts.all --out-link "$RUNNER_TEMP/verdicts" --no-write-lock-file \
             --override-input data "git+file://$GITHUB_WORKSPACE/data?shallow=1"
-          "$RUNNER_TEMP/tool/bin/released-bot" --sources sources.json \
-            verify --acknowledged acknowledged.json --markdown "$GITHUB_STEP_SUMMARY" --from "$RUNNER_TEMP"/verdicts/*.json
+          "$RUNNER_TEMP/tool/bin/released-bot" --data "$GITHUB_WORKSPACE/data" --sources sources.json \
+            verify --acknowledged acknowledged.json --commit --markdown "$GITHUB_STEP_SUMMARY" \
+            --from "$RUNNER_TEMP"/verdicts/*.json
+      - name: Push the report
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: tool/.github/push-data data
 
       - name: Fail if a step failed
         if: >-

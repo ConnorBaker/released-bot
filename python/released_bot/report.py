@@ -1,12 +1,13 @@
 """The provenance report, in Markdown: every version's verdict, and for each version with findings, what they are and
-the acknowledgment that accepts them (or that none does). What `verify --markdown` writes; CI writes it to the run's
-summary page."""
+the acknowledgment that accepts them (or that none does). `verify --commit` keeps it in the data branch (FILE), and
+`verify --markdown` writes it anywhere. It holds no time, so it changes only when a verdict or a finding does."""
 
 import collections
 from collections.abc import Sequence
 
 from . import sources, verify
 
+FILE = "PROVENANCE.md"  # in the data root: the data branch's one file derived from the others
 SHOWN = 5  # paths listed per kind of finding; the rest are counted
 
 
@@ -104,8 +105,9 @@ def markdown(
         "",
         (
             f"{len(results)} version(s) of {len(by_source)} PyPI project(s), each artifact compared file by file with the "
-            "tag its version claims (`released-bot verify`; the rules are in the README). A finding fails the run "
-            "unless `acknowledged.json` accepts exactly it."
+            "tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the "
+            "[README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless "
+            "[`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it."
         ),
         "",
         "| Verdict | Versions | Acknowledged |",

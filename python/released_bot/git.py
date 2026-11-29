@@ -5,7 +5,7 @@ import os
 import re
 import subprocess
 import tempfile
-from collections.abc import Iterable, Iterator
+from collections.abc import Iterable, Iterator, Sequence
 from pathlib import Path
 
 from . import config, lfs
@@ -381,12 +381,12 @@ _TEMPORARY = ":(exclude,glob)**/.*"
 _STATUS = {"A": "added", "M": "changed", "D": "removed", "T": "changed"}
 
 
-def commit(root: Path, subject: str, notes: list[str]) -> list[str]:
-    """Commit every change under the data paths, dot-files aside, as one commit whose body names each changed file
-    (`added`, `changed` or `removed`), then the notes. Returns the changed paths; empty, and no commit, when nothing
-    changed."""
+def commit(root: Path, subject: str, notes: list[str], only: Sequence[str] = DATA_PATHS) -> list[str]:
+    """Commit every change under these paths (the data paths), dot-files aside, as one commit whose body names each
+    changed file (`added`, `changed` or `removed`), then the notes. Returns the changed paths; empty, and no commit,
+    when nothing changed."""
     env = {**_env(), "GIT_CONFIG_GLOBAL": os.environ.get("GIT_CONFIG_GLOBAL", str(Path.home() / ".gitconfig"))}
-    paths = [p for p in DATA_PATHS if (root / p).exists()]
+    paths = [p for p in only if (root / p).exists()]
     if not paths:
         return []
     git = ["-C", str(root)]

@@ -11,14 +11,14 @@ from pathlib import Path
 
 from pydantic import TypeAdapter
 
-from . import check, diff, git, index, observe, report, sources, verify
+from . import check, diff, facts, git, index, observe, report, sources, verify
 
 _PLAN: TypeAdapter[list[index.Wanted]] = TypeAdapter(list[index.Wanted])
 
 
-def _commit(root: Path, subject: str, notes: list[str]) -> None:
+def _commit(root: Path, subject: str, notes: list[str], only: list[str] = git.DATA_PATHS) -> None:
     revision = os.environ.get("RELEASED_BOT_REVISION")
-    changed = git.commit(root, subject, notes + ([f"tool: {revision}"] if revision else []))
+    changed = git.commit(root, subject, notes + ([f"tool: {revision}"] if revision else []), only)
     print(f"committed {len(changed)} changed file(s)" if changed else "nothing to commit")
 
 
@@ -93,6 +93,9 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--raw", action="store_true", help="the results as JSON, nothing acknowledged, exit 0")
     p.add_argument("--from", dest="results", type=Path, nargs="+", help="results --raw wrote, instead of verifying")
     p.add_argument("--markdown", type=Path, help="also write the report, in Markdown, to this file")
+    p.add_argument(
+        "--commit", action="store_true", help=f"write the report to the data root's {report.FILE}, and commit it"
+    )
     p.add_argument(
         "--acknowledged",
         type=Path,
@@ -183,8 +186,12 @@ def main(argv: list[str] | None = None) -> int:
                 print(_summary(source_id, r))
         for line in unmatched:
             print(line, file=sys.stderr)
+        text = report.markdown(results, configured, unmatched)
         if args.markdown is not None:
-            args.markdown.write_text(report.markdown(results, configured, unmatched))
+            args.markdown.write_text(text)
+        if args.commit:
+            facts.write(root / report.FILE, text.encode())
+            _commit(root, "provenance", [], [report.FILE])
         bad = sum(verify.fails(r) for _, r in results)
         return 1 if bad or unmatched else 0
 
