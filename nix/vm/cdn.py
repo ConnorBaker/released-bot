@@ -54,7 +54,10 @@ init_client()
 with subtest("versions at or above the floor are discovered, and one below it is ignored"):
     publish("v1291", "v1300", "v1310")
     out = observe_ok(SOURCES, ["added " + manifest("13.0.0"), "added " + manifest("13.1.0")])
-    assert out == ["observe: 2 downloaded, 0 unchanged (by ETag), 0 failed", "committed 2 changed file(s)"], out
+    assert out == [
+        "observe: 2 downloaded, 0 unchanged (by ETag), 0 tree(s) recorded, 0 failed",
+        "committed 2 changed file(s)",
+    ], out
     assert read(manifest("13.0.0")) == served("v1300", "13.0.0")
     assert read(manifest("13.1.0")) == served("v1310", "13.1.0")
     client.succeed(f"test ! -e {ROOT}/redist/nvidia/cuda/12.9.1")
@@ -66,7 +69,10 @@ with subtest("versions at or above the floor are discovered, and one below it is
 with subtest("an unchanged manifest is only HEAD-requested"):
     before = bot_requests()
     out = observe_unchanged(SOURCES)
-    assert out == ["observe: 0 downloaded, 2 unchanged (by ETag), 0 failed", "nothing to commit"], out
+    assert out == [
+        "observe: 0 downloaded, 2 unchanged (by ETag), 0 tree(s) recorded, 0 failed",
+        "nothing to commit",
+    ], out
     after = bot_requests()
     for version in ("13.0.0", "13.1.0"):
         path = f"{BASE}/redistrib_{version}.json"
@@ -87,7 +93,7 @@ with subtest("a corrupt version fails alone, and a later version is still observ
     status, out, err = bot(SOURCES, "observe", "--commit")
     assert status == 1, (status, out, err)
     assert out.splitlines() == [
-        "observe: 1 downloaded, 2 unchanged (by ETag), 1 failed",
+        "observe: 1 downloaded, 2 unchanged (by ETag), 0 tree(s) recorded, 1 failed",
         "committed 1 changed file(s)",
     ], out
     body = commit_body()

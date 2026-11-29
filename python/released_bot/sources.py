@@ -2,6 +2,7 @@
 to the tool's configuration, made by a person."""
 
 import re
+from collections.abc import Sequence
 from pathlib import Path
 from typing import Annotated, Literal
 
@@ -144,6 +145,15 @@ def load(path: Path) -> list[GitSource | RedistSource | PypiSource]:
     except ValidationError as error:
         # Not chained: pydantic's own message quotes each rejected value, and a rejected URL can hold credentials.
         raise ValueError(f"{path}: {'; '.join(problems(error))}") from None
+
+
+def releases(configured: Sequence[GitSource | RedistSource | PypiSource]) -> list[list[PypiSource]]:
+    """The PyPI sources by release: a group's members together, every other project alone, in configured order."""
+    found: dict[str, list[PypiSource]] = {}
+    for source in configured:
+        if isinstance(source, PypiSource):
+            found.setdefault(source.group or source.id, []).append(source)
+    return list(found.values())
 
 
 def problems(error: ValidationError) -> list[str]:

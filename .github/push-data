@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Push a data checkout's commits to the data branch: rebased first onto whatever another job pushed meanwhile (each job
+# adds files of its own, so the rebase does not conflict; a shallow checkout rebases as well as a full one). The token
+# reaches these two commands alone: the checkout keeps no credentials while the tool runs.
+#
+#   GITHUB_TOKEN=... push-data <checkout>
+set -euo pipefail
+auth="http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
+git -C "$1" -c "$auth" pull --rebase --quiet origin data
+git -C "$1" -c "$auth" push --quiet origin HEAD:data

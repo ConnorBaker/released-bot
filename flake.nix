@@ -18,6 +18,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
       url = "github:numtide/treefmt-nix";
     };
+    # A data checkout, for the verdicts: `--override-input data git+file://<checkout>?shallow=1`. Without one, there
+    # are no releases to judge.
+    data = {
+      url = "path:./nix/no-data";
+      flake = false;
+    };
   };
 
   outputs =
@@ -169,6 +175,13 @@
           };
 
           formatter = config.treefmt.build.wrapper;
+
+          # Not checks: they judge the data given as the `data` input (nix/verdicts.nix).
+          legacyPackages.verdicts = import ./nix/verdicts.nix {
+            inherit pkgs tool;
+            inherit (inputs) data;
+            sources = ./sources.json;
+          };
         };
     };
 }

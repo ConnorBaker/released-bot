@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  # Weekly, so main's root in the hestia cache, which holds the tool observe.yml reads, never expires (see eval).
+  schedule:
+    - cron: "41 4 * * 1"
 
 permissions:
   contents: read
@@ -31,6 +34,11 @@ jobs:
         with:
           version: v3.1.0 # the binary it runs; the default is the latest release
           upstream-cache-filter: true # paths cache.nixos.org already signs are substituted from it, not stored here
+      # This run's root in the cache is what it builds, substitutes or registers; registering a check whose result is
+      # cached registers only its .drv, which reaches none of its outputs. Building the tool here keeps the tool, which
+      # observe.yml reads (read-only) from main's root, in every run's root, cached checks or not.
+      - name: Keep the tool in this run's root
+        run: nix build --no-link .#released-bot
       - id: matrix
         uses: Mic92/hestia/matrix@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
         with:

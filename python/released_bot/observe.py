@@ -6,18 +6,24 @@ What a pass promises, per source:
   redist  each version at or above the floor that the CDN lists, and each version already recorded, has its manifest as
           served, if it is a JSON object. A recorded version the CDN no longer lists and no longer serves (404) is
           removed.
-  pypi    pypi/<project>.json lists the project's files as PyPI's simple index does.
+  pypi    pypi/<project>.json lists the project's files as PyPI's simple index does, and keeps those it listed before
+          (see facts.PypiFile).
+  trees   every commit a release may be verified against (verify.release_tags) has its tree recorded, with the
+          targets of its own symlinks and the file `declared` reads: once, at first sight, since tags move and
+          repositories go away.
 
 A source that fails changes none of its files and no other source's: every file is computed first and written
 atomically, and a failure in one source, of whatever kind, is reported and the pass goes on to the next.
 """
 
+import collections
 import os
 import re
+import tempfile
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import config, facts, git, http, manifest, nix, sources
+from . import config, facts, git, http, indexer, manifest, nix, sources, verify
 from .facts import CommitFact
 
 _VERSION = re.compile(r"^[0-9]+(\.[0-9]+)*$")
@@ -31,6 +37,8 @@ class Run:
     notes: list[str] = field(default_factory=list[str])
     downloaded: int = 0
     skipped: int = 0
+    trees: int = 0
+    seen: str = field(default_factory=facts.now)  # when this pass began
 
     def fail(self, what: str, error: BaseException) -> None:
         # One line per failure: a commit body lists one entry per line, and some messages (pydantic's) span several.
@@ -38,7 +46,10 @@ class Run:
         self.failures.append(f"failed {what}: {type(error).__name__}: {message}")
 
     def summary(self) -> str:
-        return f"observe: {self.downloaded} downloaded, {self.skipped} unchanged (by ETag), {len(self.failures)} failed"
+        return (
+            f"observe: {self.downloaded} downloaded, {self.skipped} unchanged (by ETag), {self.trees} tree(s) recorded, "
+            f"{len(self.failures)} failed"
+        )
 
 
 def observe(root: Path, configured: list[sources.GitSource | sources.RedistSource | sources.PypiSource]) -> Run:
@@ -53,7 +64,23 @@ def observe(root: Path, configured: list[sources.GitSource | sources.RedistSourc
                 observe_pypi(run, source)
         except Exception as error:  # noqa: BLE001  # isolation: every failure is the source's own, reported, and the pass goes on
             run.fail(source.id, error)
+    # After the listings and refs: the commits to record follow from them.
+    observe_releases(run, configured)
     return run
+
+
+def observe_releases(run: Run, configured: list[sources.GitSource | sources.RedistSource | sources.PypiSource]) -> None:
+    """The trees of every repository PyPI sources are released from (see observe_trees)."""
+    repos = {s.id: s for s in configured if isinstance(s, sources.GitSource)}
+    by_repo: dict[str, list[list[sources.PypiSource]]] = collections.defaultdict(list)
+    for members in sources.releases(configured):
+        if members[0].repo in repos:
+            by_repo[members[0].repo].append(members)
+    for repo, releases in by_repo.items():
+        try:
+            observe_trees(run, repos[repo], releases)
+        except Exception as error:  # noqa: BLE001  # isolation, as above
+            run.fail(f"{repo} trees", error)
 
 
 def observe_git(run: Run, source: sources.GitSource) -> None:
@@ -139,6 +166,36 @@ def observe_pypi(run: Run, source: sources.PypiSource) -> None:
     page = http.get(
         f"{config.pypi_base()}/{source.project}/", headers={"Accept": "application/vnd.pypi.simple.v1+json"}
     )
+    path = run.root / f"{source.id}.json"
     files = facts.SimpleProject.model_validate_json(page).files_by_name()
     run.downloaded += 1
-    facts.write_json(run.root / f"{source.id}.json", facts.PYPI, files)
+    facts.write_json(path, facts.PYPI, facts.listing(facts.read_json(path, facts.PYPI, {}), files, run.seen))
+
+
+def observe_trees(run: Run, repo: sources.GitSource, releases: list[list[sources.PypiSource]]) -> None:
+    """Record the tree of each commit these releases may be verified against that has none yet, with the blobs verify
+    reads: the commit's own symlinks' targets, and the file a release's `declared` names. The blobs are written first:
+    a tree on disk means its record is whole. A commit that fails is reported, and tried again next pass."""
+    wanted = {c for members in releases for c in verify.release_tags(run.root, members).values()}
+    todo = sorted(c for c in wanted if not facts.tree_path(run.root, repo.id, c).is_file())
+    declared = {m[0].declared.file.encode() for m in releases if m[0].declared is not None}
+    if not todo:
+        return
+    with tempfile.TemporaryDirectory() as tmp:
+        bare = Path(tmp) / "repo.git"
+        git.run(["init", "--quiet", "--bare", str(bare)])
+        try:
+            git.fetch(bare, repo.url, todo)  # every commit in one fetch, rather than one each
+        except RuntimeError:
+            pass  # only a shortcut: each commit is then fetched on its own, and a failure there is reported as one
+        for commit in todo:
+            try:
+                files, links = git.release_tree(bare, repo.url, commit)
+                read = set(links.values()) | {files[p][1] for p in declared if p in files}
+                for oid, content in git.blobs(bare, repo.url, read).items():
+                    facts.write(facts.blob_path(run.root, repo.id, oid), content)
+                entries = [indexer.Entry(mode, oid, path) for path, (mode, oid) in sorted(files.items())]
+                facts.write(facts.tree_path(run.root, repo.id, commit), indexer.format_lines(entries).encode())
+                run.trees += 1
+            except Exception as error:  # noqa: BLE001  # isolation: one commit's failure is its own
+                run.fail(f"{repo.id} tree of {commit}", error)

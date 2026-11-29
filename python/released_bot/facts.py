@@ -7,11 +7,21 @@ Data branch layout (every file is written whole and atomically, as canonical JSO
     github/<owner>/<repo>/objects.json  facts about every object refs.json has named, keyed by object id. Objects
                                         are immutable, so an entry is kept and the fields it has never change; a
                                         release commit's entry gains narHash (and exportSubst) once that is taken.
+    github/<owner>/<repo>/trees/<commit>
+                                        the commit's files as a release built from a full checkout of it sees them
+                                        (submodules included, Git LFS objects resolved), in indexer.py's format.
+                                        Recorded at first sight for the commits verify reads (see verify.release_tags).
+    github/<owner>/<repo>/blobs/<id>    a blob's content, by its git blob id: the targets of those commits' own
+                                        symlinks, and the files a source's `declared` reads.
     redist/nvidia/<product>/<version>/manifest.json
                                         NVIDIA's manifest: the bytes as served.
-    pypi/<project>.json                 PyPI's files for the project, by file name.
+    pypi/<project>.json                 PyPI's files for the project, by file name: those it lists, and those it listed
+                                        before and no longer does (`removed`), each with the sha256s it was listed with
+                                        before (`previous`).
     indexes/<aa>/<sha256>               the files inside the artifact with that sha256 (indexer.py's format, not JSON).
                                         Content-addressed: an index is either right or absent.
+    indexes/<aa>/<sha256>.unavailable   instead, when the artifact could not be fetched for good (gone, or not what its
+                                        sha256 says): when, and the error. Not tried again unless asked.
 """
 
 import json
@@ -81,9 +91,35 @@ class PypiFile(_Fact):
     uploaded: Timestamp
     yanked: bool | str  # PyPI says false, true, or the reason
     url: Annotated[str, StringConstraints(pattern=r"^https://")]
+    # A file PyPI stopped listing is kept, with when that was first seen; a file listed again loses it.
+    removed: Timestamp | None = Field(default=None, exclude_if=lambda v: v is None)
+    # The sha256s the file was listed with before, oldest first (PyPI never reuses a file name).
+    previous: list[Sha256] = Field(default_factory=list[str], exclude_if=lambda v: not v)
+
+
+def listing(old: dict[str, PypiFile], now: dict[str, PypiFile], seen: str) -> dict[str, PypiFile]:
+    """The listing to record: PyPI's files now, with the history of those it listed before (see PypiFile)."""
+    out: dict[str, PypiFile] = {}
+    for name in sorted(old.keys() | now.keys()):
+        before, file = old.get(name), now.get(name)
+        if file is None:
+            assert before is not None
+            out[name] = before if before.removed else before.model_copy(update={"removed": seen})
+            continue
+        previous = list(before.previous) if before else []
+        if before and before.sha256 != file.sha256 and before.sha256 not in previous:
+            previous.append(before.sha256)
+        out[name] = file.model_copy(update={"previous": previous}) if previous else file
+    return out
+
+
+class Unavailable(_Fact):
+    observed: Timestamp
+    error: str
 
 
 PYPI: TypeAdapter[dict[str, PypiFile]] = TypeAdapter(dict[str, PypiFile])
+UNAVAILABLE: TypeAdapter[Unavailable] = TypeAdapter(Unavailable)
 
 
 # Documents read from upstream. Only the fields used are modelled; the rest of each document is ignored.
@@ -165,3 +201,19 @@ def read_json(path: Path, adapter: TypeAdapter[Any], default: Any) -> Any:
 
 def index_path(root: Path, sha256: str) -> Path:
     return root / "indexes" / sha256[:2] / sha256
+
+
+def unavailable_path(root: Path, sha256: str) -> Path:
+    return index_path(root, sha256).with_name(f"{sha256}.unavailable")
+
+
+def tree_path(root: Path, repo: str, commit: str) -> Path:
+    return root / repo / "trees" / commit
+
+
+def blob_path(root: Path, repo: str, oid: str) -> Path:
+    return root / repo / "blobs" / oid
+
+
+def now() -> str:
+    return datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")

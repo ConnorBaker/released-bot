@@ -5,8 +5,8 @@ Watches upstream sources and records what they say, as files in git:
 - NVIDIA's CUDA redistributable manifests;
 - PyPI projects: the files each release publishes.
 
-Each observation pass is one commit, and its body lists the changed files. `git log` therefore answers "what changed
-upstream, and when". On top of the record:
+Each observation pass is one commit (and one more for the indexes it built), and its body lists the changed files.
+`git log` therefore answers "what changed upstream, and when". On top of the record:
 - `diff` says which archives, and which files inside them, a re-publish changed;
 - `verify` says whether a project's published files hold what its release tag holds.
 
@@ -24,9 +24,12 @@ is derived from these files, by Nix or by the tool, and is not stored.
 |---|---|---|
 | `github/<o>/<r>/refs.json` | exactly what `git ls-remote --heads --tags` lists: ref → object ID, plus `<tag>^{}` → the peeled object for an annotated tag | ref name (changes) |
 | `github/<o>/<r>/objects.json` | a fact for every object `refs.json` has named: a commit's tree and its author and commit dates; a tag's target and date (a date git holds but a timestamp cannot is null); for a release commit, the narHash fetchzip verifies, and the export-subst files it was taken with (below) | object ID (keys append-only) |
+| `github/<o>/<r>/trees/<commit>` | a release commit's files as a build from a full checkout sees them (submodules included, Git LFS objects resolved), in index format; recorded at first sight for each commit `verify` may read (`verify.release_tags`) | commit ID (never changes) |
+| `github/<o>/<r>/blobs/<oid>` | a blob's content: the targets of those commits' own symlinks, and the file `declared` reads | blob ID (never changes) |
 | `redist/nvidia/<product>/<version>/manifest.json` | NVIDIA's manifest, the bytes as served | URL (changes) |
-| `pypi/<project>.json` | the files PyPI's simple index lists: sha256, size, upload time, yanked, URL | file name (PyPI never reuses one) |
+| `pypi/<project>.json` | the files PyPI's simple index lists: sha256, size, upload time, yanked, URL; and those it listed before, kept with `removed` (when first seen gone); a file listed before with other sha256s keeps them in `previous` | file name (PyPI never reuses one) |
 | `indexes/<aa>/<sha256>` | the files inside the artifact with that sha256, in `git ls-tree -r` format, plus alternative IDs | artifact sha256 (never changes) |
+| `indexes/<aa>/<sha256>.unavailable` | instead of an index, for an artifact that could not be fetched for good (HTTP 403, 404 or 410, or a hash mismatch): when, and the error. Not tried again unless asked. | artifact sha256 (never changes) |
 
 An index lists one file per line, `<mode> blob <git blob id>\t<path>`, exactly as `git ls-tree -r` would list the same
 files committed (git's order, git's quoting, and git's modes: executable when the owner may execute). So a file in a
@@ -48,10 +51,10 @@ flake.
 | Command | What it does |
 |---|---|
 | `observe [--commit]` | One pass over every source in `sources.json` (see below). Exits non-zero if any source failed. |
-| `index [--since REV] [--source ID] [--max-bytes N] [--batch-bytes N] [--dry-run] [--commit]` | Builds, with Nix, the index of every artifact that has none. `--since` picks the artifacts first named after a data commit (first sight). `--max-bytes` bounds one stage of a backlog, newest versions first. `--batch-bytes` (default 8 GiB) bounds what one Nix build downloads; each batch is written, and with `--commit` committed, before the next. |
+| `index [--source ID] [--retry-unavailable] [--dry-run [--json]] [--plan FILE] [--from DIR] [--jobs N] [--commit]` | Builds, with Nix, the index of every artifact that has none and was not found unavailable (`--retry-unavailable`: those too). One `nix build` per artifact, `--jobs` at a time (default 4); each archive is deleted from the store right after its own build. An artifact that cannot be fetched for good gets an `.unavailable` fact instead. `--dry-run --json` prints the plan; `--plan FILE` indexes exactly that plan; `--from DIR` writes the indexes and `.unavailable` facts another data root holds, each validated first. |
 | `diff <rev>:<path> <rev>:<path>` (or two files) | The archives added, removed and changed between two manifests. For a changed archive whose two indexes exist, it also gives the files added, removed and changed inside it. |
-| `verify [--json] [--acknowledged FILE]` | For each PyPI source, checks every file of every version at or above the floor (including versions PyPI no longer lists) against the commit its tag names. Exits non-zero on a verdict other than `pass` or `no-repo` that `acknowledged.json` does not accept, and on an acknowledgment that no longer applies. The data checkout must have its full history. |
-| `check` | Validates the data root: the layout, every file's format (each manifest archive entry, each index line), and that every object `refs.json` names has a fact. |
+| `verify [--json] [--raw] [--from FILE...] [--acknowledged FILE]` | For each PyPI source, checks every file of every version at or above the floor (including versions PyPI no longer lists) against the commit its tag names. It reads the data root alone: no network, no git history. Exits non-zero on a verdict other than `pass` or `no-repo` that `acknowledged.json` does not accept, and on an acknowledgment that no longer applies. `--raw` prints the results as JSON, acknowledges nothing and exits 0; `--from` takes results `--raw` wrote instead of verifying. |
+| `check` | Validates the data root: the layout, every file's format (each manifest archive entry, each index and tree line, each `.unavailable` fact, each blob against its ID), and that every object `refs.json` names has a fact. |
 
 ## How a pass works
 
@@ -68,12 +71,20 @@ flake.
     equals the md5 of the stored bytes, nothing is downloaded. Otherwise the manifest is downloaded and stored.
   - Nothing is cached, so a stale ETag or a racing CDN edge costs one download, never a missed change.
   - A recorded version is removed only when the CDN neither lists it nor serves it (404).
-- **pypi:** one request to the simple index (JSON, PEP 691) gives `pypi/<project>.json`.
+- **pypi:** one request to the simple index (JSON, PEP 691) gives `pypi/<project>.json`. A file it no longer lists is
+  kept, marked `removed`; a file listed with another sha256 keeps the earlier ones in `previous`.
+- **trees:** after the listings and refs, each commit a release may be verified against (`verify.release_tags`: each
+  version's tags, or with `declared` every tag matching its `tags`) that has no tree yet gets one, once, at first
+  sight, since tags move and repositories go away.
+  - The tree is read as a full checkout sees it: submodules from the commit's own `.gitmodules`, Git LFS pointers
+    replaced by their objects, each checked against its pointer's sha256 and size.
+  - The targets of the commit's own symlinks, and the file `declared` reads, go to `blobs/`, written first: a tree on
+    disk means its record is whole.
 - **Writes:** every file is computed in full and written atomically (temporary file, then rename). `objects.json` is
   written before `refs.json`.
 - **Isolation:** any failure in a source or a version is reported and changes no other source's files. A failed
   version changes none of its own; a git source whose narHash prefetch fails still records its refs and facts, and
-  the hash is tried again next pass. The pass then goes on.
+  the hash is tried again next pass; a commit whose tree fails is tried again next pass. The pass then goes on.
 - **Retries and timeouts:** HTTP retries transient failures (reset, truncated body, timeout, 5xx) twice. Git and
   network calls have timeouts, git never prompts, and no user or system git configuration or attributes apply.
 - **The commit** (`--commit`):
@@ -110,6 +121,8 @@ holds an abbreviated hash). All 7 build through `lib.releases` from GitHub.
     `fetchPypi`), a redist archive (against `cudaPackages`) and a release (against `fetchFromGitHub`).
   - Nothing is fetched at evaluation time. The tool computes which artifacts are missing and hands Nix the list, and
     the fetches happen at build time, on whatever builders or farm Nix uses.
+  - Each artifact is its own `nix build`, and its archive is deleted (`nix store delete`) right after: a nix build
+    process keeps every path it realised alive until it exits, so one build of many would hold all their archives.
   - The nixpkgs is the one the tool was built with (`RELEASED_BOT_NIXPKGS`, set by the package's wrapper), imported by
     `index.nix` with no user config or overlays, so the derivations are the same on every machine. The tool runs the
     nix on `PATH`, and its own only when there is none.
@@ -117,6 +130,15 @@ holds an abbreviated hash). All 7 build through `lib.releases` from GitHub.
   tag whose commit has a narHash, as a `fetchzip` source. Python alone decides which commits are releases (those of
   tags matching `releaseTags` get a narHash, prefetched under the name `source`, as fetchzip stores it). It is derived
   from `refs.json` and `objects.json` alone, so a tag that moved or disappeared is simply different or absent.
+- **Verdicts:** `legacyPackages.<system>.verdicts.<release>` (a group's name, or a project's source id) and
+  `.verdicts.all`, from `nix/verdicts.nix`. Each release is one derivation that runs `verify --raw` offline, in the
+  sandbox, over a slice of the data: its sources, its projects' listings, its repository's tags (not its branches,
+  which move every pass), the trees and blobs recorded for them, and the indexes of the files listed. The slice is
+  read from the data's own JSON (`fromJSON`), and each index and tree is a store path of its own, so a derivation
+  changes only when what it reads does.
+  - The data is the flake input `data`: by default `path:./nix/no-data`, which has no releases. Give a checkout with
+    `--override-input data git+file://<checkout>?shallow=1`.
+  - On the tribuchet farm, all 28 built in 26 s, and their results were identical to `verify`'s.
 - **Checks:** `nix flake check` runs:
   - `unit-tests`: the unit tests against the installed package, a check of its own, so editing a test rebuilds
     neither the tool nor the VM tests;
@@ -128,27 +150,36 @@ holds an abbreviated hash). All 7 build through `lib.releases` from GitHub.
 
 ## CI
 
-- **`ci.yml`** (pushes to `main`, pull requests): every flake check, through hestia's matrix. The flake is evaluated
-  once, then each check that is not cached yet runs as its own job (GitHub's x86_64 Linux runners for public
-  repositories have KVM). Every action is pinned to a commit.
-- **`observe.yml`**, every six hours:
-  - one job builds and tests the tool into hestia's cache (the GitHub Actions cache);
-  - the observe job then substitutes the tool from it, read-only. hestia uploads every path a writing job builds,
-    and the archives indexed there would crowd the 10 GB cache.
-  - The observe job checks out `data` with its whole history, runs observe, indexes the artifacts first named in the
-    last seven days, but not before the first commit that wrote `indexes/` (so a failed first-sight index is retried
-    for a week, and the backlog is left to staged local runs), runs a full `verify`, then pushes `data`. The index
-    step stops after four hours, so the push always happens.
-  - `nothing-but-nix` gives `/nix` about 120 GiB for archives. `index` builds in batches of at most 8 GiB, and
-    writes each batch's indexes before the next, so automatic garbage collection can reclaim the archives behind it.
+Every action is pinned to a commit. Only `ci.yml` writes to hestia's cache (the GitHub Actions cache): two writers on
+one branch replace each other's root. Everything in `observe.yml` reads it, read-only.
+
+- **`ci.yml`** (pushes to `main`, pull requests, weekly): every flake check, through hestia's matrix. The flake is
+  evaluated once, then each check that is not cached yet runs as its own job (GitHub's x86_64 Linux runners for public
+  repositories have KVM).
+  - The eval job also builds `.#released-bot`, so every run's root holds the tool: a cached check registers only its
+    `.drv`, which reaches none of its outputs.
+  - The weekly run keeps `main`'s root, which `observe.yml` reads the tool from, from expiring (14 days).
+- **`observe.yml`**, every six hours. Data checkouts are depth 1 and keep no credentials; the token reaches only
+  `.github/push-data`, which pulls with rebase, then pushes.
+  - **observe:** `observe --commit`, pushed at once. Then `index --dry-run --json` is the plan, uploaded as an
+    artifact, and its groups (the distinct first hex digits of the sha256s: the hash spreads the work evenly) are the
+    matrix.
+  - **index:** one job per group (at most 16), each in an empty data root of its own, runs
+    `index --plan group.json --jobs 4` and uploads what it built as an artifact. `nothing-but-nix` gives `/nix` room
+    for the archives in flight. These jobs never write to the cache, so no archive reaches its 10 GB.
+  - **record:** `index --from` merges what the index jobs built, validated; that is committed and pushed. Then it
+    builds `.#legacyPackages.x86_64-linux.verdicts.all` (with `--override-input data git+file://...?shallow=1`) and
+    runs `verify --from ... --acknowledged` on the results. The job fails at the end if any step of the run failed.
+  - Measured on the runners: NVIDIA's CDN gives about 9 MB/s per connection, and indexing is CPU-bound, about 26 MB/s
+    per 4-core runner. An index job's setup takes 10 to 40 s.
 - **`gc.yml`**, daily: hestia's garbage collection of its cache.
 
 ## Provenance (`verify`)
 
 A release must hold exactly what its tag holds. `python/released_bot/verify.py`'s docstring is the full rule.
 
-- **The tag's tree** is read as a build from a full checkout sees it: submodules included (from the commit's own
-  `.gitmodules`), and Git LFS pointers replaced by their objects, each checked against its pointer's sha256 and size.
+- **The tag's tree** is the one observe recorded (`trees/`), as a build from a full checkout sees it: submodules
+  included, Git LFS objects resolved. `verify` reads the data root alone and fetches nothing.
 - **Mapping.** Each artifact file is mapped to a path in the tree by a rule learned from the tree: drop k leading
   components, then add a prefix. Each directory takes the rule most of its own files vote for. So one wheel directory
   can come from several repository directories (cccl's headers come from `cub/`, `thrust/` and `libcudacxx/`).
@@ -186,9 +217,9 @@ A release must hold exactly what its tag holds. `python/released_bot/verify.py`'
   - a yanked file;
   - a file uploaded more than a day after the version's first;
   - a wheel with a build number (a rebuild under the same version);
-  - from the data branch's history, a file PyPI no longer lists, or listed with another sha256. A version PyPI no
-    longer lists at all is still verified, and fails so. `verify` refuses a shallow data checkout, which would hide
-    this history.
+  - a file PyPI no longer lists (`removed`), or listed before with another sha256 (`previous`). A version PyPI no
+    longer lists at all is still verified, and fails so;
+  - a tree observe could not record (`tree not recorded: ...`).
 - **Which tag:** the first of `tag`'s templates that exists. With `declared` instead, every tag whose tree's file
   declares the version, for a subproject versioned on its own inside a repository tagged for another. The version
   passes if it matches one of them, and is otherwise reported against the closest.
@@ -213,8 +244,9 @@ file (indexed or not), a yank, a moved tag or another failure changes the digest
 the old reason shown. So does an acknowledgment of a version that passes or no longer exists, so the file stays
 current.
 
-Findings on the real data (2026-11-28; 32 projects, 2,569 artifacts, 366 versions). A full `verify` takes about 50 s. Each was checked against the artifact's and the
-tag's actual files:
+Findings on the real data (2026-11-28; 32 projects, 2,569 artifacts, 366 versions). A full `verify` takes about 20 s,
+offline, and its results are byte-identical, on all 366 versions, to those of the networked `verify` it replaced. Each
+finding was checked against the artifact's and the tag's actual files:
 - **Built from another commit than the tag:**
   - nvidia-cudnn-frontend 1.32.1 and 1.32.2 (the tags are on `develop`);
   - nvidia-cutlass-operators 0.3.0 (matches neither tag declaring it, v4.8.0 and v4.8.1);
@@ -297,6 +329,11 @@ nvidia-matmul-heuristics and nvidia-ml-py publish no source repository. nvidia-c
 | Releases follow refs and narHashes | derived in Nix, nothing stored; `releases-are-hashed-tags`; vm-forge's moved-tag subtest |
 | Our store paths are nixpkgs' | `shares-nixpkgs-paths` |
 | An index is never stale, and is what git would list | keyed by the artifact's sha256; `test_indexer.py` (git as the oracle, including modes and non-UTF-8 names); `index-matches-git`; `check` |
+| An artifact gone for good is recorded, and not tried again unless asked | `index.build`, `index.missing`; `test_build_writes_valid_indexes_and_records_what_is_gone`, `test_missing_skips_what_was_found_unavailable_unless_asked` |
+| What is built elsewhere is validated before it is written | `index.merge`; `test_index_plans_builds_elsewhere_and_merges` |
+| A file PyPI listed stays in the record, and fails its release once gone or changed | `facts.listing`; `test_the_listing_keeps_what_pypi_listed_before`, `test_a_file_pypi_stopped_listing_fails_the_release` |
+| `verify` reads only the data root, and a tree it lacks fails the release | `verify.tree_of`; `test_verify_reads_the_recorded_tree_and_fails_without_one`; vm-forge's PyPI subtest (trees recorded at first sight) |
+| A verdict derivation's results are `verify`'s | `test_results_round_trip_through_json` |
 | No credential reaches the data or a traceback | URL validation; vm-forge; `test_a_rejected_url_is_not_in_the_traceback` |
 | An acknowledgment accepts only the findings it names | the digest; `test_an_acknowledgment_accepts_only_the_findings_it_names`, `test_verify_exits_non_zero_unless_every_version_passes_or_is_acknowledged` |
 | A tampered release does not pass | `test_verify.py` (release verdicts), `test_verify_mapping.py` (per-artifact comparison), including an adversarial review's false passes, each now a failure |
@@ -309,8 +346,8 @@ nvidia-matmul-heuristics and nvidia-ml-py publish no source repository. nvidia-c
   source-checkout-only; the shipped code imports it only behind `--enable-legacy-logsage` and handles its absence.
 - **Release assets:** GitHub release assets are not observed yet. Checking uploaded source tarballs against tags needs
   an authenticated API token.
-- **Index backlog:** indexing every archive the manifests name is 6,641 archives and 863 GiB. The initial population
-  runs locally in stages (`index --max-bytes`); CI indexes what each pass first sees.
+- **Index backlog:** 6,641 artifacts, about 863 GiB. With no window, `observe.yml` builds every missing index, so it
+  clears the backlog itself: about 10 runner-hours, about 40 minutes across 16 runners.
 - **Line endings:** files over 64 MiB get no LF-normalized ID.
 - **Non-UTF-8 ref names** can't be held in JSON. They are left out of `refs.json`, and each pass's notes name them.
 - **Known limits of `verify`:**

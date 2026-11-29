@@ -4,27 +4,26 @@ itself fails on a yank, a late upload, a rebuild, or a file PyPI stopped listing
 release does not pass: the false passes an adversarial review and a mutation pass found are each a failure here."""
 
 import json
+import shutil
 from pathlib import Path
 
 import pytest
 from fakes import (
     PATCH,
     Upstream,
-    data_repo,
     list_wheels,
     published,
     pypi_file,
     pypi_listing,
-    sh,
     sources_json,
     tagged,
     verified,
 )
-from released_bot import cli, git, sources, verify
+from released_bot import cli, facts, observe, sources, verify
 
+LATER = "2026-02-01T00:00:00Z"  # when a test's PyPI stopped listing a file
 WHEEL = "pkg-1.0-py3-none-any.whl"
 CP312, CP313 = "pkg-1.0-cp312-cp312-linux_x86_64.whl", "pkg-1.0-cp313-cp313-linux_x86_64.whl"
-
 
 # Against the tag
 
@@ -342,11 +341,10 @@ def test_a_group_member_withdrawing_a_version_fails_both(tmp_path: Path) -> None
     list_wheels(root, tmp_path, "pkg-lib", {lib_wheel: {"pkg/b.h": b"b\n"}})
     py = py.model_copy(update={"group": "pkg"})
     lib = py.model_copy(update={"id": "pypi/pkg-lib", "project": "pkg-lib"})
-    data_repo(root)
+    observe.observe_releases(observe.Run(root), [repo, py, lib])
     assert [r.verdict for _, r in verify.verify(root, [repo, py, lib])] == ["pass", "pass"]
     with pypi_listing(root, "pkg-lib") as files:
-        files.clear()  # PyPI deletes pkg-lib 1.0 entirely
-    git.commit(root, "observe", [])
+        files.update(facts.listing(files, {}, LATER))  # PyPI deletes pkg-lib 1.0 entirely
     results = verify.verify(root, [repo, py, lib])
     assert [(i, r.verdict) for i, r in results] == [("pypi/pkg", "fail"), ("pypi/pkg-lib", "fail")]
     assert results[1][1].problems == [f"no longer listed: {lib_wheel}"]
@@ -356,14 +354,15 @@ def test_a_group_member_withdrawing_a_version_fails_both(tmp_path: Path) -> None
 
 
 def test_the_release_fails_on_a_yank_a_late_upload_a_rebuild_and_a_changed_or_dropped_file() -> None:
-    files = {
+    listed = {
         "p-1.0-py3-none-any.whl": pypi_file(),
         "p-1.0-cp312-cp312-linux_x86_64.whl": pypi_file(uploaded="2026-01-01T20:00:00Z"),  # the same day: fine
         "p-1.0-cp313-cp313-linux_x86_64.whl": pypi_file(uploaded="2026-01-03T00:00:00Z"),
         "p-1.0-1-cp314-cp314-linux_x86_64.whl": pypi_file(yanked="broken"),
     }
-    history = {"p-1.0-py3-none-any.whl": {"b" * 64}, "p-1.0.tar.gz": {"c" * 64}, "p-2.0.tar.gz": {"d" * 64}}
-    assert verify.release_problems("1.0", sorted(files), files, history) == [
+    before = {"p-1.0-py3-none-any.whl": pypi_file("b" * 64), "p-1.0.tar.gz": pypi_file(), "p-2.0.tar.gz": pypi_file()}
+    files = facts.listing(facts.listing({}, before, LATER), listed, LATER)
+    assert verify.release_problems("1.0", sorted(listed), files) == [
         "yanked: p-1.0-1-cp314-cp314-linux_x86_64.whl (broken)",
         "a rebuild (build number 1): p-1.0-1-cp314-cp314-linux_x86_64.whl",
         "uploaded 2 day(s) after the version's first file: p-1.0-cp313-cp313-linux_x86_64.whl",
@@ -371,19 +370,32 @@ def test_the_release_fails_on_a_yank_a_late_upload_a_rebuild_and_a_changed_or_dr
         "no longer listed: p-1.0.tar.gz",  # p-2.0's is another version's
     ]
     clean = {"p-1.0-py3-none-any.whl": pypi_file()}
-    assert verify.release_problems("1.0", list(clean), clean, {"p-1.0-py3-none-any.whl": {"a" * 64}}) == []
+    assert verify.release_problems("1.0", list(clean), facts.listing(clean, clean, LATER)) == []
+
+
+def test_the_listing_keeps_what_pypi_listed_before() -> None:
+    """A file PyPI stops listing is kept, marked removed when that was first seen; one re-listed with another sha256
+    keeps the sha256s it had; one listed again is no longer removed."""
+    a, b = pypi_file("a" * 64), pypi_file("b" * 64)
+    gone = facts.listing({"x.whl": a, "y.whl": a}, {"y.whl": b}, LATER)
+    assert gone == {
+        "x.whl": a.model_copy(update={"removed": LATER}),
+        "y.whl": b.model_copy(update={"previous": ["a" * 64]}),
+    }
+    assert facts.listing(gone, {"y.whl": a}, "2027-01-01T00:00:00Z") == {
+        "x.whl": gone["x.whl"],  # still removed since LATER
+        "y.whl": a.model_copy(update={"previous": ["a" * 64, "b" * 64]}),
+    }
+    assert facts.listing(gone, {"x.whl": a}, LATER)["x.whl"] == a  # listed again
 
 
 @pytest.mark.parametrize("dropped", [["pkg-1.0-cp313-none-any.whl"], ["pkg-1.0-cp313-none-any.whl", WHEEL]])
-def test_history_is_read_from_the_data_branch(tmp_path: Path, released: Upstream, dropped: list[str]) -> None:
+def test_a_file_pypi_stopped_listing_fails_the_release(tmp_path: Path, released: Upstream, dropped: list[str]) -> None:
     """PyPI stops listing one of the version's files, or the whole version."""
     wheels = {n: {"pkg/a.py": b"release = True\n"} for n in (WHEEL, "pkg-1.0-cp313-none-any.whl")}
     root, source, repo = published(tmp_path, released, wheels)
-    data_repo(root)
     with pypi_listing(root) as files:
-        for name in dropped:
-            del files[name]
-    git.commit(root, "observe", [])
+        files.update(facts.listing(files, {n: f for n, f in files.items() if n not in dropped}, LATER))
     [r] = verified(root, source.model_copy(update={"unshipped": ["include/**"]}), repo)
     assert r.problems == [f"no longer listed: {n}" for n in dropped] and r.verdict == "fail"
 
@@ -396,22 +408,22 @@ def test_without_a_repo_a_release_problem_still_fails(tmp_path: Path, released: 
     assert r.verdict == "fail" and r.problems == [f"yanked: {WHEEL}"]
 
 
-def test_verify_refuses_a_shallow_data_checkout(tmp_path: Path) -> None:
-    root, source, repo = published(
-        tmp_path, tagged(tmp_path / "up", {"python/pkg/a.py": "a\n"}), {WHEEL: {"pkg/a.py": b"a\n"}}
-    )
-    data_repo(root)
-    (root / "pypi/other.json").write_text("{}")
-    git.commit(root, "observe later", [])
-    shallow = tmp_path / "shallow"
-    sh("git", "clone", "-q", "--depth=1", f"file://{root}", str(shallow))
-    with pytest.raises(ValueError, match="shallow"):
-        verify.verify(shallow, [repo, source])
+def test_verify_reads_the_recorded_tree_and_fails_without_one(tmp_path: Path) -> None:
+    """Verify fetches nothing: once observe recorded the tree, the upstream can go; a tree it could not record is a
+    release problem, not a missing tag."""
+    up = tagged(tmp_path / "up", {"python/pkg/a.py": "a\n"})
+    root, source, repo = published(tmp_path, up, {WHEEL: {"pkg/a.py": b"a\n"}})
+    [r] = verified(root, source, repo)
+    shutil.rmtree(up.path)
+    assert [r.verdict for _, r in verify.verify(root, [repo, source])] == ["pass"]
+    facts.tree_path(root, repo.id, r.commit or "").unlink()
+    [after] = [r for _, r in verify.verify(root, [repo, source])]
+    assert after.verdict == "fail" and after.problems == [f"tree not recorded: v1.0 ({r.commit})"]
 
 
 @pytest.mark.parametrize(("content", "verdict"), [(b"release = True\n", "unindexed"), (b"tampered\n", "fail")])
 def test_an_unindexed_artifact_makes_the_version_unindexed_but_masks_no_failure(
-    tmp_path: Path, released: Upstream, monkeypatch: pytest.MonkeyPatch, content: bytes, verdict: str
+    tmp_path: Path, released: Upstream, content: bytes, verdict: str
 ) -> None:
     root, source, repo = published(tmp_path, released, {WHEEL: {"pkg/a.py": content}})
     [before] = verified(root, source, repo)
@@ -419,12 +431,6 @@ def test_an_unindexed_artifact_makes_the_version_unindexed_but_masks_no_failure(
         files["pkg-1.0.tar.gz"] = pypi_file("9" * 64)  # an upload no index has yet
     [after] = verified(root, source, repo)
     assert after.verdict == verdict and after.findings not in (None, before.findings)
-    real = verify.tree_of
-
-    def local_tree(bare: Path, url: str, commit: str) -> verify.Tree:
-        return real(bare, repo.url, commit)  # the configured URL is https; the upstream is the local repository
-
-    monkeypatch.setattr(verify, "tree_of", local_tree)
     config = sources_json(tmp_path, repo.model_dump() | {"url": "https://example.invalid/o/r"}, source)
     assert cli.main(["--data", str(root), "--sources", str(config), "verify"]) == 1
 
@@ -453,16 +459,10 @@ def test_an_acknowledgment_accepts_only_the_findings_it_names(tmp_path: Path, re
 
 
 def test_verify_exits_non_zero_unless_every_version_passes_or_is_acknowledged(
-    tmp_path: Path, released: Upstream, monkeypatch: pytest.MonkeyPatch
+    tmp_path: Path, released: Upstream
 ) -> None:
     root, source, repo = published(tmp_path, released, {"pkg-1.2-py3-none-any.whl": {"pkg/a.py": b"x"}})  # no tag
     config = sources_json(tmp_path, repo.model_dump() | {"url": "https://example.invalid/o/r"}, source)
-
-    def no_tree(repo: Path, url: str, commit: str) -> verify.Tree:
-        # The version has no tag, so no tree is read; the acknowledged run must not need one either.
-        return verify.Tree({}, set())
-
-    monkeypatch.setattr(verify, "tree_of", no_tree)
     assert cli.main(["--data", str(root), "--sources", str(config), "verify"]) == 1
     [r] = verified(root, source, repo)
     assert r.findings is not None
@@ -481,3 +481,10 @@ def test_verify_exits_non_zero_unless_every_version_passes_or_is_acknowledged(
     acknowledge({"pypi/other": {"1.2": r.findings}})  # a source that is not there
     with pytest.raises(ValueError, match="not a PyPI source"):
         cli.main(run)
+
+
+def test_results_round_trip_through_json(tmp_path: Path, released: Upstream) -> None:
+    """What a verdict derivation writes (verify --raw) is what verify --from reads back."""
+    root, source, repo = published(tmp_path, released, {WHEEL: {"pkg/a.py": b"changed\n"}})
+    results = [(source.id, r) for r in verified(root, source, repo)]
+    assert results[0][1].verdict == "fail" and verify.from_json(verify.to_json(results)) == results

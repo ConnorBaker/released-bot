@@ -196,7 +196,10 @@ with subtest("a forge outage fails the pass and changes no file"):
     status, out, err = bot(GIT, "observe", "--commit")
     forge.succeed("systemctl start gitea.service")
     assert status == 1, (status, out, err)
-    assert out.splitlines() == ["observe: 0 downloaded, 0 unchanged (by ETag), 1 failed", "nothing to commit"], out
+    assert out.splitlines() == [
+        "observe: 0 downloaded, 0 unchanged (by ETag), 0 tree(s) recorded, 1 failed",
+        "nothing to commit",
+    ], out
     assert err == (
         "failed github/alice/tool: RuntimeError: git ls-remote --heads --tags failed: "
         f"fatal: unable to access '{URL}/': The requested URL returned error: 502\n"
@@ -248,7 +251,10 @@ with subtest("PyPI files are indexed through Nix and verified against their tags
     forge.succeed("pypi-publish wheel v1.1.0 1.1.0 tool/core.py")
     forge.succeed("pypi-publish index")
     served = json.loads(forge.succeed("cat /srv/pypi/simple/tool/index.json"))["files"]
-    observe_ok(ALL, ["added pypi/tool.json"])
+    # The first pass that sees the versions records the trees of their tags: verify reads nothing else of the forge.
+    trees = [f"added {GIT_SOURCE['id']}/trees/{refs[f'refs/tags/v{v}^{{}}']}" for v in ("1.0.0", "1.1.0")]
+    out = observe_ok(ALL, ["added pypi/tool.json", *trees])
+    assert out[0] == "observe: 1 downloaded, 0 unchanged (by ETag), 2 tree(s) recorded, 0 failed", out
     assert read_json("pypi/tool.json") == {
         f["filename"]: {
             "sha256": f["hashes"]["sha256"],

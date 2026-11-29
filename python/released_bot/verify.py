@@ -2,8 +2,9 @@
 
 What is compared. A PyPI source's versions at or above the floor (pre-releases only if asked for) are checked against a
 release commit: that of the first of the version's tags that exists (`tag`), or of the tags declaring the version
-(`declared`: the version passes if one of them matches, and is reported against the closest). The tag's tree is read as
-a release built from a full checkout would see it (submodules included, Git LFS objects resolved).
+(`declared`: the version passes if one of them matches, and is reported against the closest). The tag's tree is the one
+observe recorded at first sight (trees/, see facts): as a release built from a full checkout would see it, submodules
+included and Git LFS objects resolved. Verify reads the data root alone and fetches nothing.
 
 Mapping. Each file of an artifact is mapped to a path in the tree by a rule, learned from the tree: drop the first k path
 components, then prefix the rest. Every file votes for the rules under which the longest suffix of its path that the
@@ -32,9 +33,9 @@ missing only if no other project of the group holds it as it is. A project of th
 release problem of the others.
 
 The release itself, with or without a repository, fails on: a yanked file; a file uploaded more than a day after the
-version's first; a wheel with a build number (a rebuild uploaded under the same version); and, from the data branch's
-history (so the data checkout must not be shallow), a file PyPI listed and no longer does, or listed with another
-sha256 (PyPI never reuses a file name). A version PyPI no longer lists at all is still verified, and fails so.
+version's first; a wheel with a build number (a rebuild uploaded under the same version); a file PyPI listed and no longer
+does, or listed with another sha256 (PyPI never reuses a file name: the listing keeps both, see facts.PypiFile); and a tree
+observe could not record. A version PyPI no longer lists at all is still verified, and fails so.
 
 A version's verdict, the first that applies:
   no-tag      PyPI has the version and the repository has none of its tags (its artifacts are still compared with
@@ -59,7 +60,6 @@ import itertools
 import json
 import posixpath
 import re
-import tempfile
 from collections.abc import Collection, Iterator, Sequence
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
@@ -426,15 +426,22 @@ class Tree:
     optional: set[bytes]  # reached only through a symlink: a release may hold them, and need not
 
 
-def tree_of(repo: Path, url: str, commit: str) -> Tree:
-    """A commit's files as a release built from a full checkout sees them, fetched without their blobs. A build may
-    copy what a symlink points to, so the commit's own symlinks are followed (see follow); what is only reachable
-    through one is optional, since builds differ on whether they follow links."""
-    released, links = git.release_tree(repo, url, commit)
-    files = {path: indexer.Entry(mode, oid, path) for path, (mode, oid) in released.items()}
-    text = git.blobs(repo, url, set(links.values()))
-    followed = follow(files, {p: text[oid] for p, oid in links.items()})
-    return Tree(followed, {p for p in followed if p not in files or p in links})
+def tree_of(root: Path, repo: str, commit: str) -> Tree | None:
+    """A commit's files as recorded (trees/, see facts), its own symlinks followed: a build may copy what a symlink
+    points to (see follow). What is only reachable through one is optional, since builds differ on whether they follow
+    links. A link is followed when its target is recorded (blobs/): observe records those of the commit's own links,
+    not its submodules'. None when the tree is not recorded."""
+    path = facts.tree_path(root, repo, commit)
+    if not path.is_file():
+        return None
+    files = indexer.parse(path.read_bytes().decode())
+    targets = {
+        p: target.read_bytes()
+        for p, e in files.items()
+        if e.mode == indexer.SYMLINK and (target := facts.blob_path(root, repo, e.blob)).is_file()
+    }
+    followed = follow(files, targets)
+    return Tree(followed, {p for p in followed if p not in files or p in targets})
 
 
 def follow(files: dict[bytes, indexer.Entry], links: dict[bytes, bytes]) -> dict[bytes, indexer.Entry]:
@@ -465,23 +472,9 @@ def follow(files: dict[bytes, indexer.Entry], links: dict[bytes, bytes]) -> dict
 # The release itself
 
 
-def _history(root: Path, rel: str) -> dict[str, set[str]]:
-    """Every file name the data branch has ever listed in `rel`, with every sha256 it was listed with."""
-    seen: dict[str, set[str]] = collections.defaultdict(set)
-    if not (root / ".git").exists():
-        return seen
-    revs = git.run(["-C", str(root), "rev-list", "HEAD", "--", rel]).decode().split()
-    for _, kind, content in git.batch(root, (f"{r}:{rel}" for r in revs)):
-        if kind == "blob":  # a revision that removed the file has none
-            for name, f in facts.PYPI.validate_json(content).items():
-                seen[name].add(f.sha256)
-    return seen
-
-
-def release_problems(
-    version: str, names: list[str], files: dict[str, facts.PypiFile], history: dict[str, set[str]]
-) -> list[str]:
-    """What fails the release itself: of the files PyPI lists for the version, and of those it listed before."""
+def release_problems(version: str, names: list[str], files: dict[str, facts.PypiFile]) -> list[str]:
+    """What fails the release itself: of the files PyPI lists for the version, and of those it listed before (the
+    listing keeps them: see facts.PypiFile)."""
     uploaded = {n: datetime.fromisoformat(files[n].uploaded) for n in names}
     first = min(uploaded.values(), default=None)
     problems: list[str] = []
@@ -493,10 +486,10 @@ def release_problems(
             problems.append(f"uploaded {late.days} day(s) after the version's first file: {n}")
         if n.endswith(".whl") and len(n[:-4].split("-")) == 6:
             problems.append(f"a rebuild (build number {n[:-4].split('-')[2]}): {n}")
-        if len(history.get(n, set()) | {f.sha256}) > 1:
+        if f.previous:
             problems.append(f"listed before with another sha256: {n}")
     problems += [
-        f"no longer listed: {n}" for n in sorted(history) if n not in files and index.pypi_version(n) == version
+        f"no longer listed: {n}" for n in sorted(files) if files[n].removed and index.pypi_version(n) == version
     ]
     return problems
 
@@ -504,21 +497,42 @@ def release_problems(
 # Versions
 
 
-def declared_tags(bare: Path, url: str, tags: dict[str, str], declared: sources.Declared) -> dict[str, list[str]]:
-    """version -> the tags (matching declared.tags) whose tree's file declares it."""
-    commits = {tag: commit for tag, commit in tags.items() if re.search(declared.tags, tag)}
-    git.fetch(bare, url, commits.values())
-    blob_of: dict[str, str] = {}
-    for tag, commit in commits.items():
-        out = git.run(["-C", str(bare), "ls-tree", commit, "--", declared.file]).decode().split()
-        if len(out) >= 3 and out[1] == "blob":
-            blob_of[tag] = out[2]
-    contents = git.blobs(bare, url, set(blob_of.values()))
+def release_tags(root: Path, members: list[sources.PypiSource]) -> dict[str, str]:
+    """Tag -> commit, for every tag a release may be read from: each version's tags or, with `declared`, every tag
+    matching declared.tags. observe records their trees."""
+    lead = members[0]
+    if lead.repo is None:
+        return {}
+    tags = git.tag_commits(facts.read_json(root / lead.repo / "refs.json", facts.REFS, {}))
+    if lead.declared is not None:
+        return {t: c for t, c in tags.items() if re.search(lead.declared.tags, t)}
+    versions = {v for m in members for v in index.pypi_versions(m, _listing(root, m).keys())}
+    return {t: tags[t] for v in versions for t in lead.tags_for(v) if t in tags}
+
+
+def _listing(root: Path, source: sources.PypiSource) -> dict[str, facts.PypiFile]:
+    return facts.read_json(root / f"{source.id}.json", facts.PYPI, {})
+
+
+def declared_tags(
+    root: Path, repo: str, tags: dict[str, str], declared: sources.Declared
+) -> tuple[dict[str, list[str]], list[str]]:
+    """Version -> the tags (of those matching declared.tags) whose tree's file declares it; and the tags whose tree, or
+    whose file's content, is not recorded."""
     found: dict[str, list[str]] = collections.defaultdict(list)
-    for tag in sorted(blob_of):
-        if match := re.search(declared.pattern, contents[blob_of[tag]].decode(errors="replace"), re.MULTILINE):
+    unread: list[str] = []
+    for tag in sorted(t for t in tags if re.search(declared.tags, t)):
+        path = facts.tree_path(root, repo, tags[tag])
+        if not path.is_file():
+            unread.append(tag)
+            continue
+        if (entry := indexer.parse(path.read_bytes().decode()).get(declared.file.encode())) is None:
+            continue
+        if not (content := facts.blob_path(root, repo, entry.blob)).is_file():
+            unread.append(tag)
+        elif match := re.search(declared.pattern, content.read_bytes().decode(errors="replace"), re.MULTILINE):
             found[match.group(1)].append(tag)
-    return found
+    return found, unread
 
 
 def _agreement(source: sources.PypiSource, artifacts: Artifacts) -> tuple[list[str], int]:
@@ -563,31 +577,22 @@ def _against(
 
 
 def _release(
-    root: Path, members: list[sources.PypiSource], repo: sources.GitSource | None, bare: Path, trees: dict[str, Tree]
+    root: Path, members: list[sources.PypiSource], trees: dict[str, Tree | None]
 ) -> list[tuple[str, VersionResult]]:
     """The versions of one project, or of a group's projects (which share their repo and tags), by source id: every
     version PyPI lists or has listed. A group's version is compared against one tree for every project, and a project
-    of the group without it is a problem. `bare` (a repository to fetch into) and `trees` (by commit) are shared by the
-    releases of one repository."""
-    lead = members[0]  # for the tags, which members share
-    tags = git.tag_commits(facts.read_json(root / repo.id / "refs.json", facts.REFS, {})) if repo else {}
-    files: dict[str, dict[str, facts.PypiFile]] = {
-        m.id: facts.read_json(root / f"{m.id}.json", facts.PYPI, {}) for m in members
-    }
-    history = {m.id: _history(root, f"{m.id}.json") for m in members}
-    by_version = {m.id: index.pypi_versions(m, files[m.id].keys() | history[m.id].keys()) for m in members}
+    of the group without it is a problem. `trees` (by commit) is shared by the releases of one repository."""
+    lead = members[0]  # for the repo and tags, which members share
+    repo = lead.repo
+    tags = git.tag_commits(facts.read_json(root / repo / "refs.json", facts.REFS, {})) if repo else {}
+    files = {m.id: _listing(root, m) for m in members}
+    by_version = {m.id: index.pypi_versions(m, files[m.id].keys()) for m in members}
     versions = {v for vs in by_version.values() for v in vs}
-    declared = declared_tags(bare, repo.url, tags, lead.declared) if repo and lead.declared else {}
-    if repo is not None:  # every tag's commit in one fetch, rather than one each
-        wanted = {t for v in versions for t in lead.tags_for(v)} | {t for ts in declared.values() for t in ts}
-        try:
-            git.fetch(bare, repo.url, {tags[t] for t in wanted if t in tags} - trees.keys())
-        except RuntimeError:
-            pass  # only a shortcut: each commit is then fetched on its own, and a failure there is reported as one
+    declared, unread = declared_tags(root, repo, tags, lead.declared) if repo and lead.declared else ({}, [])
     results: list[tuple[str, VersionResult]] = []
     for version in sorted(versions, key=lambda v: (index.release_key(v), v)):
         present = {m.id: m for m in members if version in by_version[m.id]}
-        listed = {i: [n for n in by_version[i][version] if n in files[i]] for i in present}  # PyPI lists them now
+        listed = {i: [n for n in by_version[i][version] if files[i][n].removed is None] for i in present}
         indexed = {
             i: {
                 n: indexer.parse(p.read_bytes().decode())
@@ -604,6 +609,8 @@ def _release(
             choices, tried = [t for t in lead.tags_for(version) if t in tags][:1], []
             tag = " or ".join(lead.tags_for(version))
         tag, commit = (tag if repo else None), None
+        # A tree observe could not record is a problem of the release, not a missing tag.
+        unrecorded = [f"tree not recorded: {t}" for t in unread]
         # With nothing to compare against, the artifacts are still compared with each other.
         compared = {
             i: [ArtifactResult(n, unverifiable=_unverifiable(n, f)) for n, f in indexed[i].items()] for i in present
@@ -614,8 +621,11 @@ def _release(
         for choice in choices:
             assert repo is not None  # a source without one has no tags
             if (at := tags[choice]) not in trees:
-                trees[at] = tree_of(bare, repo.url, at)
-            against = _against(trees[at], present, artifacts)
+                trees[at] = tree_of(root, repo, at)
+            if (tree := trees[at]) is None:
+                unrecorded.append(f"tree not recorded: {choice} ({at})")
+                continue
+            against = _against(tree, present, artifacts)
             attempts.append((sum(a.failures() for arts in against.values() for a in arts), choice, at, against))
             if attempts[-1][0] == 0:
                 break
@@ -623,13 +633,13 @@ def _release(
             _, tag, commit, compared = min(attempts, key=lambda a: a[0])
         for i, source in present.items():
             disagreements, shared = _agreement(source, artifacts[i])
-            problems = release_problems(version, listed[i], files[i], history[i])
+            problems = release_problems(version, listed[i], files[i]) + unrecorded
             problems += [f"not released as {o.project}" for o in members if o.id not in present]
             r = VersionResult(version, tag, "", commit, tried, compared[i], disagreements, problems, shared)
             r.verdict = next(
                 verdict
                 for verdict, holds in (
-                    ("no-tag", repo is not None and commit is None),
+                    ("no-tag", repo is not None and commit is None and not unrecorded),
                     ("fail", any(a.failures() for a in r.artifacts) or disagreements or problems),
                     ("unindexed", len(indexed[i]) < len(listed[i])),
                     ("unverified", commit is not None and any(a.same == a.licenses for a in r.artifacts)),
@@ -648,29 +658,25 @@ def _release(
 def verify(
     root: Path, configured: Sequence[sources.GitSource | sources.RedistSource | sources.PypiSource]
 ) -> list[tuple[str, VersionResult]]:
-    """Every PyPI source's versions, a group's together. The data checkout must have its whole history: what PyPI
-    stopped listing, or listed with another sha256, is read from it."""
-    shallow = (root / ".git").exists() and git.run(["-C", str(root), "rev-parse", "--is-shallow-repository"])
-    if shallow and shallow.strip() == b"true":
-        raise ValueError(f"{root} is a shallow clone: verify reads PyPI's past listings from the data's history")
-    git_sources = {s.id: s for s in configured if isinstance(s, sources.GitSource)}
-    releases: dict[str, list[sources.PypiSource]] = {}
-    for source in configured:
-        if isinstance(source, sources.PypiSource):
-            releases.setdefault(source.group or source.id, []).append(source)
-    by_repo: dict[str | None, list[list[sources.PypiSource]]] = collections.defaultdict(list)
-    for members in releases.values():
-        by_repo[members[0].repo].append(members)
-    found: list[tuple[str, VersionResult]] = []
-    for repo_id, groups in by_repo.items():
-        with tempfile.TemporaryDirectory() as tmp:
-            bare = Path(tmp) / "repo.git"
-            git.run(["init", "--quiet", "--bare", str(bare)])
-            trees: dict[str, Tree] = {}  # one repository's trees, shared by the releases made from it
-            repo = git_sources[repo_id] if repo_id is not None else None
-            found += [r for members in groups for r in _release(root, members, repo, bare, trees)]
+    """Every PyPI source's versions, a group's together, from the data root alone: its listings, refs, recorded trees
+    and indexes. Nothing is fetched."""
+    trees: dict[str | None, dict[str, Tree | None]] = collections.defaultdict(dict)  # by repository, then commit
+    found = [r for members in sources.releases(configured) for r in _release(root, members, trees[members[0].repo])]
     order = {s.id: n for n, s in enumerate(configured)}
     return sorted(found, key=lambda r: order[r[0]])  # stable: each source's versions stay in order
+
+
+def to_json(results: list[tuple[str, VersionResult]]) -> str:
+    return json.dumps([{"source": s, **dataclasses.asdict(r)} for s, r in results], indent=2, sort_keys=True) + "\n"
+
+
+def from_json(text: str) -> list[tuple[str, VersionResult]]:
+    """Results to_json wrote (by verdict derivations: nix/verdicts.nix)."""
+    out: list[tuple[str, VersionResult]] = []
+    for item in json.loads(text):
+        source, artifacts = item.pop("source"), [ArtifactResult(**a) for a in item.pop("artifacts")]
+        out.append((source, VersionResult(**item, artifacts=artifacts)))
+    return out
 
 
 def acknowledge(

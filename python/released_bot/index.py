@@ -6,13 +6,13 @@ NVIDIA re-publishes has a new sha256 and needs a new index, and the old one stay
 history. That is what lets a diff name the files a re-publish changed after the old archive is gone.
 """
 
-import itertools
 import re
 from collections.abc import Iterable
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
 
-from . import config, facts, git, indexer, manifest, nix, sources
+from . import config, facts, indexer, manifest, nix, sources
 
 
 @dataclass(frozen=True)
@@ -80,6 +80,7 @@ def _pypi(root: Path, source: sources.PypiSource) -> list[Wanted]:
         Wanted(files[n].url, files[n].sha256, files[n].size, origin, version)
         for version, names in pypi_versions(source, files.keys()).items()
         for n in names
+        if files[n].removed is None  # PyPI no longer serves it
     ]
 
 
@@ -103,61 +104,78 @@ def wanted(
     return sorted(unique.values(), key=lambda w: (release_key(w.version), w.origin, w.url), reverse=True), problems
 
 
-def missing(root: Path, candidates: list[Wanted]) -> list[Wanted]:
-    return [w for w in candidates if not facts.index_path(root, w.sha256).is_file()]
+def missing(root: Path, candidates: list[Wanted], retry_unavailable: bool = False) -> list[Wanted]:
+    """The candidates with no index yet, but those found unavailable (unless asked to try them again)."""
+    return [
+        w
+        for w in candidates
+        if not facts.index_path(root, w.sha256).is_file()
+        and (retry_unavailable or not facts.unavailable_path(root, w.sha256).is_file())
+    ]
 
 
-def introduced_since(root: Path, rev: str, candidates: list[Wanted]) -> list[Wanted]:
-    """The candidates whose sha256 no data file named at `rev`: the artifacts first seen since then. Raises ValueError
-    if `rev` is not a commit of the data root's repository."""
-    try:
-        git.run(["-C", str(root), "rev-parse", "--quiet", "--verify", f"{rev}^{{commit}}"])
-    except RuntimeError as error:
-        raise ValueError(f"not a commit of {root}: {rev}") from error
-    before: set[str] = set()
-    for name, kind, old in git.batch(root, sorted({f"{rev}:{w.origin}" for w in candidates})):
-        if kind != "blob":  # not there at `rev`
-            continue
-        if name.endswith("manifest.json"):
-            before |= {a.sha256 for a in manifest.archives(manifest.parse(old))[0].values()}
-        else:
-            before |= {f.sha256 for f in facts.PYPI.validate_json(old).values()}
-    return [w for w in candidates if w.sha256 not in before]
+# A fetch that will not succeed if tried again: the CDN says the file is gone or forbidden, or it is not the file its
+# sha256 says (curl's and Nix's own messages).
+_GONE = re.compile(r"returned error: (403|404|410)\b|hash mismatch in fixed-output derivation")
 
 
-def budget(candidates: list[Wanted], max_bytes: int | None) -> list[Wanted]:
-    """The candidates, in order, up to a total download size (an artifact of unknown size counts as zero)."""
-    if max_bytes is None:
-        return candidates
-    totals = itertools.accumulate(w.size or 0 for w in candidates)  # never smaller further on: what fits is a prefix
-    return [w for w, total in zip(candidates, totals) if total <= max_bytes] or candidates[:1]
+def build(root: Path, chosen: list[Wanted], jobs: int = 4) -> tuple[list[str], list[str]]:
+    """Build and write the index of each chosen artifact, `jobs` at a time, each its own `nix build`. Its archive is
+    deleted once its index is built: a nix build keeps every path it realised alive until it exits, so one build of
+    many artifacts would hold all their archives at once. An index is validated before it is written. Returns the
+    sha256 of each index written, and a problem for each artifact not indexed: one that cannot be fetched for good gets
+    an .unavailable fact instead (see facts), and is not tried again unless asked; any other is tried again next time."""
+    derivations = nix.index_derivations([nix.Artifact(w.url, w.sha256) for w in chosen])
 
-
-def batches(chosen: list[Wanted], max_bytes: int) -> list[list[Wanted]]:
-    """The chosen artifacts in order, cut into runs of at most max_bytes (a larger artifact is a batch of its own)."""
-    out: list[list[Wanted]] = []
-    total = 0
-    for w in chosen:
-        if not out or total + (w.size or 0) > max_bytes:
-            out.append([])
-            total = 0
-        out[-1].append(w)
-        total += w.size or 0
-    return out
-
-
-def build(root: Path, chosen: list[Wanted]) -> tuple[list[str], str]:
-    """Build and write the indexes of the chosen artifacts. Returns the sha256 of each index written, and Nix's errors
-    for those that did not build. An index is validated before it is written; an invalid one is reported, not written."""
-    built, errors = nix.build_indexes([nix.Artifact(w.url, w.sha256) for w in chosen])
-    written: list[str] = []
-    problems = [errors] if errors else []
-    for sha256, text in sorted(built.items()):
+    def one(w: Wanted, d: nix.Derivations) -> str | None:
         try:
-            indexer.parse(text)
-        except ValueError as error:  # an indexer bug: this index is not written, the others are
-            problems.append(f"index of {sha256} is invalid: {error}")
+            fetched, error = nix.build(d.fetch)
+            if fetched is None:
+                # Only what was seen of upstream: the rest of Nix's message names this machine and its builders.
+                if gone := _GONE.search(error):
+                    fact = facts.Unavailable(observed=facts.now(), error=gone.group(0))
+                    facts.write_json(facts.unavailable_path(root, w.sha256), facts.UNAVAILABLE, fact)
+                    return f"unavailable: {w.url}: {fact.error}"
+                return f"not fetched: {w.url}: {error}"
+            out, error = nix.build(d.index)
+            if out is None:
+                return f"not indexed: {w.url}: {error}"
+            text = Path(out).read_bytes().decode()
+            try:
+                indexer.parse(text)
+            except ValueError as invalid:  # an indexer bug: this index is not written, the others are
+                return f"index of {w.sha256} is invalid: {invalid}"
+            facts.write(facts.index_path(root, w.sha256), text.encode())
+            return None
+        finally:
+            nix.delete(d.archive)
+
+    with ThreadPoolExecutor(max_workers=jobs) as pool:
+        problems = list(pool.map(one, chosen, derivations))
+    written = sorted(w.sha256 for w, p in zip(chosen, problems, strict=True) if p is None)
+    return written, [p for p in problems if p is not None]
+
+
+def merge(root: Path, built: Path) -> list[str]:
+    """Write the indexes and .unavailable facts another data root holds (built elsewhere: a matrix job), each validated
+    first. Returns the problems: a file that is not one of those, or is not valid, is left out."""
+    problems: list[str] = []
+    for path in sorted((built / "indexes").rglob("*")) if (built / "indexes").is_dir() else []:
+        if path.is_dir():
             continue
-        facts.write(facts.index_path(root, sha256), text.encode())
-        written.append(sha256)
-    return written, "\n".join(problems)
+        name = path.relative_to(built).as_posix()
+        try:
+            if _INDEX.match(name):
+                indexer.parse(path.read_bytes().decode())
+            elif _UNAVAILABLE.match(name):
+                facts.UNAVAILABLE.validate_json(path.read_bytes())
+            else:
+                raise ValueError("not an index or an .unavailable fact")
+            facts.write(root / name, path.read_bytes())
+        except ValueError as error:
+            problems.append(f"{name}: {error}")
+    return problems
+
+
+_INDEX = re.compile(r"^indexes/([0-9a-f]{2})/\1[0-9a-f]{62}$")
+_UNAVAILABLE = re.compile(r"^indexes/([0-9a-f]{2})/\1[0-9a-f]{62}\.unavailable$")

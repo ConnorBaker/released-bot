@@ -10,43 +10,139 @@ concurrency:
   group: observe
   cancel-in-progress: false
 
+permissions:
+  contents: read
+  actions: read
+
+# Each commit's body names the tool's revision.
+env:
+  RELEASED_BOT_REVISION: ${{ github.sha }}
+
+# observe records what upstream says and pushes it at once; the indexes it calls for are built by one matrix job per
+# group (an artifact's group is the first hex digit of its sha256: the hash spreads the work evenly, with no sizes
+# to plan), each in its own empty data root; record merges and pushes them, then verifies every release. The tool comes
+# from the hestia cache, which only ci.yml writes (on main, its root is this branch's too, and a second writer would
+# replace it); nothing here writes to it, and the archives indexed never go near it.
 jobs:
-  # The tool, built and tested once and kept in hestia's cache (the GitHub Actions cache): later runs substitute both
-  # instead of building the tool and running its tests again.
-  tool:
+  observe:
     runs-on: ubuntu-24.04
+    timeout-minutes: 60
     permissions:
-      contents: read
+      contents: write # the push, which alone gets the token
       actions: read
+    outputs:
+      observed: ${{ steps.observe.outcome }}
+      planned: ${{ steps.plan.outcome }}
+      groups: ${{ steps.plan.outputs.groups }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
+          path: tool
+          persist-credentials: false
+      # Depth 1: nothing reads the data's history.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: data
+          path: data
           persist-credentials: false
       - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
       - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
         with:
           version: v3.1.0 # the binary it runs; the default is the latest release
-          upstream-cache-filter: true # paths cache.nixos.org already signs are substituted from it, not stored here
-      - run: nix build .#released-bot .#checks.x86_64-linux.unit-tests
+          read-only: true
+      - name: Get the tool
+        working-directory: tool
+        run: nix build .#released-bot --out-link "$RUNNER_TEMP/tool"
+      - name: Configure git
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-  observe:
-    needs: tool
+      # Writes what upstream says, the trees of new release tags included, and commits it.
+      - name: Observe upstream
+        id: observe
+        continue-on-error: true
+        run: '"$RUNNER_TEMP/tool/bin/released-bot" --data data --sources tool/sources.json observe --commit'
+      - name: Push the record
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: tool/.github/push-data data
+
+      # Every artifact the data names with no index (and not found unavailable), and the groups that have one.
+      - name: Plan the indexes
+        id: plan
+        continue-on-error: true
+        run: |
+          status=0
+          "$RUNNER_TEMP/tool/bin/released-bot" --data data --sources tool/sources.json \
+            index --dry-run --json > plan.json || status=$?
+          echo "groups=$(jq -c '[.[].sha256[0:1]] | unique' plan.json)" >> "$GITHUB_OUTPUT"
+          jq -r '"\(length) artifact(s), \(map(.size // 0) | add // 0 | . / 1073741824 | floor) GiB"' plan.json
+          exit "$status"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: plan
+          path: plan.json
+          retention-days: 1
+
+  index:
+    needs: observe
+    if: needs.observe.outputs.groups != '' && needs.observe.outputs.groups != '[]'
+    name: index (${{ matrix.group }})
     runs-on: ubuntu-24.04
     timeout-minutes: 300
-    permissions:
-      contents: write
-      actions: read
-    # Each commit's body names the tool's revision.
-    env:
-      RELEASED_BOT_REVISION: ${{ github.sha }}
+    strategy:
+      fail-fast: false
+      matrix:
+        group: ${{ fromJSON(needs.observe.outputs.groups) }}
     steps:
-      # Room for archives: the indexer reads them without extracting, so the store holds one batch of archives at a time.
+      # Room for archives: a runner holds the four being fetched and indexed at a time (each deleted after its build).
       - uses: wimpysworld/nothing-but-nix@b2574ec1cf1462bee0a34de0fb6ff11ad3c43cb2 # v12
         with:
           hatchet-protocol: cleave
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          path: tool
+          persist-credentials: false
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
+      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+        with:
+          version: v3.1.0
+          read-only: true
+      - name: Get the tool
+        working-directory: tool
+        run: nix build .#released-bot --out-link "$RUNNER_TEMP/tool"
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: plan
+      # Four builds at a time: the CDN gives a connection about 9 MB/s, and indexing keeps a core busy.
+      - name: Build the group's indexes
+        env:
+          GROUP: ${{ matrix.group }}
+        run: |
+          jq --arg g "$GROUP" '[.[] | select(.sha256 | startswith($g))]' plan.json > group.json
+          mkdir built
+          "$RUNNER_TEMP/tool/bin/released-bot" --data built --sources tool/sources.json \
+            index --plan group.json --jobs 4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: index-${{ matrix.group }}
+          path: built/
+          if-no-files-found: ignore
+          retention-days: 1
 
-      # The tool from main; the record from data, in its own directory, with its history (verify reads PyPI's past
-      # listings from it) and the credentials to push it.
+  record:
+    needs: [observe, index]
+    # After the indexes, however they went; not when observe itself did not run to its end.
+    if: always() && needs.observe.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write # the push, which alone gets the token
+      actions: read
+    steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           path: tool
@@ -55,66 +151,52 @@ jobs:
         with:
           ref: data
           path: data
-          fetch-depth: 0
-
-      # Collect garbage while building when the disk runs low: an archive is only an input, and once its index is
-      # written (batch by batch) nothing needs it.
+          persist-credentials: false
       - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
-        with:
-          extra_nix_config: |
-            min-free = 8589934592
-            max-free = 34359738368
-
-      # Read-only: the tool comes from the cache, and nothing this job builds goes into it. hestia uploads every path a
-      # writing job builds, and the archives indexed here would crowd the 10 GB cache out of everything else.
       - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
         with:
-          version: v3.1.0 # the binary it runs; the default is the latest release
+          version: v3.1.0
           read-only: true
-
+      - name: Get the tool
+        working-directory: tool
+        run: nix build .#released-bot --out-link "$RUNNER_TEMP/tool"
       - name: Configure git
         working-directory: data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Get the tool
-        working-directory: tool
-        run: nix build .#released-bot --out-link "$RUNNER_TEMP/tool"
-
-      # Writes what upstream says and commits it. The commit's body names each changed file.
-      - name: Observe upstream
-        id: observe
-        continue-on-error: true
-        run: '"$RUNNER_TEMP/tool/bin/released-bot" --data data --sources tool/sources.json observe --commit'
-
-      # First sight: index the artifacts first named in the last week, before upstream can replace them. One whose index
-      # failed is tried again on every run of that week. The week starts no earlier than the commit that began this
-      # layout (the first to write indexes/): what the data named before it is the backlog, populated elsewhere, in
-      # stages. The step's timeout leaves the job time to push what was committed.
-      - name: Index what was first seen
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        if: needs.index.result != 'skipped'
+        with:
+          pattern: index-*
+          path: built
+          merge-multiple: true
+      # Each index and .unavailable fact is validated before it is written.
+      - name: Record the indexes
         id: index
+        if: needs.index.result != 'skipped'
         continue-on-error: true
-        timeout-minutes: 240
-        run: |
-          layout=$(git -C data rev-list HEAD -- indexes | tail -n 1)
-          since=$(git -C data rev-list -1 --before='7 days ago' "$layout..HEAD")
-          "$RUNNER_TEMP/tool/bin/released-bot" --data data --sources tool/sources.json \
-            index --since "${since:-$layout}" --commit
+        run: '"$RUNNER_TEMP/tool/bin/released-bot" --data data --sources tool/sources.json index --from built --commit'
+      - name: Push the record
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: tool/.github/push-data data
 
-      # Every version: a failure fails every run until it is fixed or acknowledged (in the tool's acknowledged.json).
+      # Every release, one derivation each over the slice of the data it reads (nix/verdicts.nix); a failure fails
+      # every run until it is fixed or acknowledged (in the tool's acknowledged.json).
       - name: Verify provenance
         id: verify
         continue-on-error: true
+        working-directory: tool
         run: |
-          "$RUNNER_TEMP/tool/bin/released-bot" --data data --sources tool/sources.json \
-            verify --acknowledged tool/acknowledged.json
-
-      - name: Push the record
-        working-directory: data
-        # Another push may have landed meanwhile: rebase onto it first.
-        run: git pull --rebase --quiet origin data && git push origin HEAD:data
+          nix build .#legacyPackages.x86_64-linux.verdicts.all --out-link "$RUNNER_TEMP/verdicts" \
+            --override-input data "git+file://$GITHUB_WORKSPACE/data?shallow=1"
+          "$RUNNER_TEMP/tool/bin/released-bot" --sources sources.json \
+            verify --acknowledged acknowledged.json --from "$RUNNER_TEMP"/verdicts/*.json
 
       - name: Fail if a step failed
-        if: steps.observe.outcome == 'failure' || steps.index.outcome == 'failure' || steps.verify.outcome == 'failure'
+        if: >-
+          needs.observe.outputs.observed == 'failure' || needs.observe.outputs.planned == 'failure' ||
+          needs.index.result == 'failure' || steps.index.outcome == 'failure' || steps.verify.outcome == 'failure'
         run: exit 1

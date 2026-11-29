@@ -81,25 +81,52 @@ class Artifact:
     sha256: str
 
 
-def build_indexes(artifacts: list[Artifact]) -> tuple[dict[str, str], str]:
-    """Build the index of each artifact, as many as succeed (`--keep-going`). Returns the indexes built, by sha256,
-    and Nix's error output when some did not build."""
+@dataclass(frozen=True)
+class Derivations:
+    index: str  # the index's .drv
+    fetch: str  # the archive's .drv
+    archive: str  # the archive's store path
+
+
+class _Derivations(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+    index: str
+    fetch: str
+    archive: str
+
+
+_DERIVATIONS: TypeAdapter[list[_Derivations]] = TypeAdapter(list[_Derivations])
+
+
+def index_derivations(artifacts: list[Artifact]) -> list[Derivations]:
+    """The derivations of each artifact's index and archive (index.nix), in one evaluation."""
     if not artifacts:
-        return {}, ""
+        return []
     with tempfile.TemporaryDirectory() as tmp:
         spec = Path(tmp) / "artifacts.json"
         spec.write_text(json.dumps([{"url": a.url, "sha256": a.sha256} for a in artifacts]))
         expr = (
-            f"import {json.dumps(str(_INDEX_NIX))} {{ nixpkgs = {json.dumps(nixpkgs())}; "
-            f"artifacts = builtins.fromJSON (builtins.readFile {json.dumps(str(spec))}); }}"
+            f"map (d: {{ index = d.drvPath; fetch = d.archive.drvPath; archive = d.archive.outPath; }}) "
+            f"(import {json.dumps(str(_INDEX_NIX))} {{ nixpkgs = {json.dumps(nixpkgs())}; "
+            f"artifacts = builtins.fromJSON (builtins.readFile {json.dumps(str(spec))}); }})"
         )
-        paths = _nix("eval", "--impure", "--json", "--expr", f"map (d: d.outPath) ({expr})", timeout=config.TIMEOUT)
-        if paths.returncode != 0:
-            raise RuntimeError(f"nix eval of the index derivations failed: {paths.stderr.strip()[-1000:]}")
-        outs = _PATHS.validate_json(paths.stdout)
-        # No overall timeout: an archive can be gigabytes. Nix's own max-silent-time bounds a stuck build.
-        built = _nix(
-            "build", "--impure", "--no-link", "--keep-going", "--max-silent-time", "3600", "--expr", expr, timeout=None
-        )
-    done = {a.sha256: Path(out).read_text() for a, out in zip(artifacts, outs, strict=True) if Path(out).is_file()}
-    return done, "" if built.returncode == 0 else built.stderr.strip()[-4000:]
+        result = _nix("eval", "--impure", "--json", "--expr", expr, timeout=config.TIMEOUT)
+    if result.returncode != 0:
+        raise RuntimeError(f"nix eval of the index derivations failed: {result.stderr.strip()[-1000:]}")
+    return [Derivations(d.index, d.fetch, d.archive) for d in _DERIVATIONS.validate_json(result.stdout)]
+
+
+def build(drv: str) -> tuple[str | None, str]:
+    """Build a derivation's outputs: its out path, or None and Nix's error output. No overall timeout, since an archive
+    can be gigabytes: Nix's max-silent-time bounds a stuck build."""
+    result = _nix("build", "--no-link", "--print-out-paths", "--max-silent-time", "3600", f"{drv}^*", timeout=None)
+    return (result.stdout.strip() or None, "") if result.returncode == 0 else (None, result.stderr.strip()[-4000:])
+
+
+def delete(path: str) -> None:
+    """Delete a store path if it is garbage; a path something still uses is left as it is. Best effort: a store path left
+    behind costs disk, never correctness."""
+    try:
+        _nix("store", "delete", path, timeout=config.TIMEOUT)
+    except RuntimeError:  # it timed out
+        pass

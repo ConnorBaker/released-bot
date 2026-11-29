@@ -9,9 +9,12 @@ from . import facts, git, indexer, manifest, sources
 
 _LAYOUT = [
     (re.compile(r"^github/[^/]+/[^/]+/(refs|objects)\.json$"), "git"),
+    (re.compile(r"^github/[^/]+/[^/]+/trees/[0-9a-f]{40}$"), "index"),
+    (re.compile(r"^github/[^/]+/[^/]+/blobs/[0-9a-f]{40}$"), "blob"),
     (re.compile(r"^redist/nvidia/[^/]+/[0-9]+(\.[0-9]+)*/manifest\.json$"), "manifest"),
     (re.compile(r"^pypi/[^/]+\.json$"), "pypi"),
     (re.compile(r"^indexes/([0-9a-f]{2})/\1[0-9a-f]{62}$"), "index"),
+    (re.compile(r"^indexes/([0-9a-f]{2})/\1[0-9a-f]{62}\.unavailable$"), "unavailable"),
 ]
 
 
@@ -40,6 +43,11 @@ def check(root: Path) -> list[str]:
                     problems += [f"{rel}: {p}" for p in manifest.archives(manifest.parse(path.read_bytes()))[1]]
                 elif kind == "pypi":
                     facts.PYPI.validate_json(path.read_bytes())
+                elif kind == "unavailable":
+                    facts.UNAVAILABLE.validate_json(path.read_bytes())
+                elif kind == "blob":
+                    if indexer.blob_id(path.read_bytes()) != path.name:
+                        problems.append(f"{rel}: content is not that blob")
                 else:
                     indexer.parse(path.read_bytes().decode())  # not read_text, which would make a CRLF an LF
             except ValidationError as error:

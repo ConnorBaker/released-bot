@@ -82,12 +82,7 @@ def index_ok(sources, sha256s):
     n = len(sha256s)
     status, out, err = bot(sources, "index", "--commit")
     assert status == 0 and err == "", (status, out, err)
-    assert out.splitlines() == [
-        f"index: {n} artifact(s), 0.0 GiB to download",
-        f"index: batch of {n}: {n} written",
-        f"committed {n} changed file(s)",  # each batch is committed as soon as it is written
-        f"index: {n} written, 0 failed",
-    ], out
+    assert out.splitlines() == [f"index: {n} written, 0 not", f"committed {n} changed file(s)"], out
     assert commit_body() == sorted(f"added {index_file(s)}" for s in sha256s) + ["tool: vm-test"], commit_body()
 
 

@@ -16,7 +16,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from pydantic import BaseModel
-from released_bot import facts, git, indexer, observe, sources, verify
+from released_bot import facts, indexer, observe, sources, verify
 from released_bot import http as http_mod
 
 
@@ -260,10 +260,9 @@ def published(
 def verified(
     root: Path, source: sources.PypiSource, repo: sources.GitSource | None = None
 ) -> list[verify.VersionResult]:
-    return [r for _, r in verify.verify(root, [repo, source] if repo else [source])]
-
-
-def data_repo(root: Path) -> None:
-    """Make the data root a git repository, its files committed: verify reads PyPI's past listings from its history."""
-    git.run(["init", "-q", str(root)])
-    git.commit(root, "seed", [])
+    """Record the trees observe would (what it could), then verify."""
+    configured: list[sources.GitSource | sources.RedistSource | sources.PypiSource] = (
+        [repo, source] if repo else [source]
+    )
+    observe.observe_releases(observe.Run(root), configured)
+    return [r for _, r in verify.verify(root, configured)]

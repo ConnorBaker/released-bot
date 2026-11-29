@@ -1,7 +1,8 @@
-"""Choosing what to index: wanted, missing, first sight, budgets and batches, PyPI file names."""
+"""Choosing what to index (wanted, missing, PyPI file names), building it, and merging what was built elsewhere."""
 
+import contextlib
+import io
 import json
-import re
 from pathlib import Path
 
 import pytest
@@ -63,74 +64,92 @@ def test_missing_skips_what_has_an_index(tmp_path: Path) -> None:
     assert [w.sha256 for w in index.missing(tmp_path, index.wanted(tmp_path, [CUDA])[0])] == ["b" * 64]
 
 
-def test_first_sight_is_what_the_earlier_commit_did_not_name(tmp_path: Path) -> None:
-    git.run(["init", "-q", str(tmp_path)])
-    _manifest(tmp_path, "1.0", ["a" * 64])
-    git.commit(tmp_path, "one", [])
-    before = git.run(["-C", str(tmp_path), "rev-parse", "HEAD"]).decode().strip()
-    _manifest(tmp_path, "1.0", ["a" * 64, "b" * 64])  # re-published with one more archive
-    _manifest(tmp_path, "2.0", ["c" * 64])  # a new version
-    new = index.introduced_since(tmp_path, before, index.wanted(tmp_path, [CUDA])[0])
-    assert sorted(w.sha256[0] for w in new) == ["b", "c"]
-
-
-@pytest.mark.parametrize("rev", ["HEAD~5-typo", "1" * 40, "HEAD^{tree}"])
-def test_first_sight_since_what_is_not_a_commit_raises(tmp_path: Path, rev: str) -> None:
-    git.run(["init", "-q", str(tmp_path)])
-    _manifest(tmp_path, "1.0", ["a" * 64])
-    git.commit(tmp_path, "one", [])
-    with pytest.raises(ValueError, match=re.escape(rev)):
-        index.introduced_since(tmp_path, rev, index.wanted(tmp_path, [CUDA])[0])
-
-
-def test_budget_and_batches(tmp_path: Path) -> None:
-    _manifest(tmp_path, "1.0", [c * 64 for c in "abcde"])
-    chosen = index.wanted(tmp_path, [CUDA])[0]  # five artifacts of 100 bytes
-    assert len(index.budget(chosen, 250)) == 2
-    assert len(index.budget(chosen, 50)) == 1  # one artifact larger than the budget is still chosen
-    assert [len(b) for b in index.batches(chosen, 250)] == [2, 2, 1]
-    assert [len(b) for b in index.batches(chosen, 10)] == [1, 1, 1, 1, 1]
-
-
-def test_build_writes_only_valid_indexes(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+def test_missing_skips_what_was_found_unavailable_unless_asked(tmp_path: Path) -> None:
     _manifest(tmp_path, "1.0", ["a" * 64, "b" * 64])
-    good = f"100644 blob {'1' * 40}\tf\n"
-
-    def fake(artifacts: list[nix.Artifact]) -> tuple[dict[str, str], str]:
-        return {"a" * 64: good}, "b failed to build"
-
-    monkeypatch.setattr(nix, "build_indexes", fake)
-    written, errors = index.build(tmp_path, index.wanted(tmp_path, [CUDA])[0])
-    assert written == ["a" * 64] and errors == "b failed to build"
-    assert facts.index_path(tmp_path, "a" * 64).read_text() == good
-    assert not facts.index_path(tmp_path, "b" * 64).exists()
-
-    def corrupt(artifacts: list[nix.Artifact]) -> tuple[dict[str, str], str]:
-        return {"b" * 64: "garbage\n"}, ""
-
-    monkeypatch.setattr(nix, "build_indexes", corrupt)
-    written, errors = index.build(tmp_path, index.wanted(tmp_path, [CUDA])[0])
-    assert written == [] and "is invalid" in errors
-    assert not facts.index_path(tmp_path, "b" * 64).exists()
+    fact = facts.Unavailable(observed="2026-01-01T00:00:00Z", error="404")
+    facts.write_json(facts.unavailable_path(tmp_path, "a" * 64), facts.UNAVAILABLE, fact)
+    wanted = index.wanted(tmp_path, [CUDA])[0]
+    assert [w.sha256[0] for w in index.missing(tmp_path, wanted)] == ["b"]
+    assert sorted(w.sha256[0] for w in index.missing(tmp_path, wanted, retry_unavailable=True)) == ["a", "b"]
 
 
-def test_index_builds_in_batches_commits_each_and_reports_failures(
-    tmp_path: Path, root: Path, monkeypatch: pytest.MonkeyPatch
-) -> None:
+def test_a_file_pypi_stopped_listing_is_not_wanted(tmp_path: Path) -> None:
+    files = {"pkg-1.1-py3-none-any.whl": pypi_file("d" * 64).model_copy(update={"removed": "2026-02-01T00:00:00Z"})}
+    facts.write_json(tmp_path / "pypi/pkg.json", facts.PYPI, files)
+    assert index.wanted(tmp_path, [PYPI])[0] == []
+
+
+class FakeNix:
+    """nix.index_derivations, nix.build and nix.delete: each artifact's build fails as `outcome` says (by the first
+    character of its sha256), and every archive deleted is noted."""
+
+    def __init__(self, tmp: Path, outcome: dict[str, str]) -> None:
+        self.tmp, self.outcome, self.deleted = tmp, outcome, list[str]()
+
+    def derivations(self, artifacts: list[nix.Artifact]) -> list[nix.Derivations]:
+        return [
+            nix.Derivations(f"index-{a.sha256[0]}", f"fetch-{a.sha256[0]}", f"archive-{a.sha256[0]}") for a in artifacts
+        ]
+
+    def build(self, drv: str) -> tuple[str | None, str]:
+        what, c = drv.split("-")
+        if self.outcome.get(c) == what:
+            return None, f"error: ...\ncurl: (22) The requested URL returned error: 404\n{what} failed"
+        if self.outcome.get(c) == f"{what} transient":
+            return None, "curl: (56) Recv failure: Connection reset by peer"
+        out = self.tmp / f"out-{c}"
+        out.write_text("garbage\n" if self.outcome.get(c) == "invalid" else f"100644 blob {'1' * 40}\tf\n")
+        return str(out), ""
+
+    def delete(self, path: str) -> None:
+        self.deleted.append(path)
+
+
+def test_build_writes_valid_indexes_and_records_what_is_gone(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    root = tmp_path / "data"
+    _manifest(root, "1.0", [c * 64 for c in "abcde"])
+    fake = FakeNix(tmp_path, {"b": "fetch", "c": "fetch transient", "d": "invalid", "e": "index"})
+    monkeypatch.setattr(nix, "index_derivations", fake.derivations)
+    monkeypatch.setattr(nix, "build", fake.build)
+    monkeypatch.setattr(nix, "delete", fake.delete)
+    written, problems = index.build(root, index.wanted(root, [CUDA])[0], jobs=2)
+    assert written == ["a" * 64] and len(problems) == 4
+    assert facts.index_path(root, "a" * 64).read_text() == f"100644 blob {'1' * 40}\tf\n"
+    # Gone for good: recorded, and not tried again. A transient failure, an invalid index, a failed index: nothing.
+    gone = facts.UNAVAILABLE.validate_json(facts.unavailable_path(root, "b" * 64).read_bytes())
+    assert "404" in gone.error
+    assert [p.name for p in sorted((root / "indexes").rglob("*")) if p.is_file()] == [
+        "a" * 64,
+        f"{'b' * 64}.unavailable",
+    ]
+    assert sorted(fake.deleted) == [f"archive-{c}" for c in "abcde"]  # every archive, whatever became of its build
+
+
+def test_index_plans_builds_elsewhere_and_merges(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """What a workflow does: the plan from the data, the builds in an empty data root of their own, then the indexes
+    and facts merged into the data and committed."""
+    root, elsewhere = tmp_path / "data", tmp_path / "built"
     git.run(["init", "-q", str(root)])
-    _manifest(root, "1.0", [c * 64 for c in "abc"])
-    calls: list[int] = []
-
-    def build(artifacts: list[nix.Artifact]) -> tuple[dict[str, str], str]:
-        calls.append(len(artifacts))
-        if artifacts[0].sha256[0] == "b":
-            raise RuntimeError("nix eval failed")  # a whole batch that cannot even be evaluated
-        return {a.sha256: f"100644 blob {'1' * 40}\tf\n" for a in artifacts}, ""
-
-    monkeypatch.setattr(nix, "build_indexes", build)
+    _manifest(root, "1.0", [c * 64 for c in "ab"])
     config = sources_json(tmp_path, CUDA)
-    rc = cli.main(["--data", str(root), "--sources", str(config), "index", "--batch-bytes", "100", "--commit"])
-    assert calls == [1, 1, 1] and rc == 1
-    subjects = git.run(["-C", str(root), "log", "--format=%s"]).decode().split("\n")
-    assert subjects[:2] == ["index 1 artifact(s)", "index 1 artifact(s)"]  # the batches either side of the failure
-    assert not facts.index_path(root, "b" * 64).exists()
+    run = ["--data", str(root), "--sources", str(config), "index"]
+    plan = tmp_path / "plan.json"
+    with contextlib.redirect_stdout(io.StringIO()) as out:
+        assert cli.main([*run, "--dry-run", "--json"]) == 0
+    plan.write_text(out.getvalue())
+    assert sorted(w["sha256"][0] for w in json.loads(plan.read_text())) == ["a", "b"]
+    fake = FakeNix(tmp_path, {"b": "fetch"})
+    monkeypatch.setattr(nix, "index_derivations", fake.derivations)
+    monkeypatch.setattr(nix, "build", fake.build)
+    monkeypatch.setattr(nix, "delete", fake.delete)
+    elsewhere.mkdir()
+    assert cli.main(["--data", str(elsewhere), "--sources", str(config), "index", "--plan", str(plan)]) == 1
+    (elsewhere / "indexes/zz").mkdir()
+    (elsewhere / "indexes/zz/stray").write_text("x")  # not one of the layout's: left out
+    assert cli.main([*run, "--from", str(elsewhere), "--commit"]) == 1
+    assert facts.index_path(root, "a" * 64).is_file() and facts.unavailable_path(root, "b" * 64).is_file()
+    assert not (root / "indexes/zz").exists()
+    assert git.run(["-C", str(root), "log", "--format=%s"]).decode().split("\n")[0] == "index"
+    with contextlib.redirect_stdout(io.StringIO()) as out:
+        assert cli.main([*run, "--dry-run", "--json"]) == 0
+    assert json.loads(out.getvalue()) == []  # nothing left: b is unavailable

@@ -1,0 +1,1 @@
+Stands in for a data checkout until one is given: nix build --override-input data git+file://<checkout>?shallow=1
