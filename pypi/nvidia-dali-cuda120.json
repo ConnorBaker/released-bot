@@ -1,0 +1,429 @@
+{
+  "nvidia_dali_cuda120-0.0.0-py3-none-any.whl": {
+    "sha256": "7df2a9e5778a5b356c1be62abff3da6648e7af8ccc59667db969a8e34dca3a38",
+    "size": 5880,
+    "uploaded": "2023-02-14T14:47:19Z",
+    "url": "https://files.pythonhosted.org/packages/7f/ba/20b739e7d3cc8053494659c74d3c96f7b8f09dfb5f57f4e2868c0b5440f6/nvidia_dali_cuda120-0.0.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.22.0-6971317-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "5e496eebeba3bc1cddd18e081c8c45121283478931cbe9b64912d2394d0942ca",
+    "size": 153045745,
+    "uploaded": "2023-02-17T07:35:50Z",
+    "url": "https://files.pythonhosted.org/packages/0f/78/6c2a7ee7ab8b9acc817a59d8912ec4d2f56cc2d65266a10b5d3db6045f59/nvidia_dali_cuda120-1.22.0-6971317-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.22.0-6971317-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "6cbd9e3139d4c203f61f960f5ad1fc4b461621a60b7fa7ef0ba6d77c780b35f4",
+    "size": 279650185,
+    "uploaded": "2023-02-17T07:39:30Z",
+    "url": "https://files.pythonhosted.org/packages/f0/94/cf2a995d42e6b95cdbd7e5382f90cdc126785108bc80547fdfd2e50cc243/nvidia_dali_cuda120-1.22.0-6971317-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.23.0-7355174-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "911d16b40c95b8cc700d3c96b40d3144953e7ffbb191ec22a75990c76cf638c3",
+    "size": 160884460,
+    "uploaded": "2023-04-03T07:44:43Z",
+    "url": "https://files.pythonhosted.org/packages/d9/42/535bedfa6977d3b0b1746c627c94071b6fb0db060c350f7f47185c49fe2c/nvidia_dali_cuda120-1.23.0-7355174-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.23.0-7355174-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "d10a14074df6cdd38adb1181785372ab8ace677323fdf62d2bc07e28a8469ef0",
+    "size": 288565862,
+    "uploaded": "2023-04-03T07:32:44Z",
+    "url": "https://files.pythonhosted.org/packages/67/5e/4a492037da9d95659e9fd0bb646a5b2bc8c2532ba8b86649d02c1521634f/nvidia_dali_cuda120-1.23.0-7355174-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.24.0-7582307-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "2a7fab1d94b23edde1cee5b93918aca6b86417e3ffb4544adcb9961c73375014",
+    "size": 160646419,
+    "uploaded": "2023-04-03T07:43:21Z",
+    "url": "https://files.pythonhosted.org/packages/0c/8d/847473b7079910b3345923ba660604a0f15323088e01f9f64dadda55fa91/nvidia_dali_cuda120-1.24.0-7582307-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.24.0-7582307-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "f280fba3e917a0c47e705fa488c6d53e5c50629b3664fe6cf95d0913213f3b13",
+    "size": 288284223,
+    "uploaded": "2023-04-03T07:30:19Z",
+    "url": "https://files.pythonhosted.org/packages/1c/46/6d1110ecd04074e759a00a1e5803537e67b45484eab9b18dce444293753d/nvidia_dali_cuda120-1.24.0-7582307-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.25.0-7922358-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "f497ce8bf0df83e5c72b393a621d910bc712c6cdc4bbba6db50cf1cbc47d881b",
+    "size": 162491922,
+    "uploaded": "2023-04-25T17:53:03Z",
+    "url": "https://files.pythonhosted.org/packages/3b/15/35c5113bd9d2ad6e7b2faf6e5a2266d52c434dd4dd87807b24e52226aec7/nvidia_dali_cuda120-1.25.0-7922358-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.25.0-7922358-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "72591f0db9fe6dd82035b2b6cc41aed478e48656ba99e81344a9cb59123710aa",
+    "size": 291256619,
+    "uploaded": "2023-04-24T12:25:48Z",
+    "url": "https://files.pythonhosted.org/packages/ad/a8/f69e7350025bd328e86fc91d8ebf3d991d37668f88ce6c1f1cc9cf8d690e/nvidia_dali_cuda120-1.25.0-7922358-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.26.0-8269288-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "9672969cab3d1a009b9e2bf3b139aec06af46f67a45a128098f8279736848079",
+    "size": 162579211,
+    "uploaded": "2023-05-25T22:37:51Z",
+    "url": "https://files.pythonhosted.org/packages/bc/20/bcfe64683910a608637d149a1b38a333b83788540eee9945b09b9e52586f/nvidia_dali_cuda120-1.26.0-8269288-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.26.0-8269288-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "784dbad4e4e1399b4d2f51bfa1a01e3e23f6fb37e8f327cf136df9c1b5fb8470",
+    "size": 291313196,
+    "uploaded": "2023-05-25T22:28:32Z",
+    "url": "https://files.pythonhosted.org/packages/42/87/19f7c49eaaa6ad500c7aafe43b4736e60024bcd42a6b3ff97b35a144fe0a/nvidia_dali_cuda120-1.26.0-8269288-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.27.0-8625314-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "57700656c4dd411497d3f8c690d409c71d6a8e9c2cc5e70499098dd0a01fd56b",
+    "size": 163599774,
+    "uploaded": "2023-06-27T16:04:52Z",
+    "url": "https://files.pythonhosted.org/packages/eb/13/fef4106bad6efa76a5640cb32e6efdf8b80b99c4f1382703a8173e45004c/nvidia_dali_cuda120-1.27.0-8625314-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.27.0-8625314-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "d8def4361bd9f888ddac3e2316b9eb89ee216f280c0973be12b8e1061d1ff108",
+    "size": 292316975,
+    "uploaded": "2023-06-27T15:54:57Z",
+    "url": "https://files.pythonhosted.org/packages/c3/9e/a0eb18f55eb1c393d7dbaaa4b803ac09ce31e76a30336fd2d3131bd7acf6/nvidia_dali_cuda120-1.27.0-8625314-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.28.0-8915302-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "56a3b5c9581edb119b48b6c48f1a717f2b36d789288e920a344efef08caf5bcd",
+    "size": 161856432,
+    "uploaded": "2023-07-24T11:56:30Z",
+    "url": "https://files.pythonhosted.org/packages/0b/32/0d72b7d18b14a0c18be3f22fce6e078cb875bbe59e5526e81c9388dc28f8/nvidia_dali_cuda120-1.28.0-8915302-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.28.0-8915302-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "8b4de79703b0f2ffe5683ac007c5a3b5713ca682b4474f9ac3a3e5caadf0cb55",
+    "size": 291526735,
+    "uploaded": "2023-07-24T11:48:44Z",
+    "url": "https://files.pythonhosted.org/packages/51/f5/71f81df6bbe2a5c13b77dddb735554e4c1e6890c94c9c700ec70e43c387b/nvidia_dali_cuda120-1.28.0-8915302-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.29.0-9289093-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "233679c8909512d0b68f726d1c88d7ae8b3730345169de87254c9abcf4e52397",
+    "size": 160503942,
+    "uploaded": "2023-08-25T16:27:16Z",
+    "url": "https://files.pythonhosted.org/packages/b5/89/62411f43e16fae5cc383a37f4a13dc8060b383dc854cf3041a0941120b7a/nvidia_dali_cuda120-1.29.0-9289093-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.29.0-9289093-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "280439e4591173118dbbbdc2b69219ac63b9566641f64839fa0156067fd7f767",
+    "size": 290965741,
+    "uploaded": "2023-08-25T16:25:08Z",
+    "url": "https://files.pythonhosted.org/packages/05/4f/0ce3d39614d9e6b8df2110daf555b8346f15da1ebf38c921aa3c82bf0c10/nvidia_dali_cuda120-1.29.0-9289093-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.30.0-9783408-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "25b71ae68b5cc380b5de48b1fe6804bbca46a388e7091fcf2ca29bdbe0ca36c8",
+    "size": 161768300,
+    "uploaded": "2023-09-28T15:22:08Z",
+    "url": "https://files.pythonhosted.org/packages/4b/23/e5c4e567785e38afcd74155fae2140a77797829b69d2c9ab4a3bf2fae548/nvidia_dali_cuda120-1.30.0-9783408-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.30.0-9783408-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "e3e936f95013dd7050f55cdc679bd27ca388b8ce8f10f21bbbedc1c23ee2b3ca",
+    "size": 292713238,
+    "uploaded": "2023-09-28T15:16:42Z",
+    "url": "https://files.pythonhosted.org/packages/9f/21/f97af665febb08d9aa4c9b67dcac24b262b862139cbff76e5bc37c357e91/nvidia_dali_cuda120-1.30.0-9783408-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.31.0-10168359-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "ed65a1610e9b267ada1d66d3b90eaa7028342275e2b0fe4dcd272fe82b935a89",
+    "size": 161779147,
+    "uploaded": "2023-12-01T19:53:46Z",
+    "url": "https://files.pythonhosted.org/packages/49/80/4120918b23266acd401893208010bd8b0018697c5c451c7791f35aaae971/nvidia_dali_cuda120-1.31.0-10168359-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.31.0-10168359-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "ce44bacea86b315eaa28cac1a0386ba561fbcfdfae76cb7745a210efa30089d5",
+    "size": 292731783,
+    "uploaded": "2023-12-01T20:00:56Z",
+    "url": "https://files.pythonhosted.org/packages/d9/5e/4a39e693f7f3f7ed741dec9e67f4a4f689e309e3202420feee2e5a1b8f53/nvidia_dali_cuda120-1.31.0-10168359-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.32.0-10610166-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "307cfcd92d9161f62f43d1d911cbded1efaedc265c42ba00184fddee7e039550",
+    "size": 161350422,
+    "uploaded": "2023-12-01T19:51:39Z",
+    "url": "https://files.pythonhosted.org/packages/65/70/f41f77ad6e81f05d32822e9095fd8a86737f147fbb306f52e97f619c0fc0/nvidia_dali_cuda120-1.32.0-10610166-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.32.0-10610166-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "27fa079c1119c8443861b00c56fa86f1a282b82aea73abeb266e2d30c104c2e9",
+    "size": 292290951,
+    "uploaded": "2023-12-01T19:57:25Z",
+    "url": "https://files.pythonhosted.org/packages/1d/4f/a6dc79af6e4091438898639225498a6700db1bfc0ab3cb038937de97db5d/nvidia_dali_cuda120-1.32.0-10610166-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.33.0-11414174-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "ce93749b7b5a41d7288cb527aa1c4cad421f5244ff11cdd8aa746a571b8e572d",
+    "size": 173216408,
+    "uploaded": "2024-01-03T11:10:31Z",
+    "url": "https://files.pythonhosted.org/packages/f1/5b/1b03dd21c879f95d9febc3f6f55bce34079f2dd5e23afa62e203b6c7c92c/nvidia_dali_cuda120-1.33.0-11414174-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.33.0-11414174-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "f68c80c586bfb4931e56bef1ec10bedb472d016ffb9c83c3291d9ce6244e223e",
+    "size": 300640628,
+    "uploaded": "2024-01-03T11:17:36Z",
+    "url": "https://files.pythonhosted.org/packages/0f/75/8567c01106f7be61d310ddfee4156288a356316cee50ffc42b83d745a6c5/nvidia_dali_cuda120-1.33.0-11414174-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.34.0-12152788-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "8e16eb3f62573acdf35b37455b85068e798177dd28fcba07a6b6d0471165a09c",
+    "size": 173933698,
+    "uploaded": "2024-01-30T13:12:42Z",
+    "url": "https://files.pythonhosted.org/packages/8c/44/a7e8071984438f16470164dac22b39ef89d5b0e74d4faed941ba10cd17e5/nvidia_dali_cuda120-1.34.0-12152788-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.34.0-12152788-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "255b5f858bfa618bfed34ba4bd941041a16663c205c3bbd57abb7170ce331f4a",
+    "size": 301533748,
+    "uploaded": "2024-01-30T13:09:48Z",
+    "url": "https://files.pythonhosted.org/packages/f9/89/a9a153d134812c7500b94688a8508510ddec7cc40e7fd4d17331b1d7974d/nvidia_dali_cuda120-1.34.0-12152788-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.35.0-12768324-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "82e8b6f6866790091cb20288046d50071f17dc12049d24966722736fc2d5fce9",
+    "size": 173823559,
+    "uploaded": "2024-02-27T17:12:31Z",
+    "url": "https://files.pythonhosted.org/packages/49/00/2a325ccb7d1cc324e439a483d678480f72143f19f3e7505f35d1ecb13077/nvidia_dali_cuda120-1.35.0-12768324-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.35.0-12768324-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "ded99246a7fe503aae7d5a2ae7670206004b3de0fa45ac13815f167b9161f79d",
+    "size": 301823703,
+    "uploaded": "2024-02-27T17:16:03Z",
+    "url": "https://files.pythonhosted.org/packages/4d/2e/9939acca84de14cb2a696dab00172aab4f0bcd6f561e4088445fb3a24128/nvidia_dali_cuda120-1.35.0-12768324-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.36.0.tar.gz": {
+    "sha256": "c708f5e25048af4af2f9428924c1f2b8f15c9ec317dbca70ab1c1c41fc9d4900",
+    "size": 1473,
+    "uploaded": "2024-03-25T18:48:10Z",
+    "url": "https://files.pythonhosted.org/packages/b5/7f/5df484e8a8b770768cdc43e84ce3d3a43b1504c2cdb0cd0e9015affa9482/nvidia_dali_cuda120-1.36.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.37.0.tar.gz": {
+    "sha256": "8618f0c0fc3961704b0ac4f0e90db40332757b78c8682d4e55f4d2c1ef39f54f",
+    "size": 1459,
+    "uploaded": "2024-04-29T15:47:13Z",
+    "url": "https://files.pythonhosted.org/packages/e6/f5/7482dce61f110206559540e8b898f02229bf9c4227086d26e2778bbfb3da/nvidia_dali_cuda120-1.37.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.37.1.tar.gz": {
+    "sha256": "2965ee15bfc96f58511f6d250d31e8c4af5285dffac6d9f95a462c21da63a2ef",
+    "size": 1461,
+    "uploaded": "2024-05-07T16:44:20Z",
+    "url": "https://files.pythonhosted.org/packages/b4/66/2fe81312ca909f5b15dbc341f414e16651e308ea524556d4efc7a3b395d0/nvidia_dali_cuda120-1.37.1.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.38.0.tar.gz": {
+    "sha256": "095f7b09a4cdde97a6137f40d8f28caec9bec0042068420209f063d51f793200",
+    "size": 1461,
+    "uploaded": "2024-05-28T19:11:39Z",
+    "url": "https://files.pythonhosted.org/packages/ca/d4/429ef992f48e8942cecbf6d4202f10428a27a03a4232544f4ddc58d2c566/nvidia_dali_cuda120-1.38.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.39.0.tar.gz": {
+    "sha256": "b1cef786cd2eef11f66a8cb3353f8f1cde75ad40f96582610877c6adaad048d9",
+    "size": 1460,
+    "uploaded": "2024-06-27T19:16:06Z",
+    "url": "https://files.pythonhosted.org/packages/02/4a/c82e4ffd2860a784b78f82fea6162cbf69f61c30acd88e7d8ab624a1770b/nvidia_dali_cuda120-1.39.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.40.0.tar.gz": {
+    "sha256": "cbf8414d69ed19b5dab153c08e090641774a2d7a9dd57033febb9c83e74e0f67",
+    "size": 1461,
+    "uploaded": "2024-07-31T11:03:46Z",
+    "url": "https://files.pythonhosted.org/packages/2b/26/6cbe82ae7dec5c6e3301e8fafc4de0fe9835301ad6a0a414e053e07039bd/nvidia_dali_cuda120-1.40.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.41.0.tar.gz": {
+    "sha256": "5d3bdf677587d5822c904d0e36a01353857bcb1ce2c2f08b8beae052b16d7a80",
+    "size": 1463,
+    "uploaded": "2024-08-29T19:23:54Z",
+    "url": "https://files.pythonhosted.org/packages/79/8e/cae234d803a0efd7cab1f77d554b485248250bb98ac3fb8dcadc2c3ed25a/nvidia_dali_cuda120-1.41.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.42.0.tar.gz": {
+    "sha256": "9d3870d7a434c1ab62694b83ae53054ca06cfc02b3657d12e88f7de737463aa9",
+    "size": 1470,
+    "uploaded": "2024-09-30T16:44:12Z",
+    "url": "https://files.pythonhosted.org/packages/8b/4c/0b24b47c469b3755db3989d3b5dc7553921a847519d4ff12fa8e699a8834/nvidia_dali_cuda120-1.42.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.43.0.tar.gz": {
+    "sha256": "3d85339ef7c48ffc689620a0950f3cdfdc06dc68b5160fb2339a921943e8b9dc",
+    "size": 1471,
+    "uploaded": "2024-10-30T17:23:38Z",
+    "url": "https://files.pythonhosted.org/packages/43/64/dcac58ef8c4140d2abe413340e1e0acd3b872186d842568edb760dd3fdd2/nvidia_dali_cuda120-1.43.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.44.0.tar.gz": {
+    "sha256": "ff1a7157cc7d8b31c86531c8fb87f328e06e3e4eb27933db3ebd7505cf4591ed",
+    "size": 1581,
+    "uploaded": "2024-11-28T18:03:29Z",
+    "url": "https://files.pythonhosted.org/packages/1f/78/ca108d2fb411ccca41dc3b11800333b15fcbed6885d35820e4a380e1b151/nvidia_dali_cuda120-1.44.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.45.0.tar.gz": {
+    "sha256": "f840c978d5ce4a2474c5877dc6fd79b57ca2c8199ff19ddfb28c575da7da4b33",
+    "size": 1580,
+    "uploaded": "2025-01-24T16:05:35Z",
+    "url": "https://files.pythonhosted.org/packages/35/b7/43249d432a28c6fee4d9e3fe43a1c40660bd6dfe377e3991ad7e45f04a67/nvidia_dali_cuda120-1.45.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.46.0.tar.gz": {
+    "sha256": "651d3712d0a4c937b0a73b60488d4f4433a8785ec591984971ec44364a79855b",
+    "size": 1610,
+    "uploaded": "2025-01-31T18:44:24Z",
+    "url": "https://files.pythonhosted.org/packages/8b/73/64b0aa7d0a4a8de3de7d9a882ec59952b956e89f3f80973b1e657efb8881/nvidia_dali_cuda120-1.46.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.47.0.tar.gz": {
+    "sha256": "d8242f86cbd0453e9bf023b71c764d76187571d0c214b567acf71ecd8ca4792d",
+    "size": 1610,
+    "uploaded": "2025-02-25T18:04:01Z",
+    "url": "https://files.pythonhosted.org/packages/3f/09/a294341eee287332a14453f737bf304c8f09417ea8b628b38f2ad84f2a33/nvidia_dali_cuda120-1.47.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.48.0.tar.gz": {
+    "sha256": "a4ac0dc6277a75f5686859169d4f5e097c466c36301c17e35d1ea1b1bd09f4fd",
+    "size": 1638,
+    "uploaded": "2025-03-25T18:03:31Z",
+    "url": "https://files.pythonhosted.org/packages/f5/d6/e27afd82bace71580f2dbce71c82a724365059ae78a2beff4c1f9e78d08d/nvidia_dali_cuda120-1.48.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.49.0.tar.gz": {
+    "sha256": "95eafdfdef884bf5e71e39def5eaef1285b2b567e83aa2d7f9f38615e33b045c",
+    "size": 1611,
+    "uploaded": "2025-04-29T14:43:34Z",
+    "url": "https://files.pythonhosted.org/packages/73/e8/ebc71c12e09e8974a0645a5171dc75c0ec302e418fe451b4e9fe9802a199/nvidia_dali_cuda120-1.49.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.50.0.tar.gz": {
+    "sha256": "c3d180d80cb874e3a93e9d5a1d0bb3421b0ab237d3b6b16be3278613fa591289",
+    "size": 1624,
+    "uploaded": "2025-05-27T17:23:36Z",
+    "url": "https://files.pythonhosted.org/packages/5b/95/4fe6d1605c32e901f3d523d1ba6ab9fc6ef436003d6291ecfe2b17297ad6/nvidia_dali_cuda120-1.50.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.51.2.tar.gz": {
+    "sha256": "f68b9faa84bf76d98c8f673ffd2b99c6dd27e3317a7fa71c281a5c78d735d38f",
+    "size": 1622,
+    "uploaded": "2025-08-13T10:12:42Z",
+    "url": "https://files.pythonhosted.org/packages/48/42/6f502c17368b03265d2fe204ad514d4b8206d62641ed9129601493643cc4/nvidia_dali_cuda120-1.51.2.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.52.0.tar.gz": {
+    "sha256": "27fd5380381c99bf68c12063b17646eff5da5d39c1eeb555a1fc414082dc290f",
+    "size": 1686,
+    "uploaded": "2025-10-28T14:32:53Z",
+    "url": "https://files.pythonhosted.org/packages/8a/6e/e43f74033e2ae931f36e24161186932c330bdbbf8dae195d54bce2f90002/nvidia_dali_cuda120-1.52.0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.53.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "5cae8790dcfaf0ad44a8bfee747127a1f10bed14f577626ef3501cad434ac63c",
+    "size": 272895411,
+    "uploaded": "2026-01-07T14:47:12Z",
+    "url": "https://files.pythonhosted.org/packages/e0/12/e24d589a22e922c536f61a3d24e513f5ffe15a90cc50edaa500953e5bff9/nvidia_dali_cuda120-1.53.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-1.53.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "a4e0390ab173dd93e6e97299131b54e79b7a35fccc2f88fd312f8bce94612537",
+    "size": 390384976,
+    "uploaded": "2026-01-07T14:55:48Z",
+    "url": "https://files.pythonhosted.org/packages/35/15/84d729b4382d2c29b1ecb853994c19c2315f246b3f42dacac141df778c6b/nvidia_dali_cuda120-1.53.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.0.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "afbde358aeccc508ad718789d83481cc0b6e54d6fa876326955103027cb6a948",
+    "size": 293086967,
+    "uploaded": "2026-03-02T17:57:02Z",
+    "url": "https://files.pythonhosted.org/packages/c0/f9/af5c0888c53cea8d869c54d454c3c97b9698ebe24add01abcee4febb1abd/nvidia_dali_cuda120-2.0.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.0.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "db05cd32ff79ef7d95a773867e4e49f1077ba9821cb673e15df1443777bc575c",
+    "size": 418294681,
+    "uploaded": "2026-03-03T06:57:31Z",
+    "url": "https://files.pythonhosted.org/packages/0c/a0/b6f70f0a27591aada92011997d0edb59017bdddd096e1e6c96646ca7307f/nvidia_dali_cuda120-2.0.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.1.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "e3d7b2804356bdb8bbedb15beab4ad282e5444c9b6b46815026ad5de4f7e34ff",
+    "size": 295973971,
+    "uploaded": "2026-04-28T17:59:34Z",
+    "url": "https://files.pythonhosted.org/packages/21/c4/a2dee64546a705a75ec9c4c6e915da74eda48a06a2082cf1cd205d06787e/nvidia_dali_cuda120-2.1.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.1.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "9f1ba32f16f482ae7fd5e20ade041a3d46e9312e2ae700017fa79560d868ccdf",
+    "size": 420825271,
+    "uploaded": "2026-04-28T18:01:28Z",
+    "url": "https://files.pythonhosted.org/packages/26/09/95d66dc60a4395cbd2a78b745d4b8c01317c12d5f325e941c28fc4c623fe/nvidia_dali_cuda120-2.1.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.1.1-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "e6a215436bcec1c03d8049f9f54ee1015a7b808270d210064b5f1578df8ecf5c",
+    "size": 295157258,
+    "uploaded": "2026-06-15T18:34:52Z",
+    "url": "https://files.pythonhosted.org/packages/58/83/dc4858c8b2d414eeded266c9bbcbe188bc51feb0f33c54cf6f5882dec4ab/nvidia_dali_cuda120-2.1.1-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.1.1-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "a8992e0b00f43a10c72c100613add8ca1f3bb78894c9e29c39d4a40a1c50422a",
+    "size": 419870737,
+    "uploaded": "2026-06-15T18:37:11Z",
+    "url": "https://files.pythonhosted.org/packages/6d/16/ab84c0ad3d32fd132d97163c7148468120d3585660f1b550fc38c3cafd15/nvidia_dali_cuda120-2.1.1-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.2.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "d7ead1a9a5e38ea6310dbffa4f038a2b52b76f95f06276cb54c5dc0cc4e19c36",
+    "size": 285826633,
+    "uploaded": "2026-06-29T11:57:27Z",
+    "url": "https://files.pythonhosted.org/packages/95/e3/122552e1a36cabf423f434d41c562d7eefbff75a774fe0dd48add643a9c9/nvidia_dali_cuda120-2.2.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.2.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "5e540e78f108211d3fc7c295d08070f5184fad058fe8cf859c9843dd556402e4",
+    "size": 411652056,
+    "uploaded": "2026-06-29T11:59:45Z",
+    "url": "https://files.pythonhosted.org/packages/c7/f0/be826034b7f32ee13ddfda466cab4f307b18d2c94477ba5c0ed296e2e90e/nvidia_dali_cuda120-2.2.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.3.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "1a8b8bd7af36557e1705104a5c0377e9d1ac2a059677ced24514bbb9d456e0e8",
+    "size": 286709709,
+    "uploaded": "2026-08-28T17:00:58Z",
+    "url": "https://files.pythonhosted.org/packages/0b/37/1035148b978b19f4939dc85893f166784db37489c0402cfad95fa06f5821/nvidia_dali_cuda120-2.3.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.3.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "df5d30a956270a9447c5c39018f76677be14b95ebfbfbe0fd748e908a88ba19d",
+    "size": 412961965,
+    "uploaded": "2026-08-28T18:22:00Z",
+    "url": "https://files.pythonhosted.org/packages/06/96/dcb17d1d595b96cf0584a0b81c56297d30aa25b7da84f72ed3d93b8e9210/nvidia_dali_cuda120-2.3.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.4.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "46657b99bea7c21812cb8e83c67522764d118864c4b71a623b52b048f858271e",
+    "size": 298497162,
+    "uploaded": "2026-10-26T07:56:46Z",
+    "url": "https://files.pythonhosted.org/packages/81/61/17578be8044a4c8bd5f189a71db74693bdfb4cd7f41a8ba2b7101cefab48/nvidia_dali_cuda120-2.4.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda120-2.4.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "8be1bf9137cf4e3a62b51db5de818226ef6c81ec17791672d06ed5351d6e8eb1",
+    "size": 424473190,
+    "uploaded": "2026-10-26T07:59:15Z",
+    "url": "https://files.pythonhosted.org/packages/7c/46/0f07a6c48b6d6a49402b4754e47342f4466bb428a0a69016980c014aa2a0/nvidia_dali_cuda120-2.4.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  }
+}

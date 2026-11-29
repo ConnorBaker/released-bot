@@ -1,0 +1,43 @@
+{
+    "release_date": "2026-07-08",
+    "release_label": "0.9.0",
+    "release_product": "cusolvermp",
+    "libcusolvermp": {
+        "name": "NVIDIA libcusolvermp library",
+        "license": "libcusolvermp library",
+        "license_path": "libcusolvermp/LICENSE.txt",
+        "version": "0.9.0.6427",
+        "linux-x86_64": {
+            "cuda12": {
+                "relative_path": "libcusolvermp/linux-x86_64/libcusolvermp-linux-x86_64-0.9.0.6427_cuda12-archive.tar.xz",
+                "sha256": "3b071ce69c6a6a6bb7add8784e6a3fc54e9a64a8f2c1c7da40b03bcde39eb57c",
+                "md5": "464335729b51c714ec79f20d99cce6c6",
+                "size": "8060760"
+            },
+            "cuda13": {
+                "relative_path": "libcusolvermp/linux-x86_64/libcusolvermp-linux-x86_64-0.9.0.6427_cuda13-archive.tar.xz",
+                "sha256": "982d8fb45912e34d5b037fef2bce3f3178ba1459bf6e1747a10d0a1b51d31a81",
+                "md5": "a6e0cb9c48139f30485599bcd05ccea2",
+                "size": "8670652"
+            }
+        },
+        "cuda_variant": [
+            "12",
+            "13"
+        ],
+        "linux-sbsa": {
+            "cuda12": {
+                "relative_path": "libcusolvermp/linux-sbsa/libcusolvermp-linux-sbsa-0.9.0.6427_cuda12-archive.tar.xz",
+                "sha256": "f9afae16b3356fa2c87c196c20fc0fbca5e5ad200d1aacaa8f88897020d19370",
+                "md5": "9653b69d29fe5647ec0b78e166c99eb9",
+                "size": "7938980"
+            },
+            "cuda13": {
+                "relative_path": "libcusolvermp/linux-sbsa/libcusolvermp-linux-sbsa-0.9.0.6427_cuda13-archive.tar.xz",
+                "sha256": "978fa1599fc7ad20edd67f6d9620c0dcb968df4e885966d2acc57c7858843b07",
+                "md5": "59b6d99b42947013af02135dd0d9ab9d",
+                "size": "8511772"
+            }
+        }
+    }
+}

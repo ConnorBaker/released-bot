@@ -1,0 +1,548 @@
+{
+  "cupti_python-12.6.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "faf10cfbf165aa6a84c68540582af98a8a6373612407fc73e14a136b1ea3c65f",
+    "size": 6714820,
+    "uploaded": "2024-09-27T09:51:37Z",
+    "url": "https://files.pythonhosted.org/packages/a8/35/eb8bd796c98cc9e854b31de0ab47e8fca3e9ff8eddded8f490affe2d24e3/cupti_python-12.6.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-12.6.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "d354a109059451f7fc0e9a1d4d3189099c7ce7f230553ed50c467177f884145a",
+    "size": 7269458,
+    "uploaded": "2024-09-27T09:51:55Z",
+    "url": "https://files.pythonhosted.org/packages/28/5e/a663e42da1b8c48e6e56ff6882a8acfa057934feba7a34d3c44113e5cf25/cupti_python-12.6.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-12.6.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "fe7a75e8c798bc0f1b752113ccc5b93600bf8b00825c4b77c8cd9b6dccf8900a",
+    "size": 7358060,
+    "uploaded": "2024-09-27T09:52:13Z",
+    "url": "https://files.pythonhosted.org/packages/dc/b5/4879b716ae01b3119520cc724fd42854fa63405a1fa658b342a8aba07bc5/cupti_python-12.6.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-12.6.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "9d362e0f88a7a81ef6dd2df0f124e51d33aafa634a15742cc75f982ffe9e9552",
+    "size": 6718749,
+    "uploaded": "2024-09-27T09:52:30Z",
+    "url": "https://files.pythonhosted.org/packages/0c/7a/cdc9e0c2434d95ed828612343d3bcee885f6ce811d87355e4cb538911457/cupti_python-12.6.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-12.8.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "a0fbd0bba40a601858d48bda2ff0b7cb162fef7b3b1591ce26b13d2b2ad5e6ce",
+    "size": 6974611,
+    "uploaded": "2025-02-02T17:17:23Z",
+    "url": "https://files.pythonhosted.org/packages/cd/46/ab0f2a04a73ae33fa96ec0178710d8045c3a51d111cf02abbd53566a0f14/cupti_python-12.8.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-12.8.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "e26182ef61637b8d9f5c7a022dffe5a938df3b273356eed4f1dcad9e6ec2fb5f",
+    "size": 7549297,
+    "uploaded": "2025-02-02T17:17:25Z",
+    "url": "https://files.pythonhosted.org/packages/bb/6b/b0ded0469f9a1dfcb69beced7ba0f0dce07fd3d6915fb990366bcf929fc6/cupti_python-12.8.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-12.8.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "92a6fae3fb785269e460a2dcc4c7db7c4588aa1b869e2f245b959b6ed1642e15",
+    "size": 7700054,
+    "uploaded": "2025-02-02T17:17:29Z",
+    "url": "https://files.pythonhosted.org/packages/5f/c4/c304ff4b3f7cae445bd47ad0bc6e14dfee3ca618e78f2e41d91dbd046bba/cupti_python-12.8.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-12.8.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "171325c03e5bca7d0e19b165ec2135fffd04372c1f3162f6e722cbf9368ec0e3",
+    "size": 6978497,
+    "uploaded": "2025-02-02T17:17:32Z",
+    "url": "https://files.pythonhosted.org/packages/03/99/13b4dfbfce96e39ffe0bdedca08948a3e4532ffc13942923128af28ead54/cupti_python-12.8.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "52860211f751592c7ed6bdbcdce8e65be9a4ba688d709414bf7346e20e62ef3b",
+    "size": 926436,
+    "uploaded": "2025-08-08T03:58:26Z",
+    "url": "https://files.pythonhosted.org/packages/bf/31/fee608268acf8eb1c64d1c3b2d4e4b9186f20c53996de07f097c46bd2d02/cupti_python-13.0.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "b536b124f1c8ec623da4d87402d622a0a9765086a25143a451beb5ccf62d8aeb",
+    "size": 983362,
+    "uploaded": "2025-08-08T03:57:48Z",
+    "url": "https://files.pythonhosted.org/packages/7a/16/b50294a2bbfdbe092b54b32013e26071ef0e70302bed81ac8a16662227a0/cupti_python-13.0.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "33a2da0d2eb2538cebc198594ff8f791d49b6f0ffc36059019535e314dfe655c",
+    "size": 930154,
+    "uploaded": "2025-08-08T03:58:34Z",
+    "url": "https://files.pythonhosted.org/packages/ba/5f/fdc819d0d5a9bff8419bbdcb1199c537d519a676d39865d9b4929baf75ed/cupti_python-13.0.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "614a91d90f2162556098b1abef3cb63d7022565b3aff1b6cf8e32c44fffcc4ba",
+    "size": 990121,
+    "uploaded": "2025-08-08T03:57:56Z",
+    "url": "https://files.pythonhosted.org/packages/b1/86/891acdebe9ba14727ecb93f472ffdda09d62b32e4252fe424fc03d45e26e/cupti_python-13.0.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "6447a89a853a6160587034ec6d9638e62fd22335121d1c1ce2af594ecc5f814e",
+    "size": 889373,
+    "uploaded": "2025-08-08T03:58:42Z",
+    "url": "https://files.pythonhosted.org/packages/2e/c7/2792e5a75474dc3125b7527f554386583fa31de0aad63dcaef8766a38ed6/cupti_python-13.0.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "7fd5f74f386cf857b86553c7affe337ecc2aa13bd7890ae7fb3e9948628e9c5a",
+    "size": 930138,
+    "uploaded": "2025-08-08T03:58:04Z",
+    "url": "https://files.pythonhosted.org/packages/97/eb/0ba97c79672add611ede7e8b3ebed5540dd19ca27f2d16bf1ffcdf6ea9e6/cupti_python-13.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "1eb99da07ad462487bbff1d2990354f065eae09af82630d80b49c5451e175910",
+    "size": 881252,
+    "uploaded": "2025-08-08T03:58:49Z",
+    "url": "https://files.pythonhosted.org/packages/80/e3/94f307f82fe83b7346e92b8e58435aa73acfbdb10c3953b2db123f1e32d1/cupti_python-13.0.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "ef3b8106c1dced80fd5dee8db37e2375552b95cbc9c4d9f431133813bc4bb2df",
+    "size": 912798,
+    "uploaded": "2025-08-08T03:58:11Z",
+    "url": "https://files.pythonhosted.org/packages/b9/b9/392270988ec58b8b90ff62ce6088417e1e34e0ba1d6b08a73f545f029077/cupti_python-13.0.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "9fcf4c0e93ddddbd4f881d16ec4c16279e7abdf816e3c6242d321e5389e37d22",
+    "size": 928004,
+    "uploaded": "2025-08-08T03:58:58Z",
+    "url": "https://files.pythonhosted.org/packages/f0/8b/a4b0059a789f64189a500184f9b112f6463cdd9876f9eb789a5d02bf18e9/cupti_python-13.0.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "232e72099c4bccdc396c1c1a587efa2bc4505bd31cc762ae3f993a3355d0fded",
+    "size": 985217,
+    "uploaded": "2025-08-08T03:58:19Z",
+    "url": "https://files.pythonhosted.org/packages/92/02/ffe4d6ca9ab292dc170688d76cbea9203ed6331bdc31ff3e38be84516689/cupti_python-13.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "8b05b95fea151002142858e0a67f28e1bec6121793ead70af15402a9a3f0c1a4",
+    "size": 887152,
+    "uploaded": "2025-12-22T11:28:47Z",
+    "url": "https://files.pythonhosted.org/packages/b6/17/3e76d40987da6faa74a596f82f360a6a54521fcb20c81ddcd40970fb9775/cupti_python-13.0.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "9e279a30c2bee3faf45c09b373446cc948cb0c718f6338c1488eb768a50e59d2",
+    "size": 941946,
+    "uploaded": "2025-12-22T11:28:49Z",
+    "url": "https://files.pythonhosted.org/packages/cb/24/2d3b1152c9a03c66aa53c226e1bc954b505185ed759c89fff9cd1b2d9449/cupti_python-13.0.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "6ed232b485c7d9ca913398e043bfd5ef8c1052034b2207348ec6f406546e6937",
+    "size": 889460,
+    "uploaded": "2025-12-22T11:28:51Z",
+    "url": "https://files.pythonhosted.org/packages/6c/6b/a2711900fca474cd21739175c858934cfc8e4103927cdc27ef23d77e38c8/cupti_python-13.0.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "13fd53521f8f81cfb426411e725e27ac2e8cec56a0eb15f5f5aec5647de1ae72",
+    "size": 944283,
+    "uploaded": "2025-12-22T11:28:52Z",
+    "url": "https://files.pythonhosted.org/packages/78/39/fc8bcd90dce4e6d3e228df1914d640dfe2ffa3559078d6beb0f9b4c23e5e/cupti_python-13.0.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "0881f464a02f7fdd4d4579f808298159cd6cb1530b142dea25b9a1179884440d",
+    "size": 835158,
+    "uploaded": "2025-12-22T11:28:54Z",
+    "url": "https://files.pythonhosted.org/packages/9d/61/77daadc1b9327ce48e15569aa395b20bef55e8b1f9b6df11982f40b6d70d/cupti_python-13.0.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "866900d19ac48b1ea1a24e7399a44db82a6716888a250c94b20d14f2f872b96e",
+    "size": 881406,
+    "uploaded": "2025-12-22T11:28:56Z",
+    "url": "https://files.pythonhosted.org/packages/5b/03/8ac5665795e995ab37e0be132a2ea32088c6a6294da709039b11a9029c25/cupti_python-13.0.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "a544721d90209bcf4d59d2792f6e4735cfc36ee43cb41bdf34664f36bb448be0",
+    "size": 830199,
+    "uploaded": "2025-12-22T11:28:58Z",
+    "url": "https://files.pythonhosted.org/packages/53/1d/e2054e46395a92760bc8b7825ed6a06464066da177fee8aa0e2b284642df/cupti_python-13.0.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "1bafb462d2d7fb9c360ad3cabbdce23b394258ba235eb4b814c3aaffe61ad8df",
+    "size": 869018,
+    "uploaded": "2025-12-22T11:29:03Z",
+    "url": "https://files.pythonhosted.org/packages/0b/12/d2662e781eeefee4838e732d29a6b0d874b95692f28525365d176e9239f5/cupti_python-13.0.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": {
+    "sha256": "e3447241f53cd42cdbb08451c532f6bb5f070aefd3fa7900e1f3c357b925ad3e",
+    "size": 887934,
+    "uploaded": "2025-12-22T11:29:05Z",
+    "url": "https://files.pythonhosted.org/packages/2e/35/de617c44a806bf711a6af6c38110d08bfe7d51a374e592b9df9815afd1cb/cupti_python-13.0.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.0.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+    "sha256": "67dab10930bfae0f5bc67764573f953204d0f558517441b49fc4b7c88c8b3598",
+    "size": 943899,
+    "uploaded": "2025-12-22T11:29:07Z",
+    "url": "https://files.pythonhosted.org/packages/14/b6/b2a9cb145c1cfd91bdee9adb62d3b56d159a6d581da31247272958d6d689/cupti_python-13.0.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "976a3a480f244e5357fbd7e33877be750fb5a959c44296ae15c89ee3bae5befb",
+    "size": 763254,
+    "uploaded": "2026-03-16T12:49:01Z",
+    "url": "https://files.pythonhosted.org/packages/53/15/f742bc4577ded1f20bcf874e4fc31069f10775824ba0251657ca33a9696f/cupti_python-13.2.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "da125bb7250012afec875e4a2a5e27032ee5d568c813735e5f602d5fe78ccb9a",
+    "size": 888450,
+    "uploaded": "2026-03-16T12:47:03Z",
+    "url": "https://files.pythonhosted.org/packages/e2/ca/b5996276de18c48ee0f8e4e1f931882cb666f27359941f21f3317345b8ad/cupti_python-13.2.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "48e952c35652de9440d6e409657417d7a53264f4db83a2c6cf62761eddc17a91",
+    "size": 758906,
+    "uploaded": "2026-03-16T12:49:07Z",
+    "url": "https://files.pythonhosted.org/packages/95/c3/fe89df9532af91ccee5d108f4a3d4917306ed31c7a92498a421529eb881c/cupti_python-13.2.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "455dd8cbc7c0ee34011e2228755b65630b61a22ece41d8831122bc827b58e156",
+    "size": 888236,
+    "uploaded": "2026-03-16T12:47:10Z",
+    "url": "https://files.pythonhosted.org/packages/cc/49/ca0446a47ee22b2bc6b1a04c7999f4f0b94c94d2772a796fdcb811f40cd4/cupti_python-13.2.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "8976ca7fac005a03921bf0d221eaa069a87dd6e874450e04d581f1967bf7a922",
+    "size": 737240,
+    "uploaded": "2026-03-16T12:49:14Z",
+    "url": "https://files.pythonhosted.org/packages/2c/7c/5d7173441bd8f8326e9d0b49c426b4874e63a6140e8c4b44288bc1f4b3d5/cupti_python-13.2.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "3cbf2b619d28e938cd0e5ebbcdb42bca0b5074990990d6e6349e153ddfb8a234",
+    "size": 859418,
+    "uploaded": "2026-03-16T12:47:17Z",
+    "url": "https://files.pythonhosted.org/packages/e2/8f/24b2439a91893b79bee0b6b203a4362a867d5dd571556a4a2b7458718afd/cupti_python-13.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "0dd79fe9be49cdb11463e2116640133b264fb60ca70bb44e9188b0572c0cd62f",
+    "size": 728887,
+    "uploaded": "2026-03-16T12:49:20Z",
+    "url": "https://files.pythonhosted.org/packages/bf/37/38ec1b22d4b44d01d2045a908a62769a430c9ac7b9c80dcd0f21ddfc1ce9/cupti_python-13.2.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "8896bc98347ccb62fbe1a24b5d737dc406bd64fb03e99a2c490b1ed467d71ced",
+    "size": 840967,
+    "uploaded": "2026-03-16T12:47:24Z",
+    "url": "https://files.pythonhosted.org/packages/3b/05/83276c8e675521e7da4dabb6f4769d01f9468ccfe70dfa6b24f011735c3f/cupti_python-13.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "cd04be232ad46d603dbd4c654b7347ddb5c06c38bc8160345ad6d54c6c08a729",
+    "size": 738438,
+    "uploaded": "2026-03-16T12:49:27Z",
+    "url": "https://files.pythonhosted.org/packages/07/4a/95ffcb57f8131030e7f175b611df2997fc9755c541229996f1adda1adff5/cupti_python-13.2.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.2.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "d57ad6cad9a757dcda2fdd4b7eaa9994991c739d569073e6d78820a25dee0ab7",
+    "size": 841373,
+    "uploaded": "2026-03-16T12:47:31Z",
+    "url": "https://files.pythonhosted.org/packages/5b/14/4bf352d3780dd430a1f50ec72b9eba8f16ba288e8d5022ef935589459b86/cupti_python-13.2.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "bd55dcaefc3fce1e506b5b36611a2064dc77e0409b7e145db706139f2257e235",
+    "size": 977786,
+    "uploaded": "2026-06-04T17:03:26Z",
+    "url": "https://files.pythonhosted.org/packages/57/ad/0efcb39ea22b22fbddaa1e0d697a1c9e32a9320665907df0d6dbaf7ae1a2/cupti_python-13.3.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "ffdf9e0d0404333a109072840dbbf15ebd40abfebe57cfe36225db681b404cc6",
+    "size": 1137275,
+    "uploaded": "2026-06-04T17:01:35Z",
+    "url": "https://files.pythonhosted.org/packages/99/14/3eabeb9e8aa1ce589e813d646a70c99ea51bafaf0e3d9880f85906ce1c7d/cupti_python-13.3.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "01888e5b1e271a766f613f70eb3af9f892a96623f015b03d657a483e5103f835",
+    "size": 975534,
+    "uploaded": "2026-06-04T17:03:34Z",
+    "url": "https://files.pythonhosted.org/packages/11/42/cb7de6b6faf6498be7f2ba3743729ea1096834d167435e3ed30f05d102e3/cupti_python-13.3.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "0c35a4a5916d9e2bff8270148d3ff4e781dbdbc54791ead6383d6b4a05879b84",
+    "size": 1138302,
+    "uploaded": "2026-06-04T17:01:43Z",
+    "url": "https://files.pythonhosted.org/packages/71/65/c3ccd769d006d4d6fc8b5662c6055760fe150cc9e470c023db22a0c5ccf8/cupti_python-13.3.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "f6f23f80d729a9098c34a3ea411850ab55f30b444f6f74107191f80c2e47212c",
+    "size": 936162,
+    "uploaded": "2026-06-04T17:03:42Z",
+    "url": "https://files.pythonhosted.org/packages/47/cb/23e093f5b13f6f742ce1d6f9f76abd5647193ca3d911d8b1dfb138c79ec4/cupti_python-13.3.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "d04dd1087dbe822250f546760593e623383603d36e779ecef56bab26292b1a04",
+    "size": 1099952,
+    "uploaded": "2026-06-04T17:01:51Z",
+    "url": "https://files.pythonhosted.org/packages/1b/6f/6d4bd87baf1b992696914d04e1f71e9c54c66bffcc04b327221b8d8569cd/cupti_python-13.3.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "01988db4a9b2f439c0007d0b36a0e1286c3c2e8abdc09268f56716fa051d85da",
+    "size": 934056,
+    "uploaded": "2026-06-04T17:03:50Z",
+    "url": "https://files.pythonhosted.org/packages/3f/97/94548f73a6f8be37b08f96c1fec8a2f5a9170b86723776c513f7e4a65526/cupti_python-13.3.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "ffe61c26c31bee726e32f1e94886488790d3f582fc3a7016f1e5c3ec0034d26b",
+    "size": 1078363,
+    "uploaded": "2026-06-04T17:01:59Z",
+    "url": "https://files.pythonhosted.org/packages/08/4c/d275faceb3fc705da7b97516d2d7b0c2b0a50d3c5a6590666c09c4ad0663/cupti_python-13.3.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "642183ee6e72a155911855352cc75ab211cb72e8e705096203602b383ae2b473",
+    "size": 941389,
+    "uploaded": "2026-06-04T17:03:57Z",
+    "url": "https://files.pythonhosted.org/packages/20/22/1fbb575d6b8b38f881608eb47662ab9dd86e9bae43c75caa0c2b8c8e51f6/cupti_python-13.3.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "96c2513543a9c7208f0a93d24322e4bd700ca9fa84ed0aa999fe9a1cec1eaf50",
+    "size": 1078346,
+    "uploaded": "2026-06-04T17:02:07Z",
+    "url": "https://files.pythonhosted.org/packages/99/8e/7acd44fad05d8170e6bee68923b9bf3fa36aa8576070af46f6576eab628f/cupti_python-13.3.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "34fce587d089efcee593a167ab3e58db9aa38d47ebfe0173dccf2d729358af6c",
+    "size": 1088894,
+    "uploaded": "2026-07-28T04:46:33Z",
+    "url": "https://files.pythonhosted.org/packages/de/cd/c0bb2f0f11c8160ae42e5769692da30d8baf67214f87108021f14c5eaadc/cupti_python-13.3.1-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "575345d49e315e2f56c40e20851623cbb8307e0fbb5cddc62dec776e7a124e1d",
+    "size": 1279888,
+    "uploaded": "2026-07-28T04:42:16Z",
+    "url": "https://files.pythonhosted.org/packages/68/06/a6f61c4ee181ed684e21fbd636b2476b115a08977122cd2a07ea0ad70b5e/cupti_python-13.3.1-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "9fe97ea6cf2103c8c0ba7c7e56a5d3b0b34c5a467d3c2c320c4e88ccf65010f2",
+    "size": 1086718,
+    "uploaded": "2026-07-28T04:46:35Z",
+    "url": "https://files.pythonhosted.org/packages/50/07/df2c27fa924baf837fa41e2c919681c6d057d813bd58e62a559e2cf41aad/cupti_python-13.3.1-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "dc0d8455cdfa1fbe55c6b948d6d532ba8d98019b4b20dc078618279279bd6a9e",
+    "size": 1281289,
+    "uploaded": "2026-07-28T04:42:18Z",
+    "url": "https://files.pythonhosted.org/packages/2d/3e/23e74a5f14aa224bbd6e5cc575d3ed98a31542d308057ec348eaa95f98b3/cupti_python-13.3.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "3123578c4a559c37a2d1bbd5b3099311aa028178d1cb8b68dd2c7d7a2bb35e33",
+    "size": 1046513,
+    "uploaded": "2026-07-28T04:46:36Z",
+    "url": "https://files.pythonhosted.org/packages/97/13/e14031e443d816bb0f69762506acc77d5331be143da435dd53974f35d0f9/cupti_python-13.3.1-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "372539d905511daf6f46363799bfdfb87077dcc6dd83b928ed29ae2db42ff236",
+    "size": 1236888,
+    "uploaded": "2026-07-28T04:42:20Z",
+    "url": "https://files.pythonhosted.org/packages/0c/d1/83bfe1b6b4985bd5258b434ccff327dff492b46924d7177b4462b66a1be9/cupti_python-13.3.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "a81b1a82b8f80ae3d1039241e93e75726f5a3fb5419a2d5ca5b05d96c6cb3b79",
+    "size": 1040960,
+    "uploaded": "2026-07-28T04:46:38Z",
+    "url": "https://files.pythonhosted.org/packages/1b/5a/67dea5e59424fa6a72a0097b4b38b04a3908ed1cd5b5ce1cc292587cb285/cupti_python-13.3.1-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "138d7da73345d066f96e38a3cccef746793833beb741d29af02090832e98924d",
+    "size": 1213241,
+    "uploaded": "2026-07-28T04:42:21Z",
+    "url": "https://files.pythonhosted.org/packages/36/27/4e883e5e7c1ed9142a9fd778b2c8d306a1b037eec51b9aac5ab5b48eea6c/cupti_python-13.3.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "bccd5988f11bfd9d21a5c57ac38f1d4308a858186629395cec281ae9f1738b27",
+    "size": 1053702,
+    "uploaded": "2026-07-28T04:46:40Z",
+    "url": "https://files.pythonhosted.org/packages/e4/75/8b2dea0c0c2a3aa0ce0ce5eb8df81da2b22eefd89283f04d3bb6f04755ec/cupti_python-13.3.1-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.3.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "39d0c01792d54ec21aa1bc7d377b552d079b627ecf13dc53cf76c4156cc7c2ac",
+    "size": 1211208,
+    "uploaded": "2026-07-28T04:42:23Z",
+    "url": "https://files.pythonhosted.org/packages/2a/43/a8a05a36990b2216e8c00f172c46718746ddf63ba47502573f360d2df73e/cupti_python-13.3.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "12d3bbf747afe6d1b3473a5bc3fed522d5e7212fb81a212e3550280a0b31b586",
+    "size": 5247648,
+    "uploaded": "2026-09-10T08:36:09Z",
+    "url": "https://files.pythonhosted.org/packages/06/b0/8d685a4cac066315a693bf445574a42c2fcf27afe89bd8c015ceac7afb23/cupti_python-13.4.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "3e6b2ae9b7c9c0a28f6765e84f8b01f3490e9c3b51e7eb4175d943cfde5de656",
+    "size": 6346790,
+    "uploaded": "2026-09-10T08:35:42Z",
+    "url": "https://files.pythonhosted.org/packages/0e/ee/c5b2660014bb5c4a0b63a65b8b011a6d3880d4fb258a2b72aadd81bd5d61/cupti_python-13.4.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "05898f5af70fc3e1efe9b4a1fe408513cdcdfb08f98a797a5f69b21b2c432259",
+    "size": 5256242,
+    "uploaded": "2026-09-10T08:36:11Z",
+    "url": "https://files.pythonhosted.org/packages/e4/ff/1355333e2669436d909bd7d5a3197a0fcb247b250f1a26a0d44d22c5da6c/cupti_python-13.4.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "c490b7f50b18074fa121940fb7357c44d42a0248ee5ca64b8a7a5aef3d8f50e6",
+    "size": 6363616,
+    "uploaded": "2026-09-10T08:35:44Z",
+    "url": "https://files.pythonhosted.org/packages/4b/10/7599f91d2fff05f8405d5c4367e50544f2bb6c36ffb6be6da02abe3cd179/cupti_python-13.4.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "119878756def342f90eedd02121344e001d15026bf7a1be2c6b9a2d882b85aec",
+    "size": 5101489,
+    "uploaded": "2026-09-10T08:36:13Z",
+    "url": "https://files.pythonhosted.org/packages/de/b2/6b19ce1392b81520c426d21bcf42ed22797a94df13b36bb51e96094a9179/cupti_python-13.4.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "0d6c286c191c8c466dcd4dcea90fa0fd15f16288592b9039af3a367e87e3c0b5",
+    "size": 6096422,
+    "uploaded": "2026-09-10T08:35:46Z",
+    "url": "https://files.pythonhosted.org/packages/83/6a/22830508acf59c1aeefc709213b74e5a54a70223b892a6bc8113b86290e7/cupti_python-13.4.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "4b82fea14349c0262e61aad00e3f6686cd1d8b027d2dabc98631722141948240",
+    "size": 5004175,
+    "uploaded": "2026-09-10T08:36:15Z",
+    "url": "https://files.pythonhosted.org/packages/b8/a9/f4a7206076583db3cbc9ece6cc67d8b5392db51977f1902bf5db5c11706d/cupti_python-13.4.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "f317815aa08e4e2f3e9239945c139400b2415df7e2f1905a7b4ec88176318c6c",
+    "size": 5917710,
+    "uploaded": "2026-09-10T08:35:48Z",
+    "url": "https://files.pythonhosted.org/packages/5d/97/a7cef8a95272137eaba85dd6f077152a9b4c40ad92ddd92bea5a20d19a8f/cupti_python-13.4.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "6830b11232536f2fbdb1a94af2e5fe865b436d12952e18050de146a648b48d92",
+    "size": 5094459,
+    "uploaded": "2026-09-10T08:36:17Z",
+    "url": "https://files.pythonhosted.org/packages/35/93/a93263c481ad9b06b8bcfbf603185c2ac6ce7d9d536727eedc2dbff1fd27/cupti_python-13.4.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.4.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "38caff8baa9bafcebc82d1b04a6af58d2c0194208f86f6af13f4a498f58ff269",
+    "size": 5991068,
+    "uploaded": "2026-09-10T08:35:50Z",
+    "url": "https://files.pythonhosted.org/packages/8a/41/c807f422d0011c7e88f2b28a3a443a6eed61e0e0d1a2b6f61610d129fd69/cupti_python-13.4.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "e52290b0d9f6ad361729d0c57e8a05bddc29c465289d20424929ca6e28c11256",
+    "size": 5293285,
+    "uploaded": "2026-11-05T10:32:12Z",
+    "url": "https://files.pythonhosted.org/packages/34/ad/a5e717ed52d275397d5b5a882cd7ab32a4b58d82f97fd36e77e2711eface/cupti_python-13.5.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "8b55526d001fb0d4881821df0cba972837b8d37f22bbff57143aefd491b0ad4b",
+    "size": 6322672,
+    "uploaded": "2026-11-05T10:32:38Z",
+    "url": "https://files.pythonhosted.org/packages/3c/81/8839db69f87287cced7169e83d6cd28b9a4b127064149b82838519781ccf/cupti_python-13.5.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "e34fc518b3b7999883e6d9b8a41e4415b854c3e24c9d19d1016f2747254c4a01",
+    "size": 5304107,
+    "uploaded": "2026-11-05T10:32:14Z",
+    "url": "https://files.pythonhosted.org/packages/a3/71/720acd808ec056ea5bd08517c4b8cd459d73fde0fe7453d1a44c63a613b0/cupti_python-13.5.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "509330c5d526d4e85e28ad1006a6b00673aa6af600da6b91f55e03c7b763718f",
+    "size": 6346054,
+    "uploaded": "2026-11-05T10:32:40Z",
+    "url": "https://files.pythonhosted.org/packages/23/b8/aa3ba514bbc38d6994c6e29f9baa7300e711566251c15fdc61c7996a9c29/cupti_python-13.5.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "7eeb27774436a79bc1aa0e68163a78417741bd4c78a8a030237eb36c2da5152c",
+    "size": 5477903,
+    "uploaded": "2026-11-05T10:32:17Z",
+    "url": "https://files.pythonhosted.org/packages/e8/89/b155d47681a54b239919b81fd419dbe0bd01db2479bca243e3b29e1b7fff/cupti_python-13.5.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "c8e460106aadb71ccad3c4c659f93a477232f834d7474d7fedb561048dbd6b78",
+    "size": 6371453,
+    "uploaded": "2026-11-05T10:32:42Z",
+    "url": "https://files.pythonhosted.org/packages/2f/ca/3e0b0378cf1aa4c6bd0b7d26851f25ce4c46a837d1664d71481b077642b1/cupti_python-13.5.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "28ddd3adb7f87a46326c5b375395b9ecccf22cadae34095e1da8df860a38d700",
+    "size": 5397674,
+    "uploaded": "2026-11-05T10:32:19Z",
+    "url": "https://files.pythonhosted.org/packages/5b/dd/aa14604722d96c53dba4fb13b8fd350b599d349aed989c4af617307dc84e/cupti_python-13.5.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "43f484b0268ae81969077c69f2866b553cc743bb085558bc4fad82aa5a8978aa",
+    "size": 6225922,
+    "uploaded": "2026-11-05T10:32:45Z",
+    "url": "https://files.pythonhosted.org/packages/9e/da/89e12a8c52855440491b55d54e896595d9ec4c1c195bea4c4e3a80b4777d/cupti_python-13.5.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "5e689b8750a9153a8218f49ad92e64a79d7c07ef909bf61106879f5c211f1ce8",
+    "size": 5462126,
+    "uploaded": "2026-11-05T10:32:22Z",
+    "url": "https://files.pythonhosted.org/packages/d0/d2/47bad208f7ee19e3fc37cbf3f9a9163dd283c60c98f35ba66c7e68157a1e/cupti_python-13.5.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cupti_python-13.5.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "0c6329b201f128141a32092e41fe953499185472cb9ac565caa8d024d2c5e7ff",
+    "size": 6241913,
+    "uploaded": "2026-11-05T10:32:47Z",
+    "url": "https://files.pythonhosted.org/packages/bc/36/d36e15e6717ae2a257c6a43e39b595b1a937e600313787f0f4b9eb54a334/cupti_python-13.5.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "refs/heads/bloom-filter-ia3-artifact": "45eeb8830bf659b894ecc8818196771b4396cccc",
+  "refs/heads/bug-issue-template": "6e38d79266ea6e51c07881a3024b5b1326a2dd6a",
+  "refs/heads/dev": "264bb64743affd1f611cabaabed286f764cfa315",
+  "refs/heads/fix-bloom-filter-word-type-check": "c761cf827f5d30d3c5555b1975cac1fa582b6d6f",
+  "refs/heads/issue-template-overhaul": "50d6931732c15d3e92dcbf5cd84f54d7ecd9666a",
+  "refs/heads/jrhemstad-patch-1": "38f4a4bcd2b98031949fa9ebe63f3d9d51ae57c4",
+  "refs/heads/jrhemstad-patch-2": "224708aa9fe7bf6e0db620eef52b81b20286e563",
+  "refs/heads/main": "7c27c5a12b52be30c0c900595a469d1c35bf9714",
+  "refs/heads/pre-commit-ci-update-config": "49704dd4a0d4b937995cff17c63716360fd03635",
+  "refs/heads/pull-request/350": "f8837a1d7724e4ca29a6d798aff2c882443bc9c6",
+  "refs/heads/pull-request/362": "9b6a002aa3ecd62d99fb8274487b2af77435cd8a",
+  "refs/heads/pull-request/659": "e4148990b2a1010dd348a5f5160a0446f3e15edd",
+  "refs/heads/pull-request/704": "2bdd1f06c1e4afd66a4c414037d83cce0e24990e",
+  "refs/heads/pull-request/818": "2b658a40ef224c75edf53dd4bea553aa97b38c7a",
+  "refs/heads/pull-request/831": "715f693833e9f0f5d7585761527298b7003166cb",
+  "refs/heads/pull-request/843": "59640833badf214c5a342dd24a5cba208cc8182c",
+  "refs/heads/pull-request/864": "216623c174aff0d2c506c0839e99c327247edc5d",
+  "refs/heads/pull-request/882": "fab6ea5e388cdc7fcd178ff0ac95f905b6a50c55",
+  "refs/heads/pull-request/884": "251fea818bfb9e220568ac8c9fee5e4d91c3c9db",
+  "refs/tags/pair-atomic": "eb1294bf753c1fbbc8ba4948f3f706f19a67abb3",
+  "refs/tags/pair-atomic^{}": "3fbe4444809defe1627bf4cdbdba5372bbbfedd5"
+}

@@ -1,0 +1,219 @@
+{
+  "transformer_engine_jax-0.0.1.tar.gz": {
+    "sha256": "1b7246efc27182c5f11fe9b6c5f1e0c2bc7e4efb97ccd7e442dd02078b3764d9",
+    "size": 355,
+    "uploaded": "2024-07-17T20:03:12Z",
+    "url": "https://files.pythonhosted.org/packages/02/bb/d53d4eeb7c71737e465fdca5fd02eaa86387c4628ff601323e80a35d7ed5/transformer_engine_jax-0.0.1.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-1.10.0.tar.gz": {
+    "sha256": "43d437dbc3ca8f8ff9954d9ff10505c6187dd1fe0cab440239bc644df2d6c83a",
+    "size": 81393,
+    "uploaded": "2024-09-09T21:10:09Z",
+    "url": "https://files.pythonhosted.org/packages/78/c2/e11822f8a2ad008a7e11cd4a8ec2819beb15327c1ff5b31cd186425eea86/transformer_engine_jax-1.10.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-1.11.0.tar.gz": {
+    "sha256": "51d7c29cd48b3e7e7080726d6c26a8a59965203aaef02bbad779d91e386f13bb",
+    "size": 82745,
+    "uploaded": "2024-10-08T20:53:14Z",
+    "url": "https://files.pythonhosted.org/packages/74/50/638593535b3212a9b742e6dbf06c7394556a6ffb98f973dd44137af6bb75/transformer_engine_jax-1.11.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-1.12.0.tar.gz": {
+    "sha256": "62469032bc263975e1a5df3df93b4eaca86c95c44404893963898783a85e13e8",
+    "size": 83012,
+    "uploaded": "2024-11-26T17:17:29Z",
+    "url": "https://files.pythonhosted.org/packages/0e/25/2089ae207b240e6e5df8ca2b57325201898a9fc481df9f7f5022184773c8/transformer_engine_jax-1.12.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-1.13.0.tar.gz": {
+    "sha256": "c7aca06ca3c31b61981a9586a87f00c8e9f68c30a3c3ce5c53f29c00f53f7b57",
+    "size": 96175,
+    "uploaded": "2024-12-08T16:28:23Z",
+    "url": "https://files.pythonhosted.org/packages/7c/d2/f415d6925aa09bd69b392e72081786d064a44deec27348459f5486c8d055/transformer_engine_jax-1.13.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-1.9.0.tar.gz": {
+    "sha256": "bf3db655440b6cfb17f778d3a3902bd611f3b4bfcdd87c4da5f60e82699cc5a5",
+    "size": 60228,
+    "uploaded": "2024-08-06T21:06:18Z",
+    "url": "https://files.pythonhosted.org/packages/7a/16/4c804c36b6512de533b7ed1d46dfc9021ed2e6b13fdebcaca0a4e9cce4b3/transformer_engine_jax-1.9.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.1.0.tar.gz": {
+    "sha256": "ebbb783ab67150be6fc22960ee2c95fa227ec8f92a4a17c468ae8ed4c69866fd",
+    "size": 122551,
+    "uploaded": "2025-03-13T10:28:41Z",
+    "url": "https://files.pythonhosted.org/packages/58/88/9e2fc87d47c8dba88c88c7428b044b5b76eecb85a5b54242d7401bbc1f6c/transformer_engine_jax-2.1.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.10.0.tar.gz": {
+    "sha256": "8ccf44bf6220817627a58be73d485fe7dd322a5b8559321f4a4eb172ba2dbe8c",
+    "size": 188778,
+    "uploaded": "2025-12-02T20:53:39Z",
+    "url": "https://files.pythonhosted.org/packages/bb/f2/acdad1de8a9d6c9debb87d705ed2092032a3fa006110b74f9be454641c98/transformer_engine_jax-2.10.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.11.0.tar.gz": {
+    "sha256": "ca7d8ce65a0cf062822dc4a9b4cf9a51286f38f1e66e542b8cb530e75d01e910",
+    "size": 207315,
+    "uploaded": "2026-01-02T09:58:40Z",
+    "url": "https://files.pythonhosted.org/packages/f6/1e/9afdc80b10cc0ff3736d7651fb1acf2ffedd74392114fb875c0896b0fdc3/transformer_engine_jax-2.11.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.12.0.tar.gz": {
+    "sha256": "ba3a6912660155834d5a31fe7067639f3ae94de96e2803a4221d4f5960ad3d63",
+    "size": 230693,
+    "uploaded": "2026-02-21T05:43:53Z",
+    "url": "https://files.pythonhosted.org/packages/52/44/5accc764fd89ecd72a647e2bea81988c005ea732a2d859021a39fd04a97b/transformer_engine_jax-2.12.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.13.0.tar.gz": {
+    "sha256": "d2d6306bed00f1f01a56699dbfb25a550e0b49ce257a341de2765cf5e7943697",
+    "size": 242753,
+    "uploaded": "2026-03-23T17:48:25Z",
+    "url": "https://files.pythonhosted.org/packages/e9/d0/89f2b84d28b8babcbea59ef8d924830b71362d29a1007444f3aa6234f141/transformer_engine_jax-2.13.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.14.0.tar.gz": {
+    "sha256": "89e4d137f211a5ea3d07b61a3ee2dc897c97d76ef2954c566f430965d91e418a",
+    "size": 256918,
+    "uploaded": "2026-04-24T00:51:46Z",
+    "url": "https://files.pythonhosted.org/packages/b0/85/b29095863792428aefca75b2fc00196cfd8b45f8bf1679ef1790c3e6ea7d/transformer_engine_jax-2.14.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.14.1.tar.gz": {
+    "sha256": "de27c6758312e3064c5940e1c60f5959c1d6e3c74c2d2b29887f80d04100a3e8",
+    "size": 256994,
+    "uploaded": "2026-04-29T17:11:46Z",
+    "url": "https://files.pythonhosted.org/packages/c4/ec/7c6ed67b17b9f2deac678d8bac42109c65a8cf75a21cb178bb6246ef8a79/transformer_engine_jax-2.14.1.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.15.0.tar.gz": {
+    "sha256": "f32af2f5625a087d381524d3e8d8c75d076bfbc71bc96a8fc583cac41b139a7d",
+    "size": 273659,
+    "uploaded": "2026-05-11T17:58:29Z",
+    "url": "https://files.pythonhosted.org/packages/ba/47/c43560e02387612e434f4b015836bfd9b25f63f3141e145178ba8bd1227a/transformer_engine_jax-2.15.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.16.0.tar.gz": {
+    "sha256": "6633ac2851860c2838ce092e6ab5c4e758e260d00cbc2a2083a888fbca622d59",
+    "size": 286285,
+    "uploaded": "2026-06-08T23:24:02Z",
+    "url": "https://files.pythonhosted.org/packages/12/33/ebdaad11f573d6f4f6e58315d5a26df6de3f55d0c8a1d2cefcdfde326609/transformer_engine_jax-2.16.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.16.1.tar.gz": {
+    "sha256": "7d6c39d60b1285551ec4b04cadc1c78f9dc52a9fd9392dbd3b763f15589d7d82",
+    "size": 286234,
+    "uploaded": "2026-06-26T00:54:27Z",
+    "url": "https://files.pythonhosted.org/packages/28/8b/1f5e6bd0eb2fdd41f73988005872f4e6b42e15b77d756bf67796bfbb4932/transformer_engine_jax-2.16.1.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.17.0.tar.gz": {
+    "sha256": "42178f357ebf98691785957b4acb388c64a3b695f5be7999f1478bf57bab6d56",
+    "size": 315851,
+    "uploaded": "2026-07-09T00:36:28Z",
+    "url": "https://files.pythonhosted.org/packages/fa/46/3ab42e226d0399df26ab5eb2dd65f0d45201636e11fbd691bda11e317d2c/transformer_engine_jax-2.17.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.17.1.tar.gz": {
+    "sha256": "b7bf03881f900d4774c08b2809828e6b7147740c43536d94a317b63e3f1cc2c8",
+    "size": 315881,
+    "uploaded": "2026-08-05T23:15:00Z",
+    "url": "https://files.pythonhosted.org/packages/20/9e/319ac64b54d2427af97ab2f0d22b33754a95d22b5c8cd229d0ce969590c6/transformer_engine_jax-2.17.1.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.18.0.tar.gz": {
+    "sha256": "54c80bb37de77c8462388757e2dca459638ccf04ab09ce361d2ca92152e287b9",
+    "size": 352539,
+    "uploaded": "2026-08-11T00:49:37Z",
+    "url": "https://files.pythonhosted.org/packages/38/12/32c8813a0ff36d1555f3fa73390c8e6e22817377efa023f9e21eb981ed21/transformer_engine_jax-2.18.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.19.0.tar.gz": {
+    "sha256": "965d9dc63ada178bd0f9eb8e8d19bff8b4bc7f879e91a7967325927495a0f9b3",
+    "size": 361998,
+    "uploaded": "2026-09-11T16:17:20Z",
+    "url": "https://files.pythonhosted.org/packages/9b/a6/26fb17047f61ad1941ecc7cc159c2778e4053017121e2af5201113329803/transformer_engine_jax-2.19.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.2.0.tar.gz": {
+    "sha256": "e3793dcb35372075e5311b55a063319d2b4c7012a324c405d5c7099266f32985",
+    "size": 125460,
+    "uploaded": "2025-04-25T16:10:37Z",
+    "url": "https://files.pythonhosted.org/packages/80/e2/e90f11475412cf8da913b8f5ad47d65017921d8aefbbd6566b2fe9a3f92a/transformer_engine_jax-2.2.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.20.2.tar.gz": {
+    "sha256": "b5d65e6f747de90d98fe9041322b532481e8de2b21b303a7e6f1365c665201ca",
+    "size": 431792,
+    "uploaded": "2026-10-05T22:11:32Z",
+    "url": "https://files.pythonhosted.org/packages/60/bb/de65a9b7b6d487f5428dd0d2e454c9f827bc04975c587ec4c6a63201896f/transformer_engine_jax-2.20.2.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.21.0.tar.gz": {
+    "sha256": "63933921a234b509647639f3c3f1fdf00366b378f68b1f33eb88fbdb1fe4f0ad",
+    "size": 450722,
+    "uploaded": "2026-11-10T21:16:29Z",
+    "url": "https://files.pythonhosted.org/packages/ec/21/a41d15d93d0e5215c8ae03ff072537c77b2483f27ce7942c24a9650e3107/transformer_engine_jax-2.21.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.3.0.tar.gz": {
+    "sha256": "51c1ea8ec2baf730e715690227fd72d88a557f0de05114dbdf80291470e16def",
+    "size": 126874,
+    "uploaded": "2025-05-15T23:05:30Z",
+    "url": "https://files.pythonhosted.org/packages/24/9f/83a802913fe4df6bbc0752bf221065e5cfa60fb68f66f20ea74ed958a921/transformer_engine_jax-2.3.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.4.0.tar.gz": {
+    "sha256": "4e8fd0195f60594828cff728ce688c5c7c05b73784340ef9c37dbf1ae20b8022",
+    "size": 133071,
+    "uploaded": "2025-06-06T17:50:40Z",
+    "url": "https://files.pythonhosted.org/packages/27/5c/72514199e2fceb91deee29ee61f25e1c9e09f0264bdb73a9bdd417da98e7/transformer_engine_jax-2.4.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.5.0.tar.gz": {
+    "sha256": "129a65699c315dd79e2582e7fd7f290feb7384bf779ca986308583f01d53b9cc",
+    "size": 136149,
+    "uploaded": "2025-07-15T21:08:27Z",
+    "url": "https://files.pythonhosted.org/packages/fb/52/82448a8bd3cc5e6e2fd786ae68656663d0fcb9db26d176f2de923f425426/transformer_engine_jax-2.5.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.6.0.post1.tar.gz": {
+    "sha256": "3b7a2de25597505e861fb486c0469cec44e118169347ec629317522475d7f0c7",
+    "size": 145911,
+    "uploaded": "2025-08-11T06:37:13Z",
+    "url": "https://files.pythonhosted.org/packages/9b/99/7d4f7421e7b6faf4ba7fb9f1576b992a852dd443c9d0707a9bac65059b21/transformer_engine_jax-2.6.0.post1.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.6.0.tar.gz": {
+    "sha256": "8c179cccf77f8b70e0b2047e94caca60eb7bac6617a9890b701a4e48fde0ca67",
+    "size": 145747,
+    "uploaded": "2025-08-06T18:49:15Z",
+    "url": "https://files.pythonhosted.org/packages/09/72/709277de49b65422b8a6463e568fdddbafc90feccbdf9dda542543678461/transformer_engine_jax-2.6.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.7.0.tar.gz": {
+    "sha256": "a25fe4fd3934d0a9914d1e4e558a0860e907cd7c23d8a7d17f054383f051cde5",
+    "size": 147653,
+    "uploaded": "2025-09-26T03:30:42Z",
+    "url": "https://files.pythonhosted.org/packages/52/a2/e8f3788e4b58592442beebcc47c96f952caf983c8ea80696e45dbf134e09/transformer_engine_jax-2.7.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.8.0.tar.gz": {
+    "sha256": "548a7fe61079cf152dbb4621618c2c70fd4bbe9d29d921181f5a40d657f09938",
+    "size": 177250,
+    "uploaded": "2025-10-07T04:53:50Z",
+    "url": "https://files.pythonhosted.org/packages/76/e3/e2b3bfd5bfe7d4da2f03f2ec970beb114089406a01632f3b212d704ffd2b/transformer_engine_jax-2.8.0.tar.gz",
+    "yanked": false
+  },
+  "transformer_engine_jax-2.9.0.tar.gz": {
+    "sha256": "74824eefdfbd770eacc7b9583300b6b644b903bb568bb2d78d52fa306a12963f",
+    "size": 184619,
+    "uploaded": "2025-11-11T15:48:46Z",
+    "url": "https://files.pythonhosted.org/packages/b6/42/c6cc882b5534238a6b9a600f249499ef5106723767a04bba268b173b3079/transformer_engine_jax-2.9.0.tar.gz",
+    "yanked": false
+  }
+}

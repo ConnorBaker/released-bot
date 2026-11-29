@@ -1,0 +1,415 @@
+{
+  "transformer_engine_cu12-0.0.0-py3-none-any.whl": {
+    "sha256": "3e337c407446b56241d482537b39c9c461746d24a40e8b8c03aea29414097ffb",
+    "size": 1145,
+    "uploaded": "2024-05-13T17:47:33Z",
+    "url": "https://files.pythonhosted.org/packages/43/cc/60e4d6d0e7095d130d6415a4f8ed14d1115c5ebc2b4fd2ff1837777cdeef/transformer_engine_cu12-0.0.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.10.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "ea9f006787071d24f3aecd362e1e056377bcf93515caa8f8e868dd92ee466bb6",
+    "size": 119170996,
+    "uploaded": "2024-09-10T15:10:03Z",
+    "url": "https://files.pythonhosted.org/packages/74/06/df0a3d7970fda57fee49e84d8ececaca648f3c1509ae19766a2e98314b49/transformer_engine_cu12-1.10.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.10.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "dd5d16585ca7feb1e47d56c0417d28b3288a34eb31bd9ef076c39c2c302f3405",
+    "size": 119319914,
+    "uploaded": "2024-09-10T15:08:34Z",
+    "url": "https://files.pythonhosted.org/packages/b0/b4/72d6b7ffaaf56ee30dd89dc7b8fdc44a438e1756bc667b7a8083191d1ab7/transformer_engine_cu12-1.10.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.11.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "fd8220f167fa23a497ee75bcc22df3c585d0931e056bad9b1a3e232fe7f8afb4",
+    "size": 123106336,
+    "uploaded": "2024-10-08T20:49:54Z",
+    "url": "https://files.pythonhosted.org/packages/ff/4d/049641688021e84719ef2457d18c8a491b14c2d465cae300b3ec879cdf28/transformer_engine_cu12-1.11.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.11.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "2d0461692e43bb255ee4eef1ee294b30e4a096776e9dfa6d66619cc72c488f5a",
+    "size": 123262244,
+    "uploaded": "2024-10-08T20:52:29Z",
+    "url": "https://files.pythonhosted.org/packages/18/94/bd039e6c8c4335c04dfd2d4c444c7c45cab0939dd09f09b8a669b89bfc18/transformer_engine_cu12-1.11.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.12.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "a5e48e45b35cc59f7515c85a59009c011e370815e7e9288f3fa445655759c6ed",
+    "size": 123063720,
+    "uploaded": "2024-11-26T17:13:57Z",
+    "url": "https://files.pythonhosted.org/packages/75/46/1dc9245005a4cd775d4577d99dc703c340515e921c791a0a1ff6e1110db0/transformer_engine_cu12-1.12.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.12.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "ebcf750658a1e9a7a41e6d55fa9d49210c3f0a0a08672e9d9dd1354252113d9a",
+    "size": 123249487,
+    "uploaded": "2024-11-26T17:16:30Z",
+    "url": "https://files.pythonhosted.org/packages/d1/9e/2dd16fef4187b5389d0ea64da5615c6a7446121cffe5dff6e1f4884736c2/transformer_engine_cu12-1.12.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.13.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "d81cfcd003a678491eb6618c9636db612693bbbaf9aadd9d935cf90ce1cb6e3f",
+    "size": 125046460,
+    "uploaded": "2024-12-08T16:29:29Z",
+    "url": "https://files.pythonhosted.org/packages/24/ee/bdf8678c5d9bca43ca43e6f50fc2a7758ef7bcf281f3197579e18c60019c/transformer_engine_cu12-1.13.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.13.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "e166b1c7006f7d33fc80e5411579a8ca34ee665dd9bc37ec713ce0e05b270ecf",
+    "size": 125242791,
+    "uploaded": "2024-12-10T15:29:17Z",
+    "url": "https://files.pythonhosted.org/packages/11/9d/821af2d3055b60da268a2b942de87e25314ae8d50f3f86b20a6177b377dc/transformer_engine_cu12-1.13.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.9.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "fd695acd93ce385898bf740557b09c3e17930b5f50db19d8b7b3f823c30aafee",
+    "size": 118782512,
+    "uploaded": "2024-08-14T22:29:56Z",
+    "url": "https://files.pythonhosted.org/packages/50/12/b6d34f011040ce2b9ff931108b37803bc95f3ec99eb6ea05d05f31600563/transformer_engine_cu12-1.9.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-1.9.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "4a9048e47822033f4e01124dbdb6589d171c99e455c64e354f58ea7773c06b1d",
+    "size": 118955437,
+    "uploaded": "2024-08-14T22:30:25Z",
+    "url": "https://files.pythonhosted.org/packages/20/cf/cab8830aafe876b3c0831783962dde5e94c1767d0204ddb3c451848c6f35/transformer_engine_cu12-1.9.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.1.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "1a47264aad82d2e387d90242729602ae5757326dae2611cb967da55c57f1f915",
+    "size": 215329492,
+    "uploaded": "2025-03-13T10:30:42Z",
+    "url": "https://files.pythonhosted.org/packages/33/3f/30ac7e55911241c636614cdd4222779e14adc6ed0bae3dd8390e18367ca3/transformer_engine_cu12-2.1.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.1.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "f1a95a854350afb0296926f5722013d54a39e3631cd74a519201badd68b7223d",
+    "size": 215707503,
+    "uploaded": "2025-03-13T10:29:23Z",
+    "url": "https://files.pythonhosted.org/packages/9d/58/ae265136f5bf6aae4e02c9037b0193497283fbcf9a907c8199226a200acc/transformer_engine_cu12-2.1.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.10.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "ddd6f4f1f2a8f2c450ea0210d04a08a7b8ceff49a4d900f27b3858980502f21b",
+    "size": 286567840,
+    "uploaded": "2025-12-02T20:50:26Z",
+    "url": "https://files.pythonhosted.org/packages/24/3c/9f480a555c4707cd7b091c5341cc96db1af80b5bfb1a2eae834fb704283b/transformer_engine_cu12-2.10.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.10.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "6766d4ea1643a2606d498aa396d4e7da1046fe01580fdef2047c2c8aa37936b0",
+    "size": 287067223,
+    "uploaded": "2025-12-02T20:52:11Z",
+    "url": "https://files.pythonhosted.org/packages/29/c7/b63b6989262fcf37402a910112aaee9f3273338d9d1d854478e022f5deb7/transformer_engine_cu12-2.10.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.11.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "ed5fda0925cb304d6864b451d8d012c579d5bd097bfefefca769b2704b06381a",
+    "size": 287630565,
+    "uploaded": "2026-01-02T09:56:43Z",
+    "url": "https://files.pythonhosted.org/packages/05/27/5c4c27cb245a3513e5ad7ccef50e2e9688996e2cc558edbbb575dfcca276/transformer_engine_cu12-2.11.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.11.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "6e5c0707583b2a90b2570da6f57409c6802653e069dfec38cf07a3b77ba9b12d",
+    "size": 288159349,
+    "uploaded": "2026-01-02T09:57:56Z",
+    "url": "https://files.pythonhosted.org/packages/fa/a2/1439bbb6bc7d4d6045bad7d213884f7be92301c0982f009e3bbafa40e4ff/transformer_engine_cu12-2.11.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.12.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "4a9764526581adc8968aab21e22681a4690847c9e087a39df8ea21ceca0a4fe5",
+    "size": 311258513,
+    "uploaded": "2026-02-21T06:04:19Z",
+    "url": "https://files.pythonhosted.org/packages/ab/1a/3170941ab13fb230aaadb0b27b31ae3430d5cddb7a41ea0ee4891b0d15df/transformer_engine_cu12-2.12.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.12.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "8bfb8137e17fb1d93d86d92d3c58dce14754d37b61263dc6cc3abac4165b1c03",
+    "size": 311834847,
+    "uploaded": "2026-02-21T06:04:18Z",
+    "url": "https://files.pythonhosted.org/packages/44/76/cd797712c9d0dad83d4874a84acac9f80d2b8e64bdaea800bfa3ea94787f/transformer_engine_cu12-2.12.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.13.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "117c6c2a9c07a0dd17a579038d4e7346d3a29e9eaf178648c4b072ff8439d34b",
+    "size": 356909046,
+    "uploaded": "2026-03-23T17:57:10Z",
+    "url": "https://files.pythonhosted.org/packages/44/93/dfe1942909f64ff5039d34e25948e12793dd83b82259ba156f45c7fc3af6/transformer_engine_cu12-2.13.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.13.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "837d4d8fc06dc5b281c921791718c79753ac0b9ec2ba58955b03bc1c6c46638d",
+    "size": 357494371,
+    "uploaded": "2026-03-23T17:58:42Z",
+    "url": "https://files.pythonhosted.org/packages/81/b0/17734a7561f1ace78a2d8b84c37733cdf5f5319ba4fbb45c31efc8b507c5/transformer_engine_cu12-2.13.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.14.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "ef2c564fef98f64d0c02fa2bcf4500a88f781c59a90c8aff613feb2a1a2e5216",
+    "size": 447086986,
+    "uploaded": "2026-04-24T00:52:21Z",
+    "url": "https://files.pythonhosted.org/packages/0c/03/78220450a99eb80df189309814994ae012610b348848b918459572aa279d/transformer_engine_cu12-2.14.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.14.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "c99e43680de2c1d04dd8bf59d4858c7e1392fddb1f498094d4acf0c647157b8c",
+    "size": 447885452,
+    "uploaded": "2026-04-24T00:52:03Z",
+    "url": "https://files.pythonhosted.org/packages/0e/b2/610489174ab001f82d49958aa4fb83ecc3ce818b3394150b53be24f79b11/transformer_engine_cu12-2.14.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.14.1-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "80c573ffe50a52ad7214f7259189b7f381023abb3295eeb7d5ab9dfe19c94d68",
+    "size": 447121073,
+    "uploaded": "2026-04-29T17:12:10Z",
+    "url": "https://files.pythonhosted.org/packages/35/9b/537be595082210962b964767e2ffe120da496e8dd5aecc9454203240aced/transformer_engine_cu12-2.14.1-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.14.1-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "89e7c8d0d59ff84b42d1c62021622fa03761250f784d91bcb13938e56161796e",
+    "size": 447925567,
+    "uploaded": "2026-04-29T17:11:54Z",
+    "url": "https://files.pythonhosted.org/packages/95/5b/e57ad8ebc463d36727038bc581d1b1b49215a26b8d8f210eb87274746b08/transformer_engine_cu12-2.14.1-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.15.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "05253e6d8766a7e45cebbc10a35140cb55f361bc93f7c5a2505e66516f0b86f1",
+    "size": 293898714,
+    "uploaded": "2026-05-11T17:58:42Z",
+    "url": "https://files.pythonhosted.org/packages/77/38/66e691de6228757ae0dcac52ae7c792cf1092204e94582d1f137aebd6bcf/transformer_engine_cu12-2.15.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.15.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "dc43f302d016bb6b1ceffd917a97aa6bb892fd428f6fcca6f248b4bfaf358d01",
+    "size": 294749805,
+    "uploaded": "2026-05-11T17:59:09Z",
+    "url": "https://files.pythonhosted.org/packages/e5/db/f8977ca55956581b96ed9fe37d973058f796736795fa4fb09c3d3306c6df/transformer_engine_cu12-2.15.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.16.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "1cef566ad8c8d28bb5f8d447c1a6c3e2539a198b31ab3e12594a57861e7c8d14",
+    "size": 301761201,
+    "uploaded": "2026-06-09T21:56:33Z",
+    "url": "https://files.pythonhosted.org/packages/80/05/c10b7b6f1ded6dc6dea706bcaf2b04e2b71138ed08bbc2ecf6b5d3f6819f/transformer_engine_cu12-2.16.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.16.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "809b57bd4b56e20d908249dd43c277284de51038673066962df4c81a17ae473c",
+    "size": 302563768,
+    "uploaded": "2026-06-09T21:56:22Z",
+    "url": "https://files.pythonhosted.org/packages/4c/21/6e50f40d3da8f3dcecc42353aadc4a9683b289fc8b45fd108edc73798d58/transformer_engine_cu12-2.16.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.16.1-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "0f5b40bed9b8e161ee821cc6f6f3d96a3564911a6ca191f09d43d19aecd308e6",
+    "size": 302566985,
+    "uploaded": "2026-06-26T00:54:42Z",
+    "url": "https://files.pythonhosted.org/packages/19/f3/275a159ca83d7a7d71a1e773d8d8f6c5fd163c6b48b32f3cac9429de6002/transformer_engine_cu12-2.16.1-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.17.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "e6f1f4e896f4e85159741605ddfcd82ceda05df5436bc165288f1c460de489d2",
+    "size": 437174818,
+    "uploaded": "2026-07-09T00:36:40Z",
+    "url": "https://files.pythonhosted.org/packages/34/ff/f004d735f5a0525010857260ac91c6435aa2b96b8cbbc4e745fea9469724/transformer_engine_cu12-2.17.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.17.1-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "8ff0045938e46402a55847012ef69a38436e415e35d763aebb49b70156c9c78f",
+    "size": 436284048,
+    "uploaded": "2026-08-05T23:15:17Z",
+    "url": "https://files.pythonhosted.org/packages/e3/a3/85593ccb58e3aa5732cdf1d54c50f538d491a8252e588b70cc3c2f7eb10d/transformer_engine_cu12-2.17.1-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.17.1-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "ce7b73998a1408f244706b2a20b8654b75e0964760f0b7b1e903fb7ec52da728",
+    "size": 437177799,
+    "uploaded": "2026-08-05T23:21:38Z",
+    "url": "https://files.pythonhosted.org/packages/ef/fe/2436c6fede52efa40404959cc2e9a8f6df9c512c9954da1033443aad81e7/transformer_engine_cu12-2.17.1-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.18.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "6c0593c20d24602935084f619f0a376d046c0a3ca6433982d0f60d78ea215d35",
+    "size": 501720809,
+    "uploaded": "2026-08-11T00:51:59Z",
+    "url": "https://files.pythonhosted.org/packages/72/df/8270608deb13b2271dfd1f4e1ead66b33b793b691ddb1a42739edaeef315/transformer_engine_cu12-2.18.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.18.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "52b05907fb80bac870872f0d9a595b15c9aca8fa6e792e905cb86f98a6c9e325",
+    "size": 502834826,
+    "uploaded": "2026-08-11T00:50:22Z",
+    "url": "https://files.pythonhosted.org/packages/6c/85/003da84fc2b52c52d9181b5f47f19d4f50cec51b042eec1dbd3d6b93bbd9/transformer_engine_cu12-2.18.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.19.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "15bb958f44478035c9822ec37896c144d3810e8d151ab4c18e90e60352bb1dfb",
+    "size": 674698250,
+    "uploaded": "2026-09-11T00:37:58Z",
+    "url": "https://files.pythonhosted.org/packages/ea/43/5dc3d247c36e0d182d3e06b26556c3fe9c7973814c2787e8c56998eced02/transformer_engine_cu12-2.19.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.19.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "a7e098a09042c2451452d6cd2a268d2714b3e66ace5f713991ac1bcfc2409393",
+    "size": 675912750,
+    "uploaded": "2026-09-11T00:36:58Z",
+    "url": "https://files.pythonhosted.org/packages/bd/e0/23196d0bcd6478f4900b098e515d50c8cc1d2caffea5eabd41eaefb61134/transformer_engine_cu12-2.19.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.2.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "f15c0341bacead776ece29d917871fa7790b0b7e73ae860c78a60b07f1c5e9e2",
+    "size": 218492242,
+    "uploaded": "2025-04-25T16:09:44Z",
+    "url": "https://files.pythonhosted.org/packages/84/1c/bb8f39957f8ac015ed1c6b5e02a8d9a1a1a6312aa05df966aaf94afee773/transformer_engine_cu12-2.2.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.2.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "7e033ff2cd12f1e0773faf5be4cf90670c8a61cecee854a7dd49b1cc66475168",
+    "size": 218806192,
+    "uploaded": "2025-04-25T16:08:28Z",
+    "url": "https://files.pythonhosted.org/packages/2a/36/ef3f7469070d7cc3839d9252068847129b48151acf0a76511b677aab877d/transformer_engine_cu12-2.2.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.20.2-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "302a1612f526e6a44a7fd341f629a284493739c682d1a8f5dabb75acc8b3f494",
+    "size": 727997868,
+    "uploaded": "2026-10-05T21:13:09Z",
+    "url": "https://files.pythonhosted.org/packages/2b/07/956601c43962a4afdf5dabd37a79342e591e5434458aff98481f479ce50d/transformer_engine_cu12-2.20.2-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.20.2-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "7e745539686166790cb9fe2133e7c187edf6fe8627c7f7d46597888299c3f4cf",
+    "size": 729046361,
+    "uploaded": "2026-10-05T21:12:03Z",
+    "url": "https://files.pythonhosted.org/packages/bb/12/1c794c444291842c4c31564693a1261f4e2dbeeae31bc9d6848d267217b4/transformer_engine_cu12-2.20.2-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.21.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "7aba32647cceaafb3f5df7862acf839eda51fa29d62e37de0b0a462a732460ea",
+    "size": 681765766,
+    "uploaded": "2026-11-10T19:53:28Z",
+    "url": "https://files.pythonhosted.org/packages/9b/a3/99e936be1d170d7b0a2feace39018dc47c7d26ed6c50a75cb03e0c5c7e65/transformer_engine_cu12-2.21.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.21.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "9d6405abb7689d39ed49475f7fb67eae06c2a23fa193f3fcb50060ddb3da8f93",
+    "size": 681846923,
+    "uploaded": "2026-11-10T19:49:51Z",
+    "url": "https://files.pythonhosted.org/packages/67/3e/39fffb84827358b4260239de8062e3abf02d9c580fb3f5d196ebf176e6cc/transformer_engine_cu12-2.21.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.3.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "3b3632ef9e4ea94ba2a373e45aa98c2ff4aaa929e5418610d1397c59d0fbc3b8",
+    "size": 266059296,
+    "uploaded": "2025-05-20T00:53:27Z",
+    "url": "https://files.pythonhosted.org/packages/72/6a/b94e7bb1c61db83beb89f5500cffb6205ea3c27a343bd29b35e3e5e55bbf/transformer_engine_cu12-2.3.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.3.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "f4b48957de2318b7009c54bb9442b717a383f6b254a9fc26fac0c67d2d658d52",
+    "size": 266398998,
+    "uploaded": "2025-05-20T00:54:24Z",
+    "url": "https://files.pythonhosted.org/packages/95/30/b4c0741fbe0402aa60f24db81ee50ee213cf068f1b79e2f447543e95f194/transformer_engine_cu12-2.3.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.4.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "5a11faa4b7caa54bc5562cf430f8dd232addf0130696a823eade02048d56e2c1",
+    "size": 269999074,
+    "uploaded": "2025-06-06T17:48:55Z",
+    "url": "https://files.pythonhosted.org/packages/f9/e5/008f377a3675f79625744d9d50cafd06c3983ec9cd158a6d1eea029e18dc/transformer_engine_cu12-2.4.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.4.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "7fcf40db5782bf51370b93aec0ff74397982f2fd68c3b3d793783fc9c9888bf8",
+    "size": 270364240,
+    "uploaded": "2025-06-06T17:49:53Z",
+    "url": "https://files.pythonhosted.org/packages/ad/6a/c650f4afe791162e68b8e446ba4583aa47acf0c30eb135998353ee2f3845/transformer_engine_cu12-2.4.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.5.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "06676d92ee87e207c91d27a1947a880c4da502667f7b5dacabc1413dc5c5a795",
+    "size": 274123550,
+    "uploaded": "2025-07-15T21:15:27Z",
+    "url": "https://files.pythonhosted.org/packages/17/ca/c2594e92fa63366947b2e34f21e7b2c29f5aa7c8ed3648356623af6fc580/transformer_engine_cu12-2.5.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.5.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "d4a63985115bbc399b44a70ef7a8e028cbd53aee6f2a621c11f7c12bd4632095",
+    "size": 274534430,
+    "uploaded": "2025-07-15T21:16:23Z",
+    "url": "https://files.pythonhosted.org/packages/74/84/ee88068473ff38a7d304c7861ff61290eadf1139dfd2fda56804b34724d3/transformer_engine_cu12-2.5.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.6.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "78407bb192571a60504fe1f2a3288afe1e09605edd6c1d89c60f1f08e053200f",
+    "size": 161229308,
+    "uploaded": "2025-08-06T18:56:17Z",
+    "url": "https://files.pythonhosted.org/packages/81/65/4f571faf9cff641d14942a3db9f42eb6f5ae26255f85dcc30d5b8d8c97c9/transformer_engine_cu12-2.6.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.6.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "f8b3901b10e9a45e4ba926cc7ccc0d839659489301869b444c1f3ddcff1cfdf7",
+    "size": 161741414,
+    "uploaded": "2025-08-06T18:57:03Z",
+    "url": "https://files.pythonhosted.org/packages/1f/2a/67b00daa8b37b33c9e31bce8d980e42dd5ef452f9c2b6a4f1364351e2e11/transformer_engine_cu12-2.6.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.6.0.post1-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "d6f936a8e6e552002e329bf6076b599d88af7b212e9541139a6ed0a50ca5674a",
+    "size": 161229253,
+    "uploaded": "2025-08-11T06:36:31Z",
+    "url": "https://files.pythonhosted.org/packages/4a/df/0452fd0d62921c8d6ca2fd575f2ff330df577675ab290fd551cedd0856dd/transformer_engine_cu12-2.6.0.post1-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.6.0.post1-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "197df838f70a4b862ba4e5056850888f74ee4a180a32c68c1e4e6eb7e611e42f",
+    "size": 277344566,
+    "uploaded": "2025-08-11T06:29:23Z",
+    "url": "https://files.pythonhosted.org/packages/06/a3/083982615f6b28b30cf4d70939a67c2f6e6fd28e73fd8e96012dbebd59f3/transformer_engine_cu12-2.6.0.post1-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.7.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "32ac626081d8f43177956bfd6acabddc8d0535af9364b3518dc9b59b676b530e",
+    "size": 316959191,
+    "uploaded": "2025-09-26T03:42:09Z",
+    "url": "https://files.pythonhosted.org/packages/14/08/679185ce7b97aa1771ae874efcce95102bffcce28881638e872eb4410a0c/transformer_engine_cu12-2.7.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.7.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "66a7355d7534869899b2508b605879fc49f34f74ec0acc4219b3d5fd6449c124",
+    "size": 317283039,
+    "uploaded": "2025-09-26T03:37:21Z",
+    "url": "https://files.pythonhosted.org/packages/51/6a/1242ad9b3779c73f70abf19bb34d287dd622c198833de39568b3fb34cd0b/transformer_engine_cu12-2.7.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.8.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "3a92c781fc3c1a3a6a0009871a36903fa364b2d51ce06b06641d29aeefd59310",
+    "size": 480373707,
+    "uploaded": "2025-10-07T05:03:05Z",
+    "url": "https://files.pythonhosted.org/packages/53/db/cde3e772cf5cd7e941b64d37e4a61e2762f36ecc2e6508525af536076f8d/transformer_engine_cu12-2.8.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.8.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "8ee5f9df586491a35fd1a01cb95b6970a9f01a5e8f935ecdacd56173c44d6a67",
+    "size": 480875025,
+    "uploaded": "2025-10-07T04:54:43Z",
+    "url": "https://files.pythonhosted.org/packages/b9/14/67860f2f1f9d0eca4a8e5e0cef5a0de5c4fc26340625051f032d16913d8c/transformer_engine_cu12-2.8.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.9.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "81162874c0618f3e62eb5ffba0bb1b608b4e56d70238205b1dced7ee965d82b3",
+    "size": 303669451,
+    "uploaded": "2025-11-11T15:54:12Z",
+    "url": "https://files.pythonhosted.org/packages/a6/af/1c449ad0c43d3d6b5c529c812a4e8338b20965ae5361a9b612c7dce21e4d/transformer_engine_cu12-2.9.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.9.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "ad14981cbbd964f8e4446c35199d1bc5349ea30244e76bc57c1cceb5d469dd24",
+    "size": 304164366,
+    "uploaded": "2025-11-11T15:50:22Z",
+    "url": "https://files.pythonhosted.org/packages/82/21/aa351994d8ade95681763df2b10770c768900ecc7f1cedbfa4e89fe1935a/transformer_engine_cu12-2.9.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  }
+}

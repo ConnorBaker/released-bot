@@ -1,0 +1,1549 @@
+{
+  "nvidia_cutlass_dsl_libs_base-4.4.0-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "703169d0843ad7e310b397aa95128e3fa983571a9a488f826c2968f3e71df2b8",
+    "size": 75460001,
+    "uploaded": "2026-02-14T03:44:18Z",
+    "url": "https://files.pythonhosted.org/packages/ad/af/cf64251bae66077769adbcd9a2e96b86aeb3c41490c5ee0a939a1a3b511e/nvidia_cutlass_dsl_libs_base-4.4.0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "264fc34a096bd144ebb8ff0f1fcd5eeeaa9d30528cfd801141a9f7856a58b95a",
+    "size": 74345534,
+    "uploaded": "2026-02-14T03:47:04Z",
+    "url": "https://files.pythonhosted.org/packages/87/94/42af69f7de79658d45116a32f5b6c9d5cfc37a37d989f057445c20db9b1e/nvidia_cutlass_dsl_libs_base-4.4.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "18249a0c13a7b7fe08fbf600ce38a871538067cfe7b20ef2bc131a5902a67377",
+    "size": 75457259,
+    "uploaded": "2026-02-14T03:44:48Z",
+    "url": "https://files.pythonhosted.org/packages/ec/08/1b1481b382f0bfddb91fe19c425dae7ffcb0dacb19a60d4fa490f19cabdf/nvidia_cutlass_dsl_libs_base-4.4.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "c09ee076f2b61ba26523686f550a2c642a35ec178861a5e0a38f2979ad515604",
+    "size": 74345003,
+    "uploaded": "2026-02-14T03:46:37Z",
+    "url": "https://files.pythonhosted.org/packages/1a/2f/4d525af7805a7cf04f25efd9900d9acca1d6a8973f436b6058dfec5b545f/nvidia_cutlass_dsl_libs_base-4.4.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "9cde72efb065d9bea29a92ca85835eaedec20bf89af22798d2d2a551ccd51731",
+    "size": 75458501,
+    "uploaded": "2026-02-14T03:45:15Z",
+    "url": "https://files.pythonhosted.org/packages/33/34/63a1dce4d65cd6fd29b9d50286abbfcdd965c3ca2156cf423eda2ab1fc5d/nvidia_cutlass_dsl_libs_base-4.4.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "e31a2fcc9854417242ee072c9b8fd1257d5ee422166dfd85eb3f8784fee34dd8",
+    "size": 74345995,
+    "uploaded": "2026-02-14T03:45:42Z",
+    "url": "https://files.pythonhosted.org/packages/cf/ae/5bbd3c9d7909d64a7f139b480c70ff3220554f64775e941c95438265ef1f/nvidia_cutlass_dsl_libs_base-4.4.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "ad63fe382b36f69f2a9b51d35e95cbcb240565d06a990e5a19a8eacae49c8b94",
+    "size": 75456473,
+    "uploaded": "2026-02-14T03:43:51Z",
+    "url": "https://files.pythonhosted.org/packages/48/5c/c76ec134e0fbd4ee2f31b32e1fbcb727e7f6323d136a3fc7a8ea3aa3e75d/nvidia_cutlass_dsl_libs_base-4.4.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "b0eb94678159f750db6bf214d79e0b815e9b5a53fad3925fda53e1591cbdeb0d",
+    "size": 74345762,
+    "uploaded": "2026-02-14T03:46:09Z",
+    "url": "https://files.pythonhosted.org/packages/32/22/65c0abbc8518d3f80b5d8adbd8cec640f16f8c0620b01cfbecbfd14d6899/nvidia_cutlass_dsl_libs_base-4.4.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "5fe61f152f23509f4b2bf4e527af5ca328f6d6609039d7f485c2f3427b9dd4c4",
+    "size": 75508710,
+    "uploaded": "2026-02-04T01:24:24Z",
+    "url": "https://files.pythonhosted.org/packages/57/dd/bdaf649d36a98df77285335af9164bdc7c09e1858e5c53f680586e643a70/nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "149c82bc0e2c90e50df9e347ab363b3bec4895090a5a2c11c84d550880e83fe2",
+    "size": 74630785,
+    "uploaded": "2026-02-04T01:22:58Z",
+    "url": "https://files.pythonhosted.org/packages/de/fa/b57ad248255106bd64d3f1a6253382e6b045318b07b85769192a090e98e7/nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "8556f9397e9e3290c9f46cb4bee30b77a1af2bfc4347fa8f5a6777152310017d",
+    "size": 75513521,
+    "uploaded": "2026-02-04T01:22:29Z",
+    "url": "https://files.pythonhosted.org/packages/e3/43/af92db2167ee4eb30620641bf14ec9aebfae8ff27f1cfc5a1f2552a4d855/nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "0da11c56935ac9034ecaed5282b43dcdebb22d96f08f3328e8472343442f95cb",
+    "size": 74631284,
+    "uploaded": "2026-02-04T01:24:52Z",
+    "url": "https://files.pythonhosted.org/packages/56/06/fddc523dc6ffea1f76614383998744c9c1adab1a7ee17b0ebb49d1d63bdf/nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "bea93ac1064067cb85a26584cf486f35e929082beaacf24fb7201f420017e055",
+    "size": 75511841,
+    "uploaded": "2026-02-04T01:22:01Z",
+    "url": "https://files.pythonhosted.org/packages/07/c2/3882dff5398f57ed8eea1cac898b7484a4482503622edd76e69a9c723170/nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "492a8d53127ad3008c939cbfbdf809ebb164272bb6ccac4dbe20461cad41df6f",
+    "size": 74630827,
+    "uploaded": "2026-02-04T01:23:28Z",
+    "url": "https://files.pythonhosted.org/packages/0b/d6/e9a11c14827cf36e339dcc6903e715c03307739c0c1e44f270143f9d23e5/nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "34eb0329587ac61fd3b9b2378ab9c1280bde69d740336ecf4fcb53249e371c62",
+    "size": 75514449,
+    "uploaded": "2026-02-04T01:23:56Z",
+    "url": "https://files.pythonhosted.org/packages/bc/15/d778704dc46bed1c3c2a01b28d079653b856c4c1628d7dc16ed5b3cdc6c9/nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "196fde5a2411aa9b497625977b71cf1f17e9c80a98f56ace9313f901f10bf5de",
+    "size": 74630623,
+    "uploaded": "2026-02-04T01:25:22Z",
+    "url": "https://files.pythonhosted.org/packages/34/8c/b9d22253223f33de35baec6e76e786f1dc2055b3a03a3ee62af8a34d99e4/nvidia_cutlass_dsl_libs_base-4.4.0.dev1-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.1-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "f8e3ecf646074bea34b301be283578806e02b712f277717f3dd1b28671aefa95",
+    "size": 75459959,
+    "uploaded": "2026-02-27T09:45:28Z",
+    "url": "https://files.pythonhosted.org/packages/48/38/90b4d5ca8ca969ec564975100dac69e6d4bd1c0f1474e693530cc6e51215/nvidia_cutlass_dsl_libs_base-4.4.1-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.1-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "fb2dc0039061fa4e03db6ffc54eaebc7a3b590f45463be461f048b819bb99efe",
+    "size": 74347008,
+    "uploaded": "2026-02-27T09:42:13Z",
+    "url": "https://files.pythonhosted.org/packages/7c/31/6f5746afc7871c3314895018a2272ab978e897cf3d2cacf7d3fe85980221/nvidia_cutlass_dsl_libs_base-4.4.1-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.1-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "f7e9f9c2407a5397482dfca6f5e649c36f508f7cc9e059b9be12093154b14dcb",
+    "size": 75459322,
+    "uploaded": "2026-02-27T09:44:32Z",
+    "url": "https://files.pythonhosted.org/packages/92/84/8601ac8308f8cd3121663d934d645458ebc92849aae4b78f811db36ff3e8/nvidia_cutlass_dsl_libs_base-4.4.1-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.1-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "649b422f166bd7905b69d1a089b2d1c68ac70f58d34d8f2ecd9403b6b574751a",
+    "size": 74346984,
+    "uploaded": "2026-02-27T09:43:10Z",
+    "url": "https://files.pythonhosted.org/packages/85/82/02999d772e2cbdf203299d4389278c2c5f4261a10bf54fb69e26eea2b12d/nvidia_cutlass_dsl_libs_base-4.4.1-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.1-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "74192716b18c1825382723891842f87fa2a045b4b100c5c0f474042731e21e86",
+    "size": 75458464,
+    "uploaded": "2026-02-27T09:45:01Z",
+    "url": "https://files.pythonhosted.org/packages/f5/cd/d09f6c998a9d52372d97d85d6561392d745ca00cf46de956d7cd7ec608cf/nvidia_cutlass_dsl_libs_base-4.4.1-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.1-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "ba5e3d7148f7882911bb3cb453c313c790d1c2096bdfdd2d96da2123cf562201",
+    "size": 74347149,
+    "uploaded": "2026-02-27T09:45:56Z",
+    "url": "https://files.pythonhosted.org/packages/b4/c1/acca814bc209562ef6cefbdec2ca36520f9a0380cdc7c6feaa69874bb50d/nvidia_cutlass_dsl_libs_base-4.4.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.1-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "deef87f979201f8dd0da517a12cd8b27031d44eaa996051d123b7387e91aebc4",
+    "size": 75462825,
+    "uploaded": "2026-02-27T09:43:38Z",
+    "url": "https://files.pythonhosted.org/packages/8b/bb/65b4a2fa4d3196e7f27d90986972a4c7d5b575600f64b2b84943d64023a4/nvidia_cutlass_dsl_libs_base-4.4.1-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.1-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "cc63f01f10b6ac0a0e6ee8066120dee0cfa45da76f76e10ce4660f0dff22c07a",
+    "size": 74346092,
+    "uploaded": "2026-02-27T09:42:42Z",
+    "url": "https://files.pythonhosted.org/packages/18/37/980fc6d6a6e2832669fb01dda3e6e0ffed6a4a6a4de43eee1fe6e9838990/nvidia_cutlass_dsl_libs_base-4.4.1-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "06acb3acff3dcf4bf6630476efac7de94de30b988ded4fa00b647bbcec4224ff",
+    "size": 75471025,
+    "uploaded": "2026-03-16T02:23:49Z",
+    "url": "https://files.pythonhosted.org/packages/5f/07/af1b456b5b6dd4a49e71a952a182a99fc863f70b9f78725324f89e0384e5/nvidia_cutlass_dsl_libs_base-4.4.2-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "916bf612fba5fbc5162e300fe18196e960dac2328c1c1360c0939d3be05c7c71",
+    "size": 74355272,
+    "uploaded": "2026-03-16T02:24:44Z",
+    "url": "https://files.pythonhosted.org/packages/b1/12/f0770811d2874af7e04623d3baa83c445c49f38c00c4e5d20e1daae54b5d/nvidia_cutlass_dsl_libs_base-4.4.2-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "261832dafe7579dc83cd3816ab9ea845e3de3737d876c215f01fb4edff1f4473",
+    "size": 75476977,
+    "uploaded": "2026-03-16T02:26:40Z",
+    "url": "https://files.pythonhosted.org/packages/60/bf/b9d0fd1ba281b111c941d9616dd9f98a509d84bf35076e60fef27ec7abd6/nvidia_cutlass_dsl_libs_base-4.4.2-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "40c2352b2fcc80789a216cbeb9b2ee10c85c15de839cda8f5c1d18166b8249df",
+    "size": 74356100,
+    "uploaded": "2026-03-16T02:26:12Z",
+    "url": "https://files.pythonhosted.org/packages/a5/23/86dda6d69a3fc29d0cde2a8b54c056ad69b73a6e5e230e18d906d2ec3b7c/nvidia_cutlass_dsl_libs_base-4.4.2-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "2ec8812eeadcbb6fe20bda2e295ed9c00653f8253b78e33cf0ab65a47b829e73",
+    "size": 75473821,
+    "uploaded": "2026-03-16T02:27:08Z",
+    "url": "https://files.pythonhosted.org/packages/8e/7d/0df5e38d11e52cc72095a14d6448bc1c5d0d4b00b069a1189ca417fb225b/nvidia_cutlass_dsl_libs_base-4.4.2-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "22e37b58f7a6f2f43bba533c4df8a088012122e0b4e9a632eca23937adeafb39",
+    "size": 74355593,
+    "uploaded": "2026-03-16T02:25:11Z",
+    "url": "https://files.pythonhosted.org/packages/56/98/e264964741d9cc9816625d9600d17a5249fd5cbd8c2d166fb0d0c34dfe5a/nvidia_cutlass_dsl_libs_base-4.4.2-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "b59a052cbfb9a25747d1b6d413615456bea38d1f377da085af07c0d86a4c8b39",
+    "size": 75477304,
+    "uploaded": "2026-03-16T02:27:35Z",
+    "url": "https://files.pythonhosted.org/packages/1b/c9/2f17950ee2deb4b5f6b82f8155515a21792fe296e81bb638f164d8e2ca9b/nvidia_cutlass_dsl_libs_base-4.4.2-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "8e3324a33afa7424e93beae7e54a311e80db82b9e4ed4bba2aeeda1d6c888cd9",
+    "size": 74355765,
+    "uploaded": "2026-03-16T02:24:16Z",
+    "url": "https://files.pythonhosted.org/packages/e1/68/27380038ebd9c8eab4be364e833fea144aef597704f44948921668f7adf4/nvidia_cutlass_dsl_libs_base-4.4.2-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "af96c1170569138b3cb965202907fbf5ab95d7c1dcc210952d00cdf9ab7b859a",
+    "size": 75472171,
+    "uploaded": "2026-03-16T02:28:03Z",
+    "url": "https://files.pythonhosted.org/packages/12/44/0dc7f2e5b5c65106a5bb05e60654f1a79abe92e27e9b00588a73cd26ca1f/nvidia_cutlass_dsl_libs_base-4.4.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.4.2-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "95db0c8d1d56992e2f5c2dcd5b3baab0297bedc0cbcefc1e70b57acd934e7b23",
+    "size": 74356280,
+    "uploaded": "2026-03-16T02:25:43Z",
+    "url": "https://files.pythonhosted.org/packages/4b/ae/0998f328b28b956d7eb399d16f4ee681ca318b306007264444a623e86c64/nvidia_cutlass_dsl_libs_base-4.4.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "c78b18f2b44ca10a91bc76380ebd65bb7b86aa97a9330bae9b73eb0a1bc51d55",
+    "size": 75636580,
+    "uploaded": "2026-05-06T01:23:19Z",
+    "url": "https://files.pythonhosted.org/packages/04/4d/1d0dc5f36f929885417acfff02af94f61d49e6d34acb480c080d4d887555/nvidia_cutlass_dsl_libs_base-4.5.0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "5cfdf52bea8feede5e512a094484956693cb87adaafa310991d2876653b1a88e",
+    "size": 74505679,
+    "uploaded": "2026-05-06T01:26:23Z",
+    "url": "https://files.pythonhosted.org/packages/fe/81/1229637e8a14e1129475b8260a6ce66058148fa85faf10c94f9f95de5ef6/nvidia_cutlass_dsl_libs_base-4.5.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "f8635ad1e0a670323cc729f167067fa880cb56577ec2e79afb80a35ab371912e",
+    "size": 75635889,
+    "uploaded": "2026-05-06T01:25:20Z",
+    "url": "https://files.pythonhosted.org/packages/b4/39/155dcbcf942b2c170aa0d1115ef5f2d358d9916ddc7200ab6e70541b97a0/nvidia_cutlass_dsl_libs_base-4.5.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "7bb6de91b00a2b392cd834fec174a1461bf0f10a9b6d28086c8f4885aed27218",
+    "size": 74505494,
+    "uploaded": "2026-05-06T01:27:29Z",
+    "url": "https://files.pythonhosted.org/packages/a4/36/2c2b3fc81a45a1bbbdcfd10c6d9793fd28848e6fefa6d4ed7c7c477f7d2a/nvidia_cutlass_dsl_libs_base-4.5.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "3f7c133d31fa82ae7db697fd6943a5f9a2c97c8a40ee1056c67ef29fe00974d8",
+    "size": 75630723,
+    "uploaded": "2026-05-06T01:24:49Z",
+    "url": "https://files.pythonhosted.org/packages/f8/d0/924048cfa43e1cb546735cb332b05a4fb92c63c1a1ac566f06445f9eca58/nvidia_cutlass_dsl_libs_base-4.5.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "bd18322d9247f8c033a10ed4e519c4985ca6b4fb578ade382e5a264422ebd915",
+    "size": 74505487,
+    "uploaded": "2026-05-06T01:26:52Z",
+    "url": "https://files.pythonhosted.org/packages/c3/8b/2c187400d85f7d2acb328f20499b7b05745dca8485cf6ad247d5f2b434cf/nvidia_cutlass_dsl_libs_base-4.5.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "90a4d802a03963fa36eb287fbc9b40a1374590fc7e8cc1b9673dee8872f75713",
+    "size": 75632646,
+    "uploaded": "2026-05-06T01:24:19Z",
+    "url": "https://files.pythonhosted.org/packages/ff/2c/21d5fc62e030a43c0f1a3dab6749fb632026a27d6a60f59975cd29a5d165/nvidia_cutlass_dsl_libs_base-4.5.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "8e58b016da5bb09bd1d809d0c025433edb36b279adfbcd107e96361b214bd8bc",
+    "size": 74505936,
+    "uploaded": "2026-05-06T01:25:52Z",
+    "url": "https://files.pythonhosted.org/packages/1c/79/0dca3b465711ffb4c44b4252940cc5f51d2d4905e405707e5c6c2a83d3d6/nvidia_cutlass_dsl_libs_base-4.5.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "2e121b20f0a48122c9b48227d00a7d681189e1de2fd4d211f9661a4e1658f066",
+    "size": 75634241,
+    "uploaded": "2026-05-06T01:22:48Z",
+    "url": "https://files.pythonhosted.org/packages/59/85/2799e4de2fe7070cc4126ac501443d1cd7796b07ed880118e31956ae266a/nvidia_cutlass_dsl_libs_base-4.5.0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "0a60dfce3349984315306ef719ed1edf0e225527158f26019a5cf266e06cc45d",
+    "size": 74504851,
+    "uploaded": "2026-05-06T01:23:48Z",
+    "url": "https://files.pythonhosted.org/packages/04/c6/5aaa2dff6dfc615a83687df4462a91dad2ac1af85d6a9c91d9a6b9760a02/nvidia_cutlass_dsl_libs_base-4.5.0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "e83fd779a603ced680f70d26c6bf2eaff43403d6837055d9a33135cf0378e2bc",
+    "size": 75496748,
+    "uploaded": "2026-04-08T00:58:48Z",
+    "url": "https://files.pythonhosted.org/packages/17/94/91b9354df3eab3412b12203c57a9e4adc7b69fdc12f930602bdd53d19730/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "1dcd6b5fd63257f44b5eecec3e5774fb37b1f8e2539ea27a8c54991bd3b8b97d",
+    "size": 74379578,
+    "uploaded": "2026-04-08T00:58:22Z",
+    "url": "https://files.pythonhosted.org/packages/43/db/7c0ec3c12ad85797941d19a217346a6576d73006ac8deccc0eb26ff5e5b6/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "add124fbb85c7d48e5c6e0d4c7afb560baab4ba80e37e0be8e8e97cd8f710796",
+    "size": 75503536,
+    "uploaded": "2026-04-08T00:57:52Z",
+    "url": "https://files.pythonhosted.org/packages/7d/60/179f6ea2314c18e77b3312881021bd9de3dc3560c74e732da78535b97a79/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "814abf81679a7f00108753d1a514c0cff843e4c18ec7e0975b21cfd22434e9b4",
+    "size": 74380371,
+    "uploaded": "2026-04-08T01:24:17Z",
+    "url": "https://files.pythonhosted.org/packages/f2/ea/dc817711341f5f9bb5822c4600746f77bc9a9f00c5fcc57f6ac72f600d7a/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "b1e710835056384e5735c3c975ac31f8c7c40b993cf71edfcee9715a37e76eb2",
+    "size": 75495494,
+    "uploaded": "2026-04-08T01:22:51Z",
+    "url": "https://files.pythonhosted.org/packages/52/51/b3448c42e47e3735b1b7d67ecee473290c981acb40c2605a0bd603235601/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "38136edf1a1cd0c49fed73dcce966c8ac8b4396bdbd996deada6f73c81f5896e",
+    "size": 74380232,
+    "uploaded": "2026-04-08T01:23:21Z",
+    "url": "https://files.pythonhosted.org/packages/1f/cd/29d3122f72faab60ecf4dcbc4e0c457f24dff5ef23ccb8ed60a9912f05be/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "bf76915e52b8869961824abeb5d61ea573502b8c273e2423b7096f84ab2bb964",
+    "size": 75501475,
+    "uploaded": "2026-04-08T01:23:48Z",
+    "url": "https://files.pythonhosted.org/packages/b2/4f/bb737dbfb200b415744c5cab1fe67a884f0ef41e66c5edff7946fa55b277/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "91a253dd8258875240713fdf96214777a04e95ec93f24962316c2c59365f952a",
+    "size": 74380248,
+    "uploaded": "2026-04-08T01:24:45Z",
+    "url": "https://files.pythonhosted.org/packages/4f/3b/16a553c0e922ddcea3c1b944eb1babc2c8a24fdc720412d44f918b5a1fac/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "07dd9bf32eb2f1f49ccb61020c865e2bebb8255ff1c79c67393bd305437a59f8",
+    "size": 75508143,
+    "uploaded": "2026-04-08T01:22:24Z",
+    "url": "https://files.pythonhosted.org/packages/1d/d6/d243c1de628a25f7fe2971d65f59e9b8d5c5963fb6a14c33790f68caf73a/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "30683667646327c69e819adc42b178fc7b4443c5281aa4330e32b9b1b4d33f5f",
+    "size": 74381249,
+    "uploaded": "2026-04-08T01:25:12Z",
+    "url": "https://files.pythonhosted.org/packages/e7/21/2bcd52763ded21e0f53ee493a13350fdd9000ed60468189bfc93d223cca2/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "7833ba3524b1e972e8502499a1b2445ee1971b1fd6ed5a165ef6ce1c7c0e810b",
+    "size": 75634359,
+    "uploaded": "2026-05-15T14:44:02Z",
+    "url": "https://files.pythonhosted.org/packages/8a/4a/46d0698f30b27350ae96872bb5727b94c6379ac47cd142f1e2b9129ffeb9/nvidia_cutlass_dsl_libs_base-4.5.1-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "37c1197ddbffa12926ce968fc854ca12edec2d466f8076031222959ac8893e4d",
+    "size": 74510639,
+    "uploaded": "2026-05-15T14:47:07Z",
+    "url": "https://files.pythonhosted.org/packages/be/d5/9fb56397b16c94ce4a5cc0d632606bd52ca9f68c6beb46990b3e7ba96e57/nvidia_cutlass_dsl_libs_base-4.5.1-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "e460a8ecccd71b99204e87fc68509beba3d9f3b7a21cff29341cece3c4a05abf",
+    "size": 75633793,
+    "uploaded": "2026-05-15T14:43:33Z",
+    "url": "https://files.pythonhosted.org/packages/cf/ed/a6480ed25d1f0a29f95f9b90c6eb0b3a0500e28d19f4f87bcde342d9f560/nvidia_cutlass_dsl_libs_base-4.5.1-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "7581e03f1537ce707732ad561a0555ce6048d2b27380403dfe1b295314fbe7b8",
+    "size": 74509964,
+    "uploaded": "2026-05-15T14:47:39Z",
+    "url": "https://files.pythonhosted.org/packages/1d/61/5f4282b2e0eeb9256acd8cbb2a088c5e75c90e2e180c442c5a7e63c0ac84/nvidia_cutlass_dsl_libs_base-4.5.1-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "e9825fc281b72b2b10e5a397c211ce0f16e6df55178230da4b3f141aeffbe6d6",
+    "size": 75636465,
+    "uploaded": "2026-05-15T14:45:29Z",
+    "url": "https://files.pythonhosted.org/packages/17/22/16bfee73a53195ca06a738d92aefd740f5af5eef32be8aec4f5c18a8e1d2/nvidia_cutlass_dsl_libs_base-4.5.1-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "527cb8b4025b34b39c11ec6d7bfe065c82f4051aafec9d038d43dcaaeb853c22",
+    "size": 74510998,
+    "uploaded": "2026-05-15T14:44:29Z",
+    "url": "https://files.pythonhosted.org/packages/d6/ba/f8c3f7db3de25be75e13527cd88a3019f0036370c9769ceefd1cf8165c76/nvidia_cutlass_dsl_libs_base-4.5.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "4d6fec19fb0aca24c95731da66c5166f79eb24fe8845f2a76cfb5ae41b5f9fa4",
+    "size": 75640984,
+    "uploaded": "2026-05-15T14:46:06Z",
+    "url": "https://files.pythonhosted.org/packages/da/ba/49e298aea2882740fa85ab38dea4a826326e69d038889db9353426230508/nvidia_cutlass_dsl_libs_base-4.5.1-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "4b14ce2921ee9e62426dac6e1efa500f492bbfa05adc7f2f8190ccc87ec2436c",
+    "size": 74511467,
+    "uploaded": "2026-05-15T14:45:00Z",
+    "url": "https://files.pythonhosted.org/packages/2a/bf/b33e5cecde6ea3cecbb604b8dee8d8b0c07a42c886f2929a709fdcd86f8b/nvidia_cutlass_dsl_libs_base-4.5.1-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "b5570b6e657363812916922cfcade91f84eb4f0db66ffbfe4ba4a2b7af246231",
+    "size": 75637720,
+    "uploaded": "2026-05-15T14:46:36Z",
+    "url": "https://files.pythonhosted.org/packages/12/dd/e39cc5b914dbb3673b0b7ee4f477c598e1dbaa023a5504834d5023e7b27d/nvidia_cutlass_dsl_libs_base-4.5.1-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.1-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "277c034802e110a0c3840053f23d772d0366e1af4b86f0a19d81632d120634c6",
+    "size": 74509903,
+    "uploaded": "2026-05-15T14:48:15Z",
+    "url": "https://files.pythonhosted.org/packages/f0/47/aab054ab9f2400f803233d1506019f4e5d93ef9c30e8000fc62902a516cb/nvidia_cutlass_dsl_libs_base-4.5.1-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "b62807bc5ea13bbdef648212893fac407ed943f940cece56b880d44af243e075",
+    "size": 75635922,
+    "uploaded": "2026-05-25T03:46:33Z",
+    "url": "https://files.pythonhosted.org/packages/fd/3e/2cca8745885aaba0d835a8be29e516e56930791c01f0806da95d3017a495/nvidia_cutlass_dsl_libs_base-4.5.2-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "386e832427e3670479049a1560e4d8d2e565d8c0f37a6852c6d7043d046548f1",
+    "size": 74512458,
+    "uploaded": "2026-05-25T03:49:47Z",
+    "url": "https://files.pythonhosted.org/packages/8e/2b/4de80442d33791322aa496e2a7f47ed08a42578bd1c7031ef0602009f8ad/nvidia_cutlass_dsl_libs_base-4.5.2-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "cbb555a95c7011e4b3ca328be407299c77d289660adbea22ed515d4406e6949c",
+    "size": 75637009,
+    "uploaded": "2026-05-25T03:48:37Z",
+    "url": "https://files.pythonhosted.org/packages/c0/a8/0cca1d11787128c66c0774374d1bb09313352eee11560dd00f36d6d62f36/nvidia_cutlass_dsl_libs_base-4.5.2-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "9117900cba53d3c21a8dacba6bbf3d6e5f269e427a526c320fb44707a0d57363",
+    "size": 74511501,
+    "uploaded": "2026-05-25T03:52:03Z",
+    "url": "https://files.pythonhosted.org/packages/0c/e0/78eded54b4478ec01a91c75f1b9bc6dc73a2ec205c4fa2fdc25a456f4089/nvidia_cutlass_dsl_libs_base-4.5.2-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "d2a3c412287e356fbe48fe9f845d6d33cd35dea5e20d7e4f628c20957967cacd",
+    "size": 75643473,
+    "uploaded": "2026-05-25T03:49:15Z",
+    "url": "https://files.pythonhosted.org/packages/b1/ef/e827e3c67d72adbf4e8f680bdf03b1b67723d9e1ae7c3d0a1751f39f69ce/nvidia_cutlass_dsl_libs_base-4.5.2-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "15ef6a59193667e663934ef4873f8ccad37455e9b7c3c419c3072113b8aedf61",
+    "size": 74513226,
+    "uploaded": "2026-05-25T03:51:32Z",
+    "url": "https://files.pythonhosted.org/packages/97/68/c1247ab848f26c4ab56e562eea0e3f31fc14c9aaf0d883afaa92d8f05592/nvidia_cutlass_dsl_libs_base-4.5.2-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "395bd77cf642aeef311313453e6582f11c9357a4b81fe620ea3daccd1fccab9b",
+    "size": 75645002,
+    "uploaded": "2026-05-25T03:48:01Z",
+    "url": "https://files.pythonhosted.org/packages/b0/f8/b192015e273ff023a35741d6d5e4a93e4819160dee3955fc5d3d53534450/nvidia_cutlass_dsl_libs_base-4.5.2-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "e59da7d89e5e4f8514c6530843f910f9d8734d8042dcaa079c9d9c5063eb3514",
+    "size": 74514312,
+    "uploaded": "2026-05-25T03:50:56Z",
+    "url": "https://files.pythonhosted.org/packages/0a/6e/bfe256ac08e5a6dfb11444809e54c76c3a2f05fff38dd173e2e71b95e4d2/nvidia_cutlass_dsl_libs_base-4.5.2-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "216eee6aa8107d35569f9451b66b03a3c53167841d1af9b630b966ef8d966e19",
+    "size": 75636795,
+    "uploaded": "2026-05-25T03:47:31Z",
+    "url": "https://files.pythonhosted.org/packages/2e/b2/7a5de500bb74915ab8b3875f4952ae07d562f33d06eef9b2569adf4c09ab/nvidia_cutlass_dsl_libs_base-4.5.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "12c29f7c1f1f82851092ba3869264dafafb035228c0d9827a8db08b884fb80ca",
+    "size": 74511193,
+    "uploaded": "2026-05-25T03:52:39Z",
+    "url": "https://files.pythonhosted.org/packages/3e/bc/5f9dd8c05c3e2f435228224f0b0e76e324c1bf0a6dcd3cfb917b5e94bad7/nvidia_cutlass_dsl_libs_base-4.5.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "5aca392063ffbc7da30442a267928b22d4a2d37f9ea1db32e4487aa31b0fcc33",
+    "size": 75644393,
+    "uploaded": "2026-05-25T03:47:02Z",
+    "url": "https://files.pythonhosted.org/packages/61/7c/76a9d1ce5ade3f43ab6f10e361a9c1962d02177deeaf46f2c3684a7ae959/nvidia_cutlass_dsl_libs_base-4.5.2-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.2-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "abab8a0d2f3f5661533c366df78f973052b86a3b52b868d997a95dce5aa8f17b",
+    "size": 74514399,
+    "uploaded": "2026-05-25T03:50:20Z",
+    "url": "https://files.pythonhosted.org/packages/15/84/08d695d2e0fa95891a2e5abd978f359d50125e4d1f056e54697d465fccc3/nvidia_cutlass_dsl_libs_base-4.5.2-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "f788a83c4c6f62bca9ba01fced55b8899663cdd61eac0fea09e8aa8e1a5b4294",
+    "size": 75641336,
+    "uploaded": "2026-07-08T01:56:31Z",
+    "url": "https://files.pythonhosted.org/packages/a0/b7/337838987380d610e2e09ab1b609929f46a0bd1cdd77a0512b1eb92e924c/nvidia_cutlass_dsl_libs_base-4.5.3-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "feab418814e6973c57ca64b021e9147002d4fb13c9c745d390d232435991d8de",
+    "size": 74510856,
+    "uploaded": "2026-07-08T01:56:54Z",
+    "url": "https://files.pythonhosted.org/packages/74/fd/f1fbdc5847c2f415d3527cf7ab8d2a74165827c8bfe6b94f72cc892e2448/nvidia_cutlass_dsl_libs_base-4.5.3-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "224ceed6db71b632b318c19bea52f1d0efdafc321dbe4159a7508f93abe8c694",
+    "size": 75644212,
+    "uploaded": "2026-07-08T01:57:17Z",
+    "url": "https://files.pythonhosted.org/packages/61/c1/ff7cbdda6c1015ebcb5f8929ee2f565ccdbbcbc356defbee80730a104377/nvidia_cutlass_dsl_libs_base-4.5.3-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "b36ba3ae4d5d9b0b1dc55f47d1939d2d4262d8eaad188aa675e366d4c58011cc",
+    "size": 74511395,
+    "uploaded": "2026-07-08T01:57:37Z",
+    "url": "https://files.pythonhosted.org/packages/a9/b3/c2e95f6c8c92d6d2ce3a30c0659b83fe9e59d757ed06c0796dd1e4657eac/nvidia_cutlass_dsl_libs_base-4.5.3-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "ef820069ee6fa79832a30efd3ba99f6bf289cf48a942f78119361710f3c0e0d1",
+    "size": 75644326,
+    "uploaded": "2026-07-08T01:58:01Z",
+    "url": "https://files.pythonhosted.org/packages/c4/52/c16acdeb83983f49d1b3701add0d943ec682e45566877a91d35187285e0a/nvidia_cutlass_dsl_libs_base-4.5.3-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "b5b5229c4ac9508b5f5554de62f35cfa162dadbd806a3dad4affb34775eb2a89",
+    "size": 74512695,
+    "uploaded": "2026-07-08T01:58:20Z",
+    "url": "https://files.pythonhosted.org/packages/a6/18/170e4aca062632a7ad6d59604e29e3a7d0ed29af04fd33ce1ca0ecccd412/nvidia_cutlass_dsl_libs_base-4.5.3-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "83070630bd0bab18a2fd4ef3c57632e11628c0e930fbf2aa070a3509a32a1079",
+    "size": 75643572,
+    "uploaded": "2026-07-08T01:58:41Z",
+    "url": "https://files.pythonhosted.org/packages/89/39/510bc881b40d976b46d90814c005d7e2282b227c61806c2cb3ad8119d94e/nvidia_cutlass_dsl_libs_base-4.5.3-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "d0e524fc5fe8901479571af6d4b8fcf14277cc2c61b791b287a7762e6c9f7a90",
+    "size": 74510664,
+    "uploaded": "2026-07-08T01:59:13Z",
+    "url": "https://files.pythonhosted.org/packages/bd/8f/4c31eb7c71a00c70abb663f68e1fef2a8e10843f43346d91e913f9f7f32e/nvidia_cutlass_dsl_libs_base-4.5.3-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "5d29ff10d723f4525da8777ba668b107a0879b895fe2a11f1d60b555ec0a1c7c",
+    "size": 75641458,
+    "uploaded": "2026-07-08T01:59:42Z",
+    "url": "https://files.pythonhosted.org/packages/39/d3/69392d89e378b4e08eb5bd6a7f6ae53f2d2ca4305fb0316ab5bb6abef21a/nvidia_cutlass_dsl_libs_base-4.5.3-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "acf61f778e1c26326407bb5aa2e92a236e0abe9a41abf2ae71222d90593f4b1d",
+    "size": 74510703,
+    "uploaded": "2026-07-08T02:00:07Z",
+    "url": "https://files.pythonhosted.org/packages/c9/1c/495735145702db1ccf0e6d1806bb61b0b1f5d72094e836bb97618010e9c3/nvidia_cutlass_dsl_libs_base-4.5.3-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "1bea2f2e5312a97a850be4bfe73ab0689861fa6f81888ad2abe47172f96afd1d",
+    "size": 75643870,
+    "uploaded": "2026-07-08T02:00:31Z",
+    "url": "https://files.pythonhosted.org/packages/06/dd/64b2dfa3ac4140e551900710e107a2eca0c31817f63042e0956e10e54dea/nvidia_cutlass_dsl_libs_base-4.5.3-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.5.3-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "5516d76454f04f381111187b180bfa8651b4829e169b8283eeac8e794285d529",
+    "size": 74514616,
+    "uploaded": "2026-07-08T02:00:57Z",
+    "url": "https://files.pythonhosted.org/packages/85/3b/6a63abc658497740731ea387f570b6a42a42e12347fc4fe96737feba35f2/nvidia_cutlass_dsl_libs_base-4.5.3-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "741452839b4e6b57f5a2e98f6bcdb729d898ee2a3480a3819b0e74a54a274d49",
+    "size": 3320004,
+    "uploaded": "2026-07-02T03:24:02Z",
+    "url": "https://files.pythonhosted.org/packages/3d/3f/7e141bf3c0b878379398d6dd3f20b1d28f6e284744516457234a4d84b46f/nvidia_cutlass_dsl_libs_base-4.6.0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "481b5837627de419b6b37274c2d97f6060ab9bc61ce7bf19482c12de984da7d5",
+    "size": 2824754,
+    "uploaded": "2026-07-02T03:24:24Z",
+    "url": "https://files.pythonhosted.org/packages/20/e8/e64270880d60dd0c04b1fbedf91434d034d0da51b03220a977f691bf5c9a/nvidia_cutlass_dsl_libs_base-4.6.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "669200100131a0b8f2876c535ea532c967335936678593c13aced8273ca7523e",
+    "size": 3321233,
+    "uploaded": "2026-07-02T03:24:44Z",
+    "url": "https://files.pythonhosted.org/packages/c7/6e/480e2b4c8cfad7271333b44e20e1bcc821632b32b0d5c9c37022ba2e66ee/nvidia_cutlass_dsl_libs_base-4.6.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "90a3e7a61d110a8ed005aae83869c6e5dca0723e36298297c0780e21db59c016",
+    "size": 2826897,
+    "uploaded": "2026-07-02T03:25:06Z",
+    "url": "https://files.pythonhosted.org/packages/3c/88/1f259ffe78178e30a90fbddcec49a567aa077929aec2558f80fcec8dd019/nvidia_cutlass_dsl_libs_base-4.6.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "6412572899b1c6d182e516b20f2b0a21874ec88d25234e6040fb2a4381de7a1a",
+    "size": 3321728,
+    "uploaded": "2026-07-02T03:25:28Z",
+    "url": "https://files.pythonhosted.org/packages/2c/f8/22653971fcab2a7ed581934f7a2708c9873fa6a8e8eb285422c8eed4ae01/nvidia_cutlass_dsl_libs_base-4.6.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "e41cd5db4de4b535c30ae9ca4412b957800a62560019ae91fa51cf3ea89bf254",
+    "size": 2824817,
+    "uploaded": "2026-07-02T03:25:53Z",
+    "url": "https://files.pythonhosted.org/packages/ce/38/e91f66739d2f8711d1a2457e68cd86d6fbae307ce66ce270a405d4dc6dc7/nvidia_cutlass_dsl_libs_base-4.6.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "7b5f5502cc827039f42789e1e2ac9aef7010f4d26ef4b9d66f4ab082da0bcd2c",
+    "size": 3321628,
+    "uploaded": "2026-07-02T03:26:10Z",
+    "url": "https://files.pythonhosted.org/packages/e9/5c/0a82b9b2fee054788944d0e7a97b5e63ed0d304969c3b5c4168bed86b71c/nvidia_cutlass_dsl_libs_base-4.6.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "7f27357b87c5c797344cca073f1dcf00232aef427daf161adb3cd87b043e37c9",
+    "size": 2824911,
+    "uploaded": "2026-07-02T03:26:25Z",
+    "url": "https://files.pythonhosted.org/packages/7f/67/6c21b2d140bbd1ad94a2e22a0e2881457f9e363bdff1b35898a2d7d25aa2/nvidia_cutlass_dsl_libs_base-4.6.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "a0cde09b71670822baf41e9d02e76883f226ac979b1859ca32fdd51cd34720ea",
+    "size": 3321812,
+    "uploaded": "2026-07-02T03:26:45Z",
+    "url": "https://files.pythonhosted.org/packages/9f/7a/afc7477620f7898b6e940f0a6faa58cbcd21e33e6d25031a874bc865f347/nvidia_cutlass_dsl_libs_base-4.6.0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "777e03b7e1d85085196eaa1512cbc13b7a552ed8b5755e3893e547ca84eaacb7",
+    "size": 2824936,
+    "uploaded": "2026-07-02T03:27:07Z",
+    "url": "https://files.pythonhosted.org/packages/81/f3/72b53467741043e45a2d776485753b37bca6a3466d9964a75aaccccd82db/nvidia_cutlass_dsl_libs_base-4.6.0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "87d323cef2c439601f3bcf50a63a9608de322f25adb2ad2a29ea9696657d0e8e",
+    "size": 3329994,
+    "uploaded": "2026-07-02T03:27:29Z",
+    "url": "https://files.pythonhosted.org/packages/d5/20/c3ed8187e6a69326fc492d98bec31648217f3c6fc74180ae18f9535e8c68/nvidia_cutlass_dsl_libs_base-4.6.0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "163ed08ea2bbe206e96661ff064e31ece3955e077ed8dd3fb206271333db1610",
+    "size": 2837583,
+    "uploaded": "2026-07-02T03:27:51Z",
+    "url": "https://files.pythonhosted.org/packages/bd/4e/69dc9f38b3c9d4ba93e1a71c8b02a29ac1e88f20c57d6b85e2d3e80778bd/nvidia_cutlass_dsl_libs_base-4.6.0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "516042afd42419aa085120950415ac2a49333a7f821756647ebc2e142049720b",
+    "size": 89043771,
+    "uploaded": "2026-06-14T04:28:11Z",
+    "url": "https://files.pythonhosted.org/packages/fa/4d/22e1cd5be088668029e8c53f7b6a92d16e919525fa8535536f53956748ae/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "29c01b026e41afe89db970466c1b6a16e60166e47a76e4c6f88148133c485ab0",
+    "size": 90621274,
+    "uploaded": "2026-06-14T04:29:18Z",
+    "url": "https://files.pythonhosted.org/packages/b7/0c/45b8e0b3c8386ae88b82cd65ca249271f9a6978d60f208665228a358830b/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "d08feb9429bd872022d01fd790a6a9cded57a14f4ea2b2525ed62ee4a32f5f7f",
+    "size": 89045465,
+    "uploaded": "2026-06-14T04:26:05Z",
+    "url": "https://files.pythonhosted.org/packages/9b/70/5d5e8dbb4911e890a98848da23cf624a022e320f93d79b637e50e5ddd0f0/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "218b0cfeaf8c3184933635032f589c6c190513f3efe0b232b05b69d0b5be5c4b",
+    "size": 90624030,
+    "uploaded": "2026-06-14T04:30:22Z",
+    "url": "https://files.pythonhosted.org/packages/0a/0b/1b2e7b5a1c1f59fed0302fc90f03e3f4b61f81b75607453c6726fe642a36/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "97683ee6231ec57c4f7bfd2ce53171d7fa3805cf8f307ddd238ed75707446cdb",
+    "size": 89046659,
+    "uploaded": "2026-06-14T04:27:34Z",
+    "url": "https://files.pythonhosted.org/packages/59/07/5747add860c9747b56c2d11eb2831d6f6d831b27f715bdf33573258b0a6c/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "a33d83905cfca7a2db2034a2f658941024755d75c1b500c93aacbe6164ec0300",
+    "size": 90623701,
+    "uploaded": "2026-06-14T04:30:55Z",
+    "url": "https://files.pythonhosted.org/packages/d1/f2/f23740acf232540576439e2fbb5a231f74739047dbd1db5896cbd2eb6498/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "fe292f2352e78a5b93f7501811a035f7d8945fc1986426b0be8cee7a8cbb2e1f",
+    "size": 89046517,
+    "uploaded": "2026-06-14T04:27:05Z",
+    "url": "https://files.pythonhosted.org/packages/49/b0/cbb6474af79fcf94b9c6ad84f6656d6f9603a3ab399781ae5c83a8d8bf86/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "19de039bb3496baa806cf22c8a68b989dd998a129847d3d8bb830d34ba777f08",
+    "size": 90623353,
+    "uploaded": "2026-06-14T04:31:30Z",
+    "url": "https://files.pythonhosted.org/packages/47/f5/be8d6d0bf4a5ba7e6a1825cf72150c27a81e041463b907b393f68693b9a9/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "33fdaf691653af45206c7e4114ad53ebff260b1a837401e549775cd9d0cc268f",
+    "size": 89046055,
+    "uploaded": "2026-06-14T04:26:35Z",
+    "url": "https://files.pythonhosted.org/packages/00/4d/c1561d0e81600486cce44f88014cfaf9d641240dff739bdd535568a603db/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "5e3dec27807b5d243479e597f2c846b560b89b80d77f252689639e6737313d10",
+    "size": 90624394,
+    "uploaded": "2026-06-14T04:32:01Z",
+    "url": "https://files.pythonhosted.org/packages/50/7d/39bc404d85a02e885dace705174ff7739fa2679fd2e64d15b588afe45bc9/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "549e25e49ef4e30a2afd66b1b2543b0fc79321419f00c82c458b14850bde578d",
+    "size": 89060654,
+    "uploaded": "2026-06-14T04:28:46Z",
+    "url": "https://files.pythonhosted.org/packages/4b/11/c8148885a6f7a99c1f8dbf51084475802dbf5bf6f2a9572d18f063de523a/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "9226a7b80f2355fce8cc47a7b87c6f7be738b158dddf0a552143bd4d34315ffe",
+    "size": 90638891,
+    "uploaded": "2026-06-14T04:29:49Z",
+    "url": "https://files.pythonhosted.org/packages/55/6a/00c5a2a8cfa564b3fd0251ba56c5c0a1ae7b7f08c038e237b2e2c4ceb0bf/nvidia_cutlass_dsl_libs_base-4.6.0.dev0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "df002a6d01624bacfef3bb0b0096ef190a324e3951870ad9685ba9a3daf7ec78",
+    "size": 3320437,
+    "uploaded": "2026-07-13T09:41:30Z",
+    "url": "https://files.pythonhosted.org/packages/10/b6/d2665415a5a00abf0cfb33917329c23d8e7b5759950504394f0f10db3cf6/nvidia_cutlass_dsl_libs_base-4.6.1-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "e68ac160f75f79b690c267be3785cd35631d5bc147fc5c5a4e1902454bdd0d4c",
+    "size": 2825188,
+    "uploaded": "2026-07-13T09:41:50Z",
+    "url": "https://files.pythonhosted.org/packages/66/b6/455e0a508d6c3128e220f5c96dde45fffe4d9a750a246b64cbd9222d3916/nvidia_cutlass_dsl_libs_base-4.6.1-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "617ff12b9a1fcbc3ec7397dea99380a72855a477c69c2421ce8a773966c127bb",
+    "size": 3321667,
+    "uploaded": "2026-07-13T09:42:16Z",
+    "url": "https://files.pythonhosted.org/packages/65/61/23834991d30145aa11021d6027774c475203926b50be0dcb0e3688c34f53/nvidia_cutlass_dsl_libs_base-4.6.1-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "dcbbf471839801501030f1097ce13dbf5082ad34f26d6b503459c6fed078e4e9",
+    "size": 2827329,
+    "uploaded": "2026-07-13T09:42:35Z",
+    "url": "https://files.pythonhosted.org/packages/b6/cd/259e288298c40675dbd03bd1ea7206640326ee314c6bc852186f7669b27c/nvidia_cutlass_dsl_libs_base-4.6.1-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "e244956cb5097c0f9595a23fb204c7b6b1ef9ecb23db6389e5103605f7d324da",
+    "size": 3322161,
+    "uploaded": "2026-07-13T09:42:57Z",
+    "url": "https://files.pythonhosted.org/packages/2e/11/3dfb742643e328f07348320a63211184f651bf13de04bc6e14c033a4a957/nvidia_cutlass_dsl_libs_base-4.6.1-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "b1ffc932923fc7871be9d9890622c4a827fe64ab291f3660792b53f808f08801",
+    "size": 2825252,
+    "uploaded": "2026-07-13T09:43:24Z",
+    "url": "https://files.pythonhosted.org/packages/09/df/e606ae9ea51b2dc7e8942177d9487cfb718ef819769cfe641588c976641b/nvidia_cutlass_dsl_libs_base-4.6.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "7ca4e5ca9bd0caa2ec797ebb1e404bb3eb0f76d235823611795cb14d8d341e4c",
+    "size": 3322060,
+    "uploaded": "2026-07-13T09:43:41Z",
+    "url": "https://files.pythonhosted.org/packages/c1/dd/1d7f1f8ec9a0e91dbc42a9652fb5d087cea0470a81fdb5fb5642e8284faa/nvidia_cutlass_dsl_libs_base-4.6.1-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "09a6aace841594ea39cf75f7cee68dc31b8cf3cdbadffcbd494f08fc73c6466d",
+    "size": 2825343,
+    "uploaded": "2026-07-13T09:44:02Z",
+    "url": "https://files.pythonhosted.org/packages/f7/1d/e19ae692f4ed485f5026834801cd044007be6a11bd30f3dad407c1422fe5/nvidia_cutlass_dsl_libs_base-4.6.1-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "96815af98b19b8045802fd8b0a53d5e197e0d3bce42c7038e2861af7c8483f5d",
+    "size": 3322244,
+    "uploaded": "2026-07-13T09:44:24Z",
+    "url": "https://files.pythonhosted.org/packages/3b/0c/949f122219839716ac34b5e11fa39fb1f0a40ba0609f59e095c52dccfa10/nvidia_cutlass_dsl_libs_base-4.6.1-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "27461ff52338280b6c02475f87851273b5a11c387d9daa383376225a3f767cc2",
+    "size": 2825368,
+    "uploaded": "2026-07-13T09:44:45Z",
+    "url": "https://files.pythonhosted.org/packages/c8/b5/6cf58671e7d9a9163da5fab2b171e3d30446df008635a1206ea4aca3d487/nvidia_cutlass_dsl_libs_base-4.6.1-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "5fd2c4051a9251009a978ecdb61381271f904dd44704fc7f2a8995777d87dbfa",
+    "size": 3330426,
+    "uploaded": "2026-07-13T09:45:08Z",
+    "url": "https://files.pythonhosted.org/packages/55/66/bb63fca713c809005242a5683bd4c82b04603f004f8a8c98b9c4d043a73b/nvidia_cutlass_dsl_libs_base-4.6.1-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.1-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "0a1bd67e0a387834389b81c1742a3af8c583fe2499fd01d8da9fc4354d4c322d",
+    "size": 2838015,
+    "uploaded": "2026-07-13T09:45:32Z",
+    "url": "https://files.pythonhosted.org/packages/f6/65/e31b952a786f811b73e1eb831d198ce20af7ecc1cc5d201717756ad20156/nvidia_cutlass_dsl_libs_base-4.6.1-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "42e5db1c338c6f14726afe01b451899e8b8a50f1f40934eb9d5bd8df303b1154",
+    "size": 3320170,
+    "uploaded": "2026-08-05T14:10:22Z",
+    "url": "https://files.pythonhosted.org/packages/fd/d1/5f4647b12473308229518b528af0fcb4a5339d20c300820d1c68d523d04f/nvidia_cutlass_dsl_libs_base-4.6.2-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "f15edb860162f0601651115d761ec15dc57244808cc47a08b95b9aec83c68f3f",
+    "size": 2824919,
+    "uploaded": "2026-08-05T14:11:18Z",
+    "url": "https://files.pythonhosted.org/packages/26/a7/2da08f68c683246f324a50ae0fb7a9b81bfde6633a56382ec22fc4930108/nvidia_cutlass_dsl_libs_base-4.6.2-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "aae76fcc94c5483279f06848ee470b87417b9b1a4ad8f822a12e2654cbaf513a",
+    "size": 3321401,
+    "uploaded": "2026-08-05T14:11:32Z",
+    "url": "https://files.pythonhosted.org/packages/70/0e/5020da76c7dd3ed74acc6f435e53ca2df967762b2d8408f3e81f146e018a/nvidia_cutlass_dsl_libs_base-4.6.2-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "551097a99537ffdd239678088865ab8d1e273633f0961493509284d8445dd420",
+    "size": 2827063,
+    "uploaded": "2026-08-05T14:11:54Z",
+    "url": "https://files.pythonhosted.org/packages/12/ce/dfefb22eb438de1e0e6c6627f188449ad3f65448522ba80a12a67bb14715/nvidia_cutlass_dsl_libs_base-4.6.2-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "e129db7155d56ba4478be098c0f819e37690a6ce5d43a9a9a83bf1300d32c57f",
+    "size": 3321894,
+    "uploaded": "2026-08-05T14:12:30Z",
+    "url": "https://files.pythonhosted.org/packages/aa/f3/4be98f2faa283471e355a42ecbc20956fb2c3b6dbc71861f483be277e99a/nvidia_cutlass_dsl_libs_base-4.6.2-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "24dfaddad6077fd0de14eecaf66a72762f2f5f30ae1872231f5bf8b243ac2eac",
+    "size": 2824987,
+    "uploaded": "2026-08-05T14:12:49Z",
+    "url": "https://files.pythonhosted.org/packages/54/1b/cf4a0837054bb4b9dc36cdd86f9d2e7fead3629e3373aaa7f7ec1e5e1542/nvidia_cutlass_dsl_libs_base-4.6.2-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "334a9be3c5054286666b14f81c9278075c2007b947ba75f7ee44b94aadf26415",
+    "size": 3321794,
+    "uploaded": "2026-08-05T14:13:12Z",
+    "url": "https://files.pythonhosted.org/packages/41/e9/a402e079e926f1fbcf82e30dfcd87aa924aaf91b02db08d57e83b158dbb2/nvidia_cutlass_dsl_libs_base-4.6.2-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "896f8a87d0815e59066b0607930c9905a5cf8f5c7a01a423b0093bc876bac4b4",
+    "size": 2825075,
+    "uploaded": "2026-08-05T14:13:34Z",
+    "url": "https://files.pythonhosted.org/packages/d8/4c/0a6c6e785e8fb2bfc6a0941559d30fbaf6264ae77ee1a26a42e37fd6efdc/nvidia_cutlass_dsl_libs_base-4.6.2-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "f35403515f5ba5bc69924f9faf0206af4bde3ebef9117d5f696529102cf4dbf7",
+    "size": 3321977,
+    "uploaded": "2026-08-05T14:14:01Z",
+    "url": "https://files.pythonhosted.org/packages/47/9d/627165c9044426610176c4966ca8fd0fb9856684db918e725f6561872f8a/nvidia_cutlass_dsl_libs_base-4.6.2-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "17a0165624144a2e6962d6e2322cd9008050326808b89a649877450e732403e4",
+    "size": 2825099,
+    "uploaded": "2026-08-05T14:14:22Z",
+    "url": "https://files.pythonhosted.org/packages/a8/b8/50b0fedea6db2a522f299652d6187b74de1beb74f201a1533c29cec9fb67/nvidia_cutlass_dsl_libs_base-4.6.2-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "77266dc557bc2575244a19b1c43fc971252cf152b198cd872553c2734e6a4e44",
+    "size": 3330162,
+    "uploaded": "2026-08-05T14:14:57Z",
+    "url": "https://files.pythonhosted.org/packages/d9/91/a904783c7032da5c56a1e24f5daba5407018a356668798a71dbd69fc726a/nvidia_cutlass_dsl_libs_base-4.6.2-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.2-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "b8fd31f484d6231ea11c29cee2aebeaa86e738e78684d09dc1d34be08069038a",
+    "size": 2837750,
+    "uploaded": "2026-08-05T14:15:23Z",
+    "url": "https://files.pythonhosted.org/packages/4b/bf/ce685d267cab2728ccacf7d47c8a52ab600fab6d67865d5be7e1e971bb8e/nvidia_cutlass_dsl_libs_base-4.6.2-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "fee1f74e19b64d6b3c20ead5c1198a4e4f08642f691685378299539e91ccdad2",
+    "size": 3321203,
+    "uploaded": "2026-08-26T02:50:07Z",
+    "url": "https://files.pythonhosted.org/packages/a3/3f/3b58d553556e662b8c613263ede19caa1f613b04f963f30d8812f665b0cf/nvidia_cutlass_dsl_libs_base-4.6.3-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "44fcd3708fd2663da0f9f53451ba1abec0c67d40768da5fd8cb08e6c777ad98b",
+    "size": 2825956,
+    "uploaded": "2026-08-26T02:50:27Z",
+    "url": "https://files.pythonhosted.org/packages/69/a7/e72a556cf3b5d212db1066ef5ed7c60685d129c1e36dc91cd71492855279/nvidia_cutlass_dsl_libs_base-4.6.3-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "62507e8548ba2d0afc0de1063761801c1caaf9d16db3d01c840d4a37bcfe8391",
+    "size": 3323051,
+    "uploaded": "2026-08-26T02:50:52Z",
+    "url": "https://files.pythonhosted.org/packages/94/d8/721661c99cbccf47282f36f0adbe5780bd89aeac7150d70de43bd1214092/nvidia_cutlass_dsl_libs_base-4.6.3-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "8c3d9e0425cbd86efc5f3274d70501819d443f0ce4f6c3c9b45c316159ec98ec",
+    "size": 2827596,
+    "uploaded": "2026-08-26T02:51:13Z",
+    "url": "https://files.pythonhosted.org/packages/3d/d4/c87709e51f3b4f62e75a4cdd618bd1360721e62d04302c1997f8bc25c832/nvidia_cutlass_dsl_libs_base-4.6.3-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "da7c48111850c49d305165b8d25c79b49f6d32a31b5a443363bc56593b2c191f",
+    "size": 3322809,
+    "uploaded": "2026-08-26T02:51:46Z",
+    "url": "https://files.pythonhosted.org/packages/25/f6/4d3cff86163901ceeb392cf599644552d8a0c3b42187b54a81ea9c97b14d/nvidia_cutlass_dsl_libs_base-4.6.3-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "612036fb2ec017beca3b5a014b2f57220282a033ecfad4ca08d7fc9373faf9dd",
+    "size": 2826233,
+    "uploaded": "2026-08-26T02:52:14Z",
+    "url": "https://files.pythonhosted.org/packages/89/78/1f12c31c30c7f867e3d33d45f5deec87df067fc34ee32d4659f7e7447bba/nvidia_cutlass_dsl_libs_base-4.6.3-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "db11067b529350520252680fb8d65aef6f7dee9b5187ef01b9d6ca53c26fc90f",
+    "size": 3322697,
+    "uploaded": "2026-08-26T02:52:39Z",
+    "url": "https://files.pythonhosted.org/packages/bd/23/a8f2e19a891b45fa9339c5279965ed777ac4f5cca088e4b3521da2a9a39e/nvidia_cutlass_dsl_libs_base-4.6.3-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "0059fd309dc3a68f87626d7e8277c372d6a68facdae154da7b5777e30050ac7c",
+    "size": 2826228,
+    "uploaded": "2026-08-26T02:53:02Z",
+    "url": "https://files.pythonhosted.org/packages/db/35/043798cc57e802b0e6e4796c911204bcee36438c60a902153d245ad436d3/nvidia_cutlass_dsl_libs_base-4.6.3-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "58aaf2a3f5c931d634e78e2b3fe1786ededaceecfc43c3412ecc54d23702b706",
+    "size": 3323311,
+    "uploaded": "2026-08-26T02:53:39Z",
+    "url": "https://files.pythonhosted.org/packages/71/40/b09061ca663d7d803257539e38703c03b9776300a1a2fde35929c28b3f08/nvidia_cutlass_dsl_libs_base-4.6.3-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "68ea5a32850fc6b0baad7bc8afdc74d53c27f6df6da87e2f5cce5eb76f668839",
+    "size": 2826303,
+    "uploaded": "2026-08-26T02:54:06Z",
+    "url": "https://files.pythonhosted.org/packages/98/dc/d3073d4ab0c990df9a4b5ed1525e23fe5e2e2d1fe932efdfe0d585e49d1b/nvidia_cutlass_dsl_libs_base-4.6.3-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "3f15e2c29be4a0ee4fbb362599cd3e99b360fcde38d5bfa624b53627303e2e8d",
+    "size": 3331451,
+    "uploaded": "2026-08-26T02:54:32Z",
+    "url": "https://files.pythonhosted.org/packages/99/88/469eb4ce8c7ce1ff4cd6106208ae305326a050cfb0d3973913515b1eb144/nvidia_cutlass_dsl_libs_base-4.6.3-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.6.3-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "e5b0a2961eed0f08894d5ca3c7e1869feaddb3d402dbd57c35fdd4094d830df2",
+    "size": 2839229,
+    "uploaded": "2026-08-26T02:54:55Z",
+    "url": "https://files.pythonhosted.org/packages/df/88/a37975821a6c969bed240bf6df5adc63bd89bcd5db08e2c4e564b7f8efe5/nvidia_cutlass_dsl_libs_base-4.6.3-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "054378a9da0ffd57613d9324ce08ea2aa6e3512ab4700241da283e99124f8fa7",
+    "size": 3326906,
+    "uploaded": "2026-08-05T08:47:51Z",
+    "url": "https://files.pythonhosted.org/packages/f0/77/e359ef12d05205389d72ce8fbd767baa2c5c25ab06dd45fabbf9b908647b/nvidia_cutlass_dsl_libs_base-4.7.0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "8db6bad9073888b647f41364a9c8bd0df6ad242ca80ff73995e2f0211ac64500",
+    "size": 2831659,
+    "uploaded": "2026-08-05T08:48:05Z",
+    "url": "https://files.pythonhosted.org/packages/a3/1f/08eb5bda7accde1fa3922ab32d9a8c95bdd53651491051d9e3e7e240096d/nvidia_cutlass_dsl_libs_base-4.7.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "fec0237562c5ad6e0cd1c66ac29b80058374a2e6ecc01923b901a6147d449c78",
+    "size": 3328137,
+    "uploaded": "2026-08-05T08:48:30Z",
+    "url": "https://files.pythonhosted.org/packages/8e/53/49ed8941fcfef5cf8dd4cf57968f8609038946915f7de24e0909cd7cd8bf/nvidia_cutlass_dsl_libs_base-4.7.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "5c9ffa3b767de3f0987018de8a438fa0344cbac41f6d2e7e85a3f9c09c1fb194",
+    "size": 2833800,
+    "uploaded": "2026-08-05T08:48:53Z",
+    "url": "https://files.pythonhosted.org/packages/3f/50/2d00853b600e699c7db094901b13ef838b54e0627888d2e6bfa55d5e0bba/nvidia_cutlass_dsl_libs_base-4.7.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "c8dfdce6e55cd856fd3ace47b881c41e8f71fbed396ccdeb7870d19356f16af7",
+    "size": 3328631,
+    "uploaded": "2026-08-05T08:50:10Z",
+    "url": "https://files.pythonhosted.org/packages/bf/d5/9cd7aa0754ba66f4e7b89c169c235cc42333a2affe32d537bd0d736efb1f/nvidia_cutlass_dsl_libs_base-4.7.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "0ee3ca427a43bd3190fc4ac06fba15fa7a923241a1cc928d3e2b4a6f480dbd39",
+    "size": 2831724,
+    "uploaded": "2026-08-05T08:50:26Z",
+    "url": "https://files.pythonhosted.org/packages/08/97/896495b02ec87fd19372f3e5245be12e301651f610b6ec7408bc7e562426/nvidia_cutlass_dsl_libs_base-4.7.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "bfefdd551212e10716f5a902be8437ae80644558f0d20a7ccfa990373e96c739",
+    "size": 3328530,
+    "uploaded": "2026-08-05T08:50:51Z",
+    "url": "https://files.pythonhosted.org/packages/8b/a7/84403cd5170229c62c0be69d043dd9d3985418708d4c911f8513cb69b2b8/nvidia_cutlass_dsl_libs_base-4.7.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "9a22aea60e549aa25148bc7d570e526161b2e99031b390cf12b16d7938bc95b4",
+    "size": 2831816,
+    "uploaded": "2026-08-05T08:51:47Z",
+    "url": "https://files.pythonhosted.org/packages/c1/eb/39d8840899487ea897201e4706575254a8b485f3b1e2f899edbb0b89ee9b/nvidia_cutlass_dsl_libs_base-4.7.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "56ae89554d87cfabc8330c0b087111261f4dceb0b70720b01dfff03c916f3084",
+    "size": 3328715,
+    "uploaded": "2026-08-05T08:52:07Z",
+    "url": "https://files.pythonhosted.org/packages/09/eb/f7584536be4c4bf9accf557722716a1eba6f05a841b53ca25e1ff85c7d41/nvidia_cutlass_dsl_libs_base-4.7.0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "17f9a1cc8488a2c57082c927e3571b1d15db522fffd8bd2f9351c9aaba58c89e",
+    "size": 2831838,
+    "uploaded": "2026-08-05T08:52:28Z",
+    "url": "https://files.pythonhosted.org/packages/2c/0f/ea0e737d970d5eae072e3da5d89f7307f8f9bbe45305c4d7c4a9226c9276/nvidia_cutlass_dsl_libs_base-4.7.0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "f412d50169c0a727f1a08a9bb9ca6b6ae6a65f5056c2d432872ec9d0b09f0adc",
+    "size": 3336897,
+    "uploaded": "2026-08-05T08:53:02Z",
+    "url": "https://files.pythonhosted.org/packages/da/da/7658b40ec3c35d443884144c9c37a62435a81f68b9840407df007102ee8f/nvidia_cutlass_dsl_libs_base-4.7.0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.0-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "44f7c640e6428eca16cbe9e3ebfdeee8f12fa4157431fb97f7a2cbec397724a9",
+    "size": 2844487,
+    "uploaded": "2026-08-05T08:53:21Z",
+    "url": "https://files.pythonhosted.org/packages/8b/bc/c7269d05e33fcf2a38dfe1390e2a19d4e99a1b1d6aba84867812a8c2207b/nvidia_cutlass_dsl_libs_base-4.7.0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "d01420777ac1ff22ee0c7842b6779fa58271b37c9a57cbd0bfff3eea932d35c7",
+    "size": 3327942,
+    "uploaded": "2026-08-26T02:51:32Z",
+    "url": "https://files.pythonhosted.org/packages/bd/c0/4108f126cdfc25831291d19aba121f9fd3ff61693fbfd9869c1ea276480e/nvidia_cutlass_dsl_libs_base-4.7.1-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "094579fb7700336a8d7e532c154777e99f1bbd5f54ec82cb9537a3584add9fe8",
+    "size": 2832694,
+    "uploaded": "2026-08-26T02:52:01Z",
+    "url": "https://files.pythonhosted.org/packages/83/0b/c725327eb2849efcf3de75e9f9c8cf643c43b1058c6e74dea6795a855b5b/nvidia_cutlass_dsl_libs_base-4.7.1-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "298e73ad0f1b0484e4b8438e9daae38732a6cadc9f4023475e5b0c2868985aba",
+    "size": 3329790,
+    "uploaded": "2026-08-26T02:52:26Z",
+    "url": "https://files.pythonhosted.org/packages/09/34/5a5436f21cf59e156b32da0d8021740ef9c87700ef6c10af317647edd5b1/nvidia_cutlass_dsl_libs_base-4.7.1-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "431e3648b84ad4a81a8d3b1fa7e445326cb5a524e64f6c22b4d191a76455bdf9",
+    "size": 2834334,
+    "uploaded": "2026-08-26T02:52:51Z",
+    "url": "https://files.pythonhosted.org/packages/db/4e/633b96c28c31550ff64ca47287614bd9355f7e0d154eb3eecf069ffabac3/nvidia_cutlass_dsl_libs_base-4.7.1-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "e86c55a5010a7edfc067648a75cb29d0c5bd67d75210168cf507b0d0e4d15ba7",
+    "size": 3329548,
+    "uploaded": "2026-08-26T02:53:14Z",
+    "url": "https://files.pythonhosted.org/packages/9f/6e/5d3f67caba70fe9a5cc21b845d2be35d88049da536185196a2644b0d461c/nvidia_cutlass_dsl_libs_base-4.7.1-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "c2b67dacabfc905e4d132784fe4848647f40b0b97b1cdde3ce4a482642536b84",
+    "size": 2832971,
+    "uploaded": "2026-08-26T02:53:52Z",
+    "url": "https://files.pythonhosted.org/packages/55/b5/af332a4dbb0dba45828994d9789d1969dfecca006a6221cd8b92e4825d3f/nvidia_cutlass_dsl_libs_base-4.7.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "06658e691eb1047c83be48ba501bf73f2ea7ecdd8c1ee5f9f26db587908e43ed",
+    "size": 3329437,
+    "uploaded": "2026-08-26T02:54:17Z",
+    "url": "https://files.pythonhosted.org/packages/d2/cb/7b9b9383404e0b0d7d42640f99f50b0c4032ac105509360263a816775a44/nvidia_cutlass_dsl_libs_base-4.7.1-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "61097c5c355e1e42f8531efd4e8ead0ba61ae1ab6b0b9acfcbf2ca665b3dae5a",
+    "size": 2832969,
+    "uploaded": "2026-08-26T02:54:45Z",
+    "url": "https://files.pythonhosted.org/packages/da/cd/14545cf33b22a0ddeaa7486d49fdfe278d1fd95e0c9ab3e3e5c8202044ab/nvidia_cutlass_dsl_libs_base-4.7.1-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "36192b4d0f72c4f47b39def20f4fda71058005617b7204395570768827524982",
+    "size": 3330052,
+    "uploaded": "2026-08-26T02:55:09Z",
+    "url": "https://files.pythonhosted.org/packages/86/3f/862ce2fe87938167e9c603a484f0310cfa023cfce670c363730c2aca0c03/nvidia_cutlass_dsl_libs_base-4.7.1-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "0776506f666e1c6834a8a9195ef20299733ae013d234726829565be5d8509942",
+    "size": 2833044,
+    "uploaded": "2026-08-26T02:55:26Z",
+    "url": "https://files.pythonhosted.org/packages/6e/95/e1a150a9c212ed59e3b4726171cbda746b4f6bfc1a7a9e0b2ec7c1d4749f/nvidia_cutlass_dsl_libs_base-4.7.1-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "93880e666f17513d5878f3b2ee76e9177a0acd59673dd27cb2c34dbdf5fe89f0",
+    "size": 3338184,
+    "uploaded": "2026-08-26T02:55:46Z",
+    "url": "https://files.pythonhosted.org/packages/b7/07/e56e96b31cbbca7c31aba09862c778baac684255a076c0bb0ee679563930/nvidia_cutlass_dsl_libs_base-4.7.1-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.7.1-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "115608a7a514309e5a8448c6421a8597217c58760a3cadf2b781b37dd7c4d821",
+    "size": 2845972,
+    "uploaded": "2026-08-26T02:56:08Z",
+    "url": "https://files.pythonhosted.org/packages/88/0a/58c94945aaf722f7cccecfab239248784ad9be841a04894dc103fd65645e/nvidia_cutlass_dsl_libs_base-4.7.1-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "f6a30ced0fbe961a839603561a03f9fa0b00834b4678301aa8da420774a5cead",
+    "size": 3551700,
+    "uploaded": "2026-09-21T03:20:53Z",
+    "url": "https://files.pythonhosted.org/packages/6b/37/3c8eca872fbc747aa1e5da701f7a7e2da18ab9f18e44e4fec445b4b17f31/nvidia_cutlass_dsl_libs_base-4.8.0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "4d163033400ac9cdecd2b6bce8063402076c069e8d635dbc4c48d05d072f8f28",
+    "size": 3050149,
+    "uploaded": "2026-09-21T03:21:17Z",
+    "url": "https://files.pythonhosted.org/packages/ca/85/75cb04902034d2bb61508b726a76fe1f31d38852450c694de624cc31d5d3/nvidia_cutlass_dsl_libs_base-4.8.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "76d0b57505907bd9f718d7f2b15ba38121b04e00661e66dfb9c2cde473d9373d",
+    "size": 553975,
+    "uploaded": "2026-09-21T03:21:40Z",
+    "url": "https://files.pythonhosted.org/packages/10/b0/ebad428375be749d8aa80747626992e9e3e4a4b28809244d68c4a0579ab6/nvidia_cutlass_dsl_libs_base-4.8.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "04de038e0af658b644421c4df4c78f161a1d3c2cf9e5bcdff63b24c727dcd95c",
+    "size": 3553390,
+    "uploaded": "2026-09-21T03:21:59Z",
+    "url": "https://files.pythonhosted.org/packages/ba/03/cb09bad2c3ff82e3f42272b82e2953d12160f9457b5244427c313117374d/nvidia_cutlass_dsl_libs_base-4.8.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "ce3aec4c37b68880e85a7f3f763f8fe4d0503f49516cc855c80012e0fadf92e0",
+    "size": 3051828,
+    "uploaded": "2026-09-21T03:22:32Z",
+    "url": "https://files.pythonhosted.org/packages/9e/ac/81f4d08ca7f15f42cd1abac37b909ed0ecac1a56375bb88cc2ff03254360/nvidia_cutlass_dsl_libs_base-4.8.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp311-cp311-win_amd64.whl": {
+    "sha256": "fa0c5017d8af462fa40dbb01d6d89defa013ac0508ef2e2339227b83b109f0ca",
+    "size": 553975,
+    "uploaded": "2026-09-21T03:22:54Z",
+    "url": "https://files.pythonhosted.org/packages/af/2d/5bfae6e845e17942efc14ea2bb86589dd6825d679f26aa24dc7aa960d199/nvidia_cutlass_dsl_libs_base-4.8.0-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "3affcaefb59a976ff5195dd2bff4c13594233cb4941540b74e372b63e497d3f2",
+    "size": 3553268,
+    "uploaded": "2026-09-21T03:23:16Z",
+    "url": "https://files.pythonhosted.org/packages/21/59/99fa03da9ace3048379601cf090a629c8d7df3ed33a4fa284848080e342d/nvidia_cutlass_dsl_libs_base-4.8.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "5bdc80989b0fbbac3d58960057e74e2ce8676fafa76b852d9422b9c4b9b74bdd",
+    "size": 3050530,
+    "uploaded": "2026-09-21T03:23:37Z",
+    "url": "https://files.pythonhosted.org/packages/12/1c/2f7a13626af1edfefb5ad69234d47e3b212064a42ad2e6db59351b5ae002/nvidia_cutlass_dsl_libs_base-4.8.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp312-cp312-win_amd64.whl": {
+    "sha256": "f3ae1fc18c1353e329dc481a4010e7f738746745a20d6badea2e6035d1493c9a",
+    "size": 553975,
+    "uploaded": "2026-09-21T03:24:01Z",
+    "url": "https://files.pythonhosted.org/packages/70/fc/b17e40e75a5b120c37a67ccc41f0b596da0e0b0af90112beda4321b5a3be/nvidia_cutlass_dsl_libs_base-4.8.0-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "4d26dd2848b2fa03954151cfd6da92b79e2f4175d87f4d661eedc77c36b7a054",
+    "size": 3553164,
+    "uploaded": "2026-09-21T03:24:22Z",
+    "url": "https://files.pythonhosted.org/packages/bf/26/42c965639d659e2092087a176579ac3682da3007f6e1f8cd70a7d4be1615/nvidia_cutlass_dsl_libs_base-4.8.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "5e36773748f5a8061afe999264f1c3dccc5ff18ec9548a9c769d8e72632c8b00",
+    "size": 3050412,
+    "uploaded": "2026-09-21T03:24:53Z",
+    "url": "https://files.pythonhosted.org/packages/74/a0/876b645cfa98137a1db319b549cc36b416d006ac352eaba5f2b2e292cf65/nvidia_cutlass_dsl_libs_base-4.8.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp313-cp313-win_amd64.whl": {
+    "sha256": "49bdb4ac523fb8e618c485c42c451ccc99a2664a6a6996ac64627fcc35a6948c",
+    "size": 553975,
+    "uploaded": "2026-09-21T03:25:15Z",
+    "url": "https://files.pythonhosted.org/packages/61/dd/183be799302275a7e978438b58bbb61af2e1748c60ffeb407410d3604394/nvidia_cutlass_dsl_libs_base-4.8.0-cp313-cp313-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "752f1715d50a4af4704aa2f199986b99653b40dfb574dd0c6aa5cf264dddc800",
+    "size": 3553854,
+    "uploaded": "2026-09-21T03:25:41Z",
+    "url": "https://files.pythonhosted.org/packages/b1/20/5720c14f147559b5c6eea59971543e4ef81b3861da16d5618051f638c008/nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "728abf1bc065fa950ad4f4506928300d7e32f3148312b93f83f3f2e8f756329a",
+    "size": 3050483,
+    "uploaded": "2026-09-21T03:26:03Z",
+    "url": "https://files.pythonhosted.org/packages/d1/d2/22980e2fded6fb7232b027fe1afb1a93a4b999cba293deeaf188f007e48e/nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314-win_amd64.whl": {
+    "sha256": "25f8b98c4d42f3a41c131556616827d49c619a7a79e4884c3e36d15048cc9062",
+    "size": 554030,
+    "uploaded": "2026-09-21T03:26:22Z",
+    "url": "https://files.pythonhosted.org/packages/1a/9f/f9402062be3f2f8f6194b9b2a0b27a7ef8ce42487236b267868c87b314d8/nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "c137f5b1df0eba5c3bd64f49a2b72ac1748a371c7a75bd461ce4b8602fcced25",
+    "size": 3560846,
+    "uploaded": "2026-09-21T03:26:34Z",
+    "url": "https://files.pythonhosted.org/packages/76/b4/79d87535b14f923b14cf6f45557383f7ec70aa0b02c50b1552e31320a506/nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "0c9759725b5e3967606bcaa8f28d7218729fed5f90cbb73fdac96802802f1408",
+    "size": 3063843,
+    "uploaded": "2026-09-21T03:26:58Z",
+    "url": "https://files.pythonhosted.org/packages/e8/f2/f1d639c23bf4cb6f1ea483431e6a0ab6aa46bbd6e3b6a17a11ae87a6f713/nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314t-win_amd64.whl": {
+    "sha256": "8701b91be993b621d892796fa252aa9b63cb75fb5a7fe894536fe132b57d554e",
+    "size": 554033,
+    "uploaded": "2026-09-21T03:27:20Z",
+    "url": "https://files.pythonhosted.org/packages/d9/8a/d57c812b47551eae2c99d40a8b86483083875fe96cfc21b1593c3f1df1fa/nvidia_cutlass_dsl_libs_base-4.8.0-cp314-cp314t-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "5370f1336ede03f4ea1f922165ab2e4912da5cf08e97a3206afd65c7dd1dc982",
+    "size": 3448925,
+    "uploaded": "2026-08-26T10:20:29Z",
+    "url": "https://files.pythonhosted.org/packages/3a/e2/1e9b2aa7c4fb0f6228eb4df6efe841375c5d3350e88ec34f66cd48ac18e2/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "8e7d298bb7a1e4c5bb106ef54d57df136ea005070200e4f0a41a2abc0ceb0bf3",
+    "size": 2940568,
+    "uploaded": "2026-08-26T10:20:52Z",
+    "url": "https://files.pythonhosted.org/packages/6b/25/a8c1ed72bd673dc060e282a98327ae2b59bcded82a29d5a7fa768157cca7/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "8de41076775bec8d858a142984ea8b6018faf8876a4b68605026f78724bc142d",
+    "size": 3450629,
+    "uploaded": "2026-08-26T10:21:14Z",
+    "url": "https://files.pythonhosted.org/packages/1f/89/936bd0ce077d85affa829d6c825578f8fac65ff3a0b226dd5e0ef057d8d9/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "0042553d809c04e6c74fc51389d2d78d63f505edcd5c09efc48d525591090233",
+    "size": 2942380,
+    "uploaded": "2026-08-26T10:21:35Z",
+    "url": "https://files.pythonhosted.org/packages/99/32/a6c3acb7883752d3ee1d67b5cac712faec179b44216bb0392f5e5f4367cc/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "ab4996d961c4ce69aae71af36ef3d77e3b5e559351208c223290f0b52c25ff48",
+    "size": 3450409,
+    "uploaded": "2026-08-26T10:21:51Z",
+    "url": "https://files.pythonhosted.org/packages/57/44/6dd69ce88e7a9041fc31e17e14f6b57282e22b99863d1b7363da2a21834d/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "673beec61a14f122c6930163e8830adecfe88044fe4998f69974b2ff882a01c7",
+    "size": 2940828,
+    "uploaded": "2026-08-26T10:22:31Z",
+    "url": "https://files.pythonhosted.org/packages/b0/83/7128d78a07b2f3acf73057d92396787417e175ecf7726bfbca125360a9c9/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "45d4cb1714eec7ae65d5ed9fab7825baa536a0b7290726f977b9a51a9c2aa8e0",
+    "size": 3450230,
+    "uploaded": "2026-08-26T10:22:44Z",
+    "url": "https://files.pythonhosted.org/packages/83/38/4c11a8e8ae7669748de5061f3d2d1ed943ba35c8a8fee9e09f988d6f97b0/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "00ff4a95cf743d370f1ddfd66d3bb22d9add9e0e43e419ff85b98bc59983c625",
+    "size": 2940908,
+    "uploaded": "2026-08-26T10:23:07Z",
+    "url": "https://files.pythonhosted.org/packages/69/24/3c3fba9b030c8ca35e08ebd7735ac34de0f621c7b39981044c32a88fe491/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "7407e03be07304a6625a41d8f3959b398dad4d9e9b475461b18e64984f478a54",
+    "size": 3451033,
+    "uploaded": "2026-08-26T10:23:30Z",
+    "url": "https://files.pythonhosted.org/packages/a3/c0/4ca348c5c73b1a51cc22a81784313783068a44de6da1bd123e3038bfd4f7/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "3b3679328ba94d7880dac5001c287719ef0b477fb8bc03a0790683cf7f46ad4e",
+    "size": 2940940,
+    "uploaded": "2026-08-26T10:23:48Z",
+    "url": "https://files.pythonhosted.org/packages/55/3e/e82f6df679375d54ea1863be4b5915fb2f93312dfe21e64ad79ac2ce8ffd/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "0ee1c715fb2d4217b9fc69a9125cde06bb75f958dbb989b005477e9c02a926d3",
+    "size": 3458454,
+    "uploaded": "2026-08-26T10:24:04Z",
+    "url": "https://files.pythonhosted.org/packages/0f/49/fcaa882d4c2a32050e644f1c86aae9ae0f9d9f61a3abc2374510c249d89b/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "6de59175bdd8c09190b7a11ba2447aad43b084485c7f9899eaf946bb8aeeaf25",
+    "size": 2954459,
+    "uploaded": "2026-08-26T10:24:24Z",
+    "url": "https://files.pythonhosted.org/packages/2d/57/5e1dc136a9ecc657760823d5a6a5e34372ed3b861cd0f4f924b06624a95c/nvidia_cutlass_dsl_libs_base-4.8.0.dev0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp310-cp310-manylinux_2_28_aarch64.whl": {
+    "sha256": "81b8ac34569a9c5cbc78c130e1d3b41a73e7166792d45a40ebf27fb898155247",
+    "size": 3551736,
+    "uploaded": "2026-10-16T08:37:18Z",
+    "url": "https://files.pythonhosted.org/packages/68/f1/a565dc1cfbac621c51ef745ba09214d853a5dadafc1db41f8d7721784ef4/nvidia_cutlass_dsl_libs_base-4.8.1-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp310-cp310-manylinux_2_28_x86_64.whl": {
+    "sha256": "22643a9fc530465ef0917101d20f838f341499452af24caae8ce060fe6cc92fc",
+    "size": 3050185,
+    "uploaded": "2026-10-16T08:37:40Z",
+    "url": "https://files.pythonhosted.org/packages/ec/d7/9a5eb56a1182fa6c0cfc303e223724f65a277a86a8b7bda6614f61ea34da/nvidia_cutlass_dsl_libs_base-4.8.1-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp310-cp310-win_amd64.whl": {
+    "sha256": "d6f19f6e130eb46ab4ab032c700225d957e99914e34ce366ecca75a94275a6e3",
+    "size": 553998,
+    "uploaded": "2026-10-16T08:38:04Z",
+    "url": "https://files.pythonhosted.org/packages/d3/5f/1c0e28386d7bde524c6b95d8b8bdae1730c1655110d20f2232804d3f1dfb/nvidia_cutlass_dsl_libs_base-4.8.1-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "8d51bae072ed83cf559a8a28335d40eb40f1fef5e0511c405d9e1da6fd2b1320",
+    "size": 3553426,
+    "uploaded": "2026-10-16T08:38:22Z",
+    "url": "https://files.pythonhosted.org/packages/a9/7a/542f4e764e9b1d1c695a6835f1d43df6cc7cf6051d01499db40d6bc63f5e/nvidia_cutlass_dsl_libs_base-4.8.1-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "04f60d4815d40b8588dc12bc58572923619f1b9547936195e80634a9468c0fb2",
+    "size": 3051864,
+    "uploaded": "2026-10-16T08:38:47Z",
+    "url": "https://files.pythonhosted.org/packages/10/e5/ec9d372f2afab57a751df86e0fc1db88ddd69eecfb68adc12536deaf2854/nvidia_cutlass_dsl_libs_base-4.8.1-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp311-cp311-win_amd64.whl": {
+    "sha256": "ec9f23be0e64adadac3e5b0aaea3c27511fc6bfce466707e8fece1a1f5c13189",
+    "size": 553999,
+    "uploaded": "2026-10-16T08:39:07Z",
+    "url": "https://files.pythonhosted.org/packages/51/3e/3de53587e6850dc831efa2f8457fd1178006a091076cdafe3200f1984ba0/nvidia_cutlass_dsl_libs_base-4.8.1-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "c6312f8b2f1aadd959a0276daf3c4bacc05c783c6ea1119859ed4ebd3c07e3b1",
+    "size": 3553303,
+    "uploaded": "2026-10-16T08:39:31Z",
+    "url": "https://files.pythonhosted.org/packages/b1/da/541743caf57efb1256ef9355bb69e80c0f116417d219140a840c5629cf8d/nvidia_cutlass_dsl_libs_base-4.8.1-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "ac2fd8c7fa3d6ded00917fa7cba8686061005da8c4703c6a29e03c1504543909",
+    "size": 3050567,
+    "uploaded": "2026-10-16T08:39:52Z",
+    "url": "https://files.pythonhosted.org/packages/28/97/d8212f685544dc7208d78186128dc8a454158b1817a76b34d25392b9f910/nvidia_cutlass_dsl_libs_base-4.8.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp312-cp312-win_amd64.whl": {
+    "sha256": "4a3d2d6f2db309fcc736566f7f674caacfb98c74cceaf053cd37992406bdc822",
+    "size": 554001,
+    "uploaded": "2026-10-16T08:40:13Z",
+    "url": "https://files.pythonhosted.org/packages/fb/2c/4b03d92f9cc12dc43b4c43dc9ad4ed8d1ea03d36bf3ea08d68efac2c43d6/nvidia_cutlass_dsl_libs_base-4.8.1-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "7bc199a0244176849b1a971cbc37fc4164f70b7121a7b426c9c42bdf2403cb19",
+    "size": 3553199,
+    "uploaded": "2026-10-16T08:40:37Z",
+    "url": "https://files.pythonhosted.org/packages/58/6a/2fd5e9d6953987aa1376b554a951b125fc34a3ca26d5df3948e4623c61c6/nvidia_cutlass_dsl_libs_base-4.8.1-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "334d8b219ff9504479e50ef86fadaa5695a11f21a87e5c87a75354b0d6ba10fc",
+    "size": 3050448,
+    "uploaded": "2026-10-16T08:41:01Z",
+    "url": "https://files.pythonhosted.org/packages/ba/ce/11f39803f91cd9c44011abdeea0807b305e9394669ce5a70a9d9a94a9f90/nvidia_cutlass_dsl_libs_base-4.8.1-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp313-cp313-win_amd64.whl": {
+    "sha256": "d093fe25c6d75fac44c1dac6a307fc1f7c83103a00e86ababa3a8e747ecd3fda",
+    "size": 553999,
+    "uploaded": "2026-10-16T08:41:18Z",
+    "url": "https://files.pythonhosted.org/packages/91/85/fd2fbfcbfae82f30fcb27778e5627769f8b41338f6d6e062b8d89a111ba2/nvidia_cutlass_dsl_libs_base-4.8.1-cp313-cp313-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "e84b1ca6a138a4f462b40ba0554b017fbced3b6e825333512d9e1b01d6518f89",
+    "size": 3553888,
+    "uploaded": "2026-10-16T08:41:43Z",
+    "url": "https://files.pythonhosted.org/packages/1e/e2/f30ed70cdd5276871f390b5a9db6831ecec42d530013a3cafdb15bce0692/nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "16941a44d4e8a7633dbe66d3e5b64ed4c136134bf14fd57db84cbdf57092e72b",
+    "size": 3050519,
+    "uploaded": "2026-10-16T08:42:06Z",
+    "url": "https://files.pythonhosted.org/packages/41/ec/f0d11a7ca73cd973acc44f957db2cc8a63b09d2485ac851d74ed2b6b490d/nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314-win_amd64.whl": {
+    "sha256": "4f6fbb14a8ceeb4ff269be21566b42801cb47343b07fd76c07d9d9da964b5fcf",
+    "size": 554059,
+    "uploaded": "2026-10-16T08:42:26Z",
+    "url": "https://files.pythonhosted.org/packages/92/6d/99b64ff6bf4cd494a8e87efbbbbb93b55887fc09eef3f9309127c96127af/nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "d7124b03a7d6d5a88c8e3ba12842db769a1fe79b6b6ad611991650e25cbcb616",
+    "size": 3560882,
+    "uploaded": "2026-10-16T08:42:51Z",
+    "url": "https://files.pythonhosted.org/packages/b4/22/27dcdb102b0f225832cae1ee2c706b62b9ef9646030377fe7311814a6664/nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "d3cba2ee3f2a7cfa130afefd1ae9361f1b0d199a54664e4ae3e8a6ec5d90d009",
+    "size": 3063878,
+    "uploaded": "2026-10-16T08:43:14Z",
+    "url": "https://files.pythonhosted.org/packages/5d/20/0138028f1e5527c2884d1fa7c334b0e92b8847212a7570266896d897c010/nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314t-win_amd64.whl": {
+    "sha256": "cc66cfbed72e8f126ff774a667638a3bee180efe7c42ff136564722720464a2c",
+    "size": 554059,
+    "uploaded": "2026-10-16T08:43:32Z",
+    "url": "https://files.pythonhosted.org/packages/d1/1e/f28fcf973c0ffbbc36d64436958dc8a79c0283ae52a753025394fecb35a3/nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314t-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.9.0.dev1-py3-none-any.whl": {
+    "sha256": "64ffa8f1f4e715b4539d0a1ce209a0083b915af188a54c98c4164086b8222320",
+    "size": 591897,
+    "uploaded": "2026-11-16T08:55:08Z",
+    "url": "https://files.pythonhosted.org/packages/4d/93/b6084a7b9bfe320661df9d588bcebe281b7d4e7af3f8aa17e7a270635c4b/nvidia_cutlass_dsl_libs_base-4.9.0.dev1-py3-none-any.whl",
+    "yanked": false
+  }
+}

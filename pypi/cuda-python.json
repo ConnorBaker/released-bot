@@ -1,0 +1,2382 @@
+{
+  "cuda_python-11.5.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "65d81c1d189dd20ba0f5fdc0008d998a67415aafe3f2bf16d5b6cc00ae7318fe",
+    "size": 13442896,
+    "uploaded": "2021-10-21T01:47:39Z",
+    "url": "https://files.pythonhosted.org/packages/b5/e4/52ce358ac17cfffaa15352a43009be76ec1017d7c6c317424302fb9c6084/cuda_python-11.5.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "c3e5f8140f4a81c5d8d0feea1f312dc8abd302a47a450da61419d6d7eba544a1",
+    "size": 13596266,
+    "uploaded": "2021-10-21T01:48:03Z",
+    "url": "https://files.pythonhosted.org/packages/d9/0b/5c12621dd9fbc4fdf98e69e7870a02387a2f97e24d5093596edc62e1cdd4/cuda_python-11.5.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "1041fc2727410952a9406353191cedae9f621cc99c70b7394d71194e57389d99",
+    "size": 13575212,
+    "uploaded": "2021-10-21T01:48:23Z",
+    "url": "https://files.pythonhosted.org/packages/6b/db/ed6634fbd7814ba0da54d07caeeb259651360473aebc4a1c19a1abb81cd1/cuda_python-11.5.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp37-cp37m-win_amd64.whl": {
+    "sha256": "6659cc29804c93808c80adf79b13aa78117d5e38d953c3cd016e7c4c62cae8ee",
+    "size": 6736771,
+    "uploaded": "2021-10-21T01:47:06Z",
+    "url": "https://files.pythonhosted.org/packages/37/99/61b7180ea56c7fe45ac28a6e41556949b2ce4ccb98f5cf47c7f1eb53c43a/cuda_python-11.5.0-cp37-cp37m-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "482cc35a6901120e8e3f111a1047155bae89cb871c6269d9178309d8daaac13b",
+    "size": 14119079,
+    "uploaded": "2021-10-21T01:47:41Z",
+    "url": "https://files.pythonhosted.org/packages/bb/eb/331685c73493a82194585647d4b2a676ae0df1e7b515de40f1ce6cec9979/cuda_python-11.5.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "ed18c0be940bd2217b95593b36d2eca2596520ec60f418a98411892d95943f92",
+    "size": 14358459,
+    "uploaded": "2021-10-21T01:48:05Z",
+    "url": "https://files.pythonhosted.org/packages/33/2c/acdb8bbcd408d24d2c84177735cb9af2196497192fede0e8772077e430e8/cuda_python-11.5.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "56e36fd0a89f40dbc3f777c513b6fbe554011bc9713bfa3b2e7454ed2de471c7",
+    "size": 14245851,
+    "uploaded": "2021-10-21T01:48:26Z",
+    "url": "https://files.pythonhosted.org/packages/a6/25/7d0ec59b3a3c37638362359f079557c3bbce60fdedcfd7ca07041d6fa828/cuda_python-11.5.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp38-cp38-win_amd64.whl": {
+    "sha256": "694b65aff309feba2dfec562be9a59452ea459424d8bf7425adf487f04df386f",
+    "size": 6604370,
+    "uploaded": "2021-10-21T01:47:07Z",
+    "url": "https://files.pythonhosted.org/packages/67/96/41291d775008c596f369a9fee6616044a8031cb1e2a19a71e46bc5e286b2/cuda_python-11.5.0-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "c1ea4a998590d6e50be9dc629f60e0b68a027d89ba11eca0d2a29b3a7b0bba3e",
+    "size": 14352956,
+    "uploaded": "2021-10-21T01:47:43Z",
+    "url": "https://files.pythonhosted.org/packages/eb/f2/4d96f5047624e9a10f05f40aae4eca3f5bf11d716b23901e7adde1973087/cuda_python-11.5.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "6bbf24e345ced58952129a65dd9897d0d91eb0daedee8992b4499f349f0c60cc",
+    "size": 14594451,
+    "uploaded": "2021-10-21T01:48:08Z",
+    "url": "https://files.pythonhosted.org/packages/04/77/cd79b020dbd4952329f383768792f99dbb93621d5e7e4afa1a0edfc9224b/cuda_python-11.5.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "9da20f98d6a015526cb29c748acd97745c6de15314399922984338e534f220d9",
+    "size": 14477214,
+    "uploaded": "2021-10-21T01:48:28Z",
+    "url": "https://files.pythonhosted.org/packages/46/00/66d29a8fb9e03f7e760790fc5218b6ff06c41c43c34866f431ab9572af28/cuda_python-11.5.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.5.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "bc4037b9f3268dd4d265d89223c14dbd62c05fbffd64fa492934841d2d58886f",
+    "size": 6558530,
+    "uploaded": "2021-10-21T01:47:09Z",
+    "url": "https://files.pythonhosted.org/packages/a1/72/5337146a92519e78c7e656053123e33c346671f0c747c6837893112743f1/cuda_python-11.5.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "5078df8a93e1b4f591a1c08101584787f13ba550eeffddd66720ef0f5b3d9115",
+    "size": 16332386,
+    "uploaded": "2022-01-13T20:21:25Z",
+    "url": "https://files.pythonhosted.org/packages/98/28/a9b7e5798b0c898ff92a1b763b76b0bf6230ea6e811ce95992d410e655ea/cuda_python-11.6.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "c7f0a8fd7e1cc2b93dcbd240470070fbb7801735c6d5b01afe9aa5df6b264cb8",
+    "size": 16618480,
+    "uploaded": "2022-01-13T20:21:27Z",
+    "url": "https://files.pythonhosted.org/packages/a7/00/1f4eb7ffc12abb792d79c57fb2727b250ec517dc4200b0ec75ee74f6d20c/cuda_python-11.6.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "3c24bf499a555865e72600b276145667b4c1541c481d72d0795f63a14088b09a",
+    "size": 16448309,
+    "uploaded": "2022-01-13T20:21:30Z",
+    "url": "https://files.pythonhosted.org/packages/be/62/34d0ff3b905708bd79232878f91f836cd8850a45e07f48cdff552674e1ab/cuda_python-11.6.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "9a62916cf465a6b6552cfe148e1d458d8641c90c2184bbf8e6b14b89647c538c",
+    "size": 7066685,
+    "uploaded": "2022-01-13T20:21:31Z",
+    "url": "https://files.pythonhosted.org/packages/ae/cd/ffeed3300714b472fa8b657cd4affb31706ffba81d3129368c1dd40e5851/cuda_python-11.6.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "4cdbe5e7ddbc7deda24914bd4bda1a57912dbdc9e7621d553f1f1379b4588965",
+    "size": 15175739,
+    "uploaded": "2022-01-13T20:21:33Z",
+    "url": "https://files.pythonhosted.org/packages/ba/5e/7a2cb1f40ebee8896084a23cfb15fe04a7ae3f1c80816239cc6e83541f78/cuda_python-11.6.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "474232d7ed76f03c9ca55ee18c5cb9fea904f601fe8598cfa25ff3e70cb505b5",
+    "size": 15421768,
+    "uploaded": "2022-01-13T20:21:35Z",
+    "url": "https://files.pythonhosted.org/packages/17/69/cd2a9edbc78d79c76618ed9da1a486e32a7dccff949056d6b2e8feb5c9b7/cuda_python-11.6.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "0f22c9fa908c73aec54f279f6c4a225b78879c7ea5d3ac9a299bf29f359ae4fc",
+    "size": 15365787,
+    "uploaded": "2022-01-13T20:21:38Z",
+    "url": "https://files.pythonhosted.org/packages/15/f1/f72a32f13ccd1fdde02687101999aac22bff6d07b977a4ec3fc897450d1a/cuda_python-11.6.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp37-cp37m-win_amd64.whl": {
+    "sha256": "feaf7f837c9b7b84fa028aa21c730b11d83569173bece6ad88bd27c260696c95",
+    "size": 7374566,
+    "uploaded": "2022-01-13T20:21:41Z",
+    "url": "https://files.pythonhosted.org/packages/1c/27/f04dedf0220f15f89fa85404f4f002e8b46b8930231cd9c9480d35480436/cuda_python-11.6.0-cp37-cp37m-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "249aa18feececa5184a7235db3d80decc5d27394e94fa65acfe7af96cef8395d",
+    "size": 15961882,
+    "uploaded": "2022-01-13T20:21:44Z",
+    "url": "https://files.pythonhosted.org/packages/64/a3/85319273ff0c5cf5d6063f02643692f94ed2842d7a1476b4ea70d0172011/cuda_python-11.6.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "bcf417bb5a351a73521dd6f8d6cc2e9aadfca2232213396f92afd9dd17603144",
+    "size": 16268949,
+    "uploaded": "2022-01-13T20:21:46Z",
+    "url": "https://files.pythonhosted.org/packages/d5/8c/de9edcb4b4352d46e7643af53dd904a52d20a6a3c917776766f904226202/cuda_python-11.6.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "2c40d516dabfa679c6cbbf106796effe1434f965e278f9679e390ab2e8e93c3a",
+    "size": 16118979,
+    "uploaded": "2022-01-13T20:21:48Z",
+    "url": "https://files.pythonhosted.org/packages/bc/67/1455d03769f02c17ee43b06201a32bd23dc62e90547ff855fbb3d6a72af6/cuda_python-11.6.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp38-cp38-win_amd64.whl": {
+    "sha256": "9c0f2257ce37f863c72260149d6ba5107f12d9c484f264085ef9b7b82285ab8e",
+    "size": 7243975,
+    "uploaded": "2022-01-13T20:21:49Z",
+    "url": "https://files.pythonhosted.org/packages/91/30/5f064e024f09d0ab59867052d59e0dbbfa8fa98bc6804bf6e4aae9eaf112/cuda_python-11.6.0-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "6c87e913cd9a3b75f510182ed2c4f3b38d26d966e1a997dbb3c84400718e4816",
+    "size": 16264620,
+    "uploaded": "2022-01-13T20:21:51Z",
+    "url": "https://files.pythonhosted.org/packages/03/75/5e81d5a711c9d27a894d8ceab9b92450d4738774529a1c3e4c9e08254d85/cuda_python-11.6.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "eda1c58990e235b26b0ac9582aee261774232ec408f104b306a120e410c23d00",
+    "size": 16551752,
+    "uploaded": "2022-01-13T20:21:54Z",
+    "url": "https://files.pythonhosted.org/packages/f1/56/28bf8504d1af64547f1eeaefc69556a084075b088d5a5edc95a3cceb1e1c/cuda_python-11.6.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "f5c819c2896d6e7ff4ced4023ca71f67f85e6511b4e9d0a8e0d4a266d8c887bd",
+    "size": 16400351,
+    "uploaded": "2022-01-13T20:21:56Z",
+    "url": "https://files.pythonhosted.org/packages/6e/52/404a415fad09e12ac394349f56acd73a285c4a2ea9ee1478d196a7c3b504/cuda_python-11.6.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "00b13cbc98371b96890aff7fb9a72aa5713978657cf58997f13c297d018eb351",
+    "size": 7156150,
+    "uploaded": "2022-01-13T20:21:57Z",
+    "url": "https://files.pythonhosted.org/packages/9c/30/688d55ed945a92bf32e647f15c014db09d04870c2a983dd9287587e234fa/cuda_python-11.6.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "0a178c9ea076ee0a2bf20d900314629161e00bb07681ec10c9d99301682765b6",
+    "size": 16332608,
+    "uploaded": "2022-03-18T18:42:06Z",
+    "url": "https://files.pythonhosted.org/packages/8f/85/c7d4b3326fbfc36cca8deb60ed87ba02afe065e4887671e768918f5ccaca/cuda_python-11.6.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "42caca8ce9c3ff2a1ba2af90f2a75bbcdd14604ecefd355df97cb0635479cd9b",
+    "size": 16619471,
+    "uploaded": "2022-03-18T18:42:09Z",
+    "url": "https://files.pythonhosted.org/packages/b5/97/c78c9f34df1f798fb1bdda8130d39b3f1403a6c315934e5067617e2bac45/cuda_python-11.6.1-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "51b9ed5896363ff0bb1f57b3e1ed9825730edefe8ff31d333b807163bd774eb5",
+    "size": 16448602,
+    "uploaded": "2022-03-18T18:42:12Z",
+    "url": "https://files.pythonhosted.org/packages/54/dc/79470afa30a2171531dbbdd83c40d0f3c674e0d446baf5d9b53456432b5f/cuda_python-11.6.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp310-cp310-win_amd64.whl": {
+    "sha256": "a72053a64de87994fbdb4e9d010183b97f78f0d6339a36a3f83606570ee287cb",
+    "size": 7079678,
+    "uploaded": "2022-03-18T18:42:14Z",
+    "url": "https://files.pythonhosted.org/packages/ae/50/b4279dbf664163423813101199a8be809d32a86ef9a913b129b250a1cde9/cuda_python-11.6.1-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "78a1cb8afdeb05f8bde435fbb9c535a34e3a43257f71f2227239a6c98b9a290d",
+    "size": 15175899,
+    "uploaded": "2022-03-18T18:42:16Z",
+    "url": "https://files.pythonhosted.org/packages/7f/aa/4a4503fc635768e50ceed7f02634361cb9d9791d39e60937e5077d92ed3f/cuda_python-11.6.1-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "65e7f9621330563bcc391b416dc6422ac623f4d92961efae672b521f75440588",
+    "size": 15422500,
+    "uploaded": "2022-03-18T18:42:19Z",
+    "url": "https://files.pythonhosted.org/packages/4d/76/1c5de377b2ef336d9d1a5ac9d82f565908627f2fed320087aeb846646334/cuda_python-11.6.1-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "31911669809beac310327073c7f24667cbbed96ca0df1934cebe19f9ae3ddc74",
+    "size": 15365943,
+    "uploaded": "2022-03-18T18:42:22Z",
+    "url": "https://files.pythonhosted.org/packages/14/ca/6422c79c85d91593818ad9c32bac545cba76cfc4096dfb893ae74b98c58c/cuda_python-11.6.1-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp37-cp37m-win_amd64.whl": {
+    "sha256": "7a277f620680d37c17f1ab5359c1e82545337ea3e82eb734417f6089afd9a343",
+    "size": 7301433,
+    "uploaded": "2022-03-18T18:42:24Z",
+    "url": "https://files.pythonhosted.org/packages/f0/bc/99bd6a8b4929f935e84cc9dcfcc2387886cded2b04bd96fc31fafd2896d6/cuda_python-11.6.1-cp37-cp37m-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "3137e0eba88b4e926f7ecd403cd5fd802eac5a944d84f87702951287dd3a3de1",
+    "size": 15962225,
+    "uploaded": "2022-03-18T18:42:26Z",
+    "url": "https://files.pythonhosted.org/packages/ef/04/57375d2b8c3cc62842dc2333cd58365334cc61d60b48fc20e43388b2ebec/cuda_python-11.6.1-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "9fb8ef1653f6beed8c204afab38687cf73824d0b7d8a543ba538251fc88fe3ce",
+    "size": 16270034,
+    "uploaded": "2022-03-18T18:42:28Z",
+    "url": "https://files.pythonhosted.org/packages/dd/d5/dce32de6229dc97c1c757c7fd608ec35e3719157a244f7271623362183c5/cuda_python-11.6.1-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "2f4da5401f87d0cc04bf339a1b5302d0c51ebd49c24d96a0e4dc214fe01c9e3d",
+    "size": 16119078,
+    "uploaded": "2022-03-18T18:42:31Z",
+    "url": "https://files.pythonhosted.org/packages/2b/c8/b5200b8a7d8cc95752b8517cefb2a507ee9837e6ebca6914a82fb2eab10e/cuda_python-11.6.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp38-cp38-win_amd64.whl": {
+    "sha256": "a2cb1d905f192bad7384249e6f0ed32523e9577eba9505c7c34eec1598abf12c",
+    "size": 7109927,
+    "uploaded": "2022-03-18T18:42:34Z",
+    "url": "https://files.pythonhosted.org/packages/cc/89/e622267bb5dc244e92357ac709775689ddc3aaa0dcef564d3acf427b52b4/cuda_python-11.6.1-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "f8e6542ea4b526798a8bbd647c07a4c7644a18521d49678f1893aef8aaa0555a",
+    "size": 16265074,
+    "uploaded": "2022-03-18T18:42:36Z",
+    "url": "https://files.pythonhosted.org/packages/8b/de/6c3f0f29926e987696e362f9ab4a0ba841264b070843fd44de02874a694e/cuda_python-11.6.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "653d8cc5ec114b61a01bbd446928ba1842427ce66f893da5bd77eb0023010e56",
+    "size": 16552679,
+    "uploaded": "2022-03-18T18:42:39Z",
+    "url": "https://files.pythonhosted.org/packages/d5/22/71707d3587984d2a257d6c7af27abf2ef8826b5614e3e81bef2298e1b430/cuda_python-11.6.1-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "6bd9f842a95132ee199b00d4d3360621f734540b638f42068d6d5977b741bbb5",
+    "size": 16400454,
+    "uploaded": "2022-03-18T18:42:43Z",
+    "url": "https://files.pythonhosted.org/packages/eb/b3/c2f23d2c90a6fd9368b2bea464e6e9d09eaa3ed89c39d57b3643b0ee9c39/cuda_python-11.6.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.6.1-cp39-cp39-win_amd64.whl": {
+    "sha256": "16a681aa8fcf4fe84924ffd965edaf7ce555e20b5df0453bb14351933a6cd59b",
+    "size": 7084678,
+    "uploaded": "2022-03-18T18:42:45Z",
+    "url": "https://files.pythonhosted.org/packages/b8/a4/a9f9ac2c09285a820af55db11e8c711e4894782033c065e278647cd8d94f/cuda_python-11.6.1-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "df7358764041f92a5add3a2860e78906a37d9e11e357fbf426ddda8a0639cfae",
+    "size": 16240750,
+    "uploaded": "2022-05-11T21:02:14Z",
+    "url": "https://files.pythonhosted.org/packages/41/ca/df3ad26c0de3596f23f0e31da914d1206de844e3f5296f10d1e7119dcae0/cuda_python-11.7.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "905fee5359972fe49ded8e089fe4d8356f5db98161a7913863743e6b7946a702",
+    "size": 16541187,
+    "uploaded": "2022-05-11T20:58:16Z",
+    "url": "https://files.pythonhosted.org/packages/39/d0/170c8009f8a75827ba2d7e16e8fa8cb21209aff2a6989bb4aa13ba73dc9f/cuda_python-11.7.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "8ad016a74bbda7d10379d6a9219767fec1b3e82e608ffdc6ff8ca49a1c2cce5d",
+    "size": 16411270,
+    "uploaded": "2022-05-11T20:58:19Z",
+    "url": "https://files.pythonhosted.org/packages/74/77/07ce51c277204ed7ad4ada9432816ce1b6b62b83c7b2c98040e5a8347d72/cuda_python-11.7.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "9a00abeabb92f67793a419e45e5eb5552bdd178aeb166922cc35b6f8f557c0d3",
+    "size": 7178651,
+    "uploaded": "2022-05-11T21:01:08Z",
+    "url": "https://files.pythonhosted.org/packages/6b/e2/8d18550f0a8d3a7dbb50cbb291ac81854f6725bf72dca8a022962b0a902f/cuda_python-11.7.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "fbc43ac93563aa8f9c04ef86225728f86f1abf040d76ff3155d3f13b0e0c0a1d",
+    "size": 15195092,
+    "uploaded": "2022-05-11T21:01:10Z",
+    "url": "https://files.pythonhosted.org/packages/78/84/7c6f249005305d14794981089847eee18bc45517efe1fa7c22d41a8ee956/cuda_python-11.7.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "2194e6cde850f537d8a9830c4c40a163dda1f54aca486454d5a2eb2329525b2f",
+    "size": 15442522,
+    "uploaded": "2022-05-11T21:01:13Z",
+    "url": "https://files.pythonhosted.org/packages/27/5c/a41805685a4054208ff295ba128ffe9522ce118c54fa2b76a795d26b8188/cuda_python-11.7.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "8ffffdcb88f73a4a142da5e132976e7c1771bc0f8c0caa8db41b4a30010f0e62",
+    "size": 15414426,
+    "uploaded": "2022-05-11T21:01:15Z",
+    "url": "https://files.pythonhosted.org/packages/87/5b/fb96f27999eccb4b2443f2084746b230226e13ac4400eb31716912ff5768/cuda_python-11.7.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp37-cp37m-win_amd64.whl": {
+    "sha256": "fff47d66f76c4bcc810db9c36badee21e2ebe1c7cfa36735b0c79ad5e186b1a4",
+    "size": 7413737,
+    "uploaded": "2022-05-11T21:01:17Z",
+    "url": "https://files.pythonhosted.org/packages/f7/4f/18ac5d67bd81cb0a5ef01f86d5880086be05876f717f46eeb48641207dbe/cuda_python-11.7.0-cp37-cp37m-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "d6cac131e254106281443b1e8c22d8eca21a62aa19f12321d31d8f82001fb265",
+    "size": 15861143,
+    "uploaded": "2022-05-11T21:01:19Z",
+    "url": "https://files.pythonhosted.org/packages/91/16/75924d7184d5eaf4c243f5b9ce36a1e002c28fe5195aa9fd5690989bb359/cuda_python-11.7.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "71291873f2a44315f3029314031974487a73e11751db94125eb5baec4bca07eb",
+    "size": 16137943,
+    "uploaded": "2022-05-11T21:01:22Z",
+    "url": "https://files.pythonhosted.org/packages/0d/fc/48f2f1efe3e04ff076ccd3945a81be6374f435f957ac57abf07637de6dfd/cuda_python-11.7.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "b90fafb01c5856b2fbecfb468aa0d09970f84f1fb669707b678b9fc9633b7953",
+    "size": 16101086,
+    "uploaded": "2022-05-11T21:01:24Z",
+    "url": "https://files.pythonhosted.org/packages/7d/54/f9d92b6ca71f88c6f8d61d11bd77e34f587108de6d13483b543feb8070bb/cuda_python-11.7.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp38-cp38-win_amd64.whl": {
+    "sha256": "46be6ddbf7f5cbd15f42680517fff48f9ebb468685938f2b6102e722f3d05401",
+    "size": 7211794,
+    "uploaded": "2022-05-11T21:01:26Z",
+    "url": "https://files.pythonhosted.org/packages/67/6d/b382b6ec0fc6006ea0ef5315b66607043e7599901309328beda5352840f3/cuda_python-11.7.0-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "13fa8044e1dde05f2057d7b3cee5b97074534dcf6442c321dd605b8f639bc94d",
+    "size": 16185881,
+    "uploaded": "2022-05-11T21:01:29Z",
+    "url": "https://files.pythonhosted.org/packages/bd/70/fd4e57fd32c721251f57a5f61cb82ec1ef31de07cb3e09b52daa0c6a709a/cuda_python-11.7.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "c98c85ac0bc12237e05ffb6b07b24e9b14314d03b0acc761efa11a1210fa250d",
+    "size": 16475822,
+    "uploaded": "2022-05-11T21:01:31Z",
+    "url": "https://files.pythonhosted.org/packages/7f/68/54b6b37da881ca26b60a828b0bdda31c06f4cef2b6bdba6a17667b376fd7/cuda_python-11.7.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "d46b8d8158dec17e71e0696f5f834633b3c1ab6fb3b4efe725c050c5796d66aa",
+    "size": 16446466,
+    "uploaded": "2022-05-11T21:01:33Z",
+    "url": "https://files.pythonhosted.org/packages/ae/02/1dc7ddd4f730bff255f5ba75f1c142458ec78c36365f66cc670457e15582/cuda_python-11.7.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "b1c42ae3128c41baef80b96c7c50e07b0e21fe1e6e192b07b9ea23021cb406ec",
+    "size": 7183372,
+    "uploaded": "2022-05-11T21:01:36Z",
+    "url": "https://files.pythonhosted.org/packages/f0/96/241c95c2177e051dff828f79a8a89be73278986f91c0e324bac59a5fb95d/cuda_python-11.7.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "84ee14dfcdcfa0fa3bb8f52e8d2a55f3cb812d482b4efa0b7b0a0100f17c64d5",
+    "size": 15908705,
+    "uploaded": "2022-06-29T22:05:00Z",
+    "url": "https://files.pythonhosted.org/packages/88/3f/711f7e11cb9400d14ffd90313e0711e6c2de38ae64fac3761cf488bdb37c/cuda_python-11.7.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "09c69b7262534e3399f4191670ea14386cb57a4d90bdb174e6e5f4c46b74a850",
+    "size": 16196275,
+    "uploaded": "2022-06-29T22:05:03Z",
+    "url": "https://files.pythonhosted.org/packages/4f/8b/6b2e6ab22bb6338567255fc64f2a467dd478fdc9df7d7693bcba0f4d591c/cuda_python-11.7.1-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "97d66142c39e4291cb45b4de2b00bb05c2f5e41497aee0931e3775c1861d94a3",
+    "size": 16110774,
+    "uploaded": "2022-06-29T22:05:05Z",
+    "url": "https://files.pythonhosted.org/packages/6f/c7/0fcb3eff882fd84ef8a61a466e4100e5a2033cfc7ba72a6a7bce17d61859/cuda_python-11.7.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp310-cp310-win_amd64.whl": {
+    "sha256": "9b79da3b05dcdefbe10797ec8580f7ab77b93173151b77e11e8b92e80d3ad344",
+    "size": 6685031,
+    "uploaded": "2022-06-29T22:05:07Z",
+    "url": "https://files.pythonhosted.org/packages/f9/b6/3eb1369c9e8467765b08101a64db468c2a3787aa69a3f4832038c7f89963/cuda_python-11.7.1-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "2aa024e61e7dc464227aea242caf2b0c3bdbc381bc8497e70c7d23dd227cc09e",
+    "size": 14806326,
+    "uploaded": "2022-06-29T22:05:09Z",
+    "url": "https://files.pythonhosted.org/packages/c4/ad/bf20fb27b8284d76609ebd85c4e01e169f8f5695bb3fa0e4f64c3bcaffab/cuda_python-11.7.1-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "e5d6cf9b01e9adc86d6c64ca71a5ae57f8db9dde285ee183baf4edecb3b2486d",
+    "size": 15037014,
+    "uploaded": "2022-06-29T22:05:12Z",
+    "url": "https://files.pythonhosted.org/packages/49/32/21cc3ed8fe8c8f4e3a0b4f8f3524d4d002df92987e13c864b51b917945bc/cuda_python-11.7.1-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "f96b9131cbcca6b68ba77df0de8ef5942daaeff53ce894ffd71713ff41aba8c8",
+    "size": 15026839,
+    "uploaded": "2022-06-29T22:05:14Z",
+    "url": "https://files.pythonhosted.org/packages/64/0c/383fdce11572527b8e1d422bf12098ddaaa51c0211b47dbf458fe1a92bc2/cuda_python-11.7.1-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp37-cp37m-win_amd64.whl": {
+    "sha256": "9eea01d0363b75dcee9c1bb3e2f66546cae14ad6e2d79ae89695d76524ee0a1b",
+    "size": 6970769,
+    "uploaded": "2022-06-29T22:05:16Z",
+    "url": "https://files.pythonhosted.org/packages/1f/0b/85b0170989ffa803122a7b3413273639bd902dcab6c5b1428d1b02eeccec/cuda_python-11.7.1-cp37-cp37m-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "decdd0727a48379c51baf86f2a0c20ae8dec6a26e0f3688e78ad62f0801914e6",
+    "size": 15585049,
+    "uploaded": "2022-06-29T22:05:19Z",
+    "url": "https://files.pythonhosted.org/packages/07/ad/0d5aa0c506c630749fe74b01f0d7d14d6f2f01ebcefa643957192112256c/cuda_python-11.7.1-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "bfac85260332c0f9b2129c6f47f9c900c2e816af82f762700a0c0723f8f3d5a7",
+    "size": 15855515,
+    "uploaded": "2022-06-29T22:05:21Z",
+    "url": "https://files.pythonhosted.org/packages/d1/81/79dee05f100f12a5ba9d968476db4337b88c682709786aaaab24e19a074c/cuda_python-11.7.1-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "1a8cde34e231e658f8f62654133d60d9a65a839a871737d50bf3859b1896b856",
+    "size": 15793228,
+    "uploaded": "2022-06-29T22:05:25Z",
+    "url": "https://files.pythonhosted.org/packages/d0/5b/fe59293e9c89f2b5b536775c6d63c097e280cb49a3ca8f14278587bbf271/cuda_python-11.7.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp38-cp38-win_amd64.whl": {
+    "sha256": "b35f316c5d675dac8b9d75368611f47649f8c88f5ed8def85915d31da12f0412",
+    "size": 6781745,
+    "uploaded": "2022-06-29T22:05:27Z",
+    "url": "https://files.pythonhosted.org/packages/20/67/4053d6525997d6645a2310b5349a2ca74b8f17312934d164322e895c4fb7/cuda_python-11.7.1-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "60980a5177d07b7251f6cae231d4fef5e9b98ebf9d775c5172a4e6881d91f5a2",
+    "size": 15875185,
+    "uploaded": "2022-06-29T22:05:29Z",
+    "url": "https://files.pythonhosted.org/packages/4e/4f/2418b5503538c2d97d1e77f0f3ce2add41e6342b5431d7e8d8201460369f/cuda_python-11.7.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "61c5c989791675f19a123efd1891db5e1b951e168faecd15d034ef2adfd7c3c9",
+    "size": 16146446,
+    "uploaded": "2022-06-29T22:05:32Z",
+    "url": "https://files.pythonhosted.org/packages/b2/82/610880691f1af6113bedf559c25d55ad42ed34a2b732c85ec0d87153ffb5/cuda_python-11.7.1-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "d057480f10b5daffe3edd13f76cc447c13bb44a2fef176e6fc61909173743f32",
+    "size": 16084029,
+    "uploaded": "2022-06-29T22:05:35Z",
+    "url": "https://files.pythonhosted.org/packages/e8/ce/b8835e58bcc0f62de0601a4f1c76bce1efda16a3d5ceebd9c421fd3e1791/cuda_python-11.7.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.7.1-cp39-cp39-win_amd64.whl": {
+    "sha256": "95ac528ab197a9962d9fc8e6e7d6641cc5b9da70b4d902934d5146e9fed0185f",
+    "size": 6746245,
+    "uploaded": "2022-06-29T22:05:37Z",
+    "url": "https://files.pythonhosted.org/packages/2e/5d/2d800647406769611abbffebe6ed5b9e89ad7ff70a50d26dfea2224876a8/cuda_python-11.7.1-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "096cc16e75e2920ff0116bbf8281d9f9d1ad3b13305d85fc26affc353a077546",
+    "size": 16275827,
+    "uploaded": "2022-10-03T22:51:40Z",
+    "url": "https://files.pythonhosted.org/packages/fd/23/1d824d0634c9d8f501361d074bbe2c82784d7897a88df1b65f182ad1d725/cuda_python-11.8.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "df092a8efd00c6122b45bafc7099afcff86f8f308dac08c21176b7c37ed6999e",
+    "size": 16575912,
+    "uploaded": "2022-10-03T22:51:43Z",
+    "url": "https://files.pythonhosted.org/packages/d3/55/9e1ce4d5bf50b95a7a80709452e205bd42f70442c4793e18aab476f4629b/cuda_python-11.8.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "fff5a4bc499a079a78d5e54b644677b06843e79c185bcef4f008e56d56b503d0",
+    "size": 16475950,
+    "uploaded": "2022-10-03T22:51:46Z",
+    "url": "https://files.pythonhosted.org/packages/b6/f2/c382932116497caf2ec8af4762dbd34615a80625a1729019f6c1a32d82bc/cuda_python-11.8.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "f8580bc42780d1d9c039d4e4ae6154b4045df43445827646e577ea4c1629ab44",
+    "size": 6835726,
+    "uploaded": "2022-10-03T22:51:49Z",
+    "url": "https://files.pythonhosted.org/packages/7f/f2/fbe547787baca137cf4ed897bab0a6f65a19cf290814a7f318450c969add/cuda_python-11.8.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "0c7a5eaa4e8fb1a7c8a94ece1cdc780dffac32249c04ad388ca29c5a669df1f5",
+    "size": 15141490,
+    "uploaded": "2022-10-03T22:51:51Z",
+    "url": "https://files.pythonhosted.org/packages/0d/89/e356ee659ae0305cd2ae39f347817e80e0fb0550d54065a319dd7c525169/cuda_python-11.8.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "04bf84045f35199aae35bcb4ea4f70308889b90ae0b816daa07d4e128bdad53c",
+    "size": 15381445,
+    "uploaded": "2022-10-03T22:51:54Z",
+    "url": "https://files.pythonhosted.org/packages/f1/b5/c355b1cf1adf769918b6d0ac94364011e94aea963420b29dd51fb0b07c03/cuda_python-11.8.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "afa457dc5e6a28a4e2b992fb01c60e0efbb7b4a71da5a3cc7f1b6e9c56f402d9",
+    "size": 15364786,
+    "uploaded": "2022-10-03T22:51:58Z",
+    "url": "https://files.pythonhosted.org/packages/76/c6/c031742a2f760f6ff4f211ebf082e914ede526cdc5e204df6d25a1181f57/cuda_python-11.8.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp37-cp37m-win_amd64.whl": {
+    "sha256": "4fd13e3bd879f59649dd44b90ae623b56ff221f0074e4096e95eddbc96432cbc",
+    "size": 7127486,
+    "uploaded": "2022-10-03T22:52:01Z",
+    "url": "https://files.pythonhosted.org/packages/4d/62/01ca91f31f52c25b45f39fabe62b581431e1c1add877d2d26ff24324cca6/cuda_python-11.8.0-cp37-cp37m-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "88b1ff2e83901f6f9c93ce4cd1493b5de6d0f796c92cbf281a82cb0c8e57f71e",
+    "size": 15932163,
+    "uploaded": "2022-10-03T22:52:03Z",
+    "url": "https://files.pythonhosted.org/packages/ae/d5/b98dc353c06e49018e8184d6aae00a9ace515f536ad649e7c1e6a69b6901/cuda_python-11.8.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "60ae149d592fe6c956744ef58da43dbbdcf413e5db67710800251062a37d7a21",
+    "size": 16225845,
+    "uploaded": "2022-10-03T22:52:07Z",
+    "url": "https://files.pythonhosted.org/packages/61/f3/1a8d50dfee33264fc73b1b2abb4a2bb8956a539342196e5496efbeb3c6b2/cuda_python-11.8.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "6cd01b344b87a9c7b2dff9132f4fbc8d990131872fab58bd24a673007908c3d0",
+    "size": 16141273,
+    "uploaded": "2022-10-03T22:52:10Z",
+    "url": "https://files.pythonhosted.org/packages/1d/a6/00f1b10abae0bea7049f2ddc0bc6137943bd4a88aa6fb1872d728c5491f4/cuda_python-11.8.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp38-cp38-win_amd64.whl": {
+    "sha256": "b7c05cfc18ff7e1a4de0bcf15fce587980d73884ecd4bb6c4aeea75a9280437e",
+    "size": 6980950,
+    "uploaded": "2022-10-03T22:52:12Z",
+    "url": "https://files.pythonhosted.org/packages/68/49/bf83a8224e444256db1283ce5fd245bc1a1a41c35d53e2cfb26007d20738/cuda_python-11.8.0-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "36a3cb9141239daf31ee53c71ae791c5a3ef381ed2ed6798ca7e065fe1e8638a",
+    "size": 16239795,
+    "uploaded": "2022-10-03T22:52:14Z",
+    "url": "https://files.pythonhosted.org/packages/5b/3b/82e279c4a01f9460e562e5bb8eb1d7d255d6cc8bf73a8bd7467a9fd3d716/cuda_python-11.8.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "2a7693d54e369a3b3f280e5191805a9e69c24b1e26989d9b10b63e1de44ac2e2",
+    "size": 16521903,
+    "uploaded": "2022-10-03T22:52:18Z",
+    "url": "https://files.pythonhosted.org/packages/21/07/b70cac1eab0dfb86b687a1b748d1472b3b4b92b552f4ac949199ec37bdcf/cuda_python-11.8.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "474b275b795d74df89c1f3be397bcb8ca7c13f30854043c3c1cda8d1b4caa159",
+    "size": 16440958,
+    "uploaded": "2022-10-03T22:52:22Z",
+    "url": "https://files.pythonhosted.org/packages/26/2f/077d58b3d7a986129a2de7d014302e320e07122a6982fe690cd6e5d7111e/cuda_python-11.8.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "37b6cc0798f5e37606fa218f105a5bb286e75190523179f5df7854006d18d03b",
+    "size": 6900637,
+    "uploaded": "2022-10-03T22:52:24Z",
+    "url": "https://files.pythonhosted.org/packages/37/1b/7b923ca24839e6f6623e6e33ccb5e634abe4d61c197c4eb403dd0d1268e5/cuda_python-11.8.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "bbc0236d00ab59abbeea5c6ce8f70699f9c090af0b8b552f3570782ee0efa042",
+    "size": 16307438,
+    "uploaded": "2022-11-07T01:41:59Z",
+    "url": "https://files.pythonhosted.org/packages/88/96/1c8ff3bad82ec09952adf6029feb3faf0d0ee64d72770315503263813cb7/cuda_python-11.8.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "aceaafac33e474be9deaf28f33234a282353a66402fffdb6c3111d7dd690ca27",
+    "size": 16602103,
+    "uploaded": "2022-11-07T01:42:03Z",
+    "url": "https://files.pythonhosted.org/packages/c4/7d/02f5498eb88ea85d2f682c6933e287c29fd5e0c9ed6f5a7c45e3ffd0f2f2/cuda_python-11.8.1-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "73d3a94d84bf9e00289f0356ada7fd2da7088f9cf98e8935ab787fde2a659bbd",
+    "size": 16504063,
+    "uploaded": "2022-11-07T01:42:06Z",
+    "url": "https://files.pythonhosted.org/packages/50/e1/0a000aeb1067db344389db192131df89e7aaf05a385fef58d28b4624cde0/cuda_python-11.8.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp310-cp310-win_amd64.whl": {
+    "sha256": "bcac1a8dce9c4f65e5ee4722348721291f21e6d75eec5d112095259ebd69897c",
+    "size": 6842142,
+    "uploaded": "2022-11-07T01:42:09Z",
+    "url": "https://files.pythonhosted.org/packages/d5/88/d0f574ac423e7b3bbaadffc7513f4b78ebfe2ddb0be81f1d03ab3a2aecfe/cuda_python-11.8.1-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "cae4c184004948c940d4f211311120cb6a3e20b13de68f050b52656aa89bbce4",
+    "size": 15168137,
+    "uploaded": "2022-11-07T01:42:12Z",
+    "url": "https://files.pythonhosted.org/packages/d3/e1/b27b10d07a10290145d54b4ed90e249c641790a69ee85c6b23e319407d27/cuda_python-11.8.1-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "1322b329ae74a09e41fd24186446372daefc36a1ad2b4daf13352a2f8b8537aa",
+    "size": 15400220,
+    "uploaded": "2022-11-07T01:42:14Z",
+    "url": "https://files.pythonhosted.org/packages/56/b3/7bb47fc86ad27de1059f721712aba8d4809a884283afb8d586e7a3ae11be/cuda_python-11.8.1-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "527132d8fced20e1e96a8d3b8780947e0e9de32a196739480134fca362d4cd15",
+    "size": 15391679,
+    "uploaded": "2022-11-07T01:42:17Z",
+    "url": "https://files.pythonhosted.org/packages/48/ed/f24942e345dc709843e6546036fea6448783c6e66dbb0afce756fc3df0b9/cuda_python-11.8.1-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp37-cp37m-win_amd64.whl": {
+    "sha256": "69401b3e1c8ad96197453c6824ddaa2690e5d1d08bbd10e6843ec6af9366da78",
+    "size": 7133886,
+    "uploaded": "2022-11-07T01:42:20Z",
+    "url": "https://files.pythonhosted.org/packages/85/f4/0b807e6bd88fae70b30a1239981efa6f145aaa5f965d28ad8c6fcb41cfe3/cuda_python-11.8.1-cp37-cp37m-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "70de664e73f6b9234d87960b470c8b4c693e57c43dd326bb6f4fe9a1c2e6aa73",
+    "size": 15950569,
+    "uploaded": "2022-11-07T01:42:22Z",
+    "url": "https://files.pythonhosted.org/packages/85/6e/0ab381c450f616d607d94563e757a554ae3ce356421129111f595fd8b6af/cuda_python-11.8.1-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "0c4b698fbbe8cb47f3eab4641af7d9c1d23076d7c8d8b092f5515c1c33bf78b2",
+    "size": 16241354,
+    "uploaded": "2022-11-07T01:42:24Z",
+    "url": "https://files.pythonhosted.org/packages/06/cc/c4ee26aec13ccdc767930c094b8e9d3e1e09871364251c996937ec24ba93/cuda_python-11.8.1-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "637763a12935caaa7db02b14117864431040747b2e9c3d0ffa1344f00f35fb93",
+    "size": 16163467,
+    "uploaded": "2022-11-07T01:42:27Z",
+    "url": "https://files.pythonhosted.org/packages/72/99/22ce41a6dc9a0ef99a5248ba93282111e1c1a05bcafa46420cdce4c38389/cuda_python-11.8.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp38-cp38-win_amd64.whl": {
+    "sha256": "296401d54dc5ce63d42a848568686bd56339dcdb24db6499078203a0f3206a1f",
+    "size": 6988128,
+    "uploaded": "2022-11-07T01:42:30Z",
+    "url": "https://files.pythonhosted.org/packages/66/52/491591d466ef7f0082703c64903d1c2a317aaed397633463922e86f5861c/cuda_python-11.8.1-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "b83921fa77526c9bfb2351f747a37c3559e78db7dc60a07d85c4b849cb261ffe",
+    "size": 16262968,
+    "uploaded": "2022-11-07T01:42:32Z",
+    "url": "https://files.pythonhosted.org/packages/11/07/debec70e8671d9d0bf96dc84af0d842dddf35f5ed6cc0ccb59061bd3680a/cuda_python-11.8.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "54eba1b5a770402b447cc0542e53bbbf1fc2cbe042a01e54fef05bbf2748e7f6",
+    "size": 16543800,
+    "uploaded": "2022-11-07T01:42:35Z",
+    "url": "https://files.pythonhosted.org/packages/37/ad/0ff688c201ca6f72ed8f3a3d637a0951672f0710ead8bd104020e15ddc30/cuda_python-11.8.1-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "6eca2b6960c9988b8f9b64b7c0f67cae384e21448b94c597856943f0d40a5354",
+    "size": 16466977,
+    "uploaded": "2022-11-07T01:42:38Z",
+    "url": "https://files.pythonhosted.org/packages/ff/bd/01b5b0b450d28686eb3b0c3cf5658ba251755681ac13718ca9b1de94c6dc/cuda_python-11.8.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.1-cp39-cp39-win_amd64.whl": {
+    "sha256": "2c0a8930c778aa752d5630eb37730774a0ba307fe4b778b41246f078cde8e49b",
+    "size": 6907935,
+    "uploaded": "2022-11-07T01:42:40Z",
+    "url": "https://files.pythonhosted.org/packages/0a/b4/ce634b56360610f504c61a5443f796172bfa89435362c8c8db22c1cdd059/cuda_python-11.8.1-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "76e1215a4ad467373f98466d4f689da4449ef18072bbaf6995257068a621a442",
+    "size": 16312338,
+    "uploaded": "2023-05-25T19:46:00Z",
+    "url": "https://files.pythonhosted.org/packages/aa/ab/675af18d9f7720fab88fd4d4a6dd50509e5cb42cfda9b112fda79469dbb9/cuda_python-11.8.2-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "0c74ebff2e7d113ea7b00ab203c38ef89ac4d71c8e90409597ca27271829146f",
+    "size": 16607833,
+    "uploaded": "2023-05-25T19:46:09Z",
+    "url": "https://files.pythonhosted.org/packages/61/23/5fe0cfda5095d2fc57b790794fec60d38e171fa367fad52a2b6c630407e8/cuda_python-11.8.2-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "eb7574881869d58099cd74d44f1edfd76cab821bb9ba5dd5168222cc309667a1",
+    "size": 16504014,
+    "uploaded": "2023-05-25T19:46:16Z",
+    "url": "https://files.pythonhosted.org/packages/0c/fc/44908da991a46706f2437c090e19a54a491ebb06c6ad0551b28aee4f94a4/cuda_python-11.8.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp310-cp310-win_amd64.whl": {
+    "sha256": "847d07d3939906259ca388993c753ab58f545a0d0cc371b7b6ee6eaac4e2e211",
+    "size": 6853714,
+    "uploaded": "2023-05-25T19:46:23Z",
+    "url": "https://files.pythonhosted.org/packages/1f/7c/46a73d575179b46f73944c3f0611958d04dec444ac5854ef4dfd056ae6ea/cuda_python-11.8.2-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "7ed9306d6eb8f75a89d4d2c953d9d00e4d5ff5baadd92a1d3d894f5b8e5f45c6",
+    "size": 15959398,
+    "uploaded": "2023-05-25T19:46:27Z",
+    "url": "https://files.pythonhosted.org/packages/ee/f2/e48ae5cc6e345d16123d27e0f01cc272b0f8370a5ed351f02626634343b0/cuda_python-11.8.2-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "4e41168581f39a576254515bd81cc800c825c2323c0ca34067026a04c4d44747",
+    "size": 16250038,
+    "uploaded": "2023-05-25T19:46:32Z",
+    "url": "https://files.pythonhosted.org/packages/bb/84/87e10187c138464d0f9e8d3e80301204443026a7c86b96e488e5925263ec/cuda_python-11.8.2-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "b9156190b61eba753e4845de73e4cc5e564dad845c2b067e27d7f044953b6591",
+    "size": 16174470,
+    "uploaded": "2023-05-25T19:46:36Z",
+    "url": "https://files.pythonhosted.org/packages/85/1f/3ccbcf5378c7364399e8f8482c36a56e06541273ade556a95996fe5bfaf7/cuda_python-11.8.2-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp38-cp38-win_amd64.whl": {
+    "sha256": "b61844f60b5fca76574d313d48451b481230a3108c830a1917cf93783b359f1c",
+    "size": 6999865,
+    "uploaded": "2023-05-25T19:46:39Z",
+    "url": "https://files.pythonhosted.org/packages/15/bc/39fc3e34f005761dbd17596a1cc83f11dab99bb7feb91b64bf12abe39e0a/cuda_python-11.8.2-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "71cd022f1f05397bfa261fbe4f5ec3722e94fe88611955c5c6c5e2176b6f1d95",
+    "size": 16270746,
+    "uploaded": "2023-05-25T19:46:42Z",
+    "url": "https://files.pythonhosted.org/packages/9f/05/616db7352636741339cfc97ef59c1c891ffc8141c19b4aa5e35b25138013/cuda_python-11.8.2-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "77613cf95e77d4f72c8a78e1781ef42d6ab099adac6700d506d8789f0abbe082",
+    "size": 16553329,
+    "uploaded": "2023-05-25T19:46:46Z",
+    "url": "https://files.pythonhosted.org/packages/ee/43/803b559e6fd625d5c0385d6c671186f2fc44381067f2284b8f03fa470d7b/cuda_python-11.8.2-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "10fe778cebe945af600bc6376b248b82ad5ad5ab1fa9c86a05fc176cc7cfb8c9",
+    "size": 16467301,
+    "uploaded": "2023-05-25T19:46:52Z",
+    "url": "https://files.pythonhosted.org/packages/3f/b9/2ca70e4f581424375bca88e196fa0750c258d6e069ce49dbfeb002f284c7/cuda_python-11.8.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.2-cp39-cp39-win_amd64.whl": {
+    "sha256": "a13c9b534a7cf908bf205eef9c4bec5b1e98372f3a476cf6bbba8b2275602beb",
+    "size": 6918454,
+    "uploaded": "2023-05-25T19:46:59Z",
+    "url": "https://files.pythonhosted.org/packages/68/89/65c840b6fd04e8da6cd99c9a3916fe41a8b4d337610f10fce0ae5516aec8/cuda_python-11.8.2-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "2f076369ed57ad60c34e2b29b098ad9bee44b370322e9bd2c48ec1723a3c7602",
+    "size": 18374507,
+    "uploaded": "2023-10-26T20:32:08Z",
+    "url": "https://files.pythonhosted.org/packages/03/2d/5eaf45097157d310b77e0e9782af053cb951ea9a49c42d2ac0fb4a6bc790/cuda_python-11.8.3-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "508c557cb388951624542d770a724ba58c8f04f28a6d5b604c84eb21f0d4b0e7",
+    "size": 18917303,
+    "uploaded": "2023-10-26T20:32:11Z",
+    "url": "https://files.pythonhosted.org/packages/e3/97/dd6198f08c52adb69a600befcf096ee23ac0dcc2b5fea5f0a3ddfa58ba13/cuda_python-11.8.3-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "220b21a95071a17a7556183db4c3d96749beee00f3cdc7e5f7e23610f201cf82",
+    "size": 18653591,
+    "uploaded": "2023-10-26T20:32:14Z",
+    "url": "https://files.pythonhosted.org/packages/4d/df/09c948e21036fcf35f1d148391cac1e10f74e83f6486c6cbcf9f6a3f28bd/cuda_python-11.8.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp310-cp310-win_amd64.whl": {
+    "sha256": "d4e8c04de8d010603d7dad0254402ff94f201a37d713f1542e2fcc055f82d09d",
+    "size": 8293354,
+    "uploaded": "2023-10-26T20:32:16Z",
+    "url": "https://files.pythonhosted.org/packages/4d/8c/f6437913015bd7b3505580579738aa9dfc4a95a6cdc9d1f43c9ba212a364/cuda_python-11.8.3-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "da807ad47a35ef3f314a07654813fbed636c773aec288dfb064c43a4b7d13d4a",
+    "size": 18885418,
+    "uploaded": "2024-02-07T18:19:22Z",
+    "url": "https://files.pythonhosted.org/packages/46/55/0a011394eda111972e0e2c9c2f2d8f7685b618fa38c27c38b04daf90e4b5/cuda_python-11.8.3-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "81fd593997a95a317b50e687382779ce067a04d09bc6705c9c39d71c01b644da",
+    "size": 19228551,
+    "uploaded": "2024-02-07T18:19:33Z",
+    "url": "https://files.pythonhosted.org/packages/b2/06/3c4f3f278ea0778b863e5e80d8ddcd89807e17207d4f292c2dddaed814db/cuda_python-11.8.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp311-cp311-win_amd64.whl": {
+    "sha256": "1be5377227cc3af975ec17e3f9b9d1637946660d0bc01042e1d87c92ee9e3135",
+    "size": 8305619,
+    "uploaded": "2024-02-07T18:19:38Z",
+    "url": "https://files.pythonhosted.org/packages/07/b2/35b0e2f7bd5874ee79c5a31cc350a97689ca35db09f05ec0587448e5622a/cuda_python-11.8.3-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "2be241bbe8910d442d04a93621d6cfd9a7e365f9d3658d9d9a7898555504b38f",
+    "size": 18666444,
+    "uploaded": "2024-02-07T18:19:52Z",
+    "url": "https://files.pythonhosted.org/packages/db/a1/4910f90eef8f3aed4a8c76b62997b26c48b649110584e4394fbcaafa867a/cuda_python-11.8.3-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "789cbdc13dbd4430d02b808f6ae8c48b9371e00d0d16f6ba4c23d8902deb801d",
+    "size": 18886576,
+    "uploaded": "2024-02-07T18:20:03Z",
+    "url": "https://files.pythonhosted.org/packages/0d/78/6a5169eca6510397a1d7fd9de8ec4075dab169ee7c4685352d6319b9dd55/cuda_python-11.8.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp312-cp312-win_amd64.whl": {
+    "sha256": "f87449a413c1b9b1656ba5c387af0766d19fd147884176b6a49cd24adfe5ef5a",
+    "size": 8407463,
+    "uploaded": "2024-02-07T18:20:11Z",
+    "url": "https://files.pythonhosted.org/packages/25/83/e3cccdcec409f593db4b338777b554f239ffc270a13535767bf1d9ccd58a/cuda_python-11.8.3-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "36638aebfd9f4a8a5988aed10be91f0c825f8d03f463010fbb1b0ac323738b3a",
+    "size": 18294388,
+    "uploaded": "2023-10-26T20:32:19Z",
+    "url": "https://files.pythonhosted.org/packages/9d/70/2c8ee3adf68a15146b523e6de59407caeda5cbaa7596439f9e373dfcf66e/cuda_python-11.8.3-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "667a6ae979d671f7831090ed176c5c41e3c704caf5ec7827987f4347f6b90c5b",
+    "size": 18920651,
+    "uploaded": "2023-10-26T20:32:22Z",
+    "url": "https://files.pythonhosted.org/packages/bf/6c/00df2b57132deaf49b1b3f4be51a0665e5e8edd423263a2140504f1331f2/cuda_python-11.8.3-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "04465e1179213e14a316f0eedbb50dc416f701f3f135d4ba16ce4b2892ec4286",
+    "size": 18651418,
+    "uploaded": "2024-08-14T15:16:55Z",
+    "url": "https://files.pythonhosted.org/packages/46/42/743c6a44b63cb592786a80a0aac21e8eeed8004dafc8b4919284a4a30295/cuda_python-11.8.3-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.3-cp39-cp39-win_amd64.whl": {
+    "sha256": "0939b8c1018ae007fca380882eefa19e848bb01b15c37ef8658d5dd837646947",
+    "size": 8294516,
+    "uploaded": "2023-10-26T20:33:06Z",
+    "url": "https://files.pythonhosted.org/packages/5b/a2/1878cb4f9760079ed3c7d03bb865e48bf6326e159a944449141ca450e585/cuda_python-11.8.3-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.4-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "09c8d8023bab178b736b8afded2551d72342cc620b2be12705462f3f8f5c946e",
+    "size": 19595448,
+    "uploaded": "2024-11-04T21:55:45Z",
+    "url": "https://files.pythonhosted.org/packages/6b/fe/f9fc33f9e38a3a4f438b314f6a9a7a0a5a27f13f724b2c0150aa9003215a/cuda_python-11.8.4-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "793f54685724cd969d6cb1714ef45206720054c4380134a3a2a7f563c170507b",
+    "size": 19920349,
+    "uploaded": "2024-11-04T21:55:49Z",
+    "url": "https://files.pythonhosted.org/packages/53/10/5a5cc0c5ce20e573fc2f7e99188a727e730809145ada965020ad101adc2b/cuda_python-11.8.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp310-cp310-win_amd64.whl": {
+    "sha256": "022f32048a0ba4253af0487769128ecc8dcab259a8401ad76d85ec67fa208ced",
+    "size": 3183964,
+    "uploaded": "2024-11-04T21:55:51Z",
+    "url": "https://files.pythonhosted.org/packages/1b/e3/2d9d0ee3c11f3dca8f32c102b89fb93b970862f079fd48522976a1912822/cuda_python-11.8.4-cp310-cp310-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "0745518addf7284233152b8e4911b2376e6960323787802c210b13103ca41d01",
+    "size": 20190787,
+    "uploaded": "2024-11-04T21:55:54Z",
+    "url": "https://files.pythonhosted.org/packages/2c/7a/4c2f1c8526b5f8c391512d36494b42624edb5e2d2d25d289380fb1179fbf/cuda_python-11.8.4-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "80e9bbf239dce7fc05084fed9c0d59d9e90bc7a9f06ffa26615aa2889a30e9ed",
+    "size": 20521356,
+    "uploaded": "2024-11-04T21:55:57Z",
+    "url": "https://files.pythonhosted.org/packages/6f/77/5069e32fd24452d3030df17f59ff2c940e4db6bbda46624793c1f77095f0/cuda_python-11.8.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp311-cp311-win_amd64.whl": {
+    "sha256": "72c6dfc0ed9abdcd280fe4697c79e3de5526e8923a492fcb2a8b9563d6f00a1b",
+    "size": 3190695,
+    "uploaded": "2024-11-04T21:56:00Z",
+    "url": "https://files.pythonhosted.org/packages/83/14/a9f28075fb1e7018e2aa678bd67fcd551a11b70832f143801a4630af9f10/cuda_python-11.8.4-cp311-cp311-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "246acc37326cbef8ae9c0b209a542be37005ab372eed698bc52b475dc7a19d28",
+    "size": 19568785,
+    "uploaded": "2024-11-04T21:56:02Z",
+    "url": "https://files.pythonhosted.org/packages/3a/ca/5fcf4b64b38379466e2d7b0c88dd9942f5ee8730accc1153e9ffc07b8385/cuda_python-11.8.4-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "7dfdd3971bd511c5fb6a2c06aa18144d99037eb7c6434698fd11fa95933c24a6",
+    "size": 19739695,
+    "uploaded": "2024-11-04T21:56:07Z",
+    "url": "https://files.pythonhosted.org/packages/66/1a/93b555c42d511b7d6f8dbacbefc60c06cc401fe45261b51ace4d9992f929/cuda_python-11.8.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp312-cp312-win_amd64.whl": {
+    "sha256": "eddd8d522ba320a6a9a50078690c0336aec26f428c94f9ea5d403853e6c1174a",
+    "size": 3318208,
+    "uploaded": "2024-11-04T21:56:09Z",
+    "url": "https://files.pythonhosted.org/packages/18/85/da2f78a8ceaecf7b0515aa7d7271479adabb6eef9ad054ca84d646e9eedf/cuda_python-11.8.4-cp312-cp312-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "c7735da51b0b459f2efe529dadc07146c2910bf61873634a9439a52449255aae",
+    "size": 19587183,
+    "uploaded": "2024-11-04T21:56:12Z",
+    "url": "https://files.pythonhosted.org/packages/c4/45/fb61774c0713a6672e245cbc7238b5d6552d1ec1765bf9fdaee7119d344d/cuda_python-11.8.4-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "d9688c16b14c062c5bb5b1ab690143f4d927df85ace245e62679128528c9fce4",
+    "size": 19898914,
+    "uploaded": "2024-11-04T21:56:16Z",
+    "url": "https://files.pythonhosted.org/packages/56/95/de99cae39f4c51627636f854731e7cfb3db05b1b01e243deb45362f01d55/cuda_python-11.8.4-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.4-cp39-cp39-win_amd64.whl": {
+    "sha256": "6879dd2d12312ca968cfcd5020fd2771f495ad800a3343c3ac3e9fbd47449ddb",
+    "size": 3183289,
+    "uploaded": "2024-11-04T21:56:18Z",
+    "url": "https://files.pythonhosted.org/packages/49/99/91ce92d7785ea711dbae96b1efdc1855dabd0bc482fc799d9c0abcda85a5/cuda_python-11.8.4-cp39-cp39-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-11.8.5-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "148c202f89a2d71d4651dc3c6023980701c5f2d085670f70f569b1667c85317d",
+    "size": 19937370,
+    "uploaded": "2024-11-06T07:01:41Z",
+    "url": "https://files.pythonhosted.org/packages/e3/e3/ece9bca10186f7e8a07b874efe8a2bf346ead7b88ff798a1a9e4e241fad3/cuda_python-11.8.5-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "4353dfced2d8f37fdf21d56e637e089ff29373d3fecad978764396081f902c8f",
+    "size": 20266743,
+    "uploaded": "2024-11-06T07:01:47Z",
+    "url": "https://files.pythonhosted.org/packages/e3/d9/4d2c082360126212fddeac6433bda4159b1ee0707d4b31e6a573c8055831/cuda_python-11.8.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp310-cp310-win_amd64.whl": {
+    "sha256": "243895f1f706d0b8676ab2f7c716afb8d2e6744ee136ab8484b7f9fe7064d3d3",
+    "size": 8365860,
+    "uploaded": "2024-11-06T22:38:36Z",
+    "url": "https://files.pythonhosted.org/packages/3f/80/bb658230048005b1325a74c13476b63dcfab7f93c56f9ba9df4a2d4ebaae/cuda_python-11.8.5-cp310-cp310-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "833448582785d5087c011c4a36bc5ec146534bbb216aa620fb0d7461e04438d3",
+    "size": 20595790,
+    "uploaded": "2024-11-06T07:01:51Z",
+    "url": "https://files.pythonhosted.org/packages/0e/fb/a0c220f93eab632413c235778e32ae7346e2697174bc91147f6b700b52b5/cuda_python-11.8.5-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "57cfa83baeb9920def9d5ba45a72c3a85e0fe1d10e212e1e89edb2d47f3f2940",
+    "size": 20936206,
+    "uploaded": "2024-11-06T07:01:55Z",
+    "url": "https://files.pythonhosted.org/packages/c5/d3/ff5a6ff48c607fd3068aac66efbd956b775980b0e021558db1963567eb3f/cuda_python-11.8.5-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp311-cp311-win_amd64.whl": {
+    "sha256": "4942a12eea6b0a973014adfe3b8bc032cffadcbb5a8493d3752d9b0bbd6bfed1",
+    "size": 8372465,
+    "uploaded": "2024-11-06T22:38:37Z",
+    "url": "https://files.pythonhosted.org/packages/37/91/96d8942d1d8f38804fba6cc6017fcfe59865b723fd9146aa913c7e779928/cuda_python-11.8.5-cp311-cp311-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "ec48fa732bdee3fa71deed8b22a83bd79009c968bf4763844a4e76d34c8a6637",
+    "size": 19981813,
+    "uploaded": "2024-11-06T07:01:59Z",
+    "url": "https://files.pythonhosted.org/packages/90/68/9a9b50480f603ff6052ec2da410acb906ad7f71f777f443d2915913080e7/cuda_python-11.8.5-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "1c960b6dcecd0efdcea897cc9d96e85abd3dc59b2f070cd03a42be0bea116558",
+    "size": 20157171,
+    "uploaded": "2024-11-06T07:02:02Z",
+    "url": "https://files.pythonhosted.org/packages/e1/7f/91def9040ffa327d6939116c577f314ef5359846b49af713822e3cbe30e5/cuda_python-11.8.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp312-cp312-win_amd64.whl": {
+    "sha256": "04f94b1bbfe357252f23eb0202c148638b039965a2b54088a39eadb524672e99",
+    "size": 14722909,
+    "uploaded": "2024-11-06T22:38:40Z",
+    "url": "https://files.pythonhosted.org/packages/07/59/e3c468ab55826af1a14dcb82546005ca90225caab0f09af7922c69f57442/cuda_python-11.8.5-cp312-cp312-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "0cf7e42ce9223b074fd78f4b29434e959f6526aad09c4a692b02f4f395d1937e",
+    "size": 19930180,
+    "uploaded": "2024-11-06T07:02:05Z",
+    "url": "https://files.pythonhosted.org/packages/d7/9b/a7916f155ee06508d0d3f66525a9650bac16a997c0ce4746d29473487df3/cuda_python-11.8.5-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "2087e2767cce615abc262e2903d18fd29a37679830aa76f75e462889e8d6dffe",
+    "size": 20248808,
+    "uploaded": "2024-11-06T07:02:09Z",
+    "url": "https://files.pythonhosted.org/packages/cb/42/fb020ffb1685b102434818692e11a6e06b917b0b76f612d7e743a571ceb4/cuda_python-11.8.5-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5-cp39-cp39-win_amd64.whl": {
+    "sha256": "f8142210a2efbbfeb26b938a414487304dbd4bc4d4ca8e4cc8618c9cb074d8b5",
+    "size": 8364981,
+    "uploaded": "2024-11-06T22:38:42Z",
+    "url": "https://files.pythonhosted.org/packages/7f/08/4bdf4ff1f604f0c9ee13854d7aa171dc9308dbd13d9caf159561ede340b5/cuda_python-11.8.5-cp39-cp39-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-11.8.5.post1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "3d6f91f4e2f42f830680198044d1994aa7b479a886c88e30d58a80e0b5810332",
+    "size": 19285430,
+    "uploaded": "2024-11-13T00:03:23Z",
+    "url": "https://files.pythonhosted.org/packages/a4/1d/1c3f784a4aca401c5d7b72575a7c91101417e1e63a1613d7bf789371b2c5/cuda_python-11.8.5.post1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "8b72063484eb13868e961681c3eb54cfcaaa4da4fee8053520e0b344613bbd80",
+    "size": 19602917,
+    "uploaded": "2024-11-13T00:03:27Z",
+    "url": "https://files.pythonhosted.org/packages/7c/8e/bf572801ef26557c3465c6baf40275a341e09ba43ead20760de449f9297c/cuda_python-11.8.5.post1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp310-cp310-win_amd64.whl": {
+    "sha256": "4eb6a14ddbf596aaeacf643a480fa56f33b6e5c09ee43c7d4eb36b7db44804d1",
+    "size": 8437399,
+    "uploaded": "2024-11-13T00:03:30Z",
+    "url": "https://files.pythonhosted.org/packages/0a/0c/7fbe7c48102cc375af53fe255850cecfed60b4a355d5e93b48d4733730aa/cuda_python-11.8.5.post1-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "85efd565ce9ab074108775f1db2099e41bf9012d469ee933b9927c28ed376aab",
+    "size": 19903601,
+    "uploaded": "2024-11-13T00:03:33Z",
+    "url": "https://files.pythonhosted.org/packages/a2/99/9d0d7b07bd01907ed22e9486cee5ee06dc634f318f884191b97c467a5c5e/cuda_python-11.8.5.post1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "902011b38e2cdac14d4827ea5e9327bd3a54f93cc34d78406af0a528402d0455",
+    "size": 20231481,
+    "uploaded": "2024-11-13T00:03:37Z",
+    "url": "https://files.pythonhosted.org/packages/be/c1/74090cb2f41f26f29f63f94f40863f08e256e2c62f48301a1b450992843a/cuda_python-11.8.5.post1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp311-cp311-win_amd64.whl": {
+    "sha256": "3fa46cfbea5b450e48598bb328e43a9f5c0e90cee75cb68418b45c8221295d25",
+    "size": 8444058,
+    "uploaded": "2024-11-13T00:03:39Z",
+    "url": "https://files.pythonhosted.org/packages/7f/b3/d6fe06bead44058585cd6eb2c74999bd1710fb166e349b50423cc6d671a9/cuda_python-11.8.5.post1-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "6f021dc7d06a70b14f08150a10f1a31ab1f804c27c58d32dab3e4b9cb8d065ac",
+    "size": 19268664,
+    "uploaded": "2024-11-13T00:03:43Z",
+    "url": "https://files.pythonhosted.org/packages/13/73/08c4dcc0529749fb05b3595056e2918207a4dea11cbe3080f6a9e6bd3b1e/cuda_python-11.8.5.post1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "38096ff1d17d09e2919ad23d471341298d212a1d9b75220c9bc307a120297cc2",
+    "size": 19427011,
+    "uploaded": "2024-11-13T00:03:46Z",
+    "url": "https://files.pythonhosted.org/packages/11/b8/5344f99e41bad594708b1e0d60cb0516385b4f5be88a07884551e434af6c/cuda_python-11.8.5.post1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp312-cp312-win_amd64.whl": {
+    "sha256": "145dfbb63217b67f94b8ba04790c58f4a029a72fa8af85b440623eeeb81f3ef9",
+    "size": 8543660,
+    "uploaded": "2024-11-13T00:03:49Z",
+    "url": "https://files.pythonhosted.org/packages/1f/32/3469e5a9e3dd5aa436a40f2291a3bf8f566ee77e2059820d9bde1abfea5c/cuda_python-11.8.5.post1-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "892f83c9455ae5ebc4ae2c5965e249e321cd4efcd17cf426e1bca91e55413e99",
+    "size": 19279711,
+    "uploaded": "2024-11-13T00:03:52Z",
+    "url": "https://files.pythonhosted.org/packages/fb/59/a7e541de350a30fce8598d77e0c020a1c70ece79f6279bc6838a31fc73fd/cuda_python-11.8.5.post1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "b61bf42b957288a284e478c95a5f65854b3dd531aebdc908003f0e2fecc8d8e4",
+    "size": 19585961,
+    "uploaded": "2024-11-13T00:03:56Z",
+    "url": "https://files.pythonhosted.org/packages/7b/21/a2b0d8f82736558a5522e6fce8b359fa2ab9be3f6b8cdc8ffad780d5c3d8/cuda_python-11.8.5.post1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.5.post1-cp39-cp39-win_amd64.whl": {
+    "sha256": "d66cabd64d0dc3bec705d3ecc92b377cadaf2b7107d1d4ed8eb94f3f02809a0e",
+    "size": 8436848,
+    "uploaded": "2024-11-13T00:03:59Z",
+    "url": "https://files.pythonhosted.org/packages/42/99/a6997b8cbb4a6e319a9ac9f7e7d3870a55f1f0b823605581adf36a7cbb45/cuda_python-11.8.5.post1-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.6-py3-none-any.whl": {
+    "sha256": "1d25d32341cb67b2274f9fc36f1c2280d237fb75956a78a7bbbd3c326b88e59e",
+    "size": 11543,
+    "uploaded": "2025-01-25T04:19:34Z",
+    "url": "https://files.pythonhosted.org/packages/b8/0c/f87a4609c1a3182b95e3f13b13d49b94faf2b63124ef5c7e30377adc12c1/cuda_python-11.8.6-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-11.8.7-py3-none-any.whl": {
+    "sha256": "dff108fcf1fb8e89ed7ecd5b88c97a2f12054fa2319747bc0d8186b1358a49a8",
+    "size": 11574,
+    "uploaded": "2025-05-06T19:41:37Z",
+    "url": "https://files.pythonhosted.org/packages/f7/86/3c0defeb011a41c274cab02f96e796d8f64a83f72a7c3ae78d2127488759/cuda_python-11.8.7-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "a5d443d955078cbc5443bd017994ecce31ce245ee11a4ff3649bc611c1ad9107",
+    "size": 17182690,
+    "uploaded": "2022-12-08T19:24:09Z",
+    "url": "https://files.pythonhosted.org/packages/f4/f3/02db154594739a7f9679de129267a10c4da8ed4b379c107fbff7eed010ea/cuda_python-12.0.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "438e9a0376adce4ef8ac6449caa75ce3b177760a508860f82948b22ecba6eceb",
+    "size": 17496317,
+    "uploaded": "2022-12-08T19:24:12Z",
+    "url": "https://files.pythonhosted.org/packages/da/a9/6485f3824caf13d10cd0f3b299a14114860718ffb1d6bbee001c8e1d43b0/cuda_python-12.0.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "43212edfe8a913812bac9475dc580e68e40c48c4788c1978cac1eaf1a82e92a1",
+    "size": 17383360,
+    "uploaded": "2022-12-08T19:24:15Z",
+    "url": "https://files.pythonhosted.org/packages/97/e8/8d62c5164561ebce6b0335f2c3966b2345a664b3ea0ff7e4fe9c33179d84/cuda_python-12.0.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "a16e2f9f259a480cf3cf541a84174f9f02b1dd911acfb9ac14ef23cdb6a10132",
+    "size": 7175219,
+    "uploaded": "2022-12-08T19:24:18Z",
+    "url": "https://files.pythonhosted.org/packages/aa/d7/f7269bc16c83d22fa8714e012ceb74375669b84ccb982999039003cafbba/cuda_python-12.0.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "4d36116b3995a040eb176f26f18ba6d27ac6eaff052178339e18856d78590cd5",
+    "size": 15980123,
+    "uploaded": "2022-12-08T19:24:21Z",
+    "url": "https://files.pythonhosted.org/packages/7b/11/4bceab75e8c14950c5171a6e10029b5465b1888b6259e786bfe4bd8da2e3/cuda_python-12.0.0-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "9774d6f0a482d9ba3675a200ecf1b471a4a6f9c11b0e9d424a47b37757b21225",
+    "size": 16225825,
+    "uploaded": "2022-12-08T19:24:25Z",
+    "url": "https://files.pythonhosted.org/packages/a5/ad/7917f366aa5848c7f26c9404270f52020aca4f5b3e5dde5e156209c57fed/cuda_python-12.0.0-cp37-cp37m-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "99e321e7b67f862372d0e8d60252989e91dfe7c233a2c5355ed99d9a66b2b6ff",
+    "size": 16208929,
+    "uploaded": "2022-12-08T19:24:29Z",
+    "url": "https://files.pythonhosted.org/packages/51/92/8a9f9e09fa5851446163fc09d33737e6ddc005072d476432ddfc48b1247a/cuda_python-12.0.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp37-cp37m-win_amd64.whl": {
+    "sha256": "ecd81375982c249a48f5ed70b3b7f3c019c5ed0d76ba0e113de4231aa35c4992",
+    "size": 7473915,
+    "uploaded": "2022-12-08T19:24:32Z",
+    "url": "https://files.pythonhosted.org/packages/d4/11/0d7cd191e2769d540b852c37d1f1899a1b93ddb87a867a6a640560d9a491/cuda_python-12.0.0-cp37-cp37m-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "c8d67192d0aab1f3addd04998a1d9e45cf4ad7162f1cfcb909b0565d10020f2c",
+    "size": 16802639,
+    "uploaded": "2022-12-08T19:24:34Z",
+    "url": "https://files.pythonhosted.org/packages/53/fe/2b421ff8f1c5394e5e1c6ce8e1036ecf93cd97587c0e1c89804d5213213d/cuda_python-12.0.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "ee50ac3701170a02a40447b770d6c655f02b96384dc2bea7241131be57babe94",
+    "size": 17101354,
+    "uploaded": "2022-12-08T19:24:38Z",
+    "url": "https://files.pythonhosted.org/packages/96/68/296682ac8427154e238b944b6a39d5feb14569673c5e95e92bcb2f7e1f01/cuda_python-12.0.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "78c9e5bb17a008ed97b80cf736b7e928570bb06285995d6a6f5634749fca08d1",
+    "size": 17027520,
+    "uploaded": "2022-12-08T19:24:41Z",
+    "url": "https://files.pythonhosted.org/packages/9d/ef/537b2fa25550abd8fc1c2976743948902baabf5a1ba8f391825f7da6edc0/cuda_python-12.0.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp38-cp38-win_amd64.whl": {
+    "sha256": "da2316b39eb394bd6981ad99b6643be7611ebddd8ea071de558690d8a544b991",
+    "size": 7321213,
+    "uploaded": "2022-12-08T19:24:43Z",
+    "url": "https://files.pythonhosted.org/packages/ab/8e/57d7e9d5e618213502d0b4cfa43f1e38b7910c0ae6b9848d2588c2dbff4b/cuda_python-12.0.0-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "d68c8950b95660d2b4a1e2dc84c2b1147a9ec2b4bfb1f6c13422fe043519209d",
+    "size": 17148646,
+    "uploaded": "2022-12-08T19:24:46Z",
+    "url": "https://files.pythonhosted.org/packages/c8/53/c9c62aaa956a5d720a5959a927f4a257b02ef9382cc4d35395d9b1acc793/cuda_python-12.0.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "0fa83c346a9641a535ea4ffb2dfa90613b685c1ffa26aae5de67138c5d061cd4",
+    "size": 17446644,
+    "uploaded": "2022-12-08T19:24:49Z",
+    "url": "https://files.pythonhosted.org/packages/6f/ea/e190938ce4959e722e6608b19f1a0768cd3c36edeb803e73600aa2f4fdc7/cuda_python-12.0.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "23b64d2c28a86abef48e21725bd92bea01e200424df4841154797e3bf15c7821",
+    "size": 17349332,
+    "uploaded": "2022-12-08T19:24:52Z",
+    "url": "https://files.pythonhosted.org/packages/10/c0/5aeff8f559bffbbdb0e75927204734e51ccd7b939782bca37ae2c90a98b8/cuda_python-12.0.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.0.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "27a83785fd94909386ed2e1e7c9c754f12c67af0cd768a89c8c0e6707d3e8aba",
+    "size": 7235776,
+    "uploaded": "2022-12-08T19:24:55Z",
+    "url": "https://files.pythonhosted.org/packages/e0/0e/ec1dd8108914a213b7fce064947382e53b754013769ec5468887bf4b562d/cuda_python-12.0.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "b40fc84ff9147ef56dca85b39f96070d09f2c4c35fcce7d68f7c5754a85d57ca",
+    "size": 18628090,
+    "uploaded": "2023-02-28T22:24:23Z",
+    "url": "https://files.pythonhosted.org/packages/09/b4/ffe4ae2b686baf47d3ccaabe396ff717f48942262ed838fac4ae31a5c5e4/cuda_python-12.1.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "9ac6d128af6984db85341461993707ea51130643434cdd8a51e1b494e5c155cc",
+    "size": 19010254,
+    "uploaded": "2023-02-28T22:24:27Z",
+    "url": "https://files.pythonhosted.org/packages/2f/e0/c1af7d54de40ec56c33afacb3213ada853bcd6f10bbc66f8ea472caa89de/cuda_python-12.1.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "d9a66b593020284e6fe5c6419b5e37968ace8c6179c65a0de781d55d44286e52",
+    "size": 18836330,
+    "uploaded": "2023-02-28T22:24:31Z",
+    "url": "https://files.pythonhosted.org/packages/1e/ef/b09f27ce32b7879bbcab9afb22c46c949655158d956bf48127f3a51ce296/cuda_python-12.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "fe508607191f1545be12a8cc9b52a14bf4aed8cec3fe95fc1b44a9c442945da2",
+    "size": 7620707,
+    "uploaded": "2023-02-28T22:24:34Z",
+    "url": "https://files.pythonhosted.org/packages/24/cf/ede091b96b54a3f5813e14f7aa8338d61e4971ab5634dc9fe2156e25c546/cuda_python-12.1.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "2170eca42241125b0b25fd898ddb2b1607a16fdbe6ed344526b99b923a10dafc",
+    "size": 19140197,
+    "uploaded": "2023-02-28T22:24:37Z",
+    "url": "https://files.pythonhosted.org/packages/2e/8e/8c40d875ed512ef528cbd168adebd345c3a0e357f24a4ba031e9bb7ec066/cuda_python-12.1.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "9b18caa29e267e82260e7a769afd7639c1b243a48f0c6f184c37b4401de6fc1d",
+    "size": 19557392,
+    "uploaded": "2023-02-28T22:24:41Z",
+    "url": "https://files.pythonhosted.org/packages/c1/c9/c8e28419af2e97dada3d1abd988654ca501e03e5baf21afc3a79e74b67bf/cuda_python-12.1.0-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "54b351183527b1c03d155b89b4988806d17379dda32b2642a3f966a45c451bb1",
+    "size": 19301405,
+    "uploaded": "2023-02-28T22:24:45Z",
+    "url": "https://files.pythonhosted.org/packages/c7/09/31736d510eb153d41b8504d38f3f236fcd352724a4d2a127e4a8d8b51937/cuda_python-12.1.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp311-cp311-win_amd64.whl": {
+    "sha256": "53a3f7d458fa808dc461a86fddb4dc85ae62e0b1485dbedf7123a0543bb15456",
+    "size": 7618415,
+    "uploaded": "2023-02-28T22:24:48Z",
+    "url": "https://files.pythonhosted.org/packages/13/b5/e8c806879a224b804c03707a33339d72ce16da13c7d5db7a8639efbe157b/cuda_python-12.1.0-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "58b1f46220dce57514f30f251e0431987c50a737bbf95c2bfabab65a44afa80e",
+    "size": 18382498,
+    "uploaded": "2023-02-28T22:24:50Z",
+    "url": "https://files.pythonhosted.org/packages/1c/c8/13483ca4149522b0e00a87dcf1b6244a99ef64e0e3b25960d7321987060b/cuda_python-12.1.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "14b196455f2cf8f3ce51998bc4eab3ea8babe5cc86c211ac3d6910d59a7225c7",
+    "size": 18771296,
+    "uploaded": "2023-02-28T22:24:53Z",
+    "url": "https://files.pythonhosted.org/packages/02/8d/b64719f2a025ffc1f06b3829e1d0d791de510ea80b30112a3775a7fefd0a/cuda_python-12.1.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "1f1ec11d1d6382cf6242affb564b603226c1db4fdab40d13b43ff5bc8b991a83",
+    "size": 18623398,
+    "uploaded": "2023-02-28T22:24:56Z",
+    "url": "https://files.pythonhosted.org/packages/bc/b7/00b2ed2fc43b012f52d02d950b6e030dd86b7194b7b897392916ad7fa78c/cuda_python-12.1.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp38-cp38-win_amd64.whl": {
+    "sha256": "2672c2095b3994aad119c3dbbca3726ac25563a9d2cfb9845f1e88c2f9ddc719",
+    "size": 7774111,
+    "uploaded": "2023-02-28T22:24:59Z",
+    "url": "https://files.pythonhosted.org/packages/52/c1/9a988e68f313f7e1d5970cf0b231ffcdbe7ad9b73869e6a248a2fb4b4c98/cuda_python-12.1.0-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "1eb01808ca8e5e47b1eac4db0311cd8cace63199e68c38dfc52863c679e3d1b5",
+    "size": 18700740,
+    "uploaded": "2023-02-28T22:25:02Z",
+    "url": "https://files.pythonhosted.org/packages/eb/4f/dc481779f5b8527817f4f5fe918c07ae42cedfaebe883f8960b1576b5587/cuda_python-12.1.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "5605b57049cc2893a09b252d4c12ea553789057aec1693011e20a6be43da453e",
+    "size": 19066575,
+    "uploaded": "2023-02-28T22:25:05Z",
+    "url": "https://files.pythonhosted.org/packages/cb/d5/034bf19c46abe5c2bffe36a45454e3740da83aa5fae2631c2c5b228a8982/cuda_python-12.1.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "94506d730baade1744767e2c05d5ddd84d7fbe4c9b6f694a54a3f376f7ffa525",
+    "size": 18890964,
+    "uploaded": "2023-02-28T22:25:09Z",
+    "url": "https://files.pythonhosted.org/packages/ce/fe/60088be8e8344945aa9983c3ae9f7ef493b64df1cea3e8371205ffb473c3/cuda_python-12.1.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.1.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "900efa8b6d452f63251517dcf004c2d1cce67e6a419f21242522569da5c0ae6a",
+    "size": 7683577,
+    "uploaded": "2023-02-28T22:25:11Z",
+    "url": "https://files.pythonhosted.org/packages/39/69/c0d08fa06478bca195239110429c7b9b8615c3a887b1a461d152774c69b7/cuda_python-12.1.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "b5ae64b3402817d0040987136cc72c614a7ab3c215f95ed4e1d2865b3f588344",
+    "size": 19902773,
+    "uploaded": "2023-06-28T17:25:15Z",
+    "url": "https://files.pythonhosted.org/packages/4b/de/ca2dbe326b06c65bb71a83e072d68b42e03b4a0f6e0013c088b4d8e0bb2d/cuda_python-12.2.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "63af542a415ed70a413bb9f8bf6a46e4cfcd0812a4436da794108e5e8a7c6db0",
+    "size": 20336561,
+    "uploaded": "2023-06-28T17:25:20Z",
+    "url": "https://files.pythonhosted.org/packages/01/b9/ac3e13fea489ade671a28d7e8cba548720ba74a14db0bcdba546c88c818f/cuda_python-12.2.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "b89e1690268135842ee689531e0bf6d490431201b4bb586d2766d02c0738371b",
+    "size": 20149893,
+    "uploaded": "2023-06-28T17:25:27Z",
+    "url": "https://files.pythonhosted.org/packages/2b/5c/ad3b6bee78f95134834dc2ce8805fc12ac70d7a9ba065e2d7c05263549dc/cuda_python-12.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "91d697d3c26ddb1228bc43e9bc7bd60029b922314d061b38043dfa30bd067444",
+    "size": 8271188,
+    "uploaded": "2023-06-28T17:25:32Z",
+    "url": "https://files.pythonhosted.org/packages/94/75/4f6402484bbc8b38272342f4774c5688ee5d5a1d53dcfcf11b1551126e66/cuda_python-12.2.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "8129b06313135d3e46b37fda31656fa905c1199237cb14d67cd20300ffcf1b55",
+    "size": 20566076,
+    "uploaded": "2023-06-28T17:25:37Z",
+    "url": "https://files.pythonhosted.org/packages/c6/c3/e0fabf44fc184a483dcbbb51e9b82f4a5e81023e3a9b7e4bda26773be9a3/cuda_python-12.2.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "f2af266c03a1799dfa186cf359556f9f072e8c29253a5eeb718dc1f9c4752235",
+    "size": 21063559,
+    "uploaded": "2023-06-28T17:25:42Z",
+    "url": "https://files.pythonhosted.org/packages/65/0f/9b5c0c8ef76cbfdb956039db976c65abffc812a4b2d6869ad4e3995ca524/cuda_python-12.2.0-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "d2956a364c90dc3365c0efc96300eacdf4a724b199de1107271aa1e2489ed1ab",
+    "size": 20759672,
+    "uploaded": "2023-06-28T17:25:50Z",
+    "url": "https://files.pythonhosted.org/packages/5b/11/5ed2c08df6e6a69686a045694f58c93d3e648ea32f59aa72db76d4eccbc6/cuda_python-12.2.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp311-cp311-win_amd64.whl": {
+    "sha256": "a63e4f293438d9ad263290a5df99a3c3f6298f2890c3e20a1232d7e5f8f86594",
+    "size": 8258751,
+    "uploaded": "2023-06-28T17:25:54Z",
+    "url": "https://files.pythonhosted.org/packages/e7/62/d7058b8f0c7a418c492036b3572d06de6546a81f0c9673ffe1338f9ed42f/cuda_python-12.2.0-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "8a6c0c02bcc76d10c717cbdd7a275044e74377269f62a0115f9d530c8203c410",
+    "size": 19638642,
+    "uploaded": "2023-06-28T17:25:57Z",
+    "url": "https://files.pythonhosted.org/packages/e4/7c/685eaae97a7123d1c32e8e1e4dd8abbae4544478d7443c29d6c7b1ee72b6/cuda_python-12.2.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "37b3bad431c7e0cf1bc4837148d42fcd578080068555ef529cf04ca8dff726fb",
+    "size": 20055517,
+    "uploaded": "2023-06-28T17:26:01Z",
+    "url": "https://files.pythonhosted.org/packages/10/ba/c8da37049681198a1cf3f77af31cb61ff6032138a45788324798a2f28b57/cuda_python-12.2.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "5168e8b531b79c2bde289f90fa3eaea4c6738c4619a7fe14038a25024aab60d4",
+    "size": 19904583,
+    "uploaded": "2023-06-28T17:26:04Z",
+    "url": "https://files.pythonhosted.org/packages/e1/48/1f585f258f82399231bccad3c510d772861ee465cf67100101b2b2f4dd08/cuda_python-12.2.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp38-cp38-win_amd64.whl": {
+    "sha256": "bce3151d75dbdf774deb81021f21c0a524e18c8e4ceb7903672e52dec8fd203b",
+    "size": 8367806,
+    "uploaded": "2023-06-28T17:26:08Z",
+    "url": "https://files.pythonhosted.org/packages/b0/56/bef5130c05d66d8c42dee7ee6439cd9b6228ae3df2ec55bec4856eaa3ef9/cuda_python-12.2.0-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "7288fd8befaf725656b0aecce07868e947100e48b04052dd5daf80618db6c051",
+    "size": 19969448,
+    "uploaded": "2023-06-28T17:26:11Z",
+    "url": "https://files.pythonhosted.org/packages/22/23/baafc636e36113eb05ccc6097971d34a8d6cd141add42d6fe3cc55b88817/cuda_python-12.2.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "5032d6343675ca601bc3cddfb239945b8a22356af644f08097a3e5b7b73a8e2c",
+    "size": 20394186,
+    "uploaded": "2023-06-28T17:26:16Z",
+    "url": "https://files.pythonhosted.org/packages/80/7c/7c87affaed44eab5933b7e24c7371b8e47acbeff8aec56f10e083c10ebe2/cuda_python-12.2.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "245f86db37ccd12b740450f8fa847c97b5554303ceace640a76510f601654730",
+    "size": 20208418,
+    "uploaded": "2023-06-28T17:26:23Z",
+    "url": "https://files.pythonhosted.org/packages/d6/00/34cf7c1e155f715afb68a16576e9c02bfa56ebddb28ba82d9e13726cbc15/cuda_python-12.2.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "571b6037297ee231f95d86c0b61d4d80ec6b1051358b3c26e6ed9babab5de2b2",
+    "size": 8342134,
+    "uploaded": "2023-06-28T17:26:26Z",
+    "url": "https://files.pythonhosted.org/packages/a0/6c/2189839864aeb17aba79705d6f84ea5791cc726d6e9a62ff9bc7fa9aa42b/cuda_python-12.2.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "532732d7132fa53f902e921480e11fb1ddfa261febe3cc51547085e5d820938e",
+    "size": 22198674,
+    "uploaded": "2024-02-05T18:08:11Z",
+    "url": "https://files.pythonhosted.org/packages/aa/ad/dd0c3c0014e99c3651e8e72e9a57b3ce8d307a2b03b22bffc07839a33906/cuda_python-12.2.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "4ed461718ac233c22f48210da330a77d32eee6d476fdd00b88f6af271be4fd85",
+    "size": 22638813,
+    "uploaded": "2024-02-05T18:08:15Z",
+    "url": "https://files.pythonhosted.org/packages/32/6f/6f1569cf37cf910c068f18d5f7db68ca4debc92aaca8310320e08894131a/cuda_python-12.2.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.1-cp310-cp310-win_amd64.whl": {
+    "sha256": "7a34f3669d9ab28059f039e675bef294b612c5080596e4385759759a5ce34e8f",
+    "size": 9092146,
+    "uploaded": "2024-02-05T18:08:18Z",
+    "url": "https://files.pythonhosted.org/packages/ae/06/440984a1a6f27fda88fe7a2a4b007715e2d87cacf576fc1d7e0f8dff035c/cuda_python-12.2.1-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "eaabbf6cdfe8f8f0a2fb8e9ad2cfc3a1a42b994ab60460066c11b8d3e9897761",
+    "size": 22960039,
+    "uploaded": "2024-02-05T18:08:21Z",
+    "url": "https://files.pythonhosted.org/packages/6b/68/5f152a3bed0102055a1da82eb7eb2f2f84adf3e350e7fab5cea1324cab79/cuda_python-12.2.1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "608b9a22160475d780faa7337c3dc2a78a520b522b7b71ff1a84e87b39b57f73",
+    "size": 23366169,
+    "uploaded": "2024-02-05T18:08:24Z",
+    "url": "https://files.pythonhosted.org/packages/16/b9/05a6780fd4cdc2b56ef43ae2f55dbd07c0548821c25974065f85677e8aa4/cuda_python-12.2.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.1-cp311-cp311-win_amd64.whl": {
+    "sha256": "3ebc0b6018e41c3b204ed1d590a4f5b0dbc449248cac2a14e2b7e1922dd6ad33",
+    "size": 9097239,
+    "uploaded": "2024-02-05T18:08:27Z",
+    "url": "https://files.pythonhosted.org/packages/e5/85/9df050c842603084b49d2a8810046055b7cf99f6f592463104c02881ef2e/cuda_python-12.2.1-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "9a7f48f8b821ddac52d795186637355cd44b29b80707dd96091a5242ca144f71",
+    "size": 22182880,
+    "uploaded": "2024-02-05T18:08:30Z",
+    "url": "https://files.pythonhosted.org/packages/95/d7/da99330f4158ea9302ac51e407917935fae541df884b8d5e3206448fef8c/cuda_python-12.2.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "84e6311b3bc407fab07619aee7d8278354947b3ee88f77ca857482bf6c5fb1e9",
+    "size": 22630310,
+    "uploaded": "2024-02-05T18:08:33Z",
+    "url": "https://files.pythonhosted.org/packages/40/2e/b2f8d589a920511817cb1083b281eb37dc050bd746e123368bca24ccc872/cuda_python-12.2.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.2.1-cp39-cp39-win_amd64.whl": {
+    "sha256": "8f20b41965400150a51262741bb457038c2e77e355fabe1b7a699e3731d1262f",
+    "size": 9092311,
+    "uploaded": "2024-02-05T18:08:36Z",
+    "url": "https://files.pythonhosted.org/packages/06/2d/10b47bce69e871d2c88d43795965190c8a33f4c16deaae75edacd0865d5f/cuda_python-12.2.1-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "45285ec0f0dc4fe604b3568e77ba3363d3ce531ac9f9a5510d2276ad46ef143f",
+    "size": 23180227,
+    "uploaded": "2023-10-19T19:01:35Z",
+    "url": "https://files.pythonhosted.org/packages/0a/db/5f44da626594b24e55ccc7fe6f355251003866c995f75dfefba058f234b3/cuda_python-12.3.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "a6f666d01e573454cbd38495911fe25686849e5996f140d9b756f02f93e19e43",
+    "size": 24111048,
+    "uploaded": "2023-10-19T19:01:38Z",
+    "url": "https://files.pythonhosted.org/packages/e7/c6/8e2c540a1cce0a119b2873af85abc17c6c1076f0d756cc17e012e3373c0f/cuda_python-12.3.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "7560ea424044420a2762559832e392e48317889db62c5da7e8957b1907996d32",
+    "size": 23637254,
+    "uploaded": "2023-10-19T19:01:41Z",
+    "url": "https://files.pythonhosted.org/packages/03/80/b42e8fbae7fdaa21e4651e90cc21f69239047b7e6b957b988e0dfc3c9679/cuda_python-12.3.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "02f392dbb320731cf89a02a2540db84e4beb27f900d4128e407c33d20adc7c8e",
+    "size": 10158355,
+    "uploaded": "2023-10-19T19:01:44Z",
+    "url": "https://files.pythonhosted.org/packages/58/77/27d94f22c3ea04df8b8070da0947fe7f78c1674fab2533601298e01f39d5/cuda_python-12.3.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "0f4784d5f9cbf7239d00e8abcad56bf9130c0274ac20976a0e5c71d02324a42b",
+    "size": 23991344,
+    "uploaded": "2023-10-19T19:01:47Z",
+    "url": "https://files.pythonhosted.org/packages/57/95/223d8cf6a401fe693501782ffbebd98014544d86ccfb92e0284cb0c40944/cuda_python-12.3.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "c02922b14f12aeae9388aef4d0f633bde5225a818a0bfc9cade61bcf7a65e69c",
+    "size": 25015124,
+    "uploaded": "2023-10-19T19:01:50Z",
+    "url": "https://files.pythonhosted.org/packages/59/90/80ef4f79ae7425497f4376bfa732cdc1f37776a35fcaefa41af7431e957e/cuda_python-12.3.0-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "0a27dd9cb84000e3812d797de631fefcff5470ddfc30f4110aba1eccf8c32f68",
+    "size": 24416091,
+    "uploaded": "2023-10-19T19:01:54Z",
+    "url": "https://files.pythonhosted.org/packages/3f/ac/c9eebb4996e0e69efa0258008f07a65e93ff582e4729e63f4bad8750563f/cuda_python-12.3.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp311-cp311-win_amd64.whl": {
+    "sha256": "01579e5cf7959e7759e2f23232e2e53167c1cf2461b0ba73a3c2cb03602d54af",
+    "size": 10191551,
+    "uploaded": "2023-10-19T19:01:57Z",
+    "url": "https://files.pythonhosted.org/packages/bb/3f/0c38c8716a3a15d71c94696fd43290ed4d4f0361d36409f68ffb15478593/cuda_python-12.3.0-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "c1ef4fae871533942e35ebff86be9f7b74e5f75c602c93200e419668191899c3",
+    "size": 22924195,
+    "uploaded": "2023-10-19T19:02:00Z",
+    "url": "https://files.pythonhosted.org/packages/01/00/eeb34761e658bab161a6aed267be2a47d8075b274179d2394bf546684133/cuda_python-12.3.0-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "b5f79e9a37e7cc8b70e511bfbf3ca6f72479928ac9fdc3c398eaba7a53a8da15",
+    "size": 23823707,
+    "uploaded": "2023-10-19T19:02:03Z",
+    "url": "https://files.pythonhosted.org/packages/ac/2a/877b3c62f61aa914831c436d69414276c5e58765394d14c8c8433c848b17/cuda_python-12.3.0-cp38-cp38-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "9740518a875715b77c52215e74d09fdc2dc02c8080db8052e6b1bc16d96557f9",
+    "size": 23461366,
+    "uploaded": "2023-10-19T19:02:06Z",
+    "url": "https://files.pythonhosted.org/packages/7e/6a/0c0636380d2d91df55b8280c369e265833055532d366c04c52b042c44d70/cuda_python-12.3.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp38-cp38-win_amd64.whl": {
+    "sha256": "3113e83d0b596d393a32fe4fcd2461f905ce3dc4e6bc9e6d2fd451834b2fc167",
+    "size": 10203351,
+    "uploaded": "2023-10-19T19:02:09Z",
+    "url": "https://files.pythonhosted.org/packages/c2/7d/1d3d6dc18e851811efb070cb3c3e574911eda2eee7165e4cf0de2a22ed83/cuda_python-12.3.0-cp38-cp38-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "a55005abb6597b4f24cf6d20e7e0debb8d29023d6456337e0129717ecf669864",
+    "size": 23180734,
+    "uploaded": "2023-10-19T19:02:12Z",
+    "url": "https://files.pythonhosted.org/packages/d5/b0/00a52a6e1a987da885af1d7b1b5c8b0d32041b99077efb193eb7639dce27/cuda_python-12.3.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl": {
+    "sha256": "59f67d9f6d461c78a5552044b9660759b84d949b506afc7c797b18c12d49f967",
+    "size": 24084755,
+    "uploaded": "2023-10-19T19:02:15Z",
+    "url": "https://files.pythonhosted.org/packages/6a/e7/ef7a7f8f9062e64835e365376fb82feb4bcde62d6f10a5abd24e56cd8092/cuda_python-12.3.0-cp39-cp39-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "386b9c823fb41fc305dcb5074336c9e74863813fa84d9c7394f4fc068a2b1e2f",
+    "size": 23632610,
+    "uploaded": "2023-10-19T19:02:17Z",
+    "url": "https://files.pythonhosted.org/packages/8c/85/6b1eeade72648a48d37e92c0603c01993e094decc46f93270d80ffbee54b/cuda_python-12.3.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.3.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "4409591a627ae400a1ef5e1635d5a57b45488599d1ef16248cdbc960cb6b9f3f",
+    "size": 10154711,
+    "uploaded": "2023-10-19T19:02:21Z",
+    "url": "https://files.pythonhosted.org/packages/1a/49/36e39b5d77ac66e220b6ca171d0d6195af34a8bc3c01510904fa528fa588/cuda_python-12.3.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "3a9ddcbfe14a9b38eedf7e98323f680acc8c61ed6529638da2c7d4a5a8787e12",
+    "size": 24087579,
+    "uploaded": "2024-03-05T18:57:10Z",
+    "url": "https://files.pythonhosted.org/packages/64/74/cd22db21e7f1b4dd6933124b027ff5ec18d7db316578b1143598c1cdc491/cuda_python-12.4.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "d9e1a2cf38d71be0c85f1063967409b48badc06fb4294dd72fdf05de852f42fb",
+    "size": 24548067,
+    "uploaded": "2024-03-05T18:57:24Z",
+    "url": "https://files.pythonhosted.org/packages/41/6e/7f8637bf46c531696e6aa005182cb20a71fc490e7e1ac2b6100b65c2f979/cuda_python-12.4.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "8d505667cae5f793435dbe5fcaab4bff4a2a3029024148ce16e4003bae43cf45",
+    "size": 10518410,
+    "uploaded": "2024-03-05T18:57:35Z",
+    "url": "https://files.pythonhosted.org/packages/bd/61/e24dd10bf5d8623f454f11fc027cac995898aa43fedbeb135c79f40b0240/cuda_python-12.4.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "e845338ad9634be2778b787f12f3a05b0116d49610a9a517f017fd91e79b1b97",
+    "size": 24925931,
+    "uploaded": "2024-03-05T18:57:48Z",
+    "url": "https://files.pythonhosted.org/packages/6b/f4/b0701c85e75ee6a8c5a923ae9f6e8cef57891a938fb1a34a95c8d518224d/cuda_python-12.4.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "6dde31841f204f3de78e5e121252f7c43f1cfcf207ff3a0cf1d1017acb08dabf",
+    "size": 25350366,
+    "uploaded": "2024-03-05T18:58:06Z",
+    "url": "https://files.pythonhosted.org/packages/29/8a/ff11ab053e5af30e2fe6c1db96dd270b82b03fd3f936da0673082faacad0/cuda_python-12.4.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp311-cp311-win_amd64.whl": {
+    "sha256": "43d92a8f7531c5fa8d9d68e24b36dd352d1653353791583c4a3b10a629176fd4",
+    "size": 10524731,
+    "uploaded": "2024-03-05T18:58:18Z",
+    "url": "https://files.pythonhosted.org/packages/3b/50/c15dbe2d07874a68b5ab7b7b3f95302016011a6f11a10c8a39a400b0130e/cuda_python-12.4.0-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "84cd4f3a174fc116a6c1496efb3d60a7d4dce791194456461582908653ac67b2",
+    "size": 24195271,
+    "uploaded": "2024-03-05T18:58:34Z",
+    "url": "https://files.pythonhosted.org/packages/82/10/62adeeacc1121140f339058f28b72b24bd6d2dfdce2f9ba2c02c5dcc8c93/cuda_python-12.4.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "dcf44462196af79e34d2516f4416c5e46691a4d6b9faa13e75664115bdc40d4c",
+    "size": 24485674,
+    "uploaded": "2024-03-05T18:58:46Z",
+    "url": "https://files.pythonhosted.org/packages/1c/17/1fda9318a4a44f4bc52a404adfa1abe1a3580562bcb4ef5df627e60e1995/cuda_python-12.4.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp312-cp312-win_amd64.whl": {
+    "sha256": "07db8b89ac34ba4520b070f8de971f0266229fabe2443608ca91a8b93d572c09",
+    "size": 10647062,
+    "uploaded": "2024-03-05T18:58:55Z",
+    "url": "https://files.pythonhosted.org/packages/1e/37/49eea253aa87ee0d40a42719e155c77b603bab4479c0e0de6a705d42cd88/cuda_python-12.4.0-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "f2202ed9793c5948282e4e575e8227c127adb29e21fd31cb6d80098f93a2c14e",
+    "size": 24091463,
+    "uploaded": "2024-03-05T18:59:15Z",
+    "url": "https://files.pythonhosted.org/packages/76/8e/68c9152451d94b45f70580a71c9082dcce2df8b4e3870e391fd32b331d25/cuda_python-12.4.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "7146ed28810c28704649204f83ca60a9609263b3e8f08f77a33e154501cd84dd",
+    "size": 24534924,
+    "uploaded": "2024-03-05T18:59:29Z",
+    "url": "https://files.pythonhosted.org/packages/f7/61/908a7ec6182d5210f274362e246af82329470298f52a3c30cf16628bb6cf/cuda_python-12.4.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.4.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "de0a2cb4ce6ea8e302010a580576ab78a2e95d015963e0d6933bb2508f65bd6a",
+    "size": 10517327,
+    "uploaded": "2024-03-05T18:59:36Z",
+    "url": "https://files.pythonhosted.org/packages/28/04/6bd2c7e6efb9f37878f1f295815f2294a6675b164b04da87668b11c32a50/cuda_python-12.4.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "7bbfacbbcfcae149dbc937aa614d362608f20bba973882002fee9125ced32604",
+    "size": 23625871,
+    "uploaded": "2024-05-21T16:27:13Z",
+    "url": "https://files.pythonhosted.org/packages/ca/4f/cafbd0893eb93acacddcd968b2ca8aed12938a4688603c1a82732856212b/cuda_python-12.5.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "f087acc19ac4b467d71cfb7a39306038993176a7a1459426da50afa0fe68c697",
+    "size": 24754519,
+    "uploaded": "2024-05-21T16:27:17Z",
+    "url": "https://files.pythonhosted.org/packages/70/d1/2e4ae2207f200b75ecfecf025517597ea00899759ef1cb5fb27e99641234/cuda_python-12.5.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "6a462a2d5d2658041a317c113023ce97a609f98c25272b5b1d13e274eecbb941",
+    "size": 9964119,
+    "uploaded": "2024-05-21T16:27:20Z",
+    "url": "https://files.pythonhosted.org/packages/6b/5c/4d43464cc54f602226e509f8d4d72774c78d91a39963ebdc969155993e4a/cuda_python-12.5.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "560453304aee0a3bc28a2626e8e3fd1f94fcea58912b4a9156e6ef2a0121f2ba",
+    "size": 24461801,
+    "uploaded": "2024-05-21T16:27:24Z",
+    "url": "https://files.pythonhosted.org/packages/7b/2f/a99b6bdf700f0f055fbeeb6536e1c9ed8a2eb6e50f34e098fd0a0724d0c5/cuda_python-12.5.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "4c2f3fc9b8149ffcb4016d8e5ed4ae1d728a55fa02de9b3d2c2c14cda7e4ee8e",
+    "size": 25542803,
+    "uploaded": "2024-05-21T16:27:27Z",
+    "url": "https://files.pythonhosted.org/packages/fb/ab/9094c236c5310f5b00c911d1ac64a22ce183bc7ca4ef698bcb19a364285a/cuda_python-12.5.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp311-cp311-win_amd64.whl": {
+    "sha256": "62d692bcf4fb71224290610df52ce33760e0b08a8a1bf0652003712d70caf063",
+    "size": 9970884,
+    "uploaded": "2024-05-21T16:27:30Z",
+    "url": "https://files.pythonhosted.org/packages/2b/2e/1bf3c173e140da7e7f319f3fcbb1fb1025c550ed7582ffc8a14c62fd5f91/cuda_python-12.5.0-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "4f76b2c8b7c97174d62f965ad8a518d10b27cd724ad06bb9f0f59ba6f80b492f",
+    "size": 23745563,
+    "uploaded": "2024-05-21T16:27:33Z",
+    "url": "https://files.pythonhosted.org/packages/2e/3a/e5b7a05fd3d462e85387fc39b68f51a65cd7dcc43b14d27caf009238ecba/cuda_python-12.5.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "2e7c1d70bf1d6696dfd4a72dfd129cd963b377cfb7ffa9cc6e888101c2b04df4",
+    "size": 24693448,
+    "uploaded": "2024-05-21T16:27:36Z",
+    "url": "https://files.pythonhosted.org/packages/8f/72/b8965eaaa0deea3e80f5cec1445475e4221c0f04d3cdf8dc040341d00766/cuda_python-12.5.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp312-cp312-win_amd64.whl": {
+    "sha256": "c58a4a86fd4b71cc072a9dfb4789994bebb9a333085ffa75530672fb6380df6c",
+    "size": 10095876,
+    "uploaded": "2024-05-21T16:27:39Z",
+    "url": "https://files.pythonhosted.org/packages/4c/95/6d4dcd4005de5f6fd8676825069c535830a3eec7236c4d2fa2177cb26e9b/cuda_python-12.5.0-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "cece998c45a35d222edca2db623948c9a3bc4fce6e3a4d6d98e6aa245d28a7ec",
+    "size": 23628175,
+    "uploaded": "2024-05-21T16:27:42Z",
+    "url": "https://files.pythonhosted.org/packages/3d/17/4b796ec98a840ec0a4cd07b3c83d27cf29dc330ad5c02a60093f8a736154/cuda_python-12.5.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "b4e9545b69cd3defba350ed9fb7d599c2c558646877a58f8a51ee2cc7a5ad43d",
+    "size": 24737922,
+    "uploaded": "2024-05-21T16:27:45Z",
+    "url": "https://files.pythonhosted.org/packages/30/76/a64044d9577a2f7072eb62f3faa80bf7c62064db51473bdae30199ef082e/cuda_python-12.5.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.5.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "22a09b8f0becad338e6e2c2cc97b72d25823517dd8a355009faf43f345ed7d04",
+    "size": 9963080,
+    "uploaded": "2024-05-21T16:27:48Z",
+    "url": "https://files.pythonhosted.org/packages/21/69/8780b67e153758c8bdf3572d5be5558eb872e82cc4a79c3c589a202eb20a/cuda_python-12.5.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "dee03e2ba78a807a907a7939dddf089bb8a780faaf7ccbcbfc2461090af11e78",
+    "size": 23793330,
+    "uploaded": "2024-08-01T18:40:39Z",
+    "url": "https://files.pythonhosted.org/packages/0b/a3/ad3148d068d78e8ad1e40094ab787338ea4bef06fbe2915cf1557a5c5f98/cuda_python-12.6.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "e177f584094d9c9fd9c7d153168486a3966765c79cb2a80e86feb15e3b5adc14",
+    "size": 24223726,
+    "uploaded": "2024-08-01T18:40:43Z",
+    "url": "https://files.pythonhosted.org/packages/86/93/f00a5f48eb67216d8a8818b93c0e8bbe5949f297add3367522081ec5223c/cuda_python-12.6.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "3b1e9711c6455fabd947076d52eb21ea508ade95eb4dd33838b0339a84238125",
+    "size": 9995130,
+    "uploaded": "2024-08-01T18:40:46Z",
+    "url": "https://files.pythonhosted.org/packages/f6/e0/c2302ff6796eac6c6f1e1414f163c6a38deba62af0b7df2b77562656188c/cuda_python-12.6.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "11fae55fd27977f787eae6c447ad08155c5aff81eff246079f2c01759ec7cac3",
+    "size": 24613998,
+    "uploaded": "2024-08-01T18:40:49Z",
+    "url": "https://files.pythonhosted.org/packages/6f/84/0b9ba455780219c930017c7e479edb6b4f038199c6842efe3a96fd3d68d2/cuda_python-12.6.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "94dea2aedc5fbe1f89635b1b8f7c7a90b498da27a69e0ca0e1e46d1f78939b39",
+    "size": 24988739,
+    "uploaded": "2024-08-01T18:40:52Z",
+    "url": "https://files.pythonhosted.org/packages/ca/1f/ef67d7988816c4cf403e6cea7f35e19bac5bcadcd4b67665b3bc138cde6b/cuda_python-12.6.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp311-cp311-win_amd64.whl": {
+    "sha256": "12b6f4136a4161ba97507dd5a371469471ea0b3f53e1b745979fcb77b4644526",
+    "size": 10002325,
+    "uploaded": "2024-08-01T18:40:56Z",
+    "url": "https://files.pythonhosted.org/packages/fe/38/68d6d3aa34f79526eebd3aef4700cc0b7b64d40b8800d2c16f90862cf8e2/cuda_python-12.6.0-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "78063e643cbde653d8d541f14fd591fc1d631e3010fdda8ab1132d95bc29a693",
+    "size": 23902462,
+    "uploaded": "2024-08-01T18:40:59Z",
+    "url": "https://files.pythonhosted.org/packages/ca/27/d8743b4ab32b35845ae647e91e25e0783495c3d8f76ef0ebec4267d93ac0/cuda_python-12.6.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "eb755a0825c42ff75d6b113c852b3b9ab580f1a6cde4cb19b57d0495925cd5cc",
+    "size": 24167826,
+    "uploaded": "2024-08-01T18:41:02Z",
+    "url": "https://files.pythonhosted.org/packages/e7/15/f2e6cd28c5523c638ebd704c3268abb60e684506c1f4813e3dd4dcad167f/cuda_python-12.6.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp312-cp312-win_amd64.whl": {
+    "sha256": "932681507b0f2005e67fb296db242562670a1f311bc61b9a2dc437c2f7046737",
+    "size": 10127468,
+    "uploaded": "2024-08-01T18:41:05Z",
+    "url": "https://files.pythonhosted.org/packages/65/d7/aef9de64f2df946637d1e7fc202598ec44f2a4206fe1dfd39661e28612ea/cuda_python-12.6.0-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "9be425f9c9a31d16a9ac596fbf5e2673460c38f230c63954e9310a4e8fd1e8bb",
+    "size": 23784939,
+    "uploaded": "2024-08-01T18:41:08Z",
+    "url": "https://files.pythonhosted.org/packages/de/9a/0d2f582809ff07b8304b89d9131e37cb3d4d03f18249eb158fe117e29f1b/cuda_python-12.6.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "f8889d501af2fad67a918ebe1132136a35935bbc443a7cb3bfa9086c2ad0e59e",
+    "size": 24216383,
+    "uploaded": "2024-08-01T18:41:12Z",
+    "url": "https://files.pythonhosted.org/packages/8e/2f/2d0b77f4ab15feb4e81d5765609304b4760a1aa10d928a867aef8475d32e/cuda_python-12.6.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.0-cp39-cp39-win_amd64.whl": {
+    "sha256": "92bb5f30afd901bd6c68be974410ad05ebc5d45b6ad22e4faaf1df98a7791c18",
+    "size": 9993367,
+    "uploaded": "2024-08-01T18:41:15Z",
+    "url": "https://files.pythonhosted.org/packages/b0/f0/ec8ad06ff72a5f1193547a86ee8a4231459c25b1e9d3a6c8d49fe77ab94b/cuda_python-12.6.0-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "de186ccd5abf2a8d5200e7017ce520774ccfbffe447e1bc7834cbcb6084a56f4",
+    "size": 24154270,
+    "uploaded": "2024-11-04T21:56:21Z",
+    "url": "https://files.pythonhosted.org/packages/16/6f/2e14e072ead654cacf568369238eae12b41dea91e6800c6b432857cecd27/cuda_python-12.6.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "fe7c38559f7c16e4d76f14bde73637fa9a402c82cfc265aeebeac3ae7c51ce4e",
+    "size": 24560609,
+    "uploaded": "2024-11-04T21:56:25Z",
+    "url": "https://files.pythonhosted.org/packages/56/cb/6a1516804c2c7a8942d6dd85c3c4de4775db940465a66c93f7c33f43b921/cuda_python-12.6.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp310-cp310-win_amd64.whl": {
+    "sha256": "5ba912cf8d5f3a45f05549e0e89c10e74e21ac1cbc43910cf739528cbfd44ad8",
+    "size": 3876312,
+    "uploaded": "2024-11-04T21:56:28Z",
+    "url": "https://files.pythonhosted.org/packages/af/46/764ca82b7654c1a517c6b450e10618b5a7b5d9109c7d3bd207b6ae354633/cuda_python-12.6.1-cp310-cp310-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "684c51b1b397fb8d8deaa9fb0fdcd03266955834cb3eff78a5dd950c23b215ad",
+    "size": 24944048,
+    "uploaded": "2024-11-04T21:56:31Z",
+    "url": "https://files.pythonhosted.org/packages/70/8a/b2b6d37dc98ddef4b8bd9c6e05f15a470987df9cc1eaf0de5a7c66a0e560/cuda_python-12.6.1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "4c217cf6a066c710b0dc25eb02e4ed418d68acc06b5baeef969405502369e754",
+    "size": 25327796,
+    "uploaded": "2024-11-04T21:56:34Z",
+    "url": "https://files.pythonhosted.org/packages/78/59/cf4c5474539aa7dc6215fae02d520db1768be544b79d788e570db2b39ac6/cuda_python-12.6.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp311-cp311-win_amd64.whl": {
+    "sha256": "a23e8e62df06618b713a43baba36b7b876b56286e7d5955916396af7cd911b51",
+    "size": 3885755,
+    "uploaded": "2024-11-04T21:56:37Z",
+    "url": "https://files.pythonhosted.org/packages/15/5b/28befda8ad2170ac8bdf281c865fde2bbae380a757168e7f19155981dca6/cuda_python-12.6.1-cp311-cp311-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "185302a87af1bf785766abbe8b2fdaeb5ed5a5765f8e81a6397512ef3e9e95a4",
+    "size": 24199354,
+    "uploaded": "2024-11-04T21:56:40Z",
+    "url": "https://files.pythonhosted.org/packages/5c/a9/cc222fd90f44b3e9fed375b13582826596e0bd57eeb975324b229df61498/cuda_python-12.6.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "f92b900cd3d05d8827014e47ff9cccd0b7debbac2650bfb32dbf3238a18cf48d",
+    "size": 24342294,
+    "uploaded": "2024-11-04T21:56:44Z",
+    "url": "https://files.pythonhosted.org/packages/00/2f/35514843c4fcf69a0ef857568f44b7f77d73f45b4b227d68deb82e3cbca8/cuda_python-12.6.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp312-cp312-win_amd64.whl": {
+    "sha256": "ebb3aed4a81c6d01aa46fbcbfc2ea839349e3e45e03ca5bf5467943e035ee9e5",
+    "size": 4031239,
+    "uploaded": "2024-11-04T21:56:47Z",
+    "url": "https://files.pythonhosted.org/packages/19/b5/a7f5ac4f3193a16d7cc747497294ab5fbfba8da3d0baffda503c0608d027/cuda_python-12.6.1-cp312-cp312-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "e549d4d84d7adb84f417e7d2451219811d0d62efbd39ced30f9e9d30198fac3f",
+    "size": 24130864,
+    "uploaded": "2024-11-04T21:56:50Z",
+    "url": "https://files.pythonhosted.org/packages/1f/99/1c3c55a62688443ca8111ab83d2d27a436d77192ee43f99c6cadd564e634/cuda_python-12.6.1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "c34178d3fc04f895e1503b77d351595ccde77dd9088ccdabe41a31fcc9d9b848",
+    "size": 24562878,
+    "uploaded": "2024-11-04T21:56:53Z",
+    "url": "https://files.pythonhosted.org/packages/16/a0/254d865978aefa8d62a5578bbffa52f6e4e62de6594e1b4789feac16b2ef/cuda_python-12.6.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.1-cp39-cp39-win_amd64.whl": {
+    "sha256": "f7a728060d692473f92951ac1eb34fad6d59284b01f391f05107454c1acd6b0e",
+    "size": 3871708,
+    "uploaded": "2024-11-04T21:56:56Z",
+    "url": "https://files.pythonhosted.org/packages/bb/c9/e9c19ad7f9980579003fa346a58c3b6fc80a02b4d44dfb3ff6077f69dd88/cuda_python-12.6.1-cp39-cp39-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/215"
+  },
+  "cuda_python-12.6.2-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "963974fedb1a06da60ce20a74f7ff7df7d1ad67bdd07bf8b3b9a03de246905b7",
+    "size": 24497483,
+    "uploaded": "2024-11-06T07:02:12Z",
+    "url": "https://files.pythonhosted.org/packages/cf/0b/43c247bf5fec5f1ba667b37b01857ee67970b3c3b53d7aaea661e2d88e5a/cuda_python-12.6.2-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "5fe4c6372da65a002a01c50f6b633818d2feaf8fcad0e6f5d34c29f31e89eec0",
+    "size": 24910984,
+    "uploaded": "2024-11-06T07:02:15Z",
+    "url": "https://files.pythonhosted.org/packages/f0/e5/61c02f0c5591a5af1f70e99d389db650749a7d009a18bcb990649dd2fadb/cuda_python-12.6.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp310-cp310-win_amd64.whl": {
+    "sha256": "e0ed0f0a832b0ba0b1019d19e042940d23508145a093af2480a17d8c1de1b7a6",
+    "size": 10175659,
+    "uploaded": "2024-11-06T22:38:45Z",
+    "url": "https://files.pythonhosted.org/packages/00/13/f8c49bc44cefc156cfaf6ea6f398f7a9b3f872672266029cdb9fdfa6e379/cuda_python-12.6.2-cp310-cp310-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "edfa70c2f49eb9c4d3acecfd0b85e41bba72ed344961943bbd7b97744ac48bdc",
+    "size": 25349758,
+    "uploaded": "2024-11-06T07:02:19Z",
+    "url": "https://files.pythonhosted.org/packages/37/f9/edca8076840d8b093bc90b5e8bf82dbbdb90eb2706da484dcb9d9e10047e/cuda_python-12.6.2-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "438f391dffe10309b886d485a0a3ceed29a261faa795b8bd2a3807714d2b95f1",
+    "size": 25743076,
+    "uploaded": "2024-11-06T07:02:22Z",
+    "url": "https://files.pythonhosted.org/packages/b5/89/cbc76ffc7201877b7552f81f1763d0f0527719f5b9a4ef2d3dd4ab33aafd/cuda_python-12.6.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp311-cp311-win_amd64.whl": {
+    "sha256": "fcfee1406208fd90fe0ae08c265eb7422c675467f95ebdf36d8d10f125edb03d",
+    "size": 10185116,
+    "uploaded": "2024-11-06T22:38:48Z",
+    "url": "https://files.pythonhosted.org/packages/aa/e6/157e51fb3dc209bbd09e7a0077cc111a7ff6da35e6f4469a725d687d1382/cuda_python-12.6.2-cp311-cp311-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "ae9ff92966409193eb183adb248d95c38db37bd685130f4df2dc2ddaa7ce08c8",
+    "size": 24611956,
+    "uploaded": "2024-11-06T07:02:25Z",
+    "url": "https://files.pythonhosted.org/packages/7b/78/c798e4c274373d6b15cfa2e1eb24db07f49e41adb6f2f4409c8cc1619cf1/cuda_python-12.6.2-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "5bd2edf78bc9a56b18887ff8ea58d1ba8f2a48a0b880bd65147ae18ff7ca0415",
+    "size": 24760209,
+    "uploaded": "2024-11-06T07:02:28Z",
+    "url": "https://files.pythonhosted.org/packages/93/99/7d08cb2072901465da6593fb4361eedddab8704135d5e9fafa937420ac7f/cuda_python-12.6.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp312-cp312-win_amd64.whl": {
+    "sha256": "d622b69cd35ddc580fb0dc5406d2f605d7d984c912179897714389c19f5c3f7b",
+    "size": 16552593,
+    "uploaded": "2024-11-06T22:38:51Z",
+    "url": "https://files.pythonhosted.org/packages/80/21/6ae5b910a0e0e6695d68ab5f05f4c234ff61cb1f01237b617d780fa8a317/cuda_python-12.6.2-cp312-cp312-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "5c9e48d189f7159d300bbee8251385546f0964d2f67443bc27d5e655bf70f0db",
+    "size": 24473282,
+    "uploaded": "2024-11-06T07:02:31Z",
+    "url": "https://files.pythonhosted.org/packages/52/2a/62cb8e4c5e44934e987e1a4d8b536568364dabda3f6294b1ff2aa4e27173/cuda_python-12.6.2-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "5b5e6e3cb5813d0a6c10361166edb9928383ee1f5770b2f3d6f5ffdc5ff180d7",
+    "size": 24912857,
+    "uploaded": "2024-11-06T07:02:34Z",
+    "url": "https://files.pythonhosted.org/packages/89/1b/cd83131aaa71e7bc83b4ad32b8f4067be0e468783e42d006234187e8b3f9/cuda_python-12.6.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2-cp39-cp39-win_amd64.whl": {
+    "sha256": "fa1424b467cf5b8f79047e31634d9182955e690839793a420fca6cdc9bc803d6",
+    "size": 10171158,
+    "uploaded": "2024-11-06T22:38:54Z",
+    "url": "https://files.pythonhosted.org/packages/7c/c7/5262ff39cf3276ec26b171e7561476f20bcf91b742bbf089a456f9258d5a/cuda_python-12.6.2-cp39-cp39-win_amd64.whl",
+    "yanked": "https://github.com/NVIDIA/cuda-python/issues/226"
+  },
+  "cuda_python-12.6.2.post1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "be1f268aae08d509e4af2d8b8465b74351de39d8f439a5a98caf9b276e027d9b",
+    "size": 24497758,
+    "uploaded": "2024-11-13T00:04:03Z",
+    "url": "https://files.pythonhosted.org/packages/5d/b4/5905cc801fd02a150204c97e18bbdabe4d167b84f7453d241c080128a576/cuda_python-12.6.2.post1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "ee91c92f34fc140b8e241a2681747cfb4442fa3a9dc817376d3090f6c73a0c0f",
+    "size": 24910886,
+    "uploaded": "2024-11-13T00:04:07Z",
+    "url": "https://files.pythonhosted.org/packages/7d/8e/74c493c3bd3855509bdca3001e84d0b4af499cbc83a71f3b4d42ba827781/cuda_python-12.6.2.post1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp310-cp310-win_amd64.whl": {
+    "sha256": "839f32f19dbd496c4ed82398f810472504173b8a583ef13397f681abfaa30550",
+    "size": 10384237,
+    "uploaded": "2024-11-13T00:04:10Z",
+    "url": "https://files.pythonhosted.org/packages/30/82/3462697e9f77577b1b7ec8726c7570d0414427f6e18e93c8901ddad05e63/cuda_python-12.6.2.post1-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "20271f7979495435e2192758ca52a227dc70e04af1453442a44d3149b94c4630",
+    "size": 25349718,
+    "uploaded": "2024-11-13T00:04:14Z",
+    "url": "https://files.pythonhosted.org/packages/ec/a1/9a00f7ace9ca34c8b54a8a21c5406a602daadebdb93fd0bddf886c0ec8e8/cuda_python-12.6.2.post1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "d47ba3464fd890025a6d1929dac5e71f2d8c16d0abfe461123cf8be1f975d3a0",
+    "size": 25742930,
+    "uploaded": "2024-11-13T00:04:17Z",
+    "url": "https://files.pythonhosted.org/packages/4e/f4/9badcb1f59263365a2ce49b09b4a0bfa95c1c102a367c5601bcfe118cd96/cuda_python-12.6.2.post1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp311-cp311-win_amd64.whl": {
+    "sha256": "8146b16197f5166775f9d90e67e36ac2d316563f226d9ae64a52b462eb59dee3",
+    "size": 10393589,
+    "uploaded": "2024-11-13T00:04:20Z",
+    "url": "https://files.pythonhosted.org/packages/a0/51/05a04483548af7285d8e3313d4e79c4efb7d2a570410e7e2072e570c4486/cuda_python-12.6.2.post1-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "ea1e5b26cdfa424c26f098f6ec17340608b73dddc5fd2059f5b31897eabd9916",
+    "size": 24612106,
+    "uploaded": "2024-11-13T00:04:24Z",
+    "url": "https://files.pythonhosted.org/packages/d5/c4/4cc082de59d4a465cd29125853b916d5b229a6961cc173a0f22ee699621b/cuda_python-12.6.2.post1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "1ccda3b9400dd6568b3db118aae1c783ef26f2457d6635197999fa42b46b5187",
+    "size": 24750651,
+    "uploaded": "2024-11-13T00:04:27Z",
+    "url": "https://files.pythonhosted.org/packages/95/70/7fc0e460a4d2f24b79854cbe7cd474a5457f4b849dd9cd794fafeb4fb85a/cuda_python-12.6.2.post1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp312-cp312-win_amd64.whl": {
+    "sha256": "3bd77d1964233df464486f7740e9c17b1e3576aba613ba295e0bd096a77cdd19",
+    "size": 10509972,
+    "uploaded": "2024-11-13T00:04:30Z",
+    "url": "https://files.pythonhosted.org/packages/11/c8/caae5a91f8357e59adcad0ce9060e013ac26e5cdda2008faa8ec1fbae51f/cuda_python-12.6.2.post1-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "3ea25bf01b08563b2d9ff207db1f6c9beb21cd79528fc3f818cf1771c6a05306",
+    "size": 24473514,
+    "uploaded": "2024-11-13T00:04:33Z",
+    "url": "https://files.pythonhosted.org/packages/4f/6e/0583be6c547b81e8a3790b8ea845776c2655641b5cae247aacb0bf5ebf51/cuda_python-12.6.2.post1-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "6dfb5bdafdc26b47cd345861e6374843bede99fe81804377404c35c19e59e21d",
+    "size": 24912694,
+    "uploaded": "2024-11-13T00:04:36Z",
+    "url": "https://files.pythonhosted.org/packages/ab/ab/51c55ca37cc4622e6bf6953a0fb90ea1f871ab5e090fc01082a2bb402443/cuda_python-12.6.2.post1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.6.2.post1-cp39-cp39-win_amd64.whl": {
+    "sha256": "e2cb76b0ec491bc5afd6412d35dd1e84b3b6cd2c11ab4fda9337b01dffa4018d",
+    "size": 10379489,
+    "uploaded": "2024-11-13T00:04:39Z",
+    "url": "https://files.pythonhosted.org/packages/00/bd/2167f68c97226c438290793d97db6726f12e3fb21de39b8b55edfa83718c/cuda_python-12.6.2.post1-cp39-cp39-win_amd64.whl",
+    "yanked": false
+  },
+  "cuda_python-12.8.0-py3-none-any.whl": {
+    "sha256": "3fca3a03c247d6aa1c414989dfe0dd21e9500307b8573f72216ed57d99344c5a",
+    "size": 11930,
+    "uploaded": "2025-01-25T03:30:07Z",
+    "url": "https://files.pythonhosted.org/packages/14/2c/02bb311b996ffb91d05f8c1fb79131bf50855f7410dd33d09f800fe78c58/cuda_python-12.8.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.0-py3-none-any.whl": {
+    "sha256": "926acba49b2c0a0374c61b7c98f337c085199cf51cdfe4d6423c4129c20547a7",
+    "size": 7532,
+    "uploaded": "2025-05-06T19:14:07Z",
+    "url": "https://files.pythonhosted.org/packages/24/3c/4475aebeaab9651f2e61000fbe76f91a476d371dbfbf0a1cf46e689af253/cuda_python-12.9.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.1-py3-none-any.whl": {
+    "sha256": "c7e40eb2cf95bec4621b488b003bf0cd4bfd705ce61254ab7101db85c37c4712",
+    "size": 7595,
+    "uploaded": "2025-08-07T03:26:52Z",
+    "url": "https://files.pythonhosted.org/packages/d3/7a/bb7540e8a0150f6a72374115b943ca949cff4b4a4d906f78b47a0674c742/cuda_python-12.9.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.10-py3-none-any.whl": {
+    "sha256": "70190d75fae02245355a3f53935887f343e4664ff95fb57aa9b2e0a26a3a317f",
+    "size": 6553,
+    "uploaded": "2026-10-15T14:19:36Z",
+    "url": "https://files.pythonhosted.org/packages/fb/17/027cff4b1f0d831bc554d3041b6d04e0ec3b9897ed0dfbe3f6a0fcaa8680/cuda_python-12.9.10-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.11-py3-none-any.whl": {
+    "sha256": "9d9386329bb46be4a876d044f628e5da3e7091fa6437c9fde2f37739d1b4c583",
+    "size": 7591,
+    "uploaded": "2026-11-20T17:17:20Z",
+    "url": "https://files.pythonhosted.org/packages/03/aa/9af279151ffd4b1a0c1acb019badd7378d0b7316fe7cd14bd37b07a348d6/cuda_python-12.9.11-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.2-py3-none-any.whl": {
+    "sha256": "b504d773d6f1589486143e0e4984680f78f46ba6726ce2a957ac32897305264a",
+    "size": 7595,
+    "uploaded": "2025-08-18T15:53:21Z",
+    "url": "https://files.pythonhosted.org/packages/a2/39/4b7625db1d01165ca5589b495eb32c53fdbdff345469e6a45b92b20394ef/cuda_python-12.9.2-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.3-py3-none-any.whl": {
+    "sha256": "0282f3777ec16d8502cff74fcfcdfc96886ffd4a175a2fb03c2544357c2149a0",
+    "size": 7594,
+    "uploaded": "2025-10-09T21:28:47Z",
+    "url": "https://files.pythonhosted.org/packages/8a/41/2857f4433c6851efce04f1d14e0468e8785143924baf030f796c948fb24d/cuda_python-12.9.3-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.4-py3-none-any.whl": {
+    "sha256": "d2cacea882a69863f1e7d27ee71d75f0684f4c76910aff839067e4f89c902279",
+    "size": 7594,
+    "uploaded": "2025-10-21T14:55:12Z",
+    "url": "https://files.pythonhosted.org/packages/af/f3/6b032a554019cfb3447e671798c1bd3e79b5f1af20d10253f56cea269ef2/cuda_python-12.9.4-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.5-py3-none-any.whl": {
+    "sha256": "6fbbb3be2ab617d8269ad83e5fe9d748b1da4c5e0f79257a3296408a70766b39",
+    "size": 7596,
+    "uploaded": "2025-12-18T16:45:15Z",
+    "url": "https://files.pythonhosted.org/packages/0a/02/ce79a804a2d6ee7dc2d1637b75b7c3f01eb90a796915d4d3a1ac42e2d6e6/cuda_python-12.9.5-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.6-py3-none-any.whl": {
+    "sha256": "ed5cf30e1129729eecf4605dff6e8bce84f2d30c17b17c7e5ac4b76448de35d2",
+    "size": 7596,
+    "uploaded": "2026-03-11T15:35:17Z",
+    "url": "https://files.pythonhosted.org/packages/57/69/4a79126959ad6f1653504122ee1eb22d089dd6272d3fa37694dcdeb78ba5/cuda_python-12.9.6-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-12.9.7-py3-none-any.whl": {
+    "sha256": "23a1fc406d491eef7a7e985095725cb7b20a04a7bd9b7a66400e5c86e082e0aa",
+    "size": 7597,
+    "uploaded": "2026-05-27T19:50:32Z",
+    "url": "https://files.pythonhosted.org/packages/c1/9d/05e753afbaac3f92691059b3ba875589c98a425d69e5808cec32b31b580c/cuda_python-12.9.7-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.0.0-py3-none-any.whl": {
+    "sha256": "c0b2257f2460d6d32b142ad9b53747c9bdcf0d2b2a747f45023cc1eec75c8b6e",
+    "size": 7602,
+    "uploaded": "2025-08-07T03:31:46Z",
+    "url": "https://files.pythonhosted.org/packages/05/99/7df7b57a5eba85b25a76c9c247c88e79770b4902bce266dbf0fc58f21198/cuda_python-13.0.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.0.1-py3-none-any.whl": {
+    "sha256": "9d8c021953cfbb2c1916a3977c04ad23846cc8ac7647916cb6a1bf4f3280412c",
+    "size": 7611,
+    "uploaded": "2025-08-18T15:39:40Z",
+    "url": "https://files.pythonhosted.org/packages/02/02/078f4cba58349faad5597306ca54bf0bf129f8c713b261e1def59468a505/cuda_python-13.0.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.0.2-py3-none-any.whl": {
+    "sha256": "5ad711c64236f4cf62ba94806e47042121ceb4f4c3be2600a84b0ab6b0f698a0",
+    "size": 7604,
+    "uploaded": "2025-10-09T20:32:50Z",
+    "url": "https://files.pythonhosted.org/packages/36/4d/d04772e5ba415aad4633796d636a3abbd8f779b438c3441d795e6bc9f172/cuda_python-13.0.2-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.0.3-py3-none-any.whl": {
+    "sha256": "914cd7e2dd075bd06a2d5121c1d9ccdd3d0c94b03ea5a44dbd98d24d8ed93bab",
+    "size": 7605,
+    "uploaded": "2025-10-21T15:48:59Z",
+    "url": "https://files.pythonhosted.org/packages/31/5f/beaa12a11b051027eec0b041df01c6690db4f02e3b2e8fadd5a0eeb4df52/cuda_python-13.0.3-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.1.0-py3-none-any.whl": {
+    "sha256": "19ce93ab3c8b2116ebe23c87fe023d82df0766af4f956582a42d3482a2787e33",
+    "size": 7613,
+    "uploaded": "2025-12-04T23:03:37Z",
+    "url": "https://files.pythonhosted.org/packages/3d/4d/876c2f87d34ccde0f11688f07e98a43cb3498cc115ee85fc7ae79711b7ae/cuda_python-13.1.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.1.1-py3-none-any.whl": {
+    "sha256": "944cc4fe6482673d28dd545797a28840945a1668739328fa2ad1e9be4f7050d9",
+    "size": 8038,
+    "uploaded": "2025-12-09T22:13:10Z",
+    "url": "https://files.pythonhosted.org/packages/cd/08/b5e3b9822662d72d540d830531e3ab6a7cabbda3dd56175696aabccfeb76/cuda_python-13.1.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.2.0-py3-none-any.whl": {
+    "sha256": "2f092b0ec13a860115fa595411889ee939ad203450ea4f91e9461b174ea7b084",
+    "size": 8145,
+    "uploaded": "2026-03-11T13:55:19Z",
+    "url": "https://files.pythonhosted.org/packages/4a/da/b4dbe129f941afe1c24a09ba53521b78875626763d96414798a74763282f/cuda_python-13.2.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.3.0-py3-none-any.whl": {
+    "sha256": "d21872920204eda83344f8e55644a57823c57c5553d23f9e334add7b8aac0cd0",
+    "size": 8291,
+    "uploaded": "2026-05-27T04:15:12Z",
+    "url": "https://files.pythonhosted.org/packages/03/ff/97c2b6b63156076aaf7a1c6895866a4b4273d8eb575332c39d188705a573/cuda_python-13.3.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.3.1-py3-none-any.whl": {
+    "sha256": "280b014139ab447b6dd70a377db1596f310d6e887d9d342e6651b919ec145fb3",
+    "size": 8295,
+    "uploaded": "2026-05-29T23:28:47Z",
+    "url": "https://files.pythonhosted.org/packages/38/31/7ff3f7768eded7535c621abc2fecb9d181a34ea4cae3afe682feb796f242/cuda_python-13.3.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.4.1-py3-none-any.whl": {
+    "sha256": "b6b114882beb8325139a318a02bcf8feb821dfd724f6f6104c262e2d1e2035ef",
+    "size": 7594,
+    "uploaded": "2026-09-10T01:10:12Z",
+    "url": "https://files.pythonhosted.org/packages/67/83/34e195ac04461f021eb6f25e962c5d4633903a1d67f3d6f29b8bff218fe0/cuda_python-13.4.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.4.4-py3-none-any.whl": {
+    "sha256": "2a4a35c7f102e3c51b9e18e65b34a24b82d7363893b6e2f228978c18bafa1957",
+    "size": 7594,
+    "uploaded": "2026-10-14T12:49:47Z",
+    "url": "https://files.pythonhosted.org/packages/e1/2c/04c83864345051c6281396cd29d7190de1a23e2a533fa038c30b5552eb59/cuda_python-13.4.4-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_python-13.5.0-py3-none-any.whl": {
+    "sha256": "0fd6e6123cd648bd148bcd04675a98596508335951e1f8c1f3737d6ecd7a5025",
+    "size": 7595,
+    "uploaded": "2026-11-05T12:17:47Z",
+    "url": "https://files.pythonhosted.org/packages/1f/35/b8f202f657a692cbd37bcdb0d95ad21c10df5c71777a6603576b302bb8f1/cuda_python-13.5.0-py3-none-any.whl",
+    "yanked": false
+  }
+}

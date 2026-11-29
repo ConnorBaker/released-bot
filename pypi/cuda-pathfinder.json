@@ -1,0 +1,268 @@
+{
+  "cuda_pathfinder-0.0.0-py3-none-any.whl": {
+    "sha256": "b8ab0f08fb561672ef5f7f32af5841fdc801f68b481d82737e69c271bd7874e9",
+    "size": 1276,
+    "uploaded": "2025-07-16T23:18:01Z",
+    "url": "https://files.pythonhosted.org/packages/a9/0d/83f3666d5ed9c4db9c284b39e6a52f717a823c3f55044517cae41d8e87b0/cuda_pathfinder-0.0.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-0.0.0.tar.gz": {
+    "sha256": "6a4aa8282541408856fec1c12cc8a0c7c510ce9058f25886bc555c4a4c5d7103",
+    "size": 948,
+    "uploaded": "2025-07-16T23:18:02Z",
+    "url": "https://files.pythonhosted.org/packages/d1/c9/2cfeab04fb2113868914d970619f77e34733dca97326ac1aac100e906a1d/cuda_pathfinder-0.0.0.tar.gz",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.0.0-py3-none-any.whl": {
+    "sha256": "672cc49ce16cb10cb39a9fbcfbcac2cf4a3a22561adee9faeea48f20ce19401f",
+    "size": 16888,
+    "uploaded": "2025-07-17T06:58:13Z",
+    "url": "https://files.pythonhosted.org/packages/61/85/0d697ee88f75d0bf8a8ffc0a8d2ac90b969c0074fb89f91a36c7895c7a33/cuda_pathfinder-1.0.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.1.0-py3-none-any.whl": {
+    "sha256": "3e66fe0af8ead20eca25e077d2e0cb2dcc027d4297d550a74f99a0211e610799",
+    "size": 17673,
+    "uploaded": "2025-08-07T01:34:08Z",
+    "url": "https://files.pythonhosted.org/packages/52/07/7978a4c4d8e70620170aa247ce16241a72d4cf6e4336bd3b296926baf7df/cuda_pathfinder-1.1.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.2.0-py3-none-any.whl": {
+    "sha256": "bf83060b06e571236cd77e2f26adab218dcceb2a87effbc830fe32940277f081",
+    "size": 22166,
+    "uploaded": "2025-08-29T16:02:32Z",
+    "url": "https://files.pythonhosted.org/packages/35/b6/8aae7bd6bbf36e309373bb480acc8b27c272790113954d5c52e92857357e/cuda_pathfinder-1.2.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.2.1-py3-none-any.whl": {
+    "sha256": "d4fba3a8f6a01bbc72753d69bc7f6bcf8078a91a73adeea0f0c9adf917461d7b",
+    "size": 22263,
+    "uploaded": "2025-08-30T00:19:44Z",
+    "url": "https://files.pythonhosted.org/packages/22/54/6231878f6fc490f222c87190ce12196b67b7700b30818882a87f478e4944/cuda_pathfinder-1.2.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.2.2-py3-none-any.whl": {
+    "sha256": "4a97b8eb29bc4bbd52f419141dd0345da95f67e599deeed686bd925729d22228",
+    "size": 23129,
+    "uploaded": "2025-09-09T00:12:10Z",
+    "url": "https://files.pythonhosted.org/packages/9b/c0/3cf324a6a3419e8f6ee44fbdf1d9297cc9b353f30c77b2827a8df66ca90d/cuda_pathfinder-1.2.2-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.2.3-py3-none-any.whl": {
+    "sha256": "e6cf54d550441e878002d9ec9d280863ef0d6bb2bd8f52ca01582a5f381eace4",
+    "size": 26480,
+    "uploaded": "2025-09-17T23:22:48Z",
+    "url": "https://files.pythonhosted.org/packages/59/a3/57d2f674872f4e6b7da569b6df96ed80dc5c000cfd847ebeba5124faae4b/cuda_pathfinder-1.2.3-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.3.0-py3-none-any.whl": {
+    "sha256": "2e904a408ab4ebfba5b3ee67ecd15383487ffe109fc6e1f2e2ea61577e4519be",
+    "size": 27310,
+    "uploaded": "2025-09-29T20:41:34Z",
+    "url": "https://files.pythonhosted.org/packages/26/c8/3aed1450eae91794841653340cf554091dfa33a68214ab9dadcf903b3490/cuda_pathfinder-1.3.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.3.1-py3-none-any.whl": {
+    "sha256": "0f04527f647e16ee26055447d3e4479bd608acce60f6506b14043f51d71736e7",
+    "size": 27181,
+    "uploaded": "2025-10-13T15:20:22Z",
+    "url": "https://files.pythonhosted.org/packages/ae/c0/7a8a1e87b0fd278e3c5069a7b11d8b5e8c5c2da0bb4ccbd59b73c4195277/cuda_pathfinder-1.3.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.3.2-py3-none-any.whl": {
+    "sha256": "7bd2774bc6be93aea226d579f415a63803b2b2c062207ed06c1d6dfc9cfacc3c",
+    "size": 27375,
+    "uploaded": "2025-10-29T21:51:45Z",
+    "url": "https://files.pythonhosted.org/packages/b4/b2/a4982b5c7315d2dd211092d1ab226cb0c69b902480d0a58fde89b5991d71/cuda_pathfinder-1.3.2-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.3.3-py3-none-any.whl": {
+    "sha256": "9984b664e404f7c134954a771be8775dfd6180ea1e1aef4a5a37d4be05d9bbb1",
+    "size": 27154,
+    "uploaded": "2025-12-04T22:35:08Z",
+    "url": "https://files.pythonhosted.org/packages/0b/02/4dbe7568a42e46582248942f54dc64ad094769532adbe21e525e4edf7bc4/cuda_pathfinder-1.3.3-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.3.4-py3-none-any.whl": {
+    "sha256": "fb983f6e0d43af27ef486e14d5989b5f904ef45cedf40538bfdcbffa6bb01fb2",
+    "size": 30878,
+    "uploaded": "2026-02-11T18:50:31Z",
+    "url": "https://files.pythonhosted.org/packages/b8/5e/db279a3bfbd18d59d0598922a3b3c1454908d0969e8372260afec9736376/cuda_pathfinder-1.3.4-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.3.5-py3-none-any.whl": {
+    "sha256": "6c88220f8637cb35d2a75c620d72efebf683b248b923713d8fbe235844c1a4b9",
+    "size": 33711,
+    "uploaded": "2026-02-23T18:34:27Z",
+    "url": "https://files.pythonhosted.org/packages/ca/b5/e4056e4058fb56519fcddf1face6fe3ff2398953b41615fafe9fb1540bf2/cuda_pathfinder-1.3.5-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.4.0-py3-none-any.whl": {
+    "sha256": "437079ca59e7b61ae439ecc501d69ed87b3accc34d58153ef1e54815e2c2e118",
+    "size": 38406,
+    "uploaded": "2026-02-25T22:13:00Z",
+    "url": "https://files.pythonhosted.org/packages/ff/60/d8f1dbfb7f06b94c662e98c95189e6f39b817da638bc8fcea0d003f89e5d/cuda_pathfinder-1.4.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.4.1-py3-none-any.whl": {
+    "sha256": "40793006082de88e0950753655e55558a446bed9a7d9d0bcb48b2506d50ed82a",
+    "size": 43903,
+    "uploaded": "2026-03-06T21:05:24Z",
+    "url": "https://files.pythonhosted.org/packages/07/02/59a5bc738a09def0b49aea0e460bdf97f65206d0d041246147cf6207e69c/cuda_pathfinder-1.4.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.4.2-py3-none-any.whl": {
+    "sha256": "eb354abc20278f8609dc5b666a24648655bef5613c6dfe78a238a6fd95566754",
+    "size": 44779,
+    "uploaded": "2026-03-10T21:57:30Z",
+    "url": "https://files.pythonhosted.org/packages/92/de/8ca2b613042550dcf9ef50c596c8b1f602afda92cf9032ac28a73f6ee410/cuda_pathfinder-1.4.2-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.4.3-py3-none-any.whl": {
+    "sha256": "4345d8ead1f701c4fb8a99be6bc1843a7348b6ba0ef3b031f5a2d66fb128ae4c",
+    "size": 47951,
+    "uploaded": "2026-03-16T21:31:25Z",
+    "url": "https://files.pythonhosted.org/packages/c0/59/911a1a597264f1fb7ac176995a0f0b6062e37f8c1b6e0f23071a76838507/cuda_pathfinder-1.4.3-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.4.4-py3-none-any.whl": {
+    "sha256": "1a9e7feccae0d969ad88545d0462f2ed2750df8e6732309798dc1e1ca603a28b",
+    "size": 48834,
+    "uploaded": "2026-03-23T20:50:00Z",
+    "url": "https://files.pythonhosted.org/packages/c0/66/7b2c3d23dac4bb9629b4d9702f1f796bd41c01142c2b47be6fcfdeaf4ee4/cuda_pathfinder-1.4.4-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.5.0-py3-none-any.whl": {
+    "sha256": "498f90a9e9de36044a7924742aecce11c50c49f735f1bc53e05aa46de9ea4110",
+    "size": 49739,
+    "uploaded": "2026-03-24T21:14:30Z",
+    "url": "https://files.pythonhosted.org/packages/93/66/0c02bd330e7d976f83fa68583d6198d76f23581bcbb5c0e98a6148f326e5/cuda_pathfinder-1.5.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.5.1-py3-none-any.whl": {
+    "sha256": "b3718097fb57cf9e8a904dd072d806f2c9a27627e35c020b06ab9454bcec08c0",
+    "size": 49861,
+    "uploaded": "2026-04-03T16:41:22Z",
+    "url": "https://files.pythonhosted.org/packages/c4/74/8c66861b873d8eed51fde56d3091baa4906a56f0d4390cae991f2d41dda5/cuda_pathfinder-1.5.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.5.2-py3-none-any.whl": {
+    "sha256": "0c5f160a7756c5b072723cbbd6d861e38917ef956c68150b02f0b6e9271c71fa",
+    "size": 49988,
+    "uploaded": "2026-04-06T23:01:05Z",
+    "url": "https://files.pythonhosted.org/packages/f2/f9/1b9b60a30fc463c14cdea7a77228131a0ccc89572e8df9cb86c9648271ab/cuda_pathfinder-1.5.2-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.5.3-py3-none-any.whl": {
+    "sha256": "dff021123aedbb4117cc7ec81717bbfe198fb4e8b5f1ee57e0e084fec5c8577d",
+    "size": 49991,
+    "uploaded": "2026-04-14T20:09:27Z",
+    "url": "https://files.pythonhosted.org/packages/d3/d6/ac63065d33dd700fee7ebd7d287332401b54e31b9346e142f871e1f0b116/cuda_pathfinder-1.5.3-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.5.4-py3-none-any.whl": {
+    "sha256": "9563d3175ce1828531acf4b94e1c1c7d67208c347ca002493e2654878b26f4b7",
+    "size": 51657,
+    "uploaded": "2026-04-27T22:42:07Z",
+    "url": "https://files.pythonhosted.org/packages/11/d0/c177e29701cf1d3008d7d2b16b5fc626592ce13bd535f8795c5f57187e0e/cuda_pathfinder-1.5.4-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.5.5-py3-none-any.whl": {
+    "sha256": "0228c023f95d1480f143ef5c8922d27a2ab052087a942e81dc289c9eb8f91689",
+    "size": 51671,
+    "uploaded": "2026-05-27T01:21:25Z",
+    "url": "https://files.pythonhosted.org/packages/11/c8/26f2e4aae92f11522a96043892ba39a90eac610d5242523aa863212bc1c7/cuda_pathfinder-1.5.5-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.5.6-py3-none-any.whl": {
+    "sha256": "7e4c07c117b78ba1fb35dac4c444d21f3677b1b1ff56175c53a8e3025c5b43c0",
+    "size": 52972,
+    "uploaded": "2026-06-30T00:58:04Z",
+    "url": "https://files.pythonhosted.org/packages/d2/53/8fc9b0cdc5b7f62746e6a01b85b6461e5ae27f871010a5fcf8fa6950766d/cuda_pathfinder-1.5.6-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.6.0-py3-none-any.whl": {
+    "sha256": "1503af579d8379c24bdd65528379bc57039b0455be9f5f9686cf8e473a1fce51",
+    "size": 54591,
+    "uploaded": "2026-07-21T15:03:56Z",
+    "url": "https://files.pythonhosted.org/packages/fc/b4/d088047afe39827556df21118cac9ffd20cc3f968c99a7681494d1eb333c/cuda_pathfinder-1.6.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.6.1-py3-none-any.whl": {
+    "sha256": "cc8ec4cb0881fa5bcbf96b6dd75d50e55352b74dd33d4f3d884e192e7c2b6ef8",
+    "size": 60238,
+    "uploaded": "2026-08-18T02:57:50Z",
+    "url": "https://files.pythonhosted.org/packages/e3/1e/2942a0d6d52240d439f44384a40c65d359d9ca70325b65b265c020113121/cuda_pathfinder-1.6.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.7.0-py3-none-any.whl": {
+    "sha256": "e9d67e950f3d5992b854dfd25917c3719d0c21d3057b11abe86ba6feec526138",
+    "size": 63091,
+    "uploaded": "2026-08-24T04:13:56Z",
+    "url": "https://files.pythonhosted.org/packages/62/01/a7171c5e2e8755597bd8f1c1eb228a0876f502afdf25f936061f5dbe2880/cuda_pathfinder-1.7.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.8.0-py3-none-any.whl": {
+    "sha256": "c44e574dc997fae2814721d1ae97d0fd6db76db82decbe9b753bf75de53f515e",
+    "size": 62539,
+    "uploaded": "2026-08-27T21:33:03Z",
+    "url": "https://files.pythonhosted.org/packages/a1/b1/ef21259ec74fe0b265ed201379de1d0ef7c14178313ee03705952f1b7093/cuda_pathfinder-1.8.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.8.1-py3-none-any.whl": {
+    "sha256": "ae0137ff9e56ea97499bcbf54f5f2778ec25f3266715ac86da192a795af982a8",
+    "size": 62552,
+    "uploaded": "2026-09-02T16:55:28Z",
+    "url": "https://files.pythonhosted.org/packages/9d/e6/22df83f82f9bc26cb1c42265cf14d34d4908dba2a0f261bd7b28244acb00/cuda_pathfinder-1.8.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.8.2-py3-none-any.whl": {
+    "sha256": "4e65059febdb4d19d5cbc4798677e19db2b582f2f702f457b609e571690d357e",
+    "size": 62551,
+    "uploaded": "2026-09-17T22:19:09Z",
+    "url": "https://files.pythonhosted.org/packages/98/59/239c7259e669c46ddbcac0aa60e3a0ef00bfeaaa687f905b24dd6a7a10fe/cuda_pathfinder-1.8.2-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.8.3-py3-none-any.whl": {
+    "sha256": "e29e59829c297a7a5233bd9cc71094fc5bddbd076951482670178f9eade39b1f",
+    "size": 62561,
+    "uploaded": "2026-10-02T03:20:23Z",
+    "url": "https://files.pythonhosted.org/packages/b9/fb/f8e1890428f9f590b4beebd63b068aac1ce32a3331510c847b9f9a78f261/cuda_pathfinder-1.8.3-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.8.4-py3-none-any.whl": {
+    "sha256": "85a4e708c725d603f576042ef32781a3d1737c51e84c35fe361d2680191af65a",
+    "size": 62594,
+    "uploaded": "2026-10-22T21:49:19Z",
+    "url": "https://files.pythonhosted.org/packages/8e/93/f0904fa7d954ecc4c0db17c8d63d185d442dd59fc6757f1d1f448c59c256/cuda_pathfinder-1.8.4-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.8.5-py3-none-any.whl": {
+    "sha256": "16d1026fdd78ac0222b966441de53dec3f0dbe6b1e2c43d19d92eb29bfd81e67",
+    "size": 62595,
+    "uploaded": "2026-10-29T19:15:06Z",
+    "url": "https://files.pythonhosted.org/packages/3d/b1/88f9aa5052f6d69afc4507763517b84872a76d3f7644edddca8bb4e3729a/cuda_pathfinder-1.8.5-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.8.6-py3-none-any.whl": {
+    "sha256": "bf6b3b06323cf95a11d671818392da5da23ddbbb4dfc4b77ca10622783c25980",
+    "size": 62603,
+    "uploaded": "2026-11-05T21:22:51Z",
+    "url": "https://files.pythonhosted.org/packages/6a/9e/08555797c979322def080814686417ea93f66d38f5c48ebab6867a85a21e/cuda_pathfinder-1.8.6-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.9.0-py3-none-any.whl": {
+    "sha256": "622df7440f7702f36b7a02a1699aa0b084fe04034d9939188fee9b16d0c36366",
+    "size": 63362,
+    "uploaded": "2026-11-13T17:02:04Z",
+    "url": "https://files.pythonhosted.org/packages/b6/80/7cf8bbe4a8844198fa64481ffc6642003770999b9ead27e99fc03484989a/cuda_pathfinder-1.9.0-py3-none-any.whl",
+    "yanked": false
+  },
+  "cuda_pathfinder-1.9.1-py3-none-any.whl": {
+    "sha256": "b743c132f90ad2d1e71d43fd28f31ebcde518f943e50fd44aca62b2a80d5230d",
+    "size": 63462,
+    "uploaded": "2026-11-19T04:26:29Z",
+    "url": "https://files.pythonhosted.org/packages/62/8e/e6101ff068e7e78b362879ffc0c7cbfe68c9742943c9b034f009fe19f88f/cuda_pathfinder-1.9.1-py3-none-any.whl",
+    "yanked": false
+  }
+}
