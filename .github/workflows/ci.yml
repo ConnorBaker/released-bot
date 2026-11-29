@@ -1,0 +1,63 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+  actions: read
+
+# A pull request's newer push cancels its older run; each push to main runs to the end (its own group).
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  # Evaluate the flake's checks once; one build job per check that is not cached yet (hestia's matrix).
+  eval:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+      any-jobs: ${{ steps.matrix.outputs.any-jobs }}
+      manifest-version: ${{ steps.matrix.outputs.manifest-version }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
+      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+        with:
+          version: v3.1.0 # the binary it runs; the default is the latest release
+          upstream-cache-filter: true # paths cache.nixos.org already signs are substituted from it, not stored here
+      - id: matrix
+        uses: Mic92/hestia/matrix@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+        with:
+          flake: ".#checks"
+          # The nixpkgs of flake.lock, not of the registry.
+          nix-eval-jobs: "nix run --inputs-from . nixpkgs#nix-eval-jobs --"
+
+  build:
+    needs: eval
+    if: needs.eval.outputs.any-jobs == 'true'
+    name: ${{ matrix.name }} (${{ matrix.system }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.eval.outputs.matrix) }}
+    steps:
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
+        with:
+          # The VM tests need KVM, which GitHub's x86_64 Linux runners for public repositories have (the flake has
+          # them only for x86_64-linux).
+          extra_nix_config: |
+            system-features = nixos-test benchmark big-parallel kvm
+      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+        with:
+          version: v3.1.0 # the binary it runs; the default is the latest release
+          upstream-cache-filter: true # paths cache.nixos.org already signs are substituted from it, not stored here
+          wait-manifest-version: ${{ needs.eval.outputs.manifest-version }}
+      - name: Prefetch the derivation's closure
+        run: '"$HESTIA_BIN" prefetch ${{ matrix.installables }}'
+      - run: nix build -L ${{ matrix.installables }}

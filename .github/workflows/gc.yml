@@ -1,0 +1,40 @@
+# Garbage collection for the hestia binary cache (adapted from Mic92/hestia's own gc.yml at v3.1.0).
+#
+# The default branch's cache scope grows without bound unless something prunes it, and GitHub's 10 GB repository quota
+# is shared by every scope. GC deletes the paths no branch uses any more. It must run on the default branch.
+name: cache-gc
+
+# A second GC racing the first breaks it (one run's repack reads race the other's pack deletes): queue, don't overlap.
+concurrency:
+  group: hestia-gc
+  cancel-in-progress: false
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+    inputs:
+      dry-run:
+        description: Plan only; do not repack, touch, or delete anything.
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  gc:
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: write # the REST cache deletes
+      contents: read
+    steps:
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
+      # The released binary, verified against GitHub's build attestations; it exports HESTIA_BIN and the cache tokens.
+      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+        with:
+          version: v3.1.0 # the binary it runs; the default is the latest release
+      - name: Collect garbage
+        run: '"$HESTIA_BIN" gc ${{ inputs.dry-run && ''--dry-run'' || '''' }}'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

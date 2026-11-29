@@ -1,0 +1,320 @@
+# released-bot
+
+Watches upstream sources and records what they say, as files in git:
+- git repositories: their branches and tags;
+- NVIDIA's CUDA redistributable manifests;
+- PyPI projects: the files each release publishes.
+
+Each observation pass is one commit, and its body lists the changed files. `git log` therefore answers "what changed
+upstream, and when". On top of the record:
+- `diff` says which archives, and which files inside them, a re-publish changed;
+- `verify` says whether a project's published files hold what its release tag holds.
+
+The code lives on `main`. The record lives on the `data` branch, which holds only data. The tool runs against a
+checkout of `data`, given as `--data`.
+
+## What is recorded, and why only this
+
+Only what upstream says, and could stop saying, is stored. Facts about immutable things are keyed by immutable IDs, so
+they never go stale: a key, once written, is never removed or rewritten, and a fact only ever gains what was not known
+when it was written (a release commit's narHash, when its tag appears later or a first attempt failed). Everything else
+is derived from these files, by Nix or by the tool, and is not stored.
+
+| File (on `data`) | What it holds | Key |
+|---|---|---|
+| `github/<o>/<r>/refs.json` | exactly what `git ls-remote --heads --tags` lists: ref → object ID, plus `<tag>^{}` → the peeled object for an annotated tag | ref name (changes) |
+| `github/<o>/<r>/objects.json` | a fact for every object `refs.json` has named: a commit's tree and its author and commit dates; a tag's target and date (a date git holds but a timestamp cannot is null); for a release commit, the narHash fetchzip verifies, and the export-subst files it was taken with (below) | object ID (keys append-only) |
+| `redist/nvidia/<product>/<version>/manifest.json` | NVIDIA's manifest, the bytes as served | URL (changes) |
+| `pypi/<project>.json` | the files PyPI's simple index lists: sha256, size, upload time, yanked, URL | file name (PyPI never reuses one) |
+| `indexes/<aa>/<sha256>` | the files inside the artifact with that sha256, in `git ls-tree -r` format, plus alternative IDs | artifact sha256 (never changes) |
+
+An index lists one file per line, `<mode> blob <git blob id>\t<path>`, exactly as `git ls-tree -r` would list the same
+files committed (git's order, git's quoting, and git's modes: executable when the owner may execute). So a file in a
+wheel can be compared with the file at its tag without downloading either again. Two kinds of line follow a file's,
+with the same mode and path:
+- `<mode> lf <id>`: for a text file with CRLF line endings, the ID of its content with LF line endings, which is what a
+  repository stores when a Windows checkout wrote CRLF;
+- `<mode> delvewheel <id>`: for a file holding delvewheel's own patch (in one of the forms delvewheel 1.8 to 1.13
+  writes), the ID of its content with the patch taken out.
+
+Archives are read member by member and never extracted, so no file system or locale decides what a name or a mode
+becomes. `check` refuses an index that is not exactly what the indexer writes.
+
+## Commands
+
+Run `released-bot --data <data checkout> --sources sources.json <command>`. Use `nix run .# --` to run it from the
+flake.
+
+| Command | What it does |
+|---|---|
+| `observe [--commit]` | One pass over every source in `sources.json` (see below). Exits non-zero if any source failed. |
+| `index [--since REV] [--source ID] [--max-bytes N] [--batch-bytes N] [--dry-run] [--commit]` | Builds, with Nix, the index of every artifact that has none. `--since` picks the artifacts first named after a data commit (first sight). `--max-bytes` bounds one stage of a backlog, newest versions first. `--batch-bytes` (default 8 GiB) bounds what one Nix build downloads; each batch is written, and with `--commit` committed, before the next. |
+| `diff <rev>:<path> <rev>:<path>` (or two files) | The archives added, removed and changed between two manifests. For a changed archive whose two indexes exist, it also gives the files added, removed and changed inside it. |
+| `verify [--json] [--acknowledged FILE]` | For each PyPI source, checks every file of every version at or above the floor (including versions PyPI no longer lists) against the commit its tag names. Exits non-zero on a verdict other than `pass` or `no-repo` that `acknowledged.json` does not accept, and on an acknowledgment that no longer applies. The data checkout must have its full history. |
+| `check` | Validates the data root: the layout, every file's format (each manifest archive entry, each index line), and that every object `refs.json` names has a fact. |
+
+## How a pass works
+
+- **git:** one `ls-remote` is the new `refs.json`.
+  - Objects it names that have no fact yet are fetched by ID, with `--depth=1 --filter=tree:0`: commit and tag
+    objects only, no trees or blobs.
+  - Fetching by ID means the facts describe exactly the listed objects, however the refs move meanwhile.
+  - A release commit (a tag matching `releaseTags`, peeled) with no narHash gets one from
+    `nix store prefetch-file --unpack` of its archive, taken with its export-subst files put back (see below).
+- **redist:** the versions are those the CDN lists at or above the floor, plus every version already recorded. Any
+  manifest that is a JSON object is stored as served; its archive entries are checked where they are used (`index`,
+  `check`), so a change in NVIDIA's schema is still recorded.
+  - For each one, a HEAD request reads the ETag. NVIDIA's ETag is `"<md5 of the body>:<upload time>"`. When that md5
+    equals the md5 of the stored bytes, nothing is downloaded. Otherwise the manifest is downloaded and stored.
+  - Nothing is cached, so a stale ETag or a racing CDN edge costs one download, never a missed change.
+  - A recorded version is removed only when the CDN neither lists it nor serves it (404).
+- **pypi:** one request to the simple index (JSON, PEP 691) gives `pypi/<project>.json`.
+- **Writes:** every file is computed in full and written atomically (temporary file, then rename). `objects.json` is
+  written before `refs.json`.
+- **Isolation:** any failure in a source or a version is reported and changes no other source's files. A failed
+  version changes none of its own; a git source whose narHash prefetch fails still records its refs and facts, and
+  the hash is tried again next pass. The pass then goes on.
+- **Retries and timeouts:** HTTP retries transient failures (reset, truncated body, timeout, 5xx) twice. Git and
+  network calls have timeouts, git never prompts, and no user or system git configuration or attributes apply.
+- **The commit** (`--commit`):
+  - It covers `github/`, `redist/`, `pypi/` and `indexes/` only (and not the temporary files an interrupted write
+    leaves), so a person's edit elsewhere is never swept in.
+  - The body lists each file as `added`, `changed` or `removed` (`--no-renames -z`), then the notes and failures,
+    then the tool revision.
+
+## Release archives and export-subst
+
+GitHub's (and Gitea's) `/archive/<commit>.tar.gz` is `git archive` output. `git archive` fills in every file that
+`.gitattributes` marks `export-subst`, replacing its `$Format:…$` placeholders. Projects using setuptools-scm ship
+such a `.git_archival.txt`. What goes in depends on when the archive is made, not only on the commit:
+- `%D` lists the branches and tags pointing at the commit at that moment;
+- `%(describe)` and abbreviated hashes change as tags are added and the repository grows.
+
+So the archive's narHash is not a fact about the commit. nixpkgs rewrites these files by hand for cuda-bindings,
+cuda-pathfinder and nccl.
+
+Here, the attributes are read from the commit's own `.gitattributes` (`git check-attr --source`, as `git archive`
+reads them). The recorded narHash is the hash of the archive with each such file put back as committed. The commit's
+fact names those files with their committed content (`exportSubst`). `lib.releases` writes them back in fetchzip's
+`postFetch`, so the fetch reproduces the hash whenever it runs.
+
+On nccl, 3 of the 7 recorded release commits have one (`bindings/nccl4py/.git_archival.txt`, whose `describe-name`
+holds an abbreviated hash). All 7 build through `lib.releases` from GitHub.
+
+## Nix
+
+- **Index builds:** an index is built by `python/released_bot/index.nix`: indexer.py runs over a plain `fetchurl` of
+  the artifact.
+  - The archive's store path is the one nixpkgs gives the same file, so an archive a CUDA package already fetched is
+    not fetched again, and the other way round. `shares-nixpkgs-paths` checks this for a wheel (against
+    `fetchPypi`), a redist archive (against `cudaPackages`) and a release (against `fetchFromGitHub`).
+  - Nothing is fetched at evaluation time. The tool computes which artifacts are missing and hands Nix the list, and
+    the fetches happen at build time, on whatever builders or farm Nix uses.
+  - The nixpkgs is the one the tool was built with (`RELEASED_BOT_NIXPKGS`, set by the package's wrapper), imported by
+    `index.nix` with no user config or overlays, so the derivations are the same on every machine. The tool runs the
+    nix on `PATH`, and its own only when there is none.
+- **Releases:** `lib.releases { pkgs; data = <data checkout>; }` gives, for each git source with `releaseTags`, every
+  tag whose commit has a narHash, as a `fetchzip` source. Python alone decides which commits are releases (those of
+  tags matching `releaseTags` get a narHash, prefetched under the name `source`, as fetchzip stores it). It is derived
+  from `refs.json` and `objects.json` alone, so a tag that moved or disappeared is simply different or absent.
+- **Checks:** `nix flake check` runs:
+  - `unit-tests`: the unit tests against the installed package, a check of its own, so editing a test rebuilds
+    neither the tool nor the VM tests;
+  - `pre-commit`: pyright (strict), and treefmt (ruff, nixfmt), nil, statix, deadnix;
+  - `index-matches-git`: the index derivation against git's own listing of the same tree;
+  - `releases-are-hashed-tags`: `lib.releases` against a fixture, which includes a tag whose commit has no narHash;
+  - `shares-nixpkgs-paths` (above);
+  - the VM tests `vm-forge` and `vm-cdn`, on x86_64-linux only (they need KVM).
+
+## CI
+
+- **`ci.yml`** (pushes to `main`, pull requests): every flake check, through hestia's matrix. The flake is evaluated
+  once, then each check that is not cached yet runs as its own job (GitHub's x86_64 Linux runners for public
+  repositories have KVM). Every action is pinned to a commit.
+- **`observe.yml`**, every six hours:
+  - one job builds and tests the tool into hestia's cache (the GitHub Actions cache);
+  - the observe job then substitutes the tool from it, read-only. hestia uploads every path a writing job builds,
+    and the archives indexed there would crowd the 10 GB cache.
+  - The observe job checks out `data` with its whole history, runs observe, indexes the artifacts first named in the
+    last seven days, but not before the first commit that wrote `indexes/` (so a failed first-sight index is retried
+    for a week, and the backlog is left to staged local runs), runs a full `verify`, then pushes `data`. The index
+    step stops after four hours, so the push always happens.
+  - `nothing-but-nix` gives `/nix` about 120 GiB for archives. `index` builds in batches of at most 8 GiB, and
+    writes each batch's indexes before the next, so automatic garbage collection can reclaim the archives behind it.
+- **`gc.yml`**, daily: hestia's garbage collection of its cache.
+
+## Provenance (`verify`)
+
+A release must hold exactly what its tag holds. `python/released_bot/verify.py`'s docstring is the full rule.
+
+- **The tag's tree** is read as a build from a full checkout sees it: submodules included (from the commit's own
+  `.gitmodules`), and Git LFS pointers replaced by their objects, each checked against its pointer's sha256 and size.
+- **Mapping.** Each artifact file is mapped to a path in the tree by a rule learned from the tree: drop k leading
+  components, then add a prefix. Each directory takes the rule most of its own files vote for. So one wheel directory
+  can come from several repository directories (cccl's headers come from `cub/`, `thrust/` and `libcudacxx/`).
+- **A file matches** when its git blob ID, or its ID with CRLF line endings made LF, equals the tree's. In a Windows
+  wheel's `__init__.py`, it may also match with delvewheel's own patch taken out. Where its directory maps, the tag
+  may lack a file and have it under another root at the whole path the rule keeps (DALI's `include/dali/util/` over
+  `dali/util/`).
+- **What is compared:** everything but compiled code and the packaging's own metadata (a wheel's top-level
+  `.dist-info`, an sdist's `PKG-INFO` and `.egg-info`). Bytecode is compared, so a stray `.pyc` fails. A wheel's
+  `.data/purelib` and `.data/platlib` are compared at the paths they are installed at, and its scripts as they are.
+  An sdist's `Cargo.toml` that Cargo's packaging rewrote is set aside, and its `Cargo.toml.orig` compared instead.
+- **Licenses** (a wheel's `.dist-info/licenses/`, or an sdist's top-level `LICENSE`, `COPYING`, `NOTICE` or `EULA`
+  its build copies in) are compared in full. The tag must have the same bytes: under the same name where the artifact
+  maps or above; else under the same name anywhere (cutlass-operators takes `python/LICENSE.txt`); else in another file
+  named like a license (nvidia-cutlass-dsl's `LICENSE` is the tag's `EULA.txt`). Otherwise a file of the same name
+  where the artifact maps is reported as differing, and none as not in the tag. A license alone verifies nothing of a
+  build: an artifact with nothing else to compare is `unverified`.
+- **Groups.** One release split across projects (Transformer Engine's) is a `group`: each version is compared against
+  one tree for all of them, and a tag file one project lacks is missing only if no other project of the group holds it
+  unchanged. Every member's `unshipped` globs apply to the whole group, and a project of the group without the version
+  is a release problem.
+- **Failures:**
+  - a file differs from the tag;
+  - a file is not in the tag;
+  - a file is missing: the tag has it under a directory the artifact maps into, and the artifact lacks it;
+  - two artifacts of the version disagree on a file, build outputs included.
+- **Reviewed globs** in `sources.json`, each naming the build step or packaging rule behind it:
+  - `generated`: artifact paths the build produces, such as `_version.py`, Cython's `.cpp`, or a script whose shebang
+    setuptools rewrote. Listed, not compared with the tag.
+  - `varies`: of those, the ones that may differ between artifacts of a version (Cython's `.cpp` embeds the build's
+    temporary paths; cuda-bindings generates its `.pyx` per platform).
+  - `unshipped`: tag paths a release need not hold, such as tests or the sources of a shipped binary. Each tag file a
+    glob excuses is still listed (`unshipped`), so what could not be checked is explicit.
+- **Release problems** fail a version too, with or without a repository (but a version with no tag is `no-tag`):
+  - a yanked file;
+  - a file uploaded more than a day after the version's first;
+  - a wheel with a build number (a rebuild under the same version);
+  - from the data branch's history, a file PyPI no longer lists, or listed with another sha256. A version PyPI no
+    longer lists at all is still verified, and fails so. `verify` refuses a shallow data checkout, which would hide
+    this history.
+- **Which tag:** the first of `tag`'s templates that exists. With `declared` instead, every tag whose tree's file
+  declares the version, for a subproject versioned on its own inside a repository tagged for another. The version
+  passes if it matches one of them, and is otherwise reported against the closest.
+
+A version's verdict is the first of these that applies:
+
+| Verdict | Meaning |
+|---|---|
+| `no-tag` | PyPI has the version and the repository has none of its tags (its artifacts are still compared with each other) |
+| `fail` | any failure or release problem above |
+| `unindexed` | an artifact of the version has no index yet |
+| `unverified` | an artifact had nothing comparable but licenses (all compiled code, metadata or generated) |
+| `pass` | every artifact was compared, and everything matches |
+| `no-repo` | no repository configured: the artifacts agree with each other, and the release has no problem |
+
+**Acknowledgments.** Every known and accepted failure is in one file, `acknowledged.json`, grouped by reason:
+`[{"reason": ..., "versions": {"<source id>": {"<version>": "<digest>"}}}]`. The digest covers everything the verdict
+rests on: the files PyPI lists for the version (name and sha256) and which are unindexed, the tag and commit, each
+artifact's failures, the disagreements and the release problems. `verify` prints it under each failing version. An
+acknowledged version is still reported, but doesn't fail the command while its findings stay exactly those. A new
+file (indexed or not), a yank, a moved tag or another failure changes the digest, and the version fails again, with
+the old reason shown. So does an acknowledgment of a version that passes or no longer exists, so the file stays
+current.
+
+Findings on the real data (2026-11-28; 32 projects, 2,569 artifacts, 366 versions). A full `verify` takes about 50 s. Each was checked against the artifact's and the
+tag's actual files:
+- **Built from another commit than the tag:**
+  - nvidia-cudnn-frontend 1.32.1 and 1.32.2 (the tags are on `develop`);
+  - nvidia-cutlass-operators 0.3.0 (matches neither tag declaring it, v4.8.0 and v4.8.1);
+  - nvidia-cutlass-dsl 4.3.x and nvidia-cutlass-dsl-libs-base (hand-written files differ, and there are MLIR bindings
+    no tag holds). From 4.4.0, nvidia-cutlass-dsl is a metapackage, and from 4.6.0 it also holds a `.pth` that runs at
+    interpreter start, written by packaging the repository doesn't have;
+  - earth2studio (code differs in 0.17.0 and 0.20.0; every version's `__init__.py` is rewritten from the tag's
+    pre-release version);
+  - Transformer Engine 2.14.0 to 2.17.1, except 2.16.1: the torch and jax sdists' `build_tools/wheel_utils` differs from
+    the tag's, a different hand edit each release (see below).
+- **Files changed or added outside the build:**
+  - cuda-tile (`VERSION` rewritten outside the repository, every version);
+  - sphinx-llm 0.1.4 to 0.2.1 (a stray `.vscode/settings.json`);
+  - nvmath-python 0.8.0 and 0.9.0 (stale or extra Windows-wheel files);
+  - nemo-relay 0.6.0 (a changed `pyproject.toml`, and files uploaded 7 and 11 days late);
+  - stray bytecode: Transformer Engine's torch and jax sdists hold `build_tools/__pycache__/*.cpython-310.pyc` in
+    every version from 2.10.0, and nvidia-cutlass 4.2.0.0 ships Python 3.6 bytecode
+    (`cutlass_library/source/tools/library/scripts/__pycache__/`). Each was packed from a checkout an earlier build
+    had run in.
+- **Metapackages** (`unverified`): cuda-python 12.9.5 onward and nvidia-cutlass-dsl 4.4.0 to 4.5.3 hold only their
+  license, which matches the tag's, and their metadata.
+- **Files the tag has, that the release left out and loads at run time:**
+  - numba-cuda 0.20.0 to 0.30.4 (`template.html`);
+  - warp-lang 1.10.1 to 1.12.1 (`libdevice.10.bc`);
+  - nvidia-cudnn-frontend 1.30.0 (two `.cu` kernels).
+- **Release problems:** cuda-core 1.3.0 is yanked (all 28 wheels).
+- **No tag:** nvidia-cudnn-frontend 1.29.1, nvmath-python 1.0.1, nccl4py 0.3.1.post1 and nvdlfw-inspect 0.2.2.
+- **warp-lang 1.19.0:** the win_arm64 wheel's `config.py` has `_git_commit_hash` set to the tag's commit. Warp's GitHub
+  Actions build (`ci.yml`, step "Record Git commit") writes it on every build. The other four wheels have `None`, so
+  they were built elsewhere (`build_lib.py` writes the hash only for scheduled nightly pipelines).
+- **Transformer Engine** is one group of five projects. The meta wheel has the Python layer; transformer-engine-cu12
+  and -cu13 have `libtransformer_engine.so` and the headers; the torch and jax sdists have the framework extensions'
+  sources. Judged together, every file any of them ships matches the tag, and nothing the tag has under their
+  directories is missing, in every version from 2.10.0. Two limits remain:
+  - **Not checkable from PyPI:** the C++ and CUDA of `transformer_engine/common` (77 files in 2.10.0, 130 in 2.21.0)
+    and the submodules (cutlass, nccl-extensions, googletest) ship only compiled into the library. `verify` lists the
+    former as `unshipped`.
+  - **Modified checkouts:** the torch and jax sdists' `build_tools/wheel_utils` was edited outside git in 2.14.0 to
+    2.17.1, except 2.16.1. 2.14.0: `epel-release` removed from both Dockerfiles, and Docker images renamed. 2.14.1: the
+    same Dockerfile edit, Dockerfile.aarch's `CMD` commented out, and `launch_aarch.sh` cut down to the CUDA 13 build.
+    2.15.0: `epel-release` removed. 2.16.0: `build_wheels.sh` gained a `sed` rewriting the CUDA wheels' `WHEEL` tag.
+    2.17.0: the CUDA 13 build removed from `launch_x86.sh`. 2.17.1: a CUDA 13 build added to it. The library wheels
+    were built by these scripts (2.16.0's edit changes how they were packaged), so their compiled code came from a
+    checkout that differs from the tag in at least these files.
+  - The cu12 and cu13 wheels of 2.16.1 and 2.17.0 have no aarch64 build. This is recorded, not a failure.
+  - From 2.16.0 the framework sdists' `LICENSE` is copied from the repository's root by their `setup.py`. It matches
+    the tag's.
+
+Acknowledged: every finding above, in `acknowledged.json` (148 versions, 32 reasons).
+
+## Configuration: `sources.json`
+
+| Kind | Fields |
+|---|---|
+| `git` | `id` (`github/<o>/<r>`), `url` (https, with no credentials, query or fragment), optional `releaseTags` |
+| `redist` | `id` (`redist/nvidia/<product>`), `product`, `floor` (versions below it are not discovered) |
+| `pypi` | `id` (`pypi/<project>`), `project`, `floor`, and optionally: `repo` (a git source's `id`) with either `tag` or `declared`; `generated`, `varies` and `unshipped` (globs; see Provenance); `group` (projects one release is split across, sharing `repo` and `tag`); `prereleases` (default false: a, b, rc and dev versions are not indexed or verified) |
+
+- **`tag`:** the tags a version may have, tried in order (`["v{version}", "v{short}"]`). `{short}` drops one trailing
+  `.0`, as Transformer Engine's and cutlass's tags do.
+- **`declared`:** `{"tags": <regex>, "file": <path>, "pattern": <regex with one group>}`. The release tags are those
+  matching `tags` whose `file` declares the version.
+
+The PyPI sources are NVIDIA's Python projects that nixpkgs packages (30), plus transformer-engine-cu13 and
+transformer-engine-jax, the rest of the release nixpkgs builds Transformer Engine from. Each floor is the earliest
+release uploaded in the year before 2026-11-28, lowered to the version nixpkgs packages where that is older. cupti-python,
+nvidia-matmul-heuristics and nvidia-ml-py publish no source repository. nvidia-cutlass-operators is found by
+`declared`: its version is the `__version__` cutlass's tree declares in `operators/cutlass/operators/__init__.py`.
+
+## Promises, and where each is held
+
+| Promise | Held by |
+|---|---|
+| `refs.json` is the listing; every object it names has a fact | construction (observe.py writes facts, then the listing); `check`; `test_refs_json_is_the_listing_and_every_object_has_a_fact`, `test_an_interrupted_pass_leaves_no_ref_without_a_fact` |
+| A fact's keys are never removed or rewritten | keyed by object ID or sha256; observe only adds; no check yet compares a pass's facts with the last commit's |
+| A pass commits iff a data file changed; the body names each change once | `git.commit` (`--no-renames -z`); `test_a_commit_names_each_change_and_nothing_else`, `test_a_remove_and_a_similar_add_are_two_changes_and_a_staged_file_stays_out` |
+| A commit touches only data paths, and no leftover temporary file | the commit's pathspec; the commit tests, `test_a_commit_leaves_out_what_an_interrupted_write_left` |
+| A short-circuit never hides a change | the redist skip compares against the stored bytes, not a cached ETag; `test_a_changed_manifest_is_downloaded_even_under_a_stale_etag`, `test_an_untrusted_etag_with_the_stored_md5_still_downloads` |
+| A failure changes nothing of any other source | per-source and per-version isolation; atomic writes; `test_one_bad_version_fails_alone`, `test_an_outage_changes_nothing`, through `observe()` itself |
+| Releases follow refs and narHashes | derived in Nix, nothing stored; `releases-are-hashed-tags`; vm-forge's moved-tag subtest |
+| Our store paths are nixpkgs' | `shares-nixpkgs-paths` |
+| An index is never stale, and is what git would list | keyed by the artifact's sha256; `test_indexer.py` (git as the oracle, including modes and non-UTF-8 names); `index-matches-git`; `check` |
+| No credential reaches the data or a traceback | URL validation; vm-forge; `test_a_rejected_url_is_not_in_the_traceback` |
+| An acknowledgment accepts only the findings it names | the digest; `test_an_acknowledgment_accepts_only_the_findings_it_names`, `test_verify_exits_non_zero_unless_every_version_passes_or_is_acknowledged` |
+| A tampered release does not pass | `test_verify.py` (release verdicts), `test_verify_mapping.py` (per-artifact comparison), including an adversarial review's false passes, each now a failure |
+
+## Status and gaps
+
+- **Per-project globs** (`generated`, `varies`, `unshipped`) were drafted from evidence for 23 sources: each one names
+  the build step that produces a file, or the packaging rule that leaves it out. They want the owner's review.
+  nvidia-resiliency-ext's `attribution/legacy_logsage/**` is excluded by its own `pyproject.toml` and documented as
+  source-checkout-only; the shipped code imports it only behind `--enable-legacy-logsage` and handles its absence.
+- **Release assets:** GitHub release assets are not observed yet. Checking uploaded source tarballs against tags needs
+  an authenticated API token.
+- **Index backlog:** indexing every archive the manifests name is 6,641 archives and 863 GiB. The initial population
+  runs locally in stages (`index --max-bytes`); CI indexes what each pass first sees.
+- **Line endings:** files over 64 MiB get no LF-normalized ID.
+- **Non-UTF-8 ref names** can't be held in JSON. They are left out of `refs.json`, and each pass's notes name them.
+- **Known limits of `verify`:**
+  - a wheel may map a whole directory onto an older copy of it elsewhere in the tag, if that copy holds every file;
+  - `{short}` tags aside, a version is its file names' spelling: PyPI's `1.0` and `1.0.0` would be two versions;
+  - an sdist's rewritten `Cargo.toml` is not compared with its `.orig`;
+  - a license may be any file named like a license in the tag, such as a vendored project's.

@@ -1,0 +1,77 @@
+{
+  "0000000000000000000000000000000000000000": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  },
+  "0000000000000000000000000000000000000001": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  },
+  "0000000000000000000000000000000000000002": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  },
+  "0000000000000000000000000000000000000003": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  },
+  "0000000000000000000000000000000000000004": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  },
+  "0000000000000000000000000000000000000005": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  },
+  "0000000000000000000000000000000000000006": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  },
+  "0000000000000000000000000000000000000007": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  },
+  "0000000000000000000000000000000000000008": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  },
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+    "object": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "objectType": "commit",
+    "tagged": null,
+    "type": "tag"
+  },
+  "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb": {
+    "authored": "2026-01-01T00:00:00+00:00",
+    "committed": "2026-01-01T00:00:00+00:00",
+    "narHash": "sha256-BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB=",
+    "tree": "ffffffffffffffffffffffffffffffffffffffff",
+    "type": "commit"
+  }
+}

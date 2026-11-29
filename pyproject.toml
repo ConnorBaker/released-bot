@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "released-bot"
+version = "0.3.0"
+description = "Observe upstream sources and record what they say as files in git"
+requires-python = ">=3.14"
+dependencies = ["pydantic>=2.12"]
+
+[project.scripts]
+released-bot = "released_bot.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "python" }
+packages = ["released_bot"]
+
+[tool.setuptools.package-data]
+# index.nix is run by Nix, next to indexer.py, from the installed package.
+released_bot = ["index.nix"]
+
+# pyright: strict type checking, run by the pre-commit hook (and so by the `pre-commit` flake check).
+[tool.pyright]
+pythonVersion = "3.14"
+typeCheckingMode = "strict"
+include = ["python/released_bot", "python/tests"]
+
+[tool.ruff]
+line-length = 120

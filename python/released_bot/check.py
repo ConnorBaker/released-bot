@@ -1,0 +1,49 @@
+"""Validate a data root: every file is one the layout allows, in its format, and refs.json's objects all have facts."""
+
+import re
+from pathlib import Path
+
+from pydantic import ValidationError
+
+from . import facts, git, indexer, manifest, sources
+
+_LAYOUT = [
+    (re.compile(r"^github/[^/]+/[^/]+/(refs|objects)\.json$"), "git"),
+    (re.compile(r"^redist/nvidia/[^/]+/[0-9]+(\.[0-9]+)*/manifest\.json$"), "manifest"),
+    (re.compile(r"^pypi/[^/]+\.json$"), "pypi"),
+    (re.compile(r"^indexes/([0-9a-f]{2})/\1[0-9a-f]{62}$"), "index"),
+]
+
+
+def check(root: Path) -> list[str]:
+    problems: list[str] = []
+    for data in git.DATA_PATHS:
+        for path in sorted((root / data).rglob("*")) if (root / data).is_dir() else []:
+            if path.is_dir():
+                continue
+            rel = path.relative_to(root).as_posix()
+            kind = next((k for pattern, k in _LAYOUT if pattern.match(rel)), None)
+            try:
+                if kind is None:
+                    problems.append(f"{rel}: not a file the layout has")
+                elif kind == "git" and path.name == "refs.json":
+                    listing = facts.REFS.validate_json(path.read_bytes())
+                    known = facts.OBJECTS.validate_json((path.parent / "objects.json").read_bytes())
+                    problems += [
+                        f"{rel}: {ref} names {oid}, which objects.json lacks"
+                        for ref, oid in listing.items()
+                        if oid not in known
+                    ]
+                elif kind == "git":
+                    facts.OBJECTS.validate_json(path.read_bytes())
+                elif kind == "manifest":
+                    problems += [f"{rel}: {p}" for p in manifest.archives(manifest.parse(path.read_bytes()))[1]]
+                elif kind == "pypi":
+                    facts.PYPI.validate_json(path.read_bytes())
+                else:
+                    indexer.parse(path.read_bytes().decode())  # not read_text, which would make a CRLF an LF
+            except ValidationError as error:
+                problems += [f"{rel}: {p}" for p in sources.problems(error)]
+            except (OSError, ValueError, UnicodeDecodeError) as error:
+                problems.append(f"{rel}: {error}")
+    return problems

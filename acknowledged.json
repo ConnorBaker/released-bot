@@ -1,0 +1,390 @@
+[
+  {
+    "reason": "every file of the version is yanked from PyPI",
+    "versions": {
+      "pypi/cuda-core": {
+        "1.3.0": "9b5a9faa4406a4f754b291e38cb1b6ba47cf7640d19c251166048614117ebfa0"
+      }
+    }
+  },
+  {
+    "reason": "a metapackage: it holds only its license (the tag's) and its metadata, which no source tree can be compared with",
+    "versions": {
+      "pypi/cuda-python": {
+        "12.9.5": "c83202fa68236b4fa9bef03bacb1e4e4f4f07f540818c3848f1451a7570ae2f1",
+        "12.9.6": "d3800a65226eaea848d9f94123987bd1af459c860b5d5842a5a6e0b4aa6e8aa0",
+        "12.9.7": "c5e0485e4e6ac24ee5135bf1d806898f8a93e64aa0d3fe6d6f118d7a875a9b5e",
+        "12.9.10": "6de8a498ee5b1536f85572be2f4eca4234752fd5bb9dcfc7ed6f0e483da3ce0f",
+        "12.9.11": "09ba42e5716d2e7076f48c0e949c1f03ce5841b202a17b8d8476e783ac9f474c",
+        "13.0.0": "3e4d92f9b33a758fcd8f23da9c4605b030a59f821dcd41c816440a0b7d7d03c8",
+        "13.0.1": "d81dcd3e7fe95fede682a77037c8c0c539677135daa4ee482bef7f1cd6173a04",
+        "13.0.2": "a7792d5c913eea11d5780226822664ba236f43f950a5721a9f8d9fb77499f138",
+        "13.0.3": "c43b7cfca917ddbc79caeb785b62ffd9008d34b4c4f245dabac9c7492a249f9a",
+        "13.1.0": "ae749f5d87f6e81b02a84010f78fd576fbd5d05531cf2028591d4985f91cbb64",
+        "13.1.1": "0a7f06f803a9da6bd0117fc77724099a46f9b5a260956741a2379be2fb8483b3",
+        "13.2.0": "5f595459a294fa1f0cbf49969a10a29f249256710b03d5535a3d316d1b8b79ad",
+        "13.3.0": "92212d387db24df25e9aab49474ebb73bdc60dcae6efb5fcf285a3317dbab9f5",
+        "13.3.1": "e5540c00aa944a17d2e94ddfbff9dabdb10f9df98fc2217025d9e5841cdab373",
+        "13.4.1": "94c6a643c3b0a988ab41c8cb623c7b30081e2f8f2bb5e2afcac4b747d993f296",
+        "13.4.4": "963718e466b4396c912e605abd5bb3e879e9de7a919714febd79ed64651a708c",
+        "13.5.0": "7f538dc3297bef5131f76cef2ae3e94aa003ea2559372968c4282dddfd2e0bcf"
+      },
+      "pypi/nvidia-cutlass-dsl": {
+        "4.4.0": "fd3736724132deae4586a7859aa993ebee236239a463423599d4e5b30c8204fd",
+        "4.4.1": "f29832273fe3accf4faedf1b5c87ca1c123723f58e31915e87bbd40a3bd7fd5f",
+        "4.4.2": "352a776af2280d735b24b5e61bcc0aa51210447f5152c96add506b31ddb567d4",
+        "4.5.0": "3b38e381b03551324107e78831fa0e8c5538f6432796b76fc730d6b7277744e2",
+        "4.5.1": "cbb640217168cb87181146bb148a756d288ea45f1fece16bf4b5018225c408c9",
+        "4.5.2": "3c52e819349e8a72bb660e409056ddce558574a67d39912d0b73de3b131a45c3",
+        "4.5.3": "5b3fb906766aaab313adf509288df639ad2200cfc72c397af5d5e1c0c74807cd"
+      }
+    }
+  },
+  {
+    "reason": "tile/VERSION is rewritten outside the repository when releasing",
+    "versions": {
+      "pypi/cuda-tile": {
+        "1.0.0": "cda0477308dc1ebd9885f32ef423d1ccddce2782349a8fd8cb2ccc6b7b4f074e",
+        "1.0.1": "809045ef662cf028cb22706296c40ff1bd7ee56b2fd5009460fe3a92c79fe50b",
+        "1.1.0": "08cd414b7d1e76b3d351fa7f38594571a70fb8da3d17965498ec4c5425718e5a",
+        "1.2.0": "d2111048fba04135d371ed2b0d5fcc7153f2c390524fa75711cecc34127cad74",
+        "1.3.0": "2b1888d3c3f4a9368759d767587d6596741149d80472ec1827023b337db67bc9",
+        "1.4.0": "db8b4b100a34d8172117e2e4c31fe94c4756fb5333ff3633cadc0cd71cd97413",
+        "1.5.0": "7fb5c7300fb80a4c2e1c98acb248aa5b9dccd5b4b4e248b219e5c4216ef142e5",
+        "1.6.0": "453297502c2818ace3c37ec33fbceb77f2f138b2aa1c3411431560eeaa8289ec",
+        "1.7.0": "229e1ad2afc4d8cb621a8e8bb30e47bb35009cd66eddcc9bb659769332eca24c",
+        "1.8.0": "118ad8146536d95241a702d81c2f774fcc7ba7432e4a1a847283d86021f7a2c1",
+        "1.8.1": "8912fdac9dec11684ce036db5649615b7640e68ea9363813eb07489d15b7fff3"
+      }
+    }
+  },
+  {
+    "reason": "__init__.py's version is rewritten from the tag's pre-release version",
+    "versions": {
+      "pypi/earth2studio": {
+        "0.12.0": "48dc26ff2a971ec5b349e65a9a347534b290457e8db40206c597765802ae3433",
+        "0.12.1": "f560b8816dc0b4e80b73772098df6f62a1e399f9ca7dc16becec935d5fe7ba3e",
+        "0.13.0": "6dbf1aefcd78b30009c8c1a82206af467b50e5262a01622f460e6d460fd6026c",
+        "0.14.0": "2a4f5e22ee8d17b2893648274677669d20c289284818b8f2b01b1b8f6513c841",
+        "0.15.0": "8e5a0cc6c90df45fd1f4ca15d0d5751308b55785dfb4ecf354c8c1ef14f91f90",
+        "0.16.0": "2fefbb162eebfba2821db9238f5071fcf13623c6a83d0ca8ebf19789244cb847",
+        "0.18.0": "e1a896b5ee64f36ab4307de1d9666262a5c6fa3b355fb9c1b12f8d7c9a4e8452",
+        "0.19.0": "7dca44389879a185a7c6a9f0b3c3484c9974e727b926673139e291770e35cf4c",
+        "1.0.0": "24ecb35305b4f2bf21a2e25b4202c3d2fe4ee33a92a317699b8ce68ff78ff818"
+      }
+    }
+  },
+  {
+    "reason": "__init__.py's version is rewritten from the tag's pre-release version; data/nnja.py differs from the tag's",
+    "versions": {
+      "pypi/earth2studio": {
+        "0.20.0": "5e10e12e3a259ce821c15aed9f1612247186b1ee693ea6dabbd1440724a62b21"
+      }
+    }
+  },
+  {
+    "reason": "__init__.py's version is rewritten from the tag's pre-release version; models/px/stormcastconus.py differs from the tag's",
+    "versions": {
+      "pypi/earth2studio": {
+        "0.17.0": "038c86808d0fe860bd082bc51e0d8509a66510f8e1ee0eeb5c986ba0fc1c0abd"
+      }
+    }
+  },
+  {
+    "reason": "__init__.py's version is rewritten from the tag's pre-release version; msc_config.yaml left out",
+    "versions": {
+      "pypi/earth2studio": {
+        "0.11.0": "cba04dc0273bf23e850a5ab509f1008377640121eb4eb560989ed9ab8c12a789"
+      }
+    }
+  },
+  {
+    "reason": "no tag nccl4py-v0.3.1.post1 exists",
+    "versions": {
+      "pypi/nccl4py": {
+        "0.3.1.post1": "0129ca66b2a4ce0ad7668a4a974a464e4f07076d068674dad18341bcf9fe402d"
+      }
+    }
+  },
+  {
+    "reason": "the sdist's pyproject.toml differs from the tag's; three files uploaded 7 and 11 days after the first",
+    "versions": {
+      "pypi/nemo-relay": {
+        "0.6.0": "94543290dca16cd8406950f7deb79abc9a019dd1ee5cb43abefe16283182a03f"
+      }
+    }
+  },
+  {
+    "reason": "left out, and loaded at run time: numba_cuda/numba/cuda/core/annotations/template.html",
+    "versions": {
+      "pypi/numba-cuda": {
+        "0.20.0": "41597e80935481e22e5ae73d8b65d4ef9706e9695fbdd78c82b4851b1ffda0a8",
+        "0.20.1": "db64d332a1780987377d06362bfa62fd1135ea2c25ddcbffa888a9960264fc67",
+        "0.21.1": "8e673d0da7afa1399b187d7c9fce646d2c9bb2dfe41b0df3706388b40fbcd38b",
+        "0.21.2": "38f65deb3cd0197479c73f06fe4a8f1b3c114b8d0dc4ae9a2a561876c334e8d2",
+        "0.21.3": "4b181360ced864a568410b673ff8671805326f0aceea2d669e8740e2c2780973",
+        "0.22.0": "d3f4b974525d47557765b9cc15b97e3e4798996204adcb4a2afa4f93fe6284d9",
+        "0.22.1": "4d14428a9de43e01c89515cdc7d44a810ad75b602071350fdb4dcf6082d94972",
+        "0.22.2": "ef0482b567b88303296e2234997f3d5bc3cee2c06ad821abaca3c3c161c91a1b",
+        "0.23.0": "84fbf573d57e3b47d4ee9bae11da4948420aedf4399ca0c7d1e1a07f91b0261a",
+        "0.24.0": "318ce0173ca7d6434cd5c51a733469cd0554cf9e6e6c2440fa2469a3eb7c614a",
+        "0.26.0": "751438bb9f345c43c0eef62f7b2d5aa68a0653c69293c7845d90de6bfdb96614",
+        "0.27.0": "62b014a74dda0d990e9125ddf1b6aed1afbc6f91687e8449c3adb511a33abedf",
+        "0.28.0": "e6347e48cc78c160750fd19864ff039db1f80e4e53b19ee079ab108def06b220",
+        "0.28.1": "2a2e55a72c16d2db6ef21efb67594435d020fa61f460a9592d3759e360135858",
+        "0.28.2": "8629cfebb9acbdf0396777464852f94f8759bb734aaae320a5d550c9db965596",
+        "0.29.0": "a2fd35405b8458acbc36af6b26e2464dc16c50b8ebd2236f30bf71d15a435f3c",
+        "0.30.0": "ceefe8a531b3504c492d2bbd0f92410bdb8bfa95b69dfed7085a0657467ec5f1",
+        "0.30.1": "ceae559a5f58b22f3947aa20b64ea999c7cbf626517ce47fded6efe98072b0d7",
+        "0.30.2": "93ba6b0b9d530efba97ddb1283c4edc72f92b2fc328439f9ab6a9839dbc30fbe",
+        "0.30.3": "97f71222e90d2725fd13e3efdecf2161943fbc79db4ceeeaf45cdbe2353f54b7",
+        "0.30.4": "c92725438f2d0984e4e8811bfc61a98751f0a4b9aefb2e338812769960362def"
+      }
+    }
+  },
+  {
+    "reason": "no tag v0.2.2 exists",
+    "versions": {
+      "pypi/nvdlfw-inspect": {
+        "0.2.2": "9c81b15863ff46fbbe9f78253a36126ad9867cae31511c8d74039a302987d54b"
+      }
+    }
+  },
+  {
+    "reason": "built from the release commit; the tag is on develop, and differs",
+    "versions": {
+      "pypi/nvidia-cudnn-frontend": {
+        "1.32.1": "7f370ed5a33bd8bae3fdde90579aba2a98bbf13c72a7ac3d7fa9217b07180e59",
+        "1.32.2": "76075aeea5d1be1d8e37e07f276ebc06cd96478daa07a8c30981271e2eb0c418"
+      }
+    }
+  },
+  {
+    "reason": "no tag v1.29.1 exists",
+    "versions": {
+      "pypi/nvidia-cudnn-frontend": {
+        "1.29.1": "082abcf0ece631b849659124c496c3d9223580638eec728003bd817c13932589"
+      }
+    }
+  },
+  {
+    "reason": "two CUDA kernels left out: python/cudnn/linear_attention/hopper/cuda_kernels/kda_bwd_sm90.cu, python/cudnn/linear_attention/hopper/cuda_kernels/kda_fused_sm90.cu",
+    "versions": {
+      "pypi/nvidia-cudnn-frontend": {
+        "1.30.0": "68bbf093a62a4d47cb1859676405bae6544c8b2e2c7ae03fea5ecf500fa910e1"
+      }
+    }
+  },
+  {
+    "reason": "the wheel ships cutlass_library/source/tools/library/scripts/__pycache__/*.cpython-36.pyc: stale Python 3.6 bytecode no tag holds",
+    "versions": {
+      "pypi/nvidia-cutlass": {
+        "4.2.0.0": "91c408229154e114adee08bb342ed01ab1b1d9d99d035692a315eeba6c4ca041"
+      }
+    }
+  },
+  {
+    "reason": "a metapackage whose .pth, run at interpreter start, is written by packaging the repository lacks",
+    "versions": {
+      "pypi/nvidia-cutlass-dsl": {
+        "4.6.0": "096dc98aaf5562a967ecdd9938c28c930a1d5ab5a9253422991269be4855f806",
+        "4.6.1": "ac1e3cb975fbcc0caf634b8da5f9da17fdc47ea9a0ab410ba691adbd0b7044e4",
+        "4.6.2": "6887b48c314e468d349ae1dfcd92d6dea065de7a811aa351ddfdc5d38df53def",
+        "4.6.3": "f644b1c9779595177aa5b9d9be7076211cd52672d98ea383c1241bdaf4bae58a",
+        "4.7.0": "872138687236bbffacbb1ea4e8048ec29b4a89b54b069b6d14df1e57fa042a1a",
+        "4.7.1": "4bbef1c0d998c522af7f98e2ae6f347bff9a5c62bd6b8f7f48c3cdaf61f93cea",
+        "4.8.0": "9f696d059efd8279e0fcfa0d61971c6224f7a5f5ba273becd29b41e217c19c7e",
+        "4.8.1": "f7c035fa51701ce2a92306543ec037ea4c462b31455f76fec0218a5011106354"
+      }
+    }
+  },
+  {
+    "reason": "hand-written files differ from the tag's, MLIR bindings no tag holds, and a .pth no tag holds",
+    "versions": {
+      "pypi/nvidia-cutlass-dsl": {
+        "4.3.1": "f4312516eacde9220a99be9a6eca070f2f859f811f75964335253b5c81a89881",
+        "4.3.2": "80b9da70d562922bc999cec3b1301dead120cd3e008b8a4739e9b54443bda677",
+        "4.3.4": "853032beb03f9e90b704518e11cdb0d37ca21c6aa2bbb4258fdd24b721b82f21",
+        "4.3.5": "0bdfc1f8f40479fdf288673ad7d839ef082829217e511a316c9d034e33b4f84d"
+      }
+    }
+  },
+  {
+    "reason": "hand-written files differ from the tag's, MLIR bindings no tag holds, and a .pth no tag holds; a file uploaded 7 days after the first",
+    "versions": {
+      "pypi/nvidia-cutlass-dsl": {
+        "4.3.3": "911737b67f435e70730357723d11dba0021c2ecbceb9837cabe19abd6ebf82dd"
+      }
+    }
+  },
+  {
+    "reason": "hand-written files differ from the tag's, and MLIR bindings and other files no tag holds",
+    "versions": {
+      "pypi/nvidia-cutlass-dsl-libs-base": {
+        "4.4.0": "3d48e467445575b6110ca955993752129ff816fc02d308ed5ac8bcc04682b9a8",
+        "4.4.1": "c7fff2c1da8315c07413d2b69728d45a82db1a76573033f400d626bfe8345756",
+        "4.4.2": "71fcb991ac4a0df1cc5176b95eed8e5777daec419aecbb49581ae17b62b908ce",
+        "4.5.0": "4cfa721c599d9631d00e1f3c567e5456dd77c2a86a2461557301989893a2dcdf",
+        "4.5.1": "08603278a78428e4e81dea33dc19f38f3b2b41086f294ee38c0b5776594a2194",
+        "4.5.2": "22b7002e960e938471f558031c73726d845b8595069c59160c953dbfb1343594",
+        "4.5.3": "6b2634832cb8174b19051c41785276e2632db948723d00d17baf29ecb1d75b06",
+        "4.6.0": "ddb72e512178554f7b9aa2cec2c0907ba0d042fa023bedc114fbf9fa86da4c61",
+        "4.6.1": "a5e75e2d6cd14f1d18a667f52f29c03327d0daf26e159bb992770c30436606cf",
+        "4.6.2": "56e2dc8517fd6a804fffa25a7a03862bfc6b105f2fd25b1c426d44deeaaf45a6",
+        "4.6.3": "b170cae22e17f7107712b67d4f6aaddf66c6d0d557c27cdb229c39c1a77d82df",
+        "4.7.0": "32dfeb369e88ca2e4d63f5eb07ae86839021288e7069e51b93fe3d92cf8a37e1",
+        "4.7.1": "d357a818f529161cc4dfd27261b7a2e613606f84e31efca4fa3ace19b6643b6f",
+        "4.8.0": "9b731958de90c5cf473c8c16f76ccd94e94c984765a78599d3329e906d879412",
+        "4.8.1": "98fee3141d2f9f3c5d07331c4b23f75f41a2e986fc486f688242460dbba27598"
+      }
+    }
+  },
+  {
+    "reason": "matches none of the tags declaring it (v4.8.0, v4.8.1): cutlass/operators/heuristics/base.py, cutlass/operators/heuristics/nvmatmul/ranker.py differ",
+    "versions": {
+      "pypi/nvidia-cutlass-operators": {
+        "0.3.0": "2aa8d8da02a63f40e24a94d0da010efa2671f44b792bbee3e6e2712556e8c2ae"
+      }
+    }
+  },
+  {
+    "reason": "no tag v1.0.1 exists",
+    "versions": {
+      "pypi/nvmath-python": {
+        "1.0.1": "7caa5cfe9c4417a9f1cf2afcf1fa5774cdcfe7d963ec4189c75e4d0ffa9f7834"
+      }
+    }
+  },
+  {
+    "reason": "the Windows wheels hold files no tag has (stale or extra)",
+    "versions": {
+      "pypi/nvmath-python": {
+        "0.8.0": "1c55d805c19cf0483ef0bb98a7e8809816fa1d51b4d9b050c414b3f1ea097192",
+        "0.9.0": "749ca84f631154b307ccb968aa23b7ad0d588e3de8d339bbaeb781378f1b6caf"
+      }
+    }
+  },
+  {
+    "reason": "the release holds .vscode/settings.json, which no tag has",
+    "versions": {
+      "pypi/sphinx-llm": {
+        "0.1.4": "b59c54094976ea4482a063bf13d18ba609f2c7acafca0a5b17e3efe484b8e65a",
+        "0.2.0": "95bc2fe9c05360222f63bb9ea13f80ec7fe764f554f8bf793fffcdd28bef1ebd",
+        "0.2.1": "2aa0c1c31af3f5b8bbe25ea8c4eb6ee48face31eaf5fa909e685967785519798"
+      }
+    }
+  },
+  {
+    "reason": "released from a modified checkout: the sdist's build_tools/wheel_utils differs from the tag's: `dnf -y install epel-release` removed from Dockerfile.aarch and Dockerfile.x86, and launch_x86.sh's Docker images renamed x86_wheel1 and x86_wheel2; and it holds build_tools/__pycache__/*.cpython-310.pyc: bytecode an earlier build left in the checkout it was packed from",
+    "versions": {
+      "pypi/transformer-engine-jax": {
+        "2.14.0": "5764377068d7c8195c6e01d6d22967ec6960e842e788ac25661d3372f8d180f6"
+      },
+      "pypi/transformer-engine-torch": {
+        "2.14.0": "ac215621e5621b913f76ddf13a459fd307bc7045a7b5e0571cc0ab5c68d39c58"
+      }
+    }
+  },
+  {
+    "reason": "released from a modified checkout: the sdist's build_tools/wheel_utils differs from the tag's: `dnf -y install epel-release` removed from Dockerfile.x86; and it holds build_tools/__pycache__/*.cpython-310.pyc: bytecode an earlier build left in the checkout it was packed from",
+    "versions": {
+      "pypi/transformer-engine-jax": {
+        "2.15.0": "f1242d3c8218b6372a3d997f1390c9b3f3fe1782a0ee6b69270bec8d291f07c1"
+      },
+      "pypi/transformer-engine-torch": {
+        "2.15.0": "ab97b051091a48cdfa6c022b125bdb0079386f741858ea093482bdd9cd6a5627"
+      }
+    }
+  },
+  {
+    "reason": "released from a modified checkout: the sdist's build_tools/wheel_utils differs from the tag's: `dnf -y install epel-release` removed from both Dockerfiles, Dockerfile.aarch's CMD commented out, and launch_aarch.sh cut down to the CUDA 13 build with its image renamed aarch_wheel3; and it holds build_tools/__pycache__/*.cpython-310.pyc: bytecode an earlier build left in the checkout it was packed from",
+    "versions": {
+      "pypi/transformer-engine-jax": {
+        "2.14.1": "1ee840c58f35c84ce6ee3c822668293e267a65168b87a7ab8837db51720b9fa9"
+      },
+      "pypi/transformer-engine-torch": {
+        "2.14.1": "98b730d5ecadf35f19649d4a1cff6a355fb0a9f2b419632c829f4c68481d863e"
+      }
+    }
+  },
+  {
+    "reason": "released from a modified checkout: the sdist's build_tools/wheel_utils differs from the tag's: build_wheels.sh gained a sed rewriting the CUDA wheels' WHEEL tag from cp310-cp310 to py3-none; and it holds build_tools/__pycache__/*.cpython-310.pyc: bytecode an earlier build left in the checkout it was packed from",
+    "versions": {
+      "pypi/transformer-engine-jax": {
+        "2.16.0": "e39bdc0f714f8710cc882c0426819ca659e59da4f8a6ee292472be0136b4649c"
+      },
+      "pypi/transformer-engine-torch": {
+        "2.16.0": "4bb3c8ee154f9784045a37294fa6b4f9215c1df71e51cd0e5d39fb5716c34802"
+      }
+    }
+  },
+  {
+    "reason": "released from a modified checkout: the sdist's build_tools/wheel_utils differs from the tag's: launch_x86.sh gained a CUDA 13 build; and it holds build_tools/__pycache__/*.cpython-310.pyc: bytecode an earlier build left in the checkout it was packed from",
+    "versions": {
+      "pypi/transformer-engine-jax": {
+        "2.17.1": "ded489ef2af15726ac5ef539a68792d4f460b996081f5a2fb89883dc2a6face8"
+      },
+      "pypi/transformer-engine-torch": {
+        "2.17.1": "a8b57a141d3d46eb8317934c94644e1a45d5d80de0d1f3c9898fc61dd21b5958"
+      }
+    }
+  },
+  {
+    "reason": "released from a modified checkout: the sdist's build_tools/wheel_utils differs from the tag's: launch_x86.sh's CUDA 13 build removed; and it holds build_tools/__pycache__/*.cpython-310.pyc: bytecode an earlier build left in the checkout it was packed from",
+    "versions": {
+      "pypi/transformer-engine-jax": {
+        "2.17.0": "e5424af7214b6cda2c26d0bb91eee45a7e55546ddeb086f26c545214c19963bf"
+      },
+      "pypi/transformer-engine-torch": {
+        "2.17.0": "447898147018048fbfecd570a6bdb76bd133dec049718480fb0d6ed6aaae59b4"
+      }
+    }
+  },
+  {
+    "reason": "the sdist holds build_tools/__pycache__/*.cpython-310.pyc: bytecode an earlier build left in the checkout it was packed from",
+    "versions": {
+      "pypi/transformer-engine-jax": {
+        "2.10.0": "f4e93e27e63104b3025f7686eee5f52038d5e570ff236295f71e2bbda1552d5e",
+        "2.11.0": "663a3972f39c8e72d188d5498c9764748b7eb23acf048118ece177902a413234",
+        "2.12.0": "4da9347d7aa68aaf3ba8825d21906b36da2b3ca54049171c011dbfae39423866",
+        "2.13.0": "ef3bf4afdb6913626a6adee23657456466e9794610ad114ccccd846e18cfe24d",
+        "2.16.1": "da7cf674f3f193c1b1e25e23626a27587f130c6b1ca2c02b2417c60da07b9b2f",
+        "2.18.0": "d7d35abffe5b16941a3ef3c4800869c9f6b4d589ecdd4cec573db2464deab5a1",
+        "2.19.0": "34d0601eb3576b356ea71a58249f3900254d6abf8e22f6fdb50749b74201b691",
+        "2.20.2": "71e9f6816ffd678dc08e83429c996f95eaeb174f80f914acfb1be3b5d205be20",
+        "2.21.0": "40d6b97cee8c2e62a823f48edcaa72fea4de240f615ad6ba7d5aa48f86c640bd"
+      },
+      "pypi/transformer-engine-torch": {
+        "2.10.0": "a36a2135d7c6f549cb929ea723c7d89a0ce86c96bd032ba26c9e75f27dd01ecb",
+        "2.11.0": "8bc0d4dbf7ebc4cfb052d7fb52edecf429c5fb86a34eacb7b26ec698780c2182",
+        "2.12.0": "a714e92358ab4267664d2a890640681e6c10846fb31ad0dab9d3e4e747d7ef76",
+        "2.13.0": "910deb381e3d45f2640a6796ef5d24e0fb845059ba1ed6481e2a282ba2d81494",
+        "2.16.1": "19f7621a7930f10c4f6edb54f828c7ec2abebcb155c87a31f71ce946c36ef6ea",
+        "2.18.0": "c99521be17db48f5bc79a5d7e001196e9dcae36d7671696e95be0ed8ab9ab4b5",
+        "2.19.0": "f20b507c7bcea036318cd7a1ae5f25b74db5d9f030679cf0fbf0871fdd407c79",
+        "2.20.2": "6c3023be4e057ea0c5e9dafab392a533c14c9ed10b31c0277b99a09713063b38",
+        "2.21.0": "b9520644cbd7e98b6845878762c252dedb1d1c71c737a82387f66e122dcb53ee"
+      }
+    }
+  },
+  {
+    "reason": "left out, and loaded at run time: warp/native/libdevice/libdevice.10.bc",
+    "versions": {
+      "pypi/warp-lang": {
+        "1.10.1": "6284796871ffad413ea85dcaa1a3952b81f4a80f7c267a5d9be9319add1290cf",
+        "1.11.0": "87b2f4ff7c15547c0016bb60d478a47888a58dadda0a7d28b7bb69f85db7ee2e",
+        "1.11.1": "8df81fd24440d5a4166b4b60453fa65687e8b639607fb68790e4c0ea5390556e",
+        "1.12.0": "5a09266e92d4738dd6c53f8a64dc52e8f30862e601bee8925a05b2678377764b",
+        "1.12.1": "aa497fdc09759e8ed7d702609ab951dafc6eae31c1d6347b9ed04dfd3173e445"
+      }
+    }
+  },
+  {
+    "reason": "the win_arm64 wheel's warp/config.py has _git_commit_hash set to the tag's commit, written by the GitHub Actions build (ci.yml, 'Record Git commit'); the other wheels, built elsewhere, have None",
+    "versions": {
+      "pypi/warp-lang": {
+        "1.19.0": "1e29d3a15acb397e9c0b70d0e240d827de7e6465a1a6b8a504ec75b9e6fca9c0"
+      }
+    }
+  }
+]

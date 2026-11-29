@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "github/NVIDIA/CUDALibrarySamples",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/CUDALibrarySamples"
+  },
+  {
+    "id": "github/NVIDIA/DALI",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/DALI"
+  },
+  {
+    "id": "github/NVIDIA/DCGM",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/DCGM"
+  },
+  {
+    "id": "github/NVIDIA/Model-Optimizer",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/Model-Optimizer"
+  },
+  {
+    "id": "github/NVIDIA/NVIDIAOpticalFlowSDK",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/NVIDIAOpticalFlowSDK"
+  },
+  {
+    "id": "github/NVIDIA/NVTX",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/NVTX"
+  },
+  {
+    "id": "github/NVIDIA/OpenShell",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/OpenShell"
+  },
+  {
+    "id": "github/NVIDIA/TensorRT",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/TensorRT"
+  },
+  {
+    "id": "github/NVIDIA/TransformerEngine",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/TransformerEngine"
+  },
+  {
+    "id": "github/NVIDIA/aistore",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/aistore"
+  },
+  {
+    "id": "github/NVIDIA/apex",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/apex"
+  },
+  {
+    "id": "github/NVIDIA/cccl",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/cccl"
+  },
+  {
+    "id": "github/NVIDIA/cuCollections",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/cuCollections"
+  },
+  {
+    "id": "github/NVIDIA/cuda-python",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/cuda-python"
+  },
+  {
+    "id": "github/NVIDIA/cuda-rust",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/cuda-rust"
+  },
+  {
+    "id": "github/NVIDIA/cuda-samples",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/cuda-samples"
+  },
+  {
+    "id": "github/NVIDIA/cudnn-frontend",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/cudnn-frontend"
+  },
+  {
+    "id": "github/NVIDIA/cutile-python",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/cutile-python"
+  },
+  {
+    "id": "github/NVIDIA/cutlass",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/cutlass"
+  },
+  {
+    "id": "github/NVIDIA/cuvs",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/cuvs"
+  },
+  {
+    "id": "github/NVIDIA/dcgm-exporter",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/dcgm-exporter"
+  },
+  {
+    "id": "github/NVIDIA/dllogger",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/dllogger"
+  },
+  {
+    "id": "github/NVIDIA/earth2studio",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/earth2studio"
+  },
+  {
+    "id": "github/NVIDIA/egl-gbm",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/egl-gbm"
+  },
+  {
+    "id": "github/NVIDIA/egl-wayland",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/egl-wayland"
+  },
+  {
+    "id": "github/NVIDIA/egl-wayland2",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/egl-wayland2"
+  },
+  {
+    "id": "github/NVIDIA/egl-x11",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/egl-x11"
+  },
+  {
+    "id": "github/NVIDIA/eglexternalplatform",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/eglexternalplatform"
+  },
+  {
+    "id": "github/NVIDIA/enroot",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/enroot"
+  },
+  {
+    "id": "github/NVIDIA/gdrcopy",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/gdrcopy"
+  },
+  {
+    "id": "github/NVIDIA/gds-nvidia-fs",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/gds-nvidia-fs"
+  },
+  {
+    "id": "github/NVIDIA/hpc-container-maker",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/hpc-container-maker"
+  },
+  {
+    "id": "github/NVIDIA/libglvnd",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/libglvnd"
+  },
+  {
+    "id": "github/NVIDIA/libnvidia-container",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/libnvidia-container"
+  },
+  {
+    "id": "github/NVIDIA/mig-parted",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/mig-parted"
+  },
+  {
+    "id": "github/NVIDIA/nccl",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nccl",
+    "releaseTags": "^v2\\.3[0-9]\\."
+  },
+  {
+    "id": "github/NVIDIA/nccl-tests",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nccl-tests"
+  },
+  {
+    "id": "github/NVIDIA/nemo-relay",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nemo-relay"
+  },
+  {
+    "id": "github/NVIDIA/numba-cuda",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/numba-cuda"
+  },
+  {
+    "id": "github/NVIDIA/nvImageCodec",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvImageCodec"
+  },
+  {
+    "id": "github/NVIDIA/nvbandwidth",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvbandwidth"
+  },
+  {
+    "id": "github/NVIDIA/nvidia-container-toolkit",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvidia-container-toolkit"
+  },
+  {
+    "id": "github/NVIDIA/nvidia-dlfw-inspect",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvidia-dlfw-inspect"
+  },
+  {
+    "id": "github/NVIDIA/nvidia-docker",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvidia-docker"
+  },
+  {
+    "id": "github/NVIDIA/nvidia-modprobe",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvidia-modprobe"
+  },
+  {
+    "id": "github/NVIDIA/nvidia-persistenced",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvidia-persistenced"
+  },
+  {
+    "id": "github/NVIDIA/nvidia-resiliency-ext",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvidia-resiliency-ext"
+  },
+  {
+    "id": "github/NVIDIA/nvidia-settings",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvidia-settings"
+  },
+  {
+    "id": "github/NVIDIA/nvmath-python",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvmath-python"
+  },
+  {
+    "id": "github/NVIDIA/nvshmem",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/nvshmem"
+  },
+  {
+    "id": "github/NVIDIA/open-gpu-kernel-modules",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/open-gpu-kernel-modules"
+  },
+  {
+    "id": "github/NVIDIA/optix-dev",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/optix-dev"
+  },
+  {
+    "id": "github/NVIDIA/raft",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/raft"
+  },
+  {
+    "id": "github/NVIDIA/sphinx-llm",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/sphinx-llm"
+  },
+  {
+    "id": "github/NVIDIA/stdexec",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/stdexec"
+  },
+  {
+    "id": "github/NVIDIA/warp",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/warp"
+  },
+  {
+    "id": "github/NVIDIA/warp-nn",
+    "kind": "git",
+    "url": "https://github.com/NVIDIA/warp-nn"
+  },
+  {
+    "id": "redist/nvidia/cublasmp",
+    "kind": "redist",
+    "product": "cublasmp",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/cuda",
+    "kind": "redist",
+    "product": "cuda",
+    "floor": "12.6.3"
+  },
+  {
+    "id": "redist/nvidia/cudnn",
+    "kind": "redist",
+    "product": "cudnn",
+    "floor": "8.9.5"
+  },
+  {
+    "id": "redist/nvidia/cudss",
+    "kind": "redist",
+    "product": "cudss",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/cuquantum",
+    "kind": "redist",
+    "product": "cuquantum",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/cusolvermp",
+    "kind": "redist",
+    "product": "cusolvermp",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/cusparselt",
+    "kind": "redist",
+    "product": "cusparselt",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/cutensor",
+    "kind": "redist",
+    "product": "cutensor",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/nppplus",
+    "kind": "redist",
+    "product": "nppplus",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/nvcomp",
+    "kind": "redist",
+    "product": "nvcomp",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/nvjpeg2000",
+    "kind": "redist",
+    "product": "nvjpeg2000",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/nvpl",
+    "kind": "redist",
+    "product": "nvpl",
+    "floor": "0"
+  },
+  {
+    "id": "redist/nvidia/nvtiff",
+    "kind": "redist",
+    "product": "nvtiff",
+    "floor": "0"
+  },
+  {
+    "id": "pypi/cuda-bindings",
+    "kind": "pypi",
+    "project": "cuda-bindings",
+    "repo": "github/NVIDIA/cuda-python",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "12.9.5",
+    "generated": [
+      "cuda/bindings/_version.py",
+      "cuda/bindings/_bindings/cydriver.pxd",
+      "cuda/bindings/_bindings/cydriver.pyx",
+      "cuda/bindings/_bindings/cynvrtc.pxd",
+      "cuda/bindings/_bindings/cynvrtc.pyx",
+      "cuda/bindings/_bindings/cyruntime.pxd",
+      "cuda/bindings/_bindings/cyruntime.pyx",
+      "cuda/bindings/_bindings/cyruntime_ptds.pxd",
+      "cuda/bindings/_bindings/cyruntime_ptds.pyx",
+      "cuda/bindings/_internal/_nvml.pyx",
+      "cuda/bindings/_internal/cufile.pyx",
+      "cuda/bindings/_internal/driver.pyx",
+      "cuda/bindings/_internal/nvfatbin.pyx",
+      "cuda/bindings/_internal/nvjitlink.pyx",
+      "cuda/bindings/_internal/nvml.pyx",
+      "cuda/bindings/_internal/nvrtc.pyx",
+      "cuda/bindings/_internal/nvvm.pyx",
+      "cuda/bindings/_lib/cyruntime/cyruntime.pxd",
+      "cuda/bindings/_lib/cyruntime/cyruntime.pyx",
+      "cuda/bindings/_lib/cyruntime/utils.pxd",
+      "cuda/bindings/_lib/cyruntime/utils.pyx",
+      "cuda/bindings/_lib/utils.pxd",
+      "cuda/bindings/_lib/utils.pxi",
+      "cuda/bindings/_lib/utils.pyx",
+      "cuda/bindings/cydriver.pxd",
+      "cuda/bindings/cydriver.pyx",
+      "cuda/bindings/cynvrtc.pxd",
+      "cuda/bindings/cynvrtc.pyx",
+      "cuda/bindings/cyruntime.pxd",
+      "cuda/bindings/cyruntime.pyx",
+      "cuda/bindings/cyruntime_functions.pxi",
+      "cuda/bindings/cyruntime_types.pxi",
+      "cuda/bindings/driver.pxd",
+      "cuda/bindings/driver.pyx",
+      "cuda/bindings/nvrtc.pxd",
+      "cuda/bindings/nvrtc.pyx",
+      "cuda/bindings/runtime.pxd",
+      "cuda/bindings/runtime.pyx",
+      "cuda/bindings/utils/_get_handle.pyx",
+      "cuda/bindings/_bindings/cydriver.cpp",
+      "cuda/bindings/_bindings/cynvrtc.cpp",
+      "cuda/bindings/_bindings/cyruntime.cpp",
+      "cuda/bindings/_bindings/cyruntime_ptds.cpp",
+      "cuda/bindings/_internal/_nvml.cpp",
+      "cuda/bindings/_internal/cufile.cpp",
+      "cuda/bindings/_internal/nvjitlink.cpp",
+      "cuda/bindings/_internal/nvvm.cpp",
+      "cuda/bindings/_internal/utils.cpp",
+      "cuda/bindings/_lib/cyruntime/cyruntime.cpp",
+      "cuda/bindings/_lib/cyruntime/utils.cpp",
+      "cuda/bindings/_lib/utils.cpp",
+      "cuda/bindings/_nvml.cpp",
+      "cuda/bindings/cufile.cpp",
+      "cuda/bindings/cy_nvml.cpp",
+      "cuda/bindings/cycufile.cpp",
+      "cuda/bindings/cydriver.cpp",
+      "cuda/bindings/cynvjitlink.cpp",
+      "cuda/bindings/cynvrtc.cpp",
+      "cuda/bindings/cynvvm.cpp",
+      "cuda/bindings/cyruntime.cpp",
+      "cuda/bindings/driver.cpp",
+      "cuda/bindings/nvjitlink.cpp",
+      "cuda/bindings/nvrtc.cpp",
+      "cuda/bindings/nvvm.cpp",
+      "cuda/bindings/runtime.cpp",
+      "cuda/bindings/utils/_get_handle.cpp",
+      "cuda/ccuda.cpp",
+      "cuda/ccudart.cpp",
+      "cuda/cnvrtc.cpp",
+      "cuda/cuda.cpp",
+      "cuda/cudart.cpp",
+      "cuda/nvrtc.cpp",
+      "cuda_bindings.libs/.load-order-cuda_bindings-*"
+    ],
+    "unshipped": [
+      "cuda_bindings/cuda/bindings/**/*.pyx.in",
+      "cuda_bindings/cuda/bindings/**/*.pxd.in",
+      "cuda_bindings/cuda/bindings/**/*.pxi.in",
+      "cuda_bindings*/cuda/**/*.pyx",
+      "cuda_bindings/cuda/bindings/_bindings/loader.cpp"
+    ],
+    "varies": [
+      "**/*.cpp",
+      "cuda/bindings/*.pyx",
+      "cuda/bindings/_bindings/*.pyx",
+      "cuda/bindings/_internal/*.pyx"
+    ]
+  },
+  {
+    "id": "pypi/cuda-cccl",
+    "kind": "pypi",
+    "project": "cuda-cccl",
+    "repo": "github/NVIDIA/cccl",
+    "tag": [
+      "python-{version}"
+    ],
+    "floor": "0.4.0",
+    "generated": [
+      "cuda/cccl/headers/lib/cmake/*/*-header-search.cmake",
+      "cuda/compute/_build_info.py"
+    ],
+    "unshipped": [
+      "lib/cmake/*/*-header-search.cmake*",
+      "cub/cub/detail/ptx-json/README.md"
+    ]
+  },
+  {
+    "id": "pypi/cuda-core",
+    "kind": "pypi",
+    "project": "cuda-core",
+    "repo": "github/NVIDIA/cuda-python",
+    "tag": [
+      "cuda-core-v{version}"
+    ],
+    "floor": "0.5.0",
+    "generated": [
+      "cuda/core/_version.py",
+      "cuda/core/cu*/_version.py",
+      "cuda/core/cu*/__init__.py",
+      "cuda/core/cu*/*.cpp",
+      "cuda/core/cu*/_memory/*.cpp",
+      "cuda/core/cu*/_utils/*.cpp"
+    ],
+    "unshipped": [
+      "cuda_core/cuda/core/**/*.pyx",
+      "cuda_core/cuda/core/system/*.pxi",
+      "cuda_core/cuda/core/_cpp/**/*.cpp",
+      "cuda_core/cuda/core/_cpp/tensor_map_cccl.h",
+      "cuda_core/cuda/core/_cpp/**/*.md",
+      "cuda_core/cuda/core/_include/aoti_shim.def"
+    ],
+    "varies": [
+      "cuda/core/cu*/**/*.cpp"
+    ]
+  },
+  {
+    "id": "pypi/cuda-pathfinder",
+    "kind": "pypi",
+    "project": "cuda-pathfinder",
+    "repo": "github/NVIDIA/cuda-python",
+    "tag": [
+      "cuda-pathfinder-v{version}"
+    ],
+    "floor": "1.3.3",
+    "generated": [
+      "cuda/pathfinder/_version.py"
+    ],
+    "unshipped": [
+      "cuda_pathfinder/cuda/pathfinder/README.md"
+    ]
+  },
+  {
+    "id": "pypi/cuda-python",
+    "kind": "pypi",
+    "project": "cuda-python",
+    "repo": "github/NVIDIA/cuda-python",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "12.9.5"
+  },
+  {
+    "id": "pypi/cuda-tile",
+    "kind": "pypi",
+    "project": "cuda-tile",
+    "repo": "github/NVIDIA/cutile-python",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "1.0.0"
+  },
+  {
+    "id": "pypi/cupti-python",
+    "kind": "pypi",
+    "project": "cupti-python",
+    "floor": "13.0.1"
+  },
+  {
+    "id": "pypi/earth2studio",
+    "kind": "pypi",
+    "project": "earth2studio",
+    "repo": "github/NVIDIA/earth2studio",
+    "tag": [
+      "{version}"
+    ],
+    "floor": "0.11.0",
+    "unshipped": [
+      ".agents/**",
+      ".claude/**",
+      ".claude-plugin/**",
+      ".cursor/**",
+      ".cursor-plugin/**",
+      ".github/**",
+      ".licenses/**",
+      ".opencode/**",
+      "dev/**",
+      "docs/**",
+      "examples/**",
+      "recipes/**",
+      "serve/**",
+      "skills/**",
+      "test/**",
+      ".gitlab-ci.yml",
+      ".markdownlint.yaml",
+      ".pre-commit-config.yaml",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "CITATION.cff",
+      "CLAUDE.md",
+      "CONTRIBUTING.md",
+      "MIGRATION.md",
+      "Makefile",
+      "SECURITY.md",
+      "greptile.json",
+      "mkdocs.yml",
+      "requirements.txt",
+      "setup.py",
+      "sonar-project.properties",
+      "tox-full.ini",
+      "tox-min.ini",
+      "tox-smoke.ini",
+      "tox.ini",
+      "uv.lock"
+    ]
+  },
+  {
+    "id": "pypi/hpccm",
+    "kind": "pypi",
+    "project": "hpccm",
+    "repo": "github/NVIDIA/hpc-container-maker",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "26.1.0",
+    "generated": [
+      "hpccm-*/setup.cfg"
+    ],
+    "unshipped": [
+      ".github/**",
+      ".gitignore",
+      "hpccm.sh",
+      "pydocmd.yml",
+      "runtests.sh"
+    ]
+  },
+  {
+    "id": "pypi/nccl4py",
+    "kind": "pypi",
+    "project": "nccl4py",
+    "repo": "github/NVIDIA/nccl",
+    "tag": [
+      "nccl4py-v{version}"
+    ],
+    "floor": "0.1.1",
+    "unshipped": [
+      "bindings/nccl4py/nccl/bindings/**/*.pyx",
+      "bindings/nccl4py/nccl/bindings/**/*.pxd",
+      "nccl4py/nccl/bindings/**/*.pyx",
+      "nccl4py/nccl/bindings/**/*.pxd",
+      "contrib/nccl_ep/device/*.cu",
+      "contrib/nccl_ep/device/hybridep_adapter.cuh",
+      "contrib/nccl_ep/device/jit/**"
+    ]
+  },
+  {
+    "id": "pypi/nemo-relay",
+    "kind": "pypi",
+    "project": "nemo-relay",
+    "repo": "github/NVIDIA/nemo-relay",
+    "tag": [
+      "{version}"
+    ],
+    "floor": "0.3.0",
+    "generated": [
+      "nemo_relay-0.[7-9].*/pyproject.toml",
+      "nemo_relay-0.[1-9][0-9].*/pyproject.toml",
+      "nemo_relay-[1-9]*/pyproject.toml",
+      "nemo_relay-*/Cargo.toml",
+      "nemo_relay-*/Cargo.lock",
+      "nemo_relay-*/crates/plugin/Cargo.toml",
+      "nemo_relay-*/crates/types/Cargo.toml",
+      "nemo_relay-*/crates/worker-proto/Cargo.toml"
+    ],
+    "unshipped": [
+      ".github/**",
+      ".gitlab-ci.yml",
+      ".audit-ci.jsonc",
+      ".coderabbit.yaml",
+      ".config/**",
+      ".git-blame-ignore-revs",
+      ".gitattributes",
+      ".gitignore",
+      ".pre-commit-config.yaml",
+      ".prettierrc.json",
+      "codecov.yml",
+      "sonar-project.properties",
+      "deny.toml",
+      "about.toml",
+      "clippy.toml",
+      "buf.yaml",
+      "rust-toolchain.toml",
+      "justfile",
+      "package.json",
+      "package-lock.json",
+      "uv.lock",
+      ".agents/**",
+      ".claude/**",
+      ".claude-plugin/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "skills/**",
+      "docs/**",
+      "fern/**",
+      "README.md",
+      "CONTRIBUTING.md",
+      "RELEASING.md",
+      "SECURITY.md",
+      "ATTRIBUTIONS-*.md",
+      "install.sh",
+      "install.ps1",
+      "uninstall.sh",
+      "uninstall.ps1",
+      "go/**",
+      "crates/node/**",
+      "crates/ffi/**",
+      "crates/cli/**",
+      "crates/worker/**",
+      "crates/switchyard/**",
+      "crates/core/tests/fixtures/**",
+      "python/cli-bin/**",
+      "python/plugin/**",
+      "python/tests/**",
+      "integrations/**",
+      "examples/**",
+      "scripts/**"
+    ]
+  },
+  {
+    "id": "pypi/numba-cuda",
+    "kind": "pypi",
+    "project": "numba-cuda",
+    "repo": "github/NVIDIA/numba-cuda",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "0.19.2",
+    "generated": [
+      "numba_cuda-*/setup.cfg"
+    ],
+    "unshipped": [
+      ".github/**",
+      "ci/**",
+      "conda/**",
+      "docs/**",
+      "testing/**",
+      "conftest.py",
+      "numba_cuda/numba/cuda/tests/test_binary_generation/build.bat",
+      ".gitignore",
+      ".gitattributes",
+      ".git-blame-ignore-revs",
+      ".pre-commit-config.yaml",
+      ".spdx-ignore",
+      "toolshed/**",
+      "greptile.json",
+      "pixi.toml",
+      "pixi.lock",
+      "CLA.md",
+      "CONTRIBUTING.md",
+      "scripts/bench-against.py",
+      "configs/*.yml"
+    ]
+  },
+  {
+    "id": "pypi/nvdlfw-inspect",
+    "kind": "pypi",
+    "project": "nvdlfw-inspect",
+    "repo": "github/NVIDIA/nvidia-dlfw-inspect",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "0.2.2"
+  },
+  {
+    "id": "pypi/nvidia-cudnn-frontend",
+    "kind": "pypi",
+    "project": "nvidia-cudnn-frontend",
+    "repo": "github/NVIDIA/cudnn-frontend",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "1.28.0",
+    "unshipped": [
+      "python/cudnn/**/*.md",
+      "python/cudnn/_cake/VENDORED_*.json",
+      "python/cudnn/_cake/_vendor/**/.gitignore",
+      "python/cudnn/_cake/_vendor/**/.clang-format"
+    ]
+  },
+  {
+    "id": "pypi/nvidia-cutlass",
+    "kind": "pypi",
+    "project": "nvidia-cutlass",
+    "repo": "github/NVIDIA/cutlass",
+    "tag": [
+      "v{version}",
+      "v{short}"
+    ],
+    "floor": "4.2.0.0",
+    "unshipped": [
+      "include/**/*.py",
+      "examples/**/*.py",
+      "tools/**/*.py"
+    ]
+  },
+  {
+    "id": "pypi/nvidia-cutlass-dsl",
+    "kind": "pypi",
+    "project": "nvidia-cutlass-dsl",
+    "repo": "github/NVIDIA/cutlass",
+    "tag": [
+      "v{version}",
+      "v{short}"
+    ],
+    "floor": "4.3.1",
+    "unshipped": [
+      "python/cutlass_cppgen/**",
+      "operators/**",
+      "python/CuTeDSL/prep_editable_install.py",
+      "python/CuTeDSL/setup.sh",
+      "python/CuTeDSL/requirements*.txt",
+      "python/CuTeDSL/pyproject.toml",
+      "python/CuTeDSL/cutlass/_pth_hook.py",
+      "python/CuTeDSL/**/README.md"
+    ]
+  },
+  {
+    "id": "pypi/nvidia-cutlass-dsl-libs-base",
+    "kind": "pypi",
+    "project": "nvidia-cutlass-dsl-libs-base",
+    "repo": "github/NVIDIA/cutlass",
+    "tag": [
+      "v{version}",
+      "v{short}"
+    ],
+    "floor": "4.4.0",
+    "unshipped": [
+      "python/cutlass_cppgen/**",
+      "operators/**",
+      "python/CuTeDSL/prep_editable_install.py",
+      "python/CuTeDSL/setup.sh",
+      "python/CuTeDSL/requirements*.txt",
+      "python/CuTeDSL/pyproject.toml",
+      "python/CuTeDSL/cutlass/_pth_hook.py",
+      "python/CuTeDSL/**/README.md"
+    ]
+  },
+  {
+    "id": "pypi/nvidia-cutlass-operators",
+    "kind": "pypi",
+    "project": "nvidia-cutlass-operators",
+    "repo": "github/NVIDIA/cutlass",
+    "declared": {
+      "tags": "^v[4-9]\\.[0-9]+\\.[0-9]+$",
+      "file": "operators/cutlass/operators/__init__.py",
+      "pattern": "^__version__ = \"([^\"]+)\""
+    },
+    "floor": "0.1.0",
+    "unshipped": [
+      "operators/cutlass/kernels/README.md"
+    ]
+  },
+  {
+    "id": "pypi/nvidia-dali-cuda120",
+    "kind": "pypi",
+    "project": "nvidia-dali-cuda120",
+    "repo": "github/NVIDIA/DALI",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "1.53.0",
+    "generated": [
+      "nvidia/dali/.libs/libaws-c-s3-*.so.0unstable",
+      "nvidia/dali/__init__.py",
+      "nvidia/dali/Acknowledgements.txt",
+      "nvidia/dali/COPYRIGHT",
+      "nvidia/dali/LICENSE",
+      "nvidia/dali/fn/**/__init__.pyi",
+      "nvidia/dali/ops/**/__init__.pyi",
+      "nvidia/dali/experimental/dynamic/**/__init__.pyi",
+      "nvidia/dali/include/dali/core/dynlink_cufile.inl",
+      "nvidia/dali/include/dali/util/half.hpp",
+      "nvidia_dali_cuda120-*.data/scripts/tfrecord2idx"
+    ],
+    "unshipped": [
+      "dali/**/*.cc",
+      "dali/**/*.cu",
+      "dali/**/*.cpp",
+      "dali/**/CMakeLists.txt",
+      "dali/**/*.proto",
+      "dali/**/*test*.h",
+      "dali/kernels/imgproc/convolution/cutlass/**",
+      "dali/kernels/imgproc/warp/**",
+      "dali/kernels/mask/**",
+      "dali/util/fits.h",
+      "dali/util/pybind.h",
+      "dali/python/MANIFEST.in",
+      "dali/python/__init__.py.in",
+      "dali/python/setup.py.in",
+      "dali/python/bundle-wheel.sh",
+      "dali/python/nvidia/__init__.py",
+      "dali/python/nvidia/dali/_autograph/VERSION"
+    ],
+    "varies": [
+      "nvidia/dali/**/__init__.pyi"
+    ]
+  },
+  {
+    "id": "pypi/nvidia-matmul-heuristics",
+    "kind": "pypi",
+    "project": "nvidia-matmul-heuristics",
+    "floor": "0.1.0.27"
+  },
+  {
+    "id": "pypi/nvidia-ml-py",
+    "kind": "pypi",
+    "project": "nvidia-ml-py",
+    "floor": "13.580.126"
+  },
+  {
+    "id": "pypi/nvidia-modelopt",
+    "kind": "pypi",
+    "project": "nvidia-modelopt",
+    "repo": "github/NVIDIA/Model-Optimizer",
+    "tag": [
+      "{version}"
+    ],
+    "floor": "0.40.0"
+  },
+  {
+    "id": "pypi/nvidia-resiliency-ext",
+    "kind": "pypi",
+    "project": "nvidia-resiliency-ext",
+    "repo": "github/NVIDIA/nvidia-resiliency-ext",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "0.6.0",
+    "generated": [
+      "nvidia_resiliency_ext/shared_utils/proto/*_pb2.py",
+      "nvidia_resiliency_ext/shared_utils/proto/*_pb2.pyi",
+      "nvidia_resiliency_ext/shared_utils/proto/*_pb2_grpc.py"
+    ],
+    "unshipped": [
+      "src/nvidia_resiliency_ext/attribution/straggler/cupti_src/*",
+      "src/nvidia_resiliency_ext/attribution/legacy_logsage/**"
+    ]
+  },
+  {
+    "id": "pypi/nvmath-python",
+    "kind": "pypi",
+    "project": "nvmath-python",
+    "repo": "github/NVIDIA/nvmath-python",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "0.8.0",
+    "unshipped": [
+      "nvmath/**/*.pyx",
+      "nvmath/internal/ndbuffer/nd_consts.h",
+      "nvmath/internal/include/*.hpp"
+    ]
+  },
+  {
+    "id": "pypi/sphinx-llm",
+    "kind": "pypi",
+    "project": "sphinx-llm",
+    "repo": "github/NVIDIA/sphinx-llm",
+    "tag": [
+      "{version}",
+      "v{version}"
+    ],
+    "floor": "0.1.4",
+    "generated": [
+      "sphinx_llm/_version.py",
+      "sphinx_llm-*/src/sphinx_llm/_version.py"
+    ]
+  },
+  {
+    "id": "pypi/transformer-engine",
+    "kind": "pypi",
+    "project": "transformer-engine",
+    "repo": "github/NVIDIA/TransformerEngine",
+    "tag": [
+      "v{version}",
+      "v{short}"
+    ],
+    "floor": "2.10.0",
+    "group": "transformer-engine"
+  },
+  {
+    "id": "pypi/transformer-engine-cu12",
+    "kind": "pypi",
+    "project": "transformer-engine-cu12",
+    "repo": "github/NVIDIA/TransformerEngine",
+    "tag": [
+      "v{version}",
+      "v{short}"
+    ],
+    "floor": "2.10.0",
+    "generated": [
+      "transformer_engine/wheel_lib/nccl_ep/include/nccl_ep/config.h"
+    ],
+    "unshipped": [
+      "transformer_engine/common/CMakeLists.txt",
+      "transformer_engine/common/libtransformer_engine.version",
+      "transformer_engine/common/*.cu",
+      "transformer_engine/common/*.cuh",
+      "transformer_engine/common/*.cpp",
+      "transformer_engine/common/*.h",
+      "transformer_engine/common/[!i]*/**/*.cu",
+      "transformer_engine/common/[!i]*/**/*.cuh",
+      "transformer_engine/common/[!i]*/**/*.cpp",
+      "transformer_engine/common/[!i]*/**/*.cc",
+      "transformer_engine/common/[!i]*/**/*.h",
+      "transformer_engine/common/[!i]*/**/*.hpp",
+      "transformer_engine/common/[!i]*/**/*.h.in",
+      "transformer_engine/common/nvshmem_api/CMakeLists.txt",
+      "3rdparty/nccl-extensions/nccl_ep/device/*.cu",
+      "3rdparty/nccl-extensions/nccl_ep/device/ht_ep_adapter.cuh",
+      "3rdparty/nccl-extensions/nccl_ep/device/jit/**"
+    ],
+    "group": "transformer-engine"
+  },
+  {
+    "id": "pypi/transformer-engine-torch",
+    "kind": "pypi",
+    "project": "transformer-engine-torch",
+    "repo": "github/NVIDIA/TransformerEngine",
+    "tag": [
+      "v{version}",
+      "v{short}"
+    ],
+    "floor": "2.10.0",
+    "generated": [
+      "transformer_engine_torch-*/setup.cfg"
+    ],
+    "group": "transformer-engine"
+  },
+  {
+    "id": "pypi/transformer-engine-cu13",
+    "kind": "pypi",
+    "project": "transformer-engine-cu13",
+    "repo": "github/NVIDIA/TransformerEngine",
+    "tag": [
+      "v{version}",
+      "v{short}"
+    ],
+    "floor": "2.10.0",
+    "generated": [
+      "transformer_engine/wheel_lib/nccl_ep/include/nccl_ep/config.h"
+    ],
+    "unshipped": [
+      "transformer_engine/common/CMakeLists.txt",
+      "transformer_engine/common/libtransformer_engine.version",
+      "transformer_engine/common/*.cu",
+      "transformer_engine/common/*.cuh",
+      "transformer_engine/common/*.cpp",
+      "transformer_engine/common/*.h",
+      "transformer_engine/common/[!i]*/**/*.cu",
+      "transformer_engine/common/[!i]*/**/*.cuh",
+      "transformer_engine/common/[!i]*/**/*.cpp",
+      "transformer_engine/common/[!i]*/**/*.cc",
+      "transformer_engine/common/[!i]*/**/*.h",
+      "transformer_engine/common/[!i]*/**/*.hpp",
+      "transformer_engine/common/[!i]*/**/*.h.in",
+      "transformer_engine/common/nvshmem_api/CMakeLists.txt",
+      "3rdparty/nccl-extensions/nccl_ep/device/*.cu",
+      "3rdparty/nccl-extensions/nccl_ep/device/ht_ep_adapter.cuh",
+      "3rdparty/nccl-extensions/nccl_ep/device/jit/**"
+    ],
+    "group": "transformer-engine"
+  },
+  {
+    "id": "pypi/transformer-engine-jax",
+    "kind": "pypi",
+    "project": "transformer-engine-jax",
+    "repo": "github/NVIDIA/TransformerEngine",
+    "tag": [
+      "v{version}",
+      "v{short}"
+    ],
+    "floor": "2.10.0",
+    "generated": [
+      "transformer_engine_jax-*/setup.cfg"
+    ],
+    "group": "transformer-engine"
+  },
+  {
+    "id": "pypi/warp-lang",
+    "kind": "pypi",
+    "project": "warp-lang",
+    "repo": "github/NVIDIA/warp",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "1.10.1",
+    "unshipped": [
+      "warp/**/.gitignore",
+      "warp/examples/benchmarks/benchmark.bat",
+      "warp/examples/benchmarks/benchmark.sh",
+      "warp/examples/cpp/**",
+      "warp/native/cuBQL/**",
+      "warp/native/nanovdb/.clang-format",
+      "warp/native/nanovdb/cuda/**",
+      "warp/native/nanovdb/math/**",
+      "warp/native/nanovdb/tools/**",
+      "warp/native/nanovdb/util/**",
+      "warp/native/warp.map",
+      "warp/native/warp-clang.macos.exports"
+    ]
+  },
+  {
+    "id": "pypi/warp-nn",
+    "kind": "pypi",
+    "project": "warp-nn",
+    "repo": "github/NVIDIA/warp-nn",
+    "tag": [
+      "v{version}"
+    ],
+    "floor": "0.1.0"
+  }
+]

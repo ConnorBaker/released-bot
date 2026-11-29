@@ -1,0 +1,144 @@
+"""One observation pass: write what upstream says now into the data root. The caller commits (cli.py).
+
+What a pass promises, per source:
+  git     refs.json is the remote's listing. objects.json has a fact for every object refs.json names, and the narHash
+          of every release commit (a tag matching releaseTags) that could be hashed.
+  redist  each version at or above the floor that the CDN lists, and each version already recorded, has its manifest as
+          served, if it is a JSON object. A recorded version the CDN no longer lists and no longer serves (404) is
+          removed.
+  pypi    pypi/<project>.json lists the project's files as PyPI's simple index does.
+
+A source that fails changes none of its files and no other source's: every file is computed first and written
+atomically, and a failure in one source, of whatever kind, is reported and the pass goes on to the next.
+"""
+
+import os
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from . import config, facts, git, http, manifest, nix, sources
+from .facts import CommitFact
+
+_VERSION = re.compile(r"^[0-9]+(\.[0-9]+)*$")
+_LISTED = re.compile(r"redistrib_([0-9]+(?:\.[0-9]+)*)\.json")
+
+
+@dataclass
+class Run:
+    root: Path
+    failures: list[str] = field(default_factory=list[str])
+    notes: list[str] = field(default_factory=list[str])
+    downloaded: int = 0
+    skipped: int = 0
+
+    def fail(self, what: str, error: BaseException) -> None:
+        # One line per failure: a commit body lists one entry per line, and some messages (pydantic's) span several.
+        message = " ".join(str(error).split())[:400]
+        self.failures.append(f"failed {what}: {type(error).__name__}: {message}")
+
+    def summary(self) -> str:
+        return f"observe: {self.downloaded} downloaded, {self.skipped} unchanged (by ETag), {len(self.failures)} failed"
+
+
+def observe(root: Path, configured: list[sources.GitSource | sources.RedistSource | sources.PypiSource]) -> Run:
+    run = Run(root)
+    for source in configured:
+        try:
+            if isinstance(source, sources.GitSource):
+                observe_git(run, source)
+            elif isinstance(source, sources.RedistSource):
+                observe_redist(run, source)
+            else:
+                observe_pypi(run, source)
+        except Exception as error:  # noqa: BLE001  # isolation: every failure is the source's own, reported, and the pass goes on
+            run.fail(source.id, error)
+    return run
+
+
+def observe_git(run: Run, source: sources.GitSource) -> None:
+    base = run.root / source.id
+    listing, skipped = git.ls_remote(source.url)
+    run.notes += [f"{source.id}: ref name is not UTF-8, not recorded: {name}" for name in skipped]
+    known: dict[str, CommitFact | facts.TagFact | facts.OtherFact] = facts.read_json(
+        base / "objects.json", facts.OBJECTS, {}
+    )
+    new = git.objects(source.url, set(listing.values()) - known.keys())
+    objects = {**known, **new}
+    # Release commits get the narHash of their source archive. A tag's commit is its peeled object.
+    releases = {
+        t: oid
+        for t, oid in git.tag_commits(listing).items()
+        if source.releaseTags is not None and re.search(source.releaseTags, t)
+    }
+    for tag, oid in sorted(releases.items()):
+        if isinstance(fact := objects[oid], CommitFact) and fact.narHash is None:
+            try:
+                objects[oid] = fact.model_copy(update=_source_hash(source.url, oid))
+            except Exception as error:  # noqa: BLE001  # the hash is retried next pass; the refs are still recorded
+                run.fail(f"{source.id} refs/tags/{tag} narHash", error)
+    # objects.json first: if the pass stops between the two writes, every object refs.json names still has its fact.
+    facts.write_json(base / "objects.json", facts.OBJECTS, objects)
+    facts.write_json(base / "refs.json", facts.REFS, listing)
+
+
+def _source_hash(url: str, commit: str) -> dict[str, object]:
+    """A release commit's narHash, and the export-subst files it was taken with put back (see CommitFact)."""
+    unpacked = nix.prefetch_unpacked(f"{url}/archive/{commit}.tar.gz")
+    put_back: dict[str, str] = {}
+    for path, content in git.export_subst(url, commit).items():
+        archived = Path(unpacked.storePath) / os.fsdecode(path)
+        if archived.is_symlink() or not archived.is_file():
+            continue  # export-ignore'd as well: the archive does not hold it
+        if b"\0" in content:
+            raise ValueError(f"export-subst file {path!r} holds a NUL, which a Nix string cannot")
+        put_back[path.decode()] = content.decode()  # a Nix string is text, so this must be UTF-8 (or it raises)
+    if not put_back:
+        return {"narHash": unpacked.hash}
+    return {"narHash": nix.hash_with(unpacked.storePath, put_back), "exportSubst": put_back}
+
+
+def observe_redist(run: Run, source: sources.RedistSource) -> None:
+    base = run.root / source.id
+    page = http.get(f"{config.cdn_base()}/{source.product}/redist/").decode(errors="replace")
+    listed = {v for v in _LISTED.findall(page) if sources.version_key(v) >= sources.version_key(source.floor)}
+    recorded: set[str] = (
+        {d.name for d in base.iterdir() if d.is_dir() and _VERSION.match(d.name)} if base.is_dir() else set()
+    )
+    for version in sorted(listed | recorded, key=sources.version_key):
+        try:
+            _observe_version(run, source, version, listed=version in listed)
+        except Exception as error:  # noqa: BLE001  # isolation: one version's failure is its own
+            run.fail(f"{source.id}/{version}", error)
+
+
+def _observe_version(run: Run, source: sources.RedistSource, version: str, listed: bool) -> None:
+    path = run.root / source.id / version / "manifest.json"
+    url = f"{config.cdn_base()}/{source.product}/redist/redistrib_{version}.json"
+    head = http.request(url, method="HEAD")
+    if head.status == 404:
+        if listed:
+            raise RuntimeError(f"listed but not served: {url}")
+        path.unlink(missing_ok=True)  # neither listed nor served: upstream removed it, and git keeps what it was
+        if path.parent.is_dir() and not any(path.parent.iterdir()):
+            path.parent.rmdir()
+        return
+    # The ETag carries the md5 of the body. Compared with the md5 of the bytes on disk, it says whether they differ,
+    # with nothing cached: a stale ETag or a racing edge only means a download next time.
+    served_md5 = http.etag_md5(head.headers.get("ETag"))
+    if served_md5 is not None and path.is_file() and http.md5(path.read_bytes()) == served_md5:
+        run.skipped += 1
+        return
+    body = http.get(url)
+    manifest.parse(body)  # a JSON object; its archive entries are checked where they are used (index, check)
+    run.downloaded += 1
+    facts.write(path, body)
+
+
+def observe_pypi(run: Run, source: sources.PypiSource) -> None:
+    page = http.get(
+        f"{config.pypi_base()}/{source.project}/", headers={"Accept": "application/vnd.pypi.simple.v1+json"}
+    )
+    files = facts.SimpleProject.model_validate_json(page).files_by_name()
+    run.downloaded += 1
+    facts.write_json(run.root / f"{source.id}.json", facts.PYPI, files)
