@@ -163,8 +163,8 @@ one branch replace each other's root. Everything in `observe.yml` reads it, read
   - The eval job also builds `.#released-bot`, so every run's root holds the tool: a cached check registers only its
     `.drv`, which reaches none of its outputs.
   - The weekly run keeps `main`'s root, which `observe.yml` reads the tool from, from expiring (14 days).
-- **`observe.yml`**, every six hours. Data checkouts are depth 1 and keep no credentials; the token reaches only
-  `.github/push-data`, which pulls with rebase, then pushes.
+- **`observe.yml`**, hourly (GitHub drops some scheduled runs and delays others by hours). Data checkouts are depth 1
+  and keep no credentials; the token reaches only `.github/push-data`, which pulls with rebase, then pushes.
   - **observe:** `observe --commit`, pushed at once. Then `index --dry-run --json` is the plan, uploaded as an
     artifact, and its groups (the distinct first hex digits of the sha256s: the hash spreads the work evenly) are the
     matrix.

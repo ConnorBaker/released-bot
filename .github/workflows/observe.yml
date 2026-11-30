@@ -1,8 +1,10 @@
 name: observe
 
 on:
+  # Hourly: GitHub delays scheduled runs by hours and drops some (of 2026-11-29's and -30's six-hourly slots, five of
+  # seven never ran), so a dropped one costs an hour. A pass that finds nothing new commits nothing.
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 # Two runs must not push over each other.
