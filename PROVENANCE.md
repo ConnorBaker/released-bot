@@ -4,16 +4,11 @@
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 188 |  |
-| fail | 139 | 137 |
+| pass | 189 |  |
+| fail | 138 | 138 |
 | unverified | 24 | 24 |
 | no-repo | 14 |  |
 | no-tag | 3 | 3 |
-
-## Failing the run
-
-- pypi/nvmath-python 1.0.1: fail
-- pypi/warp-lang 1.20.0: fail
 
 ## Acknowledgments
 
@@ -90,7 +85,7 @@ What `acknowledged.json` accepts, by reason.
 - left out, and loaded at run time: warp/native/libdevice/libdevice.10.bc
   - [warp-lang](#warp-lang) 1.10.1, 1.11.0, 1.11.1, 1.12.0, 1.12.1
 - the win_arm64 wheel's warp/config.py has _git_commit_hash set to the tag's commit, written by the GitHub Actions build (ci.yml, 'Record Git commit'); the other wheels, built elsewhere, have None
-  - [warp-lang](#warp-lang) 1.19.0
+  - [warp-lang](#warp-lang) 1.19.0, 1.20.0
 
 ## By project
 
@@ -1426,8 +1421,8 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/nvmath-python/) · [NVIDIA/nvmath-python](https://github.com/NVIDIA/nvmath-python)
 
-- pass: 1.0.0
-- with findings: 0.8.0, 0.9.0, 1.0.1
+- pass: 1.0.0, 1.0.1
+- with findings: 0.8.0, 0.9.0
 
 #### 0.8.0: fail
 
@@ -1448,15 +1443,6 @@ What `acknowledged.json` accepts, by reason.
 
 - 5 artifacts: 252 same, 6 not in tag
   - not in tag: `nvmath/sparse/ust/semiring_ops.py`, `nvmath/sparse/ust/tensor_drawer.py`, `nvmath/sparse/ust/tensor_emitter.py`, `nvmath/sparse/ust/tensor_jit.py`, `nvmath/sparse/ust/tensor_kernel.py`, and 1 more
-
-#### 1.0.1: fail
-
-> **Fails the run.** Acknowledged for other findings: no tag v1.0.1 exists
-
-17 artifact(s) indexed, compared with [v1.0.1](https://github.com/NVIDIA/nvmath-python/tree/v1.0.1) at [`7aadd557d3`](https://github.com/NVIDIA/nvmath-python/commit/7aadd557d32789736968fe40c60d3ddfc945e83f).
-
-- 17 artifacts (all): 279 same, 1 missing
-  - missing: `nvmath/tile/README.md`
 
 ### sphinx-llm
 
@@ -1872,7 +1858,7 @@ What `acknowledged.json` accepts, by reason.
 
 #### 1.20.0: fail
 
-> **Fails the run:** not acknowledged.
+> Acknowledged: the win_arm64 wheel's warp/config.py has _git_commit_hash set to the tag's commit, written by the GitHub Actions build (ci.yml, 'Record Git commit'); the other wheels, built elsewhere, have None
 
 5 artifact(s) indexed, compared with [v1.20.0](https://github.com/NVIDIA/warp/tree/v1.20.0) at [`40c0224dcf`](https://github.com/NVIDIA/warp/commit/40c0224dcff24eddfdccfc0dd74eaa04ef69c8e9).
 
