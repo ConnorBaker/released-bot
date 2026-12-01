@@ -310,6 +310,18 @@ def format_lines(entries: list[Entry]) -> str:
     return "".join(lines)
 
 
+def blob_at(text: str, path: bytes) -> str | None:
+    """The blob of `path` in an index `format_lines` wrote, or None, without parsing the rest: a tab ends a line's meta
+    and is quoted in a path, so the line's `\\t<path>\\n` is found as is, and a file's own line comes before its others."""
+    end = text.find(f"\t{quote(path)}\n")
+    if end < 0:
+        return None
+    _, kind, blob = text[text.rfind("\n", 0, end) + 1 : end].split(" ")
+    if kind != "blob":
+        raise ValueError(f"{path!r}: its first line is not its own")
+    return blob
+
+
 def parse(text: str) -> dict[bytes, Entry]:
     """An index (or `git ls-tree -r` output) by path. Raises ValueError on anything `format_lines` would not write for
     files git can hold: a line not of that form or not ended by LF alone; a path not quoted as git quotes it, or not

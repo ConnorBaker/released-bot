@@ -21,7 +21,7 @@ import collections
 import os
 import re
 import tempfile
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import Future, ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -61,9 +61,9 @@ class Run:
         self.trees += other.trees
 
 
-# Sources observed at once. Each writes only its own files, into its own Run; what a pass spends is waiting on the
-# network (a redist source is one HEAD per version), so this many at once divides a pass's time by about as much while
-# asking no host for more than this many things at a time.
+# Sources (and the versions of redist sources) observed at once. Each writes only its own files, into its own Run; what
+# a pass spends is waiting on the network (a redist source is a listing, then one HEAD per version), so this many at
+# once divides a pass's time by about as much while asking no host for more than this many things at a time.
 JOBS = 8
 
 
@@ -72,22 +72,43 @@ def observe(
 ) -> Run:
     run = Run(root)
 
-    def one(source: sources.GitSource | sources.RedistSource | sources.PypiSource) -> Run:
+    def one(
+        source: sources.GitSource | sources.RedistSource | sources.PypiSource,
+    ) -> tuple[Run, list[tuple[str, bool]]]:
+        """The source observed, or for a redist source, listed: the versions it has to check."""
         part = Run(root, seen=run.seen)
+        versions: list[tuple[str, bool]] = []
         try:
             if isinstance(source, sources.GitSource):
                 observe_git(part, source)
             elif isinstance(source, sources.RedistSource):
-                observe_redist(part, source)
+                versions = redist_versions(root, source)
             else:
                 observe_pypi(part, source)
         except Exception as error:  # noqa: BLE001  # isolation: every failure is the source's own, reported, and the pass goes on
             part.fail(source.id, error)
+        return part, versions
+
+    def check(source: sources.RedistSource, version: str, listed: bool) -> Run:
+        part = Run(root, seen=run.seen)
+        try:
+            _observe_version(part, source, version, listed)
+        except Exception as error:  # noqa: BLE001  # isolation: one version's failure is its own
+            part.fail(f"{source.id}/{version}", error)
         return part
 
     with ThreadPoolExecutor(max_workers=jobs) as pool:
-        for part in pool.map(one, configured):  # in the configured order, however they finish
-            run.add(part)
+        # A redist source's versions go to the same pool as soon as its listing is in, rather than one after another
+        # in its own worker: the largest have tens, and would otherwise be most of the pass.
+        started = {pool.submit(one, s): i for i, s in enumerate(configured)}
+        checks: list[list[Future[Run]]] = [[] for _ in configured]
+        for done in as_completed(started):
+            if isinstance(source := configured[i := started[done]], sources.RedistSource):
+                checks[i] = [pool.submit(check, source, v, listed) for v, listed in done.result()[1]]
+        for done, versions in zip(started, checks, strict=True):  # in the configured order, however they finish
+            run.add(done.result()[0])
+            for version in versions:
+                run.add(version.result())
     # After the listings and refs: the commits to record follow from them.
     observe_releases(run, configured)
     return run
@@ -149,18 +170,16 @@ def _source_hash(url: str, commit: str) -> dict[str, object]:
     return {"narHash": nix.hash_with(unpacked.storePath, put_back), "exportSubst": put_back}
 
 
-def observe_redist(run: Run, source: sources.RedistSource) -> None:
-    base = run.root / source.id
+def redist_versions(root: Path, source: sources.RedistSource) -> list[tuple[str, bool]]:
+    """Each version to check (_observe_version), in order, and whether the CDN lists it: those it lists at or above
+    the floor, and those recorded."""
+    base = root / source.id
     page = http.get(f"{config.cdn_base()}/{source.product}/redist/").decode(errors="replace")
     listed = {v for v in _LISTED.findall(page) if sources.version_key(v) >= sources.version_key(source.floor)}
     recorded: set[str] = (
         {d.name for d in base.iterdir() if d.is_dir() and _VERSION.match(d.name)} if base.is_dir() else set()
     )
-    for version in sorted(listed | recorded, key=sources.version_key):
-        try:
-            _observe_version(run, source, version, listed=version in listed)
-        except Exception as error:  # noqa: BLE001  # isolation: one version's failure is its own
-            run.fail(f"{source.id}/{version}", error)
+    return [(v, v in listed) for v in sorted(listed | recorded, key=sources.version_key)]
 
 
 def _observe_version(run: Run, source: sources.RedistSource, version: str, listed: bool) -> None:
@@ -207,10 +226,12 @@ def observe_trees(run: Run, repo: sources.GitSource, releases: list[list[sources
     named = {f.file.encode() for m in releases for f in (m[0].declared, m[0].version) if f is not None}
     late: dict[str, str] = {}  # blob -> a recorded commit whose tree names it at one of those paths
     for commit in sorted(wanted - set(todo)) if named else []:
-        tree = indexer.parse(facts.tree_path(run.root, repo.id, commit).read_bytes().decode())
+        tree = facts.tree_path(run.root, repo.id, commit).read_bytes().decode()  # written whole, so not parsed again
         for path in named:
-            if (e := tree.get(path)) is not None and not facts.blob_path(run.root, repo.id, e.blob).is_file():
-                late.setdefault(e.blob, commit)
+            if (blob := indexer.blob_at(tree, path)) is not None and not facts.blob_path(
+                run.root, repo.id, blob
+            ).is_file():
+                late.setdefault(blob, commit)
     if not todo and not late:
         return
     with tempfile.TemporaryDirectory() as tmp:

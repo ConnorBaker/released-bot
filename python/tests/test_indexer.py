@@ -258,6 +258,15 @@ def test_an_index_parses_back(tmp_path: Path) -> None:
     assert list(indexer.parse(indexer.format_lines(entries)).values()) == entries
 
 
+def test_a_files_blob_is_found_without_parsing(tmp_path: Path) -> None:
+    spec: Spec = [*AWKWARD, (b"win.py", "100644", b"a = 1\r\n"), (b"sub/win.py", "100644", b"b = 2\r\n")]
+    text = indexer.format_lines(indexer.index(tar_of(tmp_path / "a.tar", spec)))
+    parsed = indexer.parse(text)
+    assert {p: indexer.blob_at(text, p) for p in parsed} == {p: e.blob for p, e in parsed.items()}  # not an lf line's
+    assert indexer.blob_at(text, b"absent") is None
+    assert indexer.blob_at(text, b"py") is None  # a path's tail is not a path
+
+
 _COMPONENT = st.binary(min_size=1, max_size=10).filter(
     lambda b: b"/" not in b and b"\0" not in b and b not in (b".", b"..")
 )

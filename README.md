@@ -84,8 +84,9 @@ flake.
     file's blob later: the tree names it by its id, so it is the content the tree had.
 - **Writes:** every file is computed in full and written atomically (temporary file, then rename). `objects.json` is
   written before `refs.json`.
-- **Concurrency:** eight sources at a time, each writing only its own files; what they report is reported in
-  `sources.json`'s order. The trees come after, since the commits to record follow from the new listings and refs.
+- **Concurrency:** eight things at a time: sources, and once a redist source's listing is in, each of its versions;
+  each writes only its own files, and what they report is reported in `sources.json`'s order (a source's versions in
+  version order). The trees come after, since the commits to record follow from the new listings and refs.
 - **Isolation:** any failure in a source or a version is reported and changes no other source's files. A failed
   version changes none of its own; a git source whose narHash prefetch fails still records its refs and facts, and
   the hash is tried again next pass; a commit whose tree fails is tried again next pass. The pass then goes on.

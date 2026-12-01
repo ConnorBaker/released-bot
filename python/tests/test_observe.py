@@ -386,10 +386,10 @@ def test_any_exception_in_a_source_is_isolated(
 ) -> None:
     upstream.commit()
 
-    def boom(run: observe.Run, source: sources.RedistSource) -> None:
+    def boom(root: Path, source: sources.RedistSource) -> list[tuple[str, bool]]:
         raise KeyError("a bug, not an outage")
 
-    monkeypatch.setattr(observe, "observe_redist", boom)
+    monkeypatch.setattr(observe, "redist_versions", boom)
     run = observe.observe(root, [cuda(), upstream.source()])
     assert run.failures == ["failed redist/nvidia/cuda: KeyError: 'a bug, not an outage'"]
     assert (root / "github/o/r/refs.json").is_file()
