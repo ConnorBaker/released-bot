@@ -86,7 +86,9 @@ jobs:
           echo "groups=$(jq -c '[.[].sha256[0:1]] | unique' plan.json)" >> "$GITHUB_OUTPUT"
           jq -r '"\(length) artifact(s), \(map(.size // 0) | add // 0 | . / 1073741824 | floor) GiB"' plan.json
           exit "$status"
+      # Only the index jobs read the plan, and they run only when there are groups to index.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.plan.outputs.groups != '' && steps.plan.outputs.groups != '[]'
         with:
           name: plan
           path: plan.json
