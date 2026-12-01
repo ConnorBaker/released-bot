@@ -23,8 +23,10 @@ env:
 # observe records what upstream says and pushes it at once; the indexes it calls for are built by one matrix job per
 # group (an artifact's group is the first hex digit of its sha256: the hash spreads the work evenly, with no sizes
 # to plan), each in its own empty data root; record merges and pushes them, then verifies every release. The tool comes
-# from the hestia cache, which only ci.yml writes (on main, its root is this branch's too, and a second writer would
-# replace it); nothing here writes to it, and the archives indexed never go near it.
+# from the hestia cache, which ci.yml writes. Only record writes to it from here: the verdicts, so a release whose data
+# has not changed is not verified again. It runs a hestia that keys GC roots per workflow (Mic92/hestia#203, from a
+# fork until that is released), so its root does not replace ci.yml's, which holds the tool. The archives indexed never
+# go near the cache.
 jobs:
   observe:
     runs-on: ubuntu-24.04
@@ -156,10 +158,12 @@ jobs:
           path: data
           persist-credentials: false
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
-      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+      # Writes what this job builds under the root <branch>-observe.yml-<system>: the verdicts, and the slices they are
+      # built from (no-closure: not the data files the slices link to, which no later run needs once it has a verdict).
+      - uses: ConnorBaker/hestia@516d64b4d480967e9d4fed84b9f084c4e88841fc # v3.1.1-roots.1
         with:
-          version: v3.1.0
-          read-only: true
+          version: v3.1.1-roots.1 # the binary it runs, the fork's release of that commit
+          no-closure: true
       - name: Get the tool
         working-directory: tool
         run: nix build .#released-bot --out-link "$RUNNER_TEMP/tool"

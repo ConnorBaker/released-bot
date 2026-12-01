@@ -154,8 +154,10 @@ holds an abbreviated hash). All 7 build through `lib.releases` from GitHub.
 
 ## CI
 
-Every action is pinned to a commit. Only `ci.yml` writes to hestia's cache (the GitHub Actions cache): two writers on
-one branch replace each other's root. Everything in `observe.yml` reads it, read-only.
+Every action is pinned to a commit. Two jobs write to hestia's cache (the GitHub Actions cache): `ci.yml`'s and
+`observe.yml`'s record. Hestia keeps one GC root per branch and system, which a later run replaces, so `record` runs a
+fork of hestia that keys roots per workflow too (Mic92/hestia#203, until it is released): its root does not replace
+`ci.yml`'s. Everything else in `observe.yml` reads the cache, read-only.
 
 - **`ci.yml`** (pushes to `main`, pull requests, weekly): every flake check, through hestia's matrix. The flake is
   evaluated once, then each check that is not cached yet runs as its own job (GitHub's x86_64 Linux runners for public
@@ -176,7 +178,8 @@ one branch replace each other's root. Everything in `observe.yml` reads it, read
     builds `.#legacyPackages.x86_64-linux.verdicts.all` (with `--override-input data git+file://...?shallow=1`) and
     runs `verify --from ... --acknowledged --commit` on the results: the report is committed to `data` as
     `PROVENANCE.md` when it changed, pushed, and is also the run's summary page. The job fails at the end if any step
-    of the run failed.
+    of the run failed. The verdicts it builds go to the cache (`no-closure`: not the data their slices link to), so
+    the next run builds only those whose slice changed.
   - Measured on the runners: NVIDIA's CDN gives about 9 MB/s per connection, and indexing is CPU-bound, about 26 MB/s
     per 4-core runner. An index job's setup takes 10 to 40 s.
 - **`gc.yml`**, daily: hestia's garbage collection of its cache.
