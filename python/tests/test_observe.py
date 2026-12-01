@@ -6,10 +6,10 @@ import json
 import re
 import shutil
 import subprocess
-import urllib.error
 from pathlib import Path
 
 import pytest
+import requests
 from fakes import LISTING, Route, Server, Upstream, cuda, manifest, path, publish, pypi, sh, sources_json
 from released_bot import cli, facts, git, http, index, nix, observe, sources
 
@@ -472,7 +472,7 @@ def test_a_failed_request_is_retried(cdn: Server, root: Path, fault: dict[str, o
 
 def test_a_client_error_is_asked_once_and_a_404_get_raises(cdn: Server) -> None:
     cdn.serve("/forbidden", b"", status=403)
-    with pytest.raises(urllib.error.HTTPError):
+    with pytest.raises(requests.HTTPError):
         http.request(f"{cdn.base}/forbidden")
     assert cdn.requests == [("GET", "/forbidden")]
     with pytest.raises(RuntimeError):

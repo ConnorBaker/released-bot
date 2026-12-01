@@ -7,7 +7,7 @@ name = "released-bot"
 version = "0.3.0"
 description = "Observe upstream sources and record what they say as files in git"
 requires-python = ">=3.14"
-dependencies = ["pydantic>=2.12"]
+dependencies = ["pydantic>=2.12", "requests>=2.32"]
 
 [project.scripts]
 released-bot = "released_bot.cli:main"

@@ -7,13 +7,13 @@ the blob id of the content it serves.
 """
 
 import hashlib
-import http.client
 import json
 import os
 from collections.abc import Iterator
 from pathlib import Path
 
 import pytest
+import requests
 from fakes import Route, Server, Upstream, cuda, manifest, publish, server, sh
 from released_bot import config, facts, git, indexer, lfs, observe
 
@@ -343,7 +343,7 @@ def test_a_truncated_lfs_download_is_retried_then_raises(tmp_path: Path, lfs_ser
     up, commit = make(tmp_path / "repo", {".gitattributes": LFS_ATTRIBUTES, "a.bin": pointer(named)})
     serve_objects(lfs_server, "repo", {named: named})
     lfs_server.routes[f"/o/{hashlib.sha256(named).hexdigest()}"] = Route(b"cont", short=True)
-    with pytest.raises(http.client.IncompleteRead):
+    with pytest.raises(requests.exceptions.ChunkedEncodingError):
         release_tree(tmp_path, up, commit)
     assert sum(1 for method, _ in lfs_server.requests if method == "GET") == 3
 

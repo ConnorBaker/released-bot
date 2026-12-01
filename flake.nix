@@ -55,6 +55,8 @@
           testPython = python.withPackages (ps: [
             ps.pytest
             ps.pydantic
+            ps.requests
+            ps.types-requests
             ps.hypothesis
           ]);
           tool = config.packages.released-bot;
@@ -109,7 +111,10 @@
                 ];
               };
               build-system = [ python.pkgs.setuptools ];
-              dependencies = [ python.pkgs.pydantic ];
+              dependencies = [
+                python.pkgs.pydantic
+                python.pkgs.requests
+              ];
               pythonImportsCheck = [ "released_bot.cli" ];
               makeWrapperArgs = [
                 "--set-default"
