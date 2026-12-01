@@ -1,14 +1,19 @@
 # Provenance
 
-367 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
+368 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
 | pass | 188 |  |
-| fail | 137 | 137 |
+| fail | 139 | 137 |
 | unverified | 24 | 24 |
 | no-repo | 14 |  |
-| no-tag | 4 | 4 |
+| no-tag | 3 | 3 |
+
+## Failing the run
+
+- pypi/nvmath-python 1.0.1: fail
+- pypi/warp-lang 1.20.0: fail
 
 ## Acknowledgments
 
@@ -59,8 +64,6 @@ What `acknowledged.json` accepts, by reason.
   - [nvidia-cutlass-operators](#nvidia-cutlass-operators) 0.3.0
 - the Windows wheels hold files no tag has (stale or extra)
   - [nvmath-python](#nvmath-python) 0.8.0, 0.9.0
-- no tag v1.0.1 exists
-  - [nvmath-python](#nvmath-python) 1.0.1
 - the release holds .vscode/settings.json, which no tag has
   - [sphinx-llm](#sphinx-llm) 0.1.4, 0.2.0, 0.2.1
 - the sdist holds build_tools/__pycache__/*.cpython-310.pyc: bytecode an earlier build left in the checkout it was packed from
@@ -1446,13 +1449,14 @@ What `acknowledged.json` accepts, by reason.
 - 5 artifacts: 252 same, 6 not in tag
   - not in tag: `nvmath/sparse/ust/semiring_ops.py`, `nvmath/sparse/ust/tensor_drawer.py`, `nvmath/sparse/ust/tensor_emitter.py`, `nvmath/sparse/ust/tensor_jit.py`, `nvmath/sparse/ust/tensor_kernel.py`, and 1 more
 
-#### 1.0.1: no-tag
+#### 1.0.1: fail
 
-> Acknowledged: no tag v1.0.1 exists
+> **Fails the run.** Acknowledged for other findings: no tag v1.0.1 exists
 
-17 artifact(s) indexed; no tag: v1.0.1.
+17 artifact(s) indexed, compared with [v1.0.1](https://github.com/NVIDIA/nvmath-python/tree/v1.0.1) at [`7aadd557d3`](https://github.com/NVIDIA/nvmath-python/commit/7aadd557d32789736968fe40c60d3ddfc945e83f).
 
-- the artifacts agree on 279 shared file(s)
+- 17 artifacts (all): 279 same, 1 missing
+  - missing: `nvmath/tile/README.md`
 
 ### sphinx-llm
 
@@ -1808,7 +1812,7 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/warp-lang/) · [NVIDIA/warp](https://github.com/NVIDIA/warp)
 
 - pass: 1.13.0, 1.14.0, 1.15.0, 1.16.0, 1.17.0, 1.18.0
-- with findings: 1.10.1, 1.11.0, 1.11.1, 1.12.0, 1.12.1, 1.19.0
+- with findings: 1.10.1, 1.11.0, 1.11.1, 1.12.0, 1.12.1, 1.19.0, 1.20.0
 
 #### 1.10.1: fail
 
@@ -1865,6 +1869,17 @@ What `acknowledged.json` accepts, by reason.
   - differ: `warp/config.py`
 - artifacts disagree:
   - on: `warp/config.py: warp_lang-1.19.0-py3-none-macosx_11_0_arm64.whl and warp_lang-1.19.0-py3-none-win_arm64.whl differ`
+
+#### 1.20.0: fail
+
+> **Fails the run:** not acknowledged.
+
+5 artifact(s) indexed, compared with [v1.20.0](https://github.com/NVIDIA/warp/tree/v1.20.0) at [`40c0224dcf`](https://github.com/NVIDIA/warp/commit/40c0224dcff24eddfdccfc0dd74eaa04ef69c8e9).
+
+- `warp_lang-1.20.0-py3-none-win_arm64.whl`: 674 same, 1 differ
+  - differ: `warp/config.py`
+- artifacts disagree:
+  - on: `warp/config.py: warp_lang-1.20.0-py3-none-macosx_11_0_arm64.whl and warp_lang-1.20.0-py3-none-win_arm64.whl differ`
 
 ### warp-nn
 
