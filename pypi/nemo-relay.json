@@ -2861,5 +2861,61 @@
     "uploaded": "2026-11-25T03:16:46Z",
     "url": "https://files.pythonhosted.org/packages/cb/d0/1606e4d9139b0226ab7b6161777fbf690317bd21a1ff3bf8b9219b05ca5f/nemo_relay-1.0.0rc1.tar.gz",
     "yanked": false
+  },
+  "nemo_relay-1.0.0rc2-cp311-abi3-macosx_11_0_arm64.whl": {
+    "sha256": "cbfc2ac3ce230a12c98cefe595eb753776ee760876a0fc0f33a35bb2ace4f6b9",
+    "size": 13622495,
+    "uploaded": "2026-12-01T06:49:20Z",
+    "url": "https://files.pythonhosted.org/packages/da/89/707196ea2830d35e10f564800d1ce4f03224d4568adc09b98c791a715253/nemo_relay-1.0.0rc2-cp311-abi3-macosx_11_0_arm64.whl",
+    "yanked": false
+  },
+  "nemo_relay-1.0.0rc2-cp311-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": {
+    "sha256": "18de07855e0f6fa4b4ea68637e00028cecea24a62c769834b77b024dcfb38351",
+    "size": 12046854,
+    "uploaded": "2026-12-01T06:49:22Z",
+    "url": "https://files.pythonhosted.org/packages/72/86/08e706d8f4f85d26c6d8b5a3d86f5c3410de639ea799a777b2c2efb45380/nemo_relay-1.0.0rc2-cp311-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nemo_relay-1.0.0rc2-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "sha256": "7c0b012251a56657d475eb0f52a553442f7235c945348184cc9b5e612dce87b1",
+    "size": 12858936,
+    "uploaded": "2026-12-01T06:49:25Z",
+    "url": "https://files.pythonhosted.org/packages/81/ba/35c16547e299c52d0dbc6d3efcd42be27df6edad77ecb6c03c0186b30cb2/nemo_relay-1.0.0rc2-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nemo_relay-1.0.0rc2-cp311-abi3-musllinux_1_2_aarch64.whl": {
+    "sha256": "adea358bb4a74cbcbe5b18d8af807fa388d3fce3542a823b4ab39daba9a4d8d0",
+    "size": 14975897,
+    "uploaded": "2026-12-01T06:49:27Z",
+    "url": "https://files.pythonhosted.org/packages/22/e9/4bf24086cc94f760a2c8b7ac52dc4404898874eb42650dcac020b6cff8de/nemo_relay-1.0.0rc2-cp311-abi3-musllinux_1_2_aarch64.whl",
+    "yanked": false
+  },
+  "nemo_relay-1.0.0rc2-cp311-abi3-musllinux_1_2_x86_64.whl": {
+    "sha256": "c7d16b16c5b4d6758f79092db0f69c20941d3a6a568d89508e1191dfb61e6681",
+    "size": 15575115,
+    "uploaded": "2026-12-01T06:49:29Z",
+    "url": "https://files.pythonhosted.org/packages/50/19/a39ab1660292650da18725ea03e79d75008ea703aa2175b480848ce7a0c4/nemo_relay-1.0.0rc2-cp311-abi3-musllinux_1_2_x86_64.whl",
+    "yanked": false
+  },
+  "nemo_relay-1.0.0rc2-cp311-abi3-win_amd64.whl": {
+    "sha256": "2b7e9f17887367717affb0cdae6de49e4f51f2a15abc6e5b2246a7ff721f203c",
+    "size": 12638717,
+    "uploaded": "2026-12-01T06:49:31Z",
+    "url": "https://files.pythonhosted.org/packages/7c/fb/70e83f01efa82ee19191f26e57dc1dd2c0cca95cb17eccbad46626550519/nemo_relay-1.0.0rc2-cp311-abi3-win_amd64.whl",
+    "yanked": false
+  },
+  "nemo_relay-1.0.0rc2-cp311-abi3-win_arm64.whl": {
+    "sha256": "cd5ed755fc336924116fc277b76633bae5ac1c1f8d07054d39f5075378b278d4",
+    "size": 12082487,
+    "uploaded": "2026-12-01T06:49:34Z",
+    "url": "https://files.pythonhosted.org/packages/b5/78/836e8e4f592c3197dcab01033abf543d5dd22d5c01627bfdb17d3b2adb12/nemo_relay-1.0.0rc2-cp311-abi3-win_arm64.whl",
+    "yanked": false
+  },
+  "nemo_relay-1.0.0rc2.tar.gz": {
+    "sha256": "c13c4ca395b77e891e5658204570b6066870635f3e288b71501542bdd14ea3f9",
+    "size": 2503255,
+    "uploaded": "2026-12-01T06:49:54Z",
+    "url": "https://files.pythonhosted.org/packages/9e/45/244ae47cf2932574a02aca76492a9fdbd7610ded19a74d57f7ba2caac1e4/nemo_relay-1.0.0rc2.tar.gz",
+    "yanked": false
   }
 }
