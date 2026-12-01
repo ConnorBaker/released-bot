@@ -881,6 +881,41 @@
     "url": "https://files.pythonhosted.org/packages/1d/b9/793dd9787b335ffcf4ce33c56b20498b8765ed4a5d22363dee550f950d38/warp_lang-1.2.2-py3-none-win_amd64.whl",
     "yanked": false
   },
+  "warp_lang-1.20.0-py3-none-macosx_11_0_arm64.whl": {
+    "sha256": "6401f923629b5a68fbccb1ef291489aa33ccd69b374efc8f91faf94eadc9a737",
+    "size": 28697462,
+    "uploaded": "2026-11-30T23:29:06Z",
+    "url": "https://files.pythonhosted.org/packages/5c/b8/f6609c389af8dc8694e61b89d8ef75c1fbd04e4bd178082b42aa2826cee0/warp_lang-1.20.0-py3-none-macosx_11_0_arm64.whl",
+    "yanked": false
+  },
+  "warp_lang-1.20.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "18ac0c593fbb9f2686639daf7919f5fbbdb267800799193a279b760c3cba2ef0",
+    "size": 150140619,
+    "uploaded": "2026-11-30T23:29:37Z",
+    "url": "https://files.pythonhosted.org/packages/51/da/1a46de14d3a2ac39e57d82291022bfc30af3f33a9a17b1dfb2ba2ba02e08/warp_lang-1.20.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "warp_lang-1.20.0-py3-none-manylinux_2_34_aarch64.whl": {
+    "sha256": "2bda124b117b4d3757cde20eb02443adc59cc614e1ff44f60c322d14f937442c",
+    "size": 148643711,
+    "uploaded": "2026-11-30T23:30:39Z",
+    "url": "https://files.pythonhosted.org/packages/25/5a/909271219b89e6902462140e8750ee67d3c7ba133a8b953d89e65979af21/warp_lang-1.20.0-py3-none-manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "warp_lang-1.20.0-py3-none-win_amd64.whl": {
+    "sha256": "2c4dbffd10bf90e3cfb7e2bf5d32f41447baec97de70d323abb5d8e53f573439",
+    "size": 135775984,
+    "uploaded": "2026-11-30T23:31:15Z",
+    "url": "https://files.pythonhosted.org/packages/c8/35/6e638a05baaea0cae61eb389d94e6adebb5329e38ad869bee929eec55c0e/warp_lang-1.20.0-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "warp_lang-1.20.0-py3-none-win_arm64.whl": {
+    "sha256": "1739d8b7d347f0328afb06353fd9ff46d4d1c8d1ba1508b7800afe7036e90f72",
+    "size": 124699550,
+    "uploaded": "2026-11-30T23:32:27Z",
+    "url": "https://files.pythonhosted.org/packages/96/7f/2e4d7c2d2c7a22a34d81ac7df2be08a7ccea36c00caa952873e20aa5471b/warp_lang-1.20.0-py3-none-win_arm64.whl",
+    "yanked": false
+  },
   "warp_lang-1.3.0-py3-none-macosx_10_13_universal2.whl": {
     "sha256": "2b26ea1f4aa2bdc195bac4abc0102a148cc2691f040a78c93473ae3e2c9daf0a",
     "size": 43962270,
