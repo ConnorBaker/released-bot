@@ -982,7 +982,8 @@
     "unshipped": [
       "nvmath/**/*.pyx",
       "nvmath/internal/ndbuffer/nd_consts.h",
-      "nvmath/internal/include/*.hpp"
+      "nvmath/internal/include/*.hpp",
+      "nvmath/tile/README.md"
     ]
   },
   {

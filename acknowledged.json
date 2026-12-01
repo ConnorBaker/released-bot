@@ -272,14 +272,6 @@
     }
   },
   {
-    "reason": "no tag v1.0.1 exists",
-    "versions": {
-      "pypi/nvmath-python": {
-        "1.0.1": "7caa5cfe9c4417a9f1cf2afcf1fa5774cdcfe7d963ec4189c75e4d0ffa9f7834"
-      }
-    }
-  },
-  {
     "reason": "the Windows wheels hold files no tag has (stale or extra)",
     "versions": {
       "pypi/nvmath-python": {
@@ -407,7 +399,8 @@
     "reason": "the win_arm64 wheel's warp/config.py has _git_commit_hash set to the tag's commit, written by the GitHub Actions build (ci.yml, 'Record Git commit'); the other wheels, built elsewhere, have None",
     "versions": {
       "pypi/warp-lang": {
-        "1.19.0": "1e29d3a15acb397e9c0b70d0e240d827de7e6465a1a6b8a504ec75b9e6fca9c0"
+        "1.19.0": "1e29d3a15acb397e9c0b70d0e240d827de7e6465a1a6b8a504ec75b9e6fca9c0",
+        "1.20.0": "76350f9997b90d249521fd475ca932f5eb830fcfc0f2b78d21f8fe1eba377466"
       }
     }
   }
