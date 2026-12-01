@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Verify every release, from the tool's checkout, against the data checkout `$GITHUB_WORKSPACE/data`. Each release is
+# one derivation over the slice of the data it reads (nix/verdicts.nix), built or substituted from the cache; `verify
+# --from` reports on their results. A failure fails every run until it is fixed or acknowledged (acknowledged.json).
+# The report, every version's verdict and every finding with what accepts it, is committed to the data checkout
+# (PROVENANCE.md) when it changes, and is the run's summary page.
+#
+#   verify-provenance    (the tool at $RUNNER_TEMP/tool)
+set -euo pipefail
+nix build .#legacyPackages.x86_64-linux.verdicts.all --out-link "$RUNNER_TEMP/verdicts" --no-write-lock-file \
+  --override-input data "git+file://$GITHUB_WORKSPACE/data?shallow=1"
+"$RUNNER_TEMP/tool/bin/released-bot" --data "$GITHUB_WORKSPACE/data" --sources sources.json \
+  verify --acknowledged acknowledged.json --commit --markdown "$GITHUB_STEP_SUMMARY" \
+  --from "$RUNNER_TEMP"/verdicts/*.json

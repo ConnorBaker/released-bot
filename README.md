@@ -155,10 +155,10 @@ holds an abbreviated hash). All 7 build through `lib.releases` from GitHub.
 
 ## CI
 
-Every action is pinned to a commit. Two jobs write to hestia's cache (the GitHub Actions cache): `ci.yml`'s and
-`observe.yml`'s record. Hestia keeps one GC root per branch and system, which a later run replaces, so `record` runs a
-fork of hestia that keys roots per workflow too (Mic92/hestia#203, until it is released): its root does not replace
-`ci.yml`'s. Everything else in `observe.yml` reads the cache, read-only.
+Every action is pinned to a commit. `ci.yml` writes to hestia's cache (the GitHub Actions cache), and so do
+`observe.yml`'s observe and record jobs (the verdicts). Hestia keeps one GC root per branch and system, which a later
+run replaces, so those two run a fork of hestia that keys roots per workflow too (Mic92/hestia#203, until it is
+released): their root does not replace `ci.yml`'s. The index jobs read the cache, read-only.
 
 - **`ci.yml`** (pushes to `main`, pull requests, weekly): every flake check, through hestia's matrix. The flake is
   evaluated once, then each check that is not cached yet runs as its own job (GitHub's x86_64 Linux runners for public
@@ -170,17 +170,18 @@ fork of hestia that keys roots per workflow too (Mic92/hestia#203, until it is r
   and keep no credentials; the token reaches only `.github/push-data`, which pulls with rebase, then pushes.
   - **observe:** `observe --commit`, pushed at once. Then `index --dry-run --json` is the plan, uploaded as an
     artifact, and its groups (the distinct first hex digits of the sha256s: the hash spreads the work evenly) are the
-    matrix.
+    matrix. With no groups, it verifies as record would (`.github/verify-provenance`, below), and fails at the end if
+    any of its steps failed; index and record are skipped, which saves a second job's setup on most runs.
   - **index:** one job per group (at most 16), each in an empty data root of its own, runs
     `index --plan group.json --jobs 4`, largest artifact first, and uploads what it built as an artifact. Its log
     names the runner's CPU and each artifact's size, fetch time and index time. `nothing-but-nix` gives `/nix` room
     for the archives in flight. These jobs never write to the cache, so no archive reaches its 10 GB.
-  - **record:** `index --from` merges what the index jobs built, validated; that is committed and pushed. Then it
-    builds `.#legacyPackages.x86_64-linux.verdicts.all` (with `--override-input data git+file://...?shallow=1`) and
-    runs `verify --from ... --acknowledged --commit` on the results: the report is committed to `data` as
-    `PROVENANCE.md` when it changed, pushed, and is also the run's summary page. The job fails at the end if any step
-    of the run failed. The verdicts it builds go to the cache (`no-closure`: not the data their slices link to), so
-    the next run builds only those whose slice changed.
+  - **record** (when there were groups): `index --from` merges what the index jobs built, validated; that is
+    committed and pushed. Then `.github/verify-provenance` builds `.#legacyPackages.x86_64-linux.verdicts.all` (with
+    `--override-input data git+file://...?shallow=1`) and runs `verify --from ... --acknowledged --commit` on the
+    results: the report is committed to `data` as `PROVENANCE.md` when it changed, pushed, and is also the run's
+    summary page. The job fails at the end if any step of the run failed. The verdicts it builds go to the cache
+    (`no-closure`: not the data their slices link to), so the next run builds only those whose slice changed.
   - Measured on the runners: NVIDIA's CDN gives about 9 MB/s per connection, and indexing is CPU-bound, about 26 MB/s
     per 4-core runner. An index job's setup takes 10 to 40 s.
 - **`gc.yml`**, daily: hestia's garbage collection of its cache.

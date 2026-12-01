@@ -22,11 +22,12 @@ env:
 
 # observe records what upstream says and pushes it at once; the indexes it calls for are built by one matrix job per
 # group (an artifact's group is the first hex digit of its sha256: the hash spreads the work evenly, with no sizes
-# to plan), each in its own empty data root; record merges and pushes them, then verifies every release. The tool comes
-# from the hestia cache, which ci.yml writes. Only record writes to it from here: the verdicts, so a release whose data
-# has not changed is not verified again. It runs a hestia that keys GC roots per workflow (Mic92/hestia#203, from a
-# fork until that is released), so its root does not replace ci.yml's, which holds the tool. The archives indexed never
-# go near the cache.
+# to plan), each in its own empty data root; record merges and pushes them, then verifies every release
+# (.github/verify-provenance). With nothing to index, observe verifies itself, and neither index nor record runs.
+# The tool comes from the hestia cache, which ci.yml writes. observe and record write to it too: the verdicts, so a
+# release whose data has not changed is not verified again. They run a hestia that keys GC roots per workflow
+# (Mic92/hestia#203, from a fork until that is released), so their root does not replace ci.yml's, which holds the
+# tool. The index jobs only read it: the archives indexed never go near the cache.
 jobs:
   observe:
     runs-on: ubuntu-24.04
@@ -50,10 +51,11 @@ jobs:
           path: data
           persist-credentials: false
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
-      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+      # Writes the verdicts this job builds (when there is nothing to index), as record's does.
+      - uses: ConnorBaker/hestia@516d64b4d480967e9d4fed84b9f084c4e88841fc # v3.1.1-roots.1
         with:
-          version: v3.1.0 # the binary it runs; the default is the latest release
-          read-only: true
+          version: v3.1.1-roots.1
+          no-closure: true
       - name: Get the tool
         working-directory: tool
         run: nix build .#released-bot --out-link "$RUNNER_TEMP/tool"
@@ -89,6 +91,25 @@ jobs:
           name: plan
           path: plan.json
           retention-days: 1
+
+      # Nothing to index: verify here, rather than in a job that would set all of the above up again (record, below,
+      # does it when there are indexes to record first).
+      - name: Verify provenance
+        id: verify
+        if: steps.plan.outputs.groups == '[]'
+        continue-on-error: true
+        working-directory: tool
+        run: .github/verify-provenance
+      - name: Push the report
+        if: steps.plan.outputs.groups == '[]'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: tool/.github/push-data data
+      - name: Fail if a step failed
+        if: >-
+          steps.plan.outputs.groups == '[]' &&
+          (steps.observe.outcome == 'failure' || steps.plan.outcome == 'failure' || steps.verify.outcome == 'failure')
+        run: exit 1
 
   index:
     needs: observe
@@ -140,8 +161,9 @@ jobs:
 
   record:
     needs: [observe, index]
-    # After the indexes, however they went; not when observe itself did not run to its end.
-    if: always() && needs.observe.result == 'success'
+    # After the indexes, however they went; not when observe itself did not run to its end, nor when it found nothing
+    # to index (it verified then itself). A plan that failed gives no groups, so record verifies.
+    if: always() && needs.observe.result == 'success' && needs.observe.outputs.groups != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
@@ -190,20 +212,11 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: tool/.github/push-data data
 
-      # Every release, one derivation each over the slice of the data it reads (nix/verdicts.nix); a failure fails
-      # every run until it is fixed or acknowledged (in the tool's acknowledged.json). The report, every version's
-      # verdict and every finding with what accepts it, is committed to the data branch (PROVENANCE.md) when it
-      # changes, and is the run's summary page.
       - name: Verify provenance
         id: verify
         continue-on-error: true
         working-directory: tool
-        run: |
-          nix build .#legacyPackages.x86_64-linux.verdicts.all --out-link "$RUNNER_TEMP/verdicts" --no-write-lock-file \
-            --override-input data "git+file://$GITHUB_WORKSPACE/data?shallow=1"
-          "$RUNNER_TEMP/tool/bin/released-bot" --data "$GITHUB_WORKSPACE/data" --sources sources.json \
-            verify --acknowledged acknowledged.json --commit --markdown "$GITHUB_STEP_SUMMARY" \
-            --from "$RUNNER_TEMP"/verdicts/*.json
+        run: .github/verify-provenance
       - name: Push the report
         env:
           GITHUB_TOKEN: ${{ github.token }}
