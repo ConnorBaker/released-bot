@@ -3,6 +3,7 @@ object it names, and a release commit's narHash), the redist CDN and PyPI behind
 isolation through observe() itself."""
 
 import json
+import re
 import shutil
 import subprocess
 import urllib.error
@@ -258,6 +259,16 @@ def test_a_manifest_is_stored_as_served(cdn: Server, root: Path) -> None:
     run = observe.observe(root, [cuda()])
     assert run.failures == []
     assert path(root, "1.0").read_bytes() == manifest("1.0")  # the bytes, not a re-serialization
+
+
+def test_the_summary_says_where_the_time_went(cdn: Server, root: Path) -> None:
+    publish(cdn, "1.0")
+    summary = observe.observe(root, [cuda()]).summary()
+    counts, times = summary.split("; ")
+    assert counts == "observe: 1 downloaded, 0 unchanged (by ETag), 0 tree(s) recorded, 0 failed"
+    assert re.fullmatch(
+        r"sources \d+\.\d s, trees \d+\.\d s \(the slowest: redist/nvidia/cuda(/1\.0)?, \d+\.\d s\)", times
+    )
 
 
 def test_below_the_floor_is_not_discovered_but_a_recorded_version_is_kept(cdn: Server, root: Path) -> None:

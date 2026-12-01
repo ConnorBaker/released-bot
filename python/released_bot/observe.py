@@ -21,6 +21,7 @@ import collections
 import os
 import re
 import tempfile
+import time
 from concurrent.futures import Future, ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -41,6 +42,8 @@ class Run:
     skipped: int = 0
     trees: int = 0
     seen: str = field(default_factory=facts.now)  # when this pass began
+    phases: dict[str, float] = field(default_factory=dict[str, float])  # the seconds each part of the pass took
+    slowest: tuple[float, str] = (0.0, "")  # the seconds the slowest source (or redist version) took, and which
 
     def fail(self, what: str, error: BaseException) -> None:
         # One line per failure: a commit body lists one entry per line, and some messages (pydantic's) span several.
@@ -50,7 +53,9 @@ class Run:
     def summary(self) -> str:
         return (
             f"observe: {self.downloaded} downloaded, {self.skipped} unchanged (by ETag), {self.trees} tree(s) recorded, "
-            f"{len(self.failures)} failed"
+            f"{len(self.failures)} failed; "
+            + ", ".join(f"{phase} {seconds:.1f} s" for phase, seconds in self.phases.items())
+            + (f" (the slowest: {self.slowest[1]}, {self.slowest[0]:.1f} s)" if self.slowest[1] else "")
         )
 
     def add(self, other: Run) -> None:
@@ -59,6 +64,7 @@ class Run:
         self.downloaded += other.downloaded
         self.skipped += other.skipped
         self.trees += other.trees
+        self.slowest = max(self.slowest, other.slowest)
 
 
 # Sources (and the versions of redist sources) observed at once. Each writes only its own files, into its own Run; what
@@ -78,6 +84,7 @@ def observe(
         """The source observed, or for a redist source, listed: the versions it has to check."""
         part = Run(root, seen=run.seen)
         versions: list[tuple[str, bool]] = []
+        start = time.monotonic()
         try:
             if isinstance(source, sources.GitSource):
                 observe_git(part, source)
@@ -87,16 +94,20 @@ def observe(
                 observe_pypi(part, source)
         except Exception as error:  # noqa: BLE001  # isolation: every failure is the source's own, reported, and the pass goes on
             part.fail(source.id, error)
+        part.slowest = (time.monotonic() - start, source.id)
         return part, versions
 
     def check(source: sources.RedistSource, version: str, listed: bool) -> Run:
         part = Run(root, seen=run.seen)
+        start = time.monotonic()
         try:
             _observe_version(part, source, version, listed)
         except Exception as error:  # noqa: BLE001  # isolation: one version's failure is its own
             part.fail(f"{source.id}/{version}", error)
+        part.slowest = (time.monotonic() - start, f"{source.id}/{version}")
         return part
 
+    start = time.monotonic()
     with ThreadPoolExecutor(max_workers=jobs) as pool:
         # A redist source's versions go to the same pool as soon as its listing is in, rather than one after another
         # in its own worker: the largest have tens, and would otherwise be most of the pass.
@@ -109,8 +120,11 @@ def observe(
             run.add(done.result()[0])
             for version in versions:
                 run.add(version.result())
+    run.phases["sources"] = time.monotonic() - start
     # After the listings and refs: the commits to record follow from them.
+    start = time.monotonic()
     observe_releases(run, configured)
+    run.phases["trees"] = time.monotonic() - start
     return run
 
 

@@ -196,7 +196,7 @@ with subtest("a forge outage fails the pass and changes no file"):
     status, out, err = bot(GIT, "observe", "--commit")
     forge.succeed("systemctl start gitea.service")
     assert status == 1, (status, out, err)
-    assert out.splitlines() == [
+    assert untimed(out) == [
         "observe: 0 downloaded, 0 unchanged (by ETag), 0 tree(s) recorded, 1 failed",
         "nothing to commit",
     ], out

@@ -52,6 +52,11 @@ def bot(sources, *args):
     return status, out, err
 
 
+def untimed(out):
+    """observe's stdout lines, its summary without the times it ends with (which vary)."""
+    return [line.split("; ")[0] for line in out.splitlines()]
+
+
 def observe_ok(sources, changes):
     """A pass that succeeds and commits exactly these changes ("added <path>", ...). Returns its stdout lines."""
     before = head()
@@ -59,7 +64,7 @@ def observe_ok(sources, changes):
     assert status == 0 and err == "", (status, out, err)
     assert head() != before, "nothing was committed"
     assert commit_body() == sorted(changes) + ["tool: vm-test"], commit_body()
-    return out.splitlines()
+    return untimed(out)
 
 
 def observe_unchanged(sources):
@@ -69,7 +74,7 @@ def observe_unchanged(sources):
     assert status == 0 and err == "", (status, out, err)
     assert head() == before, commit_body()
     assert out.splitlines()[-1] == "nothing to commit", out
-    return out.splitlines()
+    return untimed(out)
 
 
 def check_ok():

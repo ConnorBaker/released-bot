@@ -92,7 +92,7 @@ with subtest("a corrupt version fails alone, and a later version is still observ
     publish("v1320Corrupt", "v1330")
     status, out, err = bot(SOURCES, "observe", "--commit")
     assert status == 1, (status, out, err)
-    assert out.splitlines() == [
+    assert untimed(out) == [
         "observe: 1 downloaded, 2 unchanged (by ETag), 0 tree(s) recorded, 1 failed",
         "committed 1 changed file(s)",
     ], out
