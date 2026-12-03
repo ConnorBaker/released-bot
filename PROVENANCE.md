@@ -1,14 +1,20 @@
 # Provenance
 
-368 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
+372 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 189 |  |
-| fail | 138 | 138 |
+| pass | 190 |  |
+| fail | 141 | 138 |
 | unverified | 24 | 24 |
 | no-repo | 14 |  |
 | no-tag | 3 | 3 |
+
+## Failing the run
+
+- pypi/nvidia-cutlass-dsl 4.9.0: fail
+- pypi/nvidia-cutlass-dsl-libs-base 4.9.0: fail
+- pypi/nvidia-cutlass-operators 0.4.0: fail
 
 ## Acknowledgments
 
@@ -558,7 +564,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/nccl4py/) · [NVIDIA/nccl](https://github.com/NVIDIA/nccl)
 
-- pass: 0.1.1, 0.2.0, 0.3.1, 0.4.1, 0.5.0, 0.6.0
+- pass: 0.1.1, 0.2.0, 0.3.1, 0.4.1, 0.5.0, 0.6.0, 0.7.0
 - with findings: 0.3.1.post1
 
 #### 0.3.1.post1: no-tag
@@ -1001,7 +1007,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/nvidia-cutlass-dsl/) · [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass)
 
-- with findings: 4.3.1, 4.3.2, 4.3.3, 4.3.4, 4.3.5, 4.4.0, 4.4.1, 4.4.2, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.6.0, 4.6.1, 4.6.2, 4.6.3, 4.7.0, 4.7.1, 4.8.0, 4.8.1
+- with findings: 4.3.1, 4.3.2, 4.3.3, 4.3.4, 4.3.5, 4.4.0, 4.4.1, 4.4.2, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.6.0, 4.6.1, 4.6.2, 4.6.3, 4.7.0, 4.7.1, 4.8.0, 4.8.1, 4.9.0
 
 #### 4.3.1: fail
 
@@ -1187,11 +1193,20 @@ What `acknowledged.json` accepts, by reason.
 - `nvidia_cutlass_dsl-4.8.1-py3-none-any.whl`: 1 same, 1 not in tag (licenses only: nothing built is compared)
   - not in tag: `nvidia_cutlass_dsl_packages.pth`
 
+#### 4.9.0: fail
+
+> **Fails the run:** not acknowledged.
+
+1 artifact(s) indexed, compared with [v4.9.0](https://github.com/NVIDIA/cutlass/tree/v4.9.0) at [`0383f97e16`](https://github.com/NVIDIA/cutlass/commit/0383f97e16189dd5872503395e2f9be7dcf26c3f).
+
+- `nvidia_cutlass_dsl-4.9.0-py3-none-any.whl`: 1 same, 1 not in tag (licenses only: nothing built is compared)
+  - not in tag: `nvidia_cutlass_dsl_packages.pth`
+
 ### nvidia-cutlass-dsl-libs-base
 
 [PyPI](https://pypi.org/project/nvidia-cutlass-dsl-libs-base/) · [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass)
 
-- with findings: 4.4.0, 4.4.1, 4.4.2, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.6.0, 4.6.1, 4.6.2, 4.6.3, 4.7.0, 4.7.1, 4.8.0, 4.8.1
+- with findings: 4.4.0, 4.4.1, 4.4.2, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.6.0, 4.6.1, 4.6.2, 4.6.3, 4.7.0, 4.7.1, 4.8.0, 4.8.1, 4.9.0
 
 #### 4.4.0: fail
 
@@ -1366,12 +1381,23 @@ What `acknowledged.json` accepts, by reason.
   - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_cf_ops_gen.py`, and 50 more
   - missing: `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, `python/CuTeDSL/cutlass/base_dsl/ast_helpers.py`, and 199 more
 
+#### 4.9.0: fail
+
+> **Fails the run:** not acknowledged.
+
+1 artifact(s) indexed, compared with [v4.9.0](https://github.com/NVIDIA/cutlass/tree/v4.9.0) at [`0383f97e16`](https://github.com/NVIDIA/cutlass/commit/0383f97e16189dd5872503395e2f9be7dcf26c3f).
+
+- `nvidia_cutlass_dsl_libs_base-4.9.0-py3-none-any.whl`: 13 same, 9 differ, 57 not in tag, 255 missing
+  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/cuda.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, and 4 more
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_cf_ops_gen.py`, and 52 more
+  - missing: `cutlass_cicd/README.md`, `cutlass_cicd/build.py`, `cutlass_cicd/common/__init__.py`, `cutlass_cicd/common/env.py`, `cutlass_cicd/common/execution.py`, and 250 more
+
 ### nvidia-cutlass-operators
 
 [PyPI](https://pypi.org/project/nvidia-cutlass-operators/) · [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass)
 
 - pass: 0.1.0, 0.1.1, 0.2.0
-- with findings: 0.3.0
+- with findings: 0.3.0, 0.4.0
 
 #### 0.3.0: fail
 
@@ -1381,6 +1407,15 @@ What `acknowledged.json` accepts, by reason.
 
 - `nvidia_cutlass_operators-0.3.0-py3-none-any.whl`: 136 same, 2 differ
   - differ: `cutlass/operators/heuristics/base.py`, `cutlass/operators/heuristics/nvmatmul/ranker.py`
+
+#### 0.4.0: fail
+
+> **Fails the run:** not acknowledged.
+
+1 artifact(s) indexed, compared with [v4.9.0](https://github.com/NVIDIA/cutlass/tree/v4.9.0) at [`0383f97e16`](https://github.com/NVIDIA/cutlass/commit/0383f97e16189dd5872503395e2f9be7dcf26c3f) (the tags declaring the version: v4.9.0).
+
+- `nvidia_cutlass_operators-0.4.0-py3-none-any.whl`: 215 same, 1 missing
+  - missing: `operators/cutlass/profiler/README.md`
 
 ### nvidia-dali-cuda120
 
