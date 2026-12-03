@@ -1539,6 +1539,13 @@
     "url": "https://files.pythonhosted.org/packages/d1/1e/f28fcf973c0ffbbc36d64436958dc8a79c0283ae52a753025394fecb35a3/nvidia_cutlass_dsl_libs_base-4.8.1-cp314-cp314t-win_amd64.whl",
     "yanked": false
   },
+  "nvidia_cutlass_dsl_libs_base-4.9.0-py3-none-any.whl": {
+    "sha256": "f2f29db76534b99479ecba584fdcb5ecc487d568270bb1cee09c9e66bc755341",
+    "size": 592193,
+    "uploaded": "2026-12-02T05:08:30Z",
+    "url": "https://files.pythonhosted.org/packages/6b/34/b161a6b24f1ba524a833e96e2a2032a435cb08b309edccff3ee5770ed427/nvidia_cutlass_dsl_libs_base-4.9.0-py3-none-any.whl",
+    "yanked": false
+  },
   "nvidia_cutlass_dsl_libs_base-4.9.0.dev1-py3-none-any.whl": {
     "sha256": "64ffa8f1f4e715b4539d0a1ce209a0083b915af188a54c98c4164086b8222320",
     "size": 591897,

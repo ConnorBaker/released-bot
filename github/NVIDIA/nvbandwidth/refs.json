@@ -1,7 +1,8 @@
 {
   "refs/heads/IntegrationAug2023": "67daa2d2b28c13a41db79ffd035dd9d96f66a0fd",
-  "refs/heads/main": "201eaf7f25eda954d08a7c4fed9d8325e3c32ddf",
+  "refs/heads/main": "96b7eede230ed274be8ece738234d464c2a79d4b",
   "refs/heads/release/v0.11": "0afd4e533e48a3ffaef0f74328e3e099dab91294",
+  "refs/heads/release/v1.0.0": "c93d11996fcbaddcc9a3b0acde3152c7bdb890f9",
   "refs/heads/releaseV0.5_june2024": "d30ed1e093a4992d06e5fd98ef87930559581f3b",
   "refs/heads/v0.10": "851c3dde293b154713729c01bb23cae83b5a9764",
   "refs/tags/v0.1": "58aebcaef2edbe7fbd1b59c70c48a36a5fa253a0",
@@ -20,5 +21,6 @@
   "refs/tags/v0.6^{}": "445d8aef742e8a48a69779a939996f9e8863df9d",
   "refs/tags/v0.7": "64d683772a4d75e392b22c43eb065d33f4adb41b",
   "refs/tags/v0.8": "66746a3bef61c8c2e12ab34955310da70b9e38cb",
-  "refs/tags/v0.9": "4a49bdae82d69e69330a88746cb12b449796ee8b"
+  "refs/tags/v0.9": "4a49bdae82d69e69330a88746cb12b449796ee8b",
+  "refs/tags/v1.0.0": "96b7eede230ed274be8ece738234d464c2a79d4b"
 }

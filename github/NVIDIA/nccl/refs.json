@@ -1,6 +1,6 @@
 {
   "refs/heads/cross-dc": "18a07eeebe485ae00755615ced44739d20970560",
-  "refs/heads/dev": "fa13007855cf0af86c8f4b62801b393f915de598",
+  "refs/heads/dev": "231d2c515f4adf0407ee728793f98cc73c9a78d3",
   "refs/heads/master": "351f33fd087e0c4d0cfb99f1c61dc13da7996c28",
   "refs/heads/staging": "8f22792502f2a1dd79ff72e50800e5a1509b1753",
   "refs/tags/inc_nsteps_v2.16": "a8511ca628f05cb83ed03e0b196ba89e6f710d57",
@@ -12,6 +12,7 @@
   "refs/tags/nccl4py-v0.4.1": "d3debd3464c1ed61b3e282f05c51563b0263f721",
   "refs/tags/nccl4py-v0.5.0": "074c340bd9fa54375c13f7059b244c57d8e1aa8a",
   "refs/tags/nccl4py-v0.6.0": "893470119efc83fb6ecd4f9240efcf60c0aef6a3",
+  "refs/tags/nccl4py-v0.7.0": "0a326bdebda1232a7956fa971e22d6bc21c52e52",
   "refs/tags/nccl4py-v0.7.0rc1": "88fcc56762d024126189745605072b26dd3958f4",
   "refs/tags/v1.2.1-1+cuda7.5": "93538def652fbcc3ea8b7dd2537c49afc67b8f88",
   "refs/tags/v1.2.1-1+cuda7.5-1": "b16cc5d197a03ae2ef21c131a63805b36c15b2f5",

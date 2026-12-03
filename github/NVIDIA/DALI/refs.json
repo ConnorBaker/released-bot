@@ -1,14 +1,16 @@
 {
-  "refs/heads/dali-skill": "c30c5583046134e2aab84ef0df03f876af495a89",
+  "refs/heads/dali-skill": "e57d6c563a52cd2a17f734d84b4844e25da36b5f",
   "refs/heads/data-loading-bottleneck-skill": "ee2e21f1190cbac1a88953df034a7e2975057584",
   "refs/heads/devin/1790664841-worker-exit-diagnostics": "e106b132192127b43c3f8467d56c79520ca52709",
   "refs/heads/devin/1790668015-coco-keypoints": "45cecb95646c970b2a700b99ce0b2ab11e45b419",
   "refs/heads/devin/1790681748-pes-no-pickle": "02d12df4d32ffa760a707f38559491fcde5ff4e5",
-  "refs/heads/main": "accc3817525fc2319f12966be1e962377fba11c7",
+  "refs/heads/main": "642f7173368dbe3fdf1b5ef2b57e1e5de19005e0",
   "refs/heads/ndd_skill_improvements": "8a2c9c439dd4f271f2d5c0c715cf14c26b260115",
   "refs/heads/pip_requirements": "943a19b853371e0586516deda3f52fcae4609925",
   "refs/heads/pull-request/6466": "15ab6ebdcdcfc1d55cbb5f8fa834798678f3019b",
-  "refs/heads/pull-request/6626": "c30c5583046134e2aab84ef0df03f876af495a89",
+  "refs/heads/pull-request/6626": "bb90013abe4a913248df2b09395658edd34227c2",
+  "refs/heads/pull-request/6682": "84f0e7be9399f40d0d32fad7e21529b3077b807f",
+  "refs/heads/pull-request/6683": "308724b05b91e5bc512bd2912397b1f9d75e6f0b",
   "refs/heads/release_v0.1": "d99027d6d87ff0fd8a614ca532cdf1cfa747e1c3",
   "refs/heads/release_v0.10": "527e2fd037e5d49af1357037daeabe68ff3f84a1",
   "refs/heads/release_v0.11": "71c499c501205a5f229e2428bc62255c68ffa6ce",
@@ -100,6 +102,7 @@
   "refs/heads/release_v2.2": "5a6c01caf10ec673b9f3afda527c2ae4a3280362",
   "refs/heads/release_v2.3": "68b40ed8bd2f77985c4cf114e50fcca065cb66d7",
   "refs/heads/release_v2.4": "3c14d036e5b911b192b8835f8008358c9b78b22a",
+  "refs/heads/release_v2.5": "8051e0a3704791f7c65bddeaef21ea89f23b1838",
   "refs/tags/0.10.0": "527e2fd037e5d49af1357037daeabe68ff3f84a1",
   "refs/tags/0.7.0": "51804e9c866880b53dd6476525dcacc02553a244",
   "refs/tags/v0.1.0": "f4087bcb386cd2a5ed0b88504aa552c07e21fd0a",
@@ -374,5 +377,6 @@
   "refs/tags/v2.3.0-dev": "109bc4d4fdaf080ffa1bc506c55529a586ce2b7e",
   "refs/tags/v2.4.0": "3c14d036e5b911b192b8835f8008358c9b78b22a",
   "refs/tags/v2.4.0-dev": "43834b5cc1ad8454c57097b4aec5b690845f3672",
-  "refs/tags/v2.5.0-dev": "d2d81ac9c1a66d402d5471e33b369d2222ea01d5"
+  "refs/tags/v2.5.0-dev": "d2d81ac9c1a66d402d5471e33b369d2222ea01d5",
+  "refs/tags/v2.6.0-dev": "893fbe23d12db818e2daee7da784969a7701c0c8"
 }

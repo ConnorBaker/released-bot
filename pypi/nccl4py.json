@@ -559,6 +559,90 @@
     "url": "https://files.pythonhosted.org/packages/7b/3b/f125fac7d499a67edd57cff1c453e16e4c218ff22c5f1f6cb348b2ad2f7d/nccl4py-0.6.0-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
     "yanked": false
   },
+  "nccl4py-0.7.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "2ee80202db712a43baa9a4a57e045cd3823c1a3f4bac0fe4fcadd60cc7394045",
+    "size": 3529617,
+    "uploaded": "2026-12-02T21:05:20Z",
+    "url": "https://files.pythonhosted.org/packages/0a/20/e24ed6e460672c1c52d395a770a1f217954bd67a94a0ff3f0f373308ffb9/nccl4py-0.7.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "6f2f13df1243e0550b03805072d9ad59da1f6a1e73307915e5ca0b0c2a45c709",
+    "size": 3538887,
+    "uploaded": "2026-12-02T21:05:50Z",
+    "url": "https://files.pythonhosted.org/packages/f1/52/a9f97cf7b78bec7e6e1c9e8412e30e71b225e2846ede7eefb7b106e0b6b4/nccl4py-0.7.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "3124f45f9a2553f07e7118073fcf2b7d6de3e7e98ea45605619924165c10dd82",
+    "size": 3686496,
+    "uploaded": "2026-12-02T21:06:15Z",
+    "url": "https://files.pythonhosted.org/packages/7b/f1/b1378a98d6681b47773d8c0de0ad49e2c39c4ab0d4ae682ec80d05d8196e/nccl4py-0.7.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "b68fceee0899d4bce3e1ea884998e996077982f72b79a1d3c6eae25e7269f043",
+    "size": 3694098,
+    "uploaded": "2026-12-02T21:06:38Z",
+    "url": "https://files.pythonhosted.org/packages/c9/36/d56f31ec54b944786cb5d0563f8088420a077a89044c14bbcd8300e22f3d/nccl4py-0.7.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "0183fafd4e36d4e91c065803f5cea5c9062f97971efbd3c682ce1d9ef7f11460",
+    "size": 3637855,
+    "uploaded": "2026-12-02T21:07:33Z",
+    "url": "https://files.pythonhosted.org/packages/c8/8b/80388e1b3612644c90e00efc7a7310d7bae9e9cdd9b63b2fd3b31c893882/nccl4py-0.7.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "f7cf4415688761121b03fb016e3dd618c026a6d7d3fb56523d9e30ca6f89c120",
+    "size": 3696367,
+    "uploaded": "2026-12-02T21:08:04Z",
+    "url": "https://files.pythonhosted.org/packages/fb/97/9a15d08e9037134e894da7100b8ea2c5ae3a8c1100a506fcd071f0c54947/nccl4py-0.7.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "4b79428f4e108bfda8dad0133b333158c6cc18978521a6b456094ea620eb1b97",
+    "size": 3633873,
+    "uploaded": "2026-12-02T21:08:28Z",
+    "url": "https://files.pythonhosted.org/packages/c6/45/9c8e2df04aee30e348a53aa90d8aacd5ed9946ee516c67264eca4f69afa6/nccl4py-0.7.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "3d82755378025465cb8ad4545c268744bd387bf1fadc97aec8665bf5794c0320",
+    "size": 3688561,
+    "uploaded": "2026-12-02T21:08:56Z",
+    "url": "https://files.pythonhosted.org/packages/76/1e/f0d4e2fc787dcf38a8fdc8c7b45e0f6e6dd0cfae61ff9e924c529828d504/nccl4py-0.7.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "e12d0cdec3a7a7566f813d0d4b79d3714c17bf8cf2d1584419880e1da6c00cf0",
+    "size": 3616414,
+    "uploaded": "2026-12-02T21:09:15Z",
+    "url": "https://files.pythonhosted.org/packages/8a/20/07316b1ec699fc14c2c830988cdcb0d192cbc6eae1089060bb5f0e60dc5b/nccl4py-0.7.0-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "3f934615dab6e9e28c6d37df20c170f83537804299a4e365382cf6405e90c0b1",
+    "size": 3645089,
+    "uploaded": "2026-12-02T21:09:40Z",
+    "url": "https://files.pythonhosted.org/packages/74/10/1e7a2e5a2bb62e3c8b7fe09c9bc0f2e903df72534c2c7ebdc093ae3261b2/nccl4py-0.7.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp314-cp314t-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "135b59632c0bc27b1d0485cf5bc766af5bada96d28ea34028b89418f58706840",
+    "size": 3680570,
+    "uploaded": "2026-12-02T21:10:07Z",
+    "url": "https://files.pythonhosted.org/packages/a0/16/7efb0984ff0df2c55f198415f245b024ca1c5339a09436665dfa65acd62c/nccl4py-0.7.0-cp314-cp314t-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nccl4py-0.7.0-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "cf27048471b71cd5b5bdc3d7e8704581f532fa002569f4574ea1d9fb1efb32de",
+    "size": 3593855,
+    "uploaded": "2026-12-02T21:10:32Z",
+    "url": "https://files.pythonhosted.org/packages/c0/93/6d22ab8aaa29b97fdfa35c8d16f7d141f2954da33ab41588fe8fd434a712/nccl4py-0.7.0-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
   "nccl4py-0.7.0rc1-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
     "sha256": "67d6f97d83c7e50366dc938973f1e1c9b7b52a43e6e3283e35fcb66dbf6575eb",
     "size": 3528664,
