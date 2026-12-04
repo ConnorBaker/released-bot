@@ -85,6 +85,30 @@ def test_a_name_two_places_have_goes_where_the_same_content_is() -> None:
     assert (r.same, r.failures(), r.path_map) == (2, 0, {"te_torch-1.0/": "te/pytorch/"})
 
 
+def test_nested_package_markers_do_not_map_to_unrelated_directories() -> None:
+    tree = {
+        b"src/pkg/helper.py": E(b"helper"),
+        b"ci/__init__.py": E(b""),
+        b"ci/tasks.py": E(b"tasks"),
+        b"compiler/gpu/__init__.py": E(b"backend"),
+        b"compiler/gpu/options.py": E(b"options"),
+        b"internal/arith.py": E(b"internal"),
+        b"src/pkg/py.typed": E(b""),
+    }
+    wheel = {
+        b"pkg/helper.py": E(b"helper"),
+        b"pkg/py.typed": E(b""),
+        b"pkg/_mlir/libs/bindings/py.typed": E(b""),
+        b"pkg/_mlir/libs/__init__.py": E(b""),
+        b"pkg/_mlir/dialects/gpu/__init__.py": E(b"dialect"),
+        b"pkg/_mlir/dialects/arith.py": E(b"dialect"),
+    }
+    result = verify.compare(WHEEL, wheel, tree)
+    assert result.same == 2
+    assert result.differs == result.missing == []
+    assert result.not_in_tag == sorted(path.decode() for path in wheel if path.startswith(b"pkg/_mlir/"))
+
+
 def test_a_file_is_taken_from_elsewhere_in_the_tag_only_at_the_whole_path_its_rule_keeps() -> None:
     tree = {
         b"python/pkg/a.py": E(b"a"),

@@ -873,7 +873,8 @@
     },
     "floor": "0.1.0",
     "unshipped": [
-      "operators/cutlass/kernels/README.md"
+      "operators/cutlass/kernels/README.md",
+      "operators/cutlass/profiler/README.md"
     ]
   },
   {

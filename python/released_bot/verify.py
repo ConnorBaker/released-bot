@@ -7,8 +7,9 @@ observe recorded at first sight (trees/, see facts): as a release built from a f
 included and Git LFS objects resolved. Verify reads the data root alone and fetches nothing.
 
 Mapping. Each file of an artifact is mapped to a path in the tree by a rule, learned from the tree: drop the first k path
-components, then prefix the rest. Every file votes for the rules under which the longest suffix of its path that the
-tree has is in the tree. A top-level directory takes the rule most of its files vote for. A directory below it takes its
+components, then prefix the rest. Files vote using the longest suffix of their path found in the tree. Short matches
+for nested package markers and ambiguous basename matches cannot establish a relocation. A top-level directory takes
+the rule most of its files vote for. A directory below it takes its
 own when that explains more of its files than its parent's does: a wheel's `cuda/cccl/headers/include/cub/` is the
 repository's `cub/cub/`, while the rest of `cuda/` is `python/cuda_cccl/cuda/`.
 
@@ -200,7 +201,15 @@ def learn_rules(files: dict[bytes, indexer.Entry], tree: dict[bytes, indexer.Ent
         for k in range(len(parts)):
             suffix = b"/".join(parts[k:])
             if suffix in by_suffix:  # the longest suffix the tree has: the most specific evidence
-                for candidate in by_suffix[suffix]:
+                candidates = by_suffix[suffix]
+                if k > 1 and len(parts) - k <= 2 and parts[-1] in (b"__init__.py", b"__init__.pyi", b"py.typed"):
+                    # A package marker under a common directory name cannot establish a relocation on its own.
+                    candidates = []
+                elif k > 1 and k == len(parts) - 1:
+                    # A shared basename alone cannot relocate a nested file to an unrelated directory.
+                    matches = [t for t in candidates if _match(files[path], tree[t])]
+                    candidates = matches if len(matches) == 1 else []
+                for candidate in candidates:
                     weight = (len(parts) - k) * (2 if _match(files[path], tree[candidate]) else 1)
                     rule = (k, candidate[: len(candidate) - len(suffix)])
                     direct[groups[-1]][rule] += weight

@@ -134,7 +134,8 @@
         "0.10.3": "a380ae5c56d157b8371c147ba79e48ebd4c8a76bc4b214a10e3613108b0e2245",
         "0.10.4": "af3d4fa1d45388657af14faf1ed12071e854b9d233ce17b12239b37d55950691",
         "0.11.1": "0f1d8e8a7aa63e56f9f3a5e14b9eb4468eb1af0c2935ca1628c5b824b1e8b541",
-        "0.11.2": "72066b1d6c475e4c687b6ba87ce73b4714fc054406c9f21a4360535f8c909632"
+        "0.11.2": "72066b1d6c475e4c687b6ba87ce73b4714fc054406c9f21a4360535f8c909632",
+        "0.11.3": "6d3c3849f5684c2757f635438bbfcfeb57cc2fd3d7c7b6073de67bfbc88908ec"
       }
     }
   },
@@ -218,7 +219,8 @@
         "4.7.0": "872138687236bbffacbb1ea4e8048ec29b4a89b54b069b6d14df1e57fa042a1a",
         "4.7.1": "4bbef1c0d998c522af7f98e2ae6f347bff9a5c62bd6b8f7f48c3cdaf61f93cea",
         "4.8.0": "9f696d059efd8279e0fcfa0d61971c6224f7a5f5ba273becd29b41e217c19c7e",
-        "4.8.1": "f7c035fa51701ce2a92306543ec037ea4c462b31455f76fec0218a5011106354"
+        "4.8.1": "f7c035fa51701ce2a92306543ec037ea4c462b31455f76fec0218a5011106354",
+        "4.9.0": "32041c3d66f2c43eb7f9dbf321acc0240d3bcf94ab3cb9f880eef890b242145f"
       }
     }
   },
@@ -226,10 +228,10 @@
     "reason": "hand-written files differ from the tag's, MLIR bindings no tag holds, and a .pth no tag holds",
     "versions": {
       "pypi/nvidia-cutlass-dsl": {
-        "4.3.1": "f4312516eacde9220a99be9a6eca070f2f859f811f75964335253b5c81a89881",
-        "4.3.2": "80b9da70d562922bc999cec3b1301dead120cd3e008b8a4739e9b54443bda677",
-        "4.3.4": "853032beb03f9e90b704518e11cdb0d37ca21c6aa2bbb4258fdd24b721b82f21",
-        "4.3.5": "0bdfc1f8f40479fdf288673ad7d839ef082829217e511a316c9d034e33b4f84d"
+        "4.3.1": "fd419c080a11bd932df788bcd80129d4bb1e10bc126cf0414b29cd85513f57de",
+        "4.3.2": "02fabe7c56deea9dfa2096f333ddf5166356325911ce54580f7f28fb214a997d",
+        "4.3.4": "171cf77c2920d65f288d4b6348b1a774da418653fb8dd8149019b4e9f0ea0508",
+        "4.3.5": "6d96edaf6371fe8545f72f5fa4ef7dc1d6ed67ebf7961253d9d3f794ba90351a"
       }
     }
   },
@@ -237,7 +239,7 @@
     "reason": "hand-written files differ from the tag's, MLIR bindings no tag holds, and a .pth no tag holds; a file uploaded 7 days after the first",
     "versions": {
       "pypi/nvidia-cutlass-dsl": {
-        "4.3.3": "911737b67f435e70730357723d11dba0021c2ecbceb9837cabe19abd6ebf82dd"
+        "4.3.3": "e05c6eed4026c268f68fa4ace004ea50c9d620db13d98bc1ba59ede312bc3e8b"
       }
     }
   },
@@ -245,21 +247,29 @@
     "reason": "hand-written files differ from the tag's, and MLIR bindings and other files no tag holds",
     "versions": {
       "pypi/nvidia-cutlass-dsl-libs-base": {
-        "4.4.0": "3d48e467445575b6110ca955993752129ff816fc02d308ed5ac8bcc04682b9a8",
-        "4.4.1": "c7fff2c1da8315c07413d2b69728d45a82db1a76573033f400d626bfe8345756",
-        "4.4.2": "71fcb991ac4a0df1cc5176b95eed8e5777daec419aecbb49581ae17b62b908ce",
-        "4.5.0": "4cfa721c599d9631d00e1f3c567e5456dd77c2a86a2461557301989893a2dcdf",
-        "4.5.1": "08603278a78428e4e81dea33dc19f38f3b2b41086f294ee38c0b5776594a2194",
-        "4.5.2": "22b7002e960e938471f558031c73726d845b8595069c59160c953dbfb1343594",
-        "4.5.3": "6b2634832cb8174b19051c41785276e2632db948723d00d17baf29ecb1d75b06",
-        "4.6.0": "ddb72e512178554f7b9aa2cec2c0907ba0d042fa023bedc114fbf9fa86da4c61",
-        "4.6.1": "a5e75e2d6cd14f1d18a667f52f29c03327d0daf26e159bb992770c30436606cf",
-        "4.6.2": "56e2dc8517fd6a804fffa25a7a03862bfc6b105f2fd25b1c426d44deeaaf45a6",
-        "4.6.3": "b170cae22e17f7107712b67d4f6aaddf66c6d0d557c27cdb229c39c1a77d82df",
-        "4.7.0": "32dfeb369e88ca2e4d63f5eb07ae86839021288e7069e51b93fe3d92cf8a37e1",
-        "4.7.1": "d357a818f529161cc4dfd27261b7a2e613606f84e31efca4fa3ace19b6643b6f",
-        "4.8.0": "9b731958de90c5cf473c8c16f76ccd94e94c984765a78599d3329e906d879412",
-        "4.8.1": "98fee3141d2f9f3c5d07331c4b23f75f41a2e986fc486f688242460dbba27598"
+        "4.4.0": "91785b9e928317a5753da6848576ab36e1af41517fea801347f9504846f09b31",
+        "4.4.1": "15b63c45428a4b828508d00dd0f0dc8698ba4ca75baafb47dc3cef5b05e0b29f",
+        "4.4.2": "3f978c7377874a429c8d50daa26d098a8db14e7ffe0020a13625d3079e0b48d7",
+        "4.5.0": "7e0aa3360c0fb8489d3558611be3379a5b118a01a5f713986c3344de4757d7cd",
+        "4.5.1": "60afe009eea39e1555222547560698c0fd8869682aad4bde6fa8fbc471be0f0e",
+        "4.5.2": "0ef714455e8813e56495ea6e17dfc57a1903152057ff7c7947a34a04332cbcac",
+        "4.5.3": "063464b20e2eaf440fe10a24298622c0d652b2ca29f2655130ee14b2d91167a8",
+        "4.6.0": "82e55a5072cef45fd0a19a92b1499eed8c09c5cddffe890f349566052ef0c63a",
+        "4.6.1": "90dcef497fbd5813c4e01dc36f814286228021456a1f80c6359b17c7d5bc2303",
+        "4.6.2": "da11f7f464cae2781e0d4e1d61c20458cc1fd8e7f2321049d08850adf987ad0a",
+        "4.6.3": "d0d83828f634c7c3783d3afdfe78d9b2531621a6fbdfbefb473d7b52c0a88a25",
+        "4.7.0": "5bff9019a5032d42ca848743643949e5e3256b72737871c40411d2d63e244e8c",
+        "4.7.1": "9cdac4a02b25db938fb5e354b6abdedaf0a84f2a8c7f5ce084e7ef4ccb37aaa5",
+        "4.8.0": "cc00689378a2276a752a3a6f8cc9fef75d4a1a06e376a81098b35e07972ff27f",
+        "4.8.1": "521a1f3349afece2b9669fc4350c597386459e3ed8fd80423131b995968e3fe0"
+      }
+    }
+  },
+  {
+    "reason": "the tagged editable backend takes cutlass._mlir from the installed wheel and _mlir_helpers from the checkout; the released wheel contains MLIR bindings absent from the tag",
+    "versions": {
+      "pypi/nvidia-cutlass-dsl-libs-base": {
+        "4.9.0": "c5bee8b4f04b66abf1aab91f37384513786f59283f03ed069da80c760b598983"
       }
     }
   },
