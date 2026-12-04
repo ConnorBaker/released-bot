@@ -1,9 +1,7 @@
 {
-  "refs/heads/docs-website": "08cdcfeff6cca3bfd6a2d524ebd078383a80aa6a",
-  "refs/heads/main": "ae2d0692d1066c831b9c9c4de8c4cf5448c759b5",
+  "refs/heads/docs-website": "c10f80ee26e90c8590f467b8fecd19e90ca68acd",
+  "refs/heads/main": "59ac700cc1ca93beaf4e5122b7c4cd029130b6c2",
   "refs/heads/pull-request/1331": "b2b4caa7d94ee8bdae2ad7613e9c016b03ed667e",
-  "refs/heads/pull-request/1983": "5791afeff6e57eb6d0ebcf1d02fa1758a95a1425",
-  "refs/heads/pull-request/1984": "474de8767e1007342efb9ff592e36dd76bc9a662",
   "refs/heads/release/0.10": "84abdf6faa5336ce2f3ba2dd400f34d7176bddcc",
   "refs/heads/release/0.11": "2811816612ac7a784182423ced2ff8950f96af32",
   "refs/heads/release/0.2": "236c2974b64dad720d7e4109b82813b7738f5392",
@@ -14,11 +12,6 @@
   "refs/heads/release/0.7": "fb65369e1c81e51c093357c7cbd8b001601e89eb",
   "refs/heads/release/0.8": "6f0caf7aefc1363943badf51a643d4c5e52f020a",
   "refs/heads/release/0.9": "6c18fd25b442e26ee1d821e909a42a09ff072fee",
-  "refs/heads/topic/bbednarski/pii-local-normalized-edits": "18b04c6f651829b6ea33f49037f9edcd7d6e9a88",
-  "refs/heads/topic/bbednarski/pii-managed-request-editing": "962a17a10f684234a82fe22243a4a9faad27f48d",
-  "refs/heads/topic/bbednarski/pii-telemetry-redaction-docs": "aff352eb022afe55b8ba85815be6eab13b3f3c02",
-  "refs/heads/topic/bbednarski/relay-1366-nemo-relay-100-rc3cli-gateway-pii-with": "b2e500f49ee894d3eab6c3dbc4bba2809cf004e4",
-  "refs/heads/topic/bbednarski/relay-1377-anthropic-request-selectors": "5c41e8b39d8ee49583c6c19fcf91c8c49521d7a6",
   "refs/heads/topic/codex/user-guides-coding-agents": "1fd6af53e29a58d2c77dff36232e48686759b613",
   "refs/heads/topic/codex/user-guides-root": "f3eddf5c923dd05adccd74efe08e3da6a0222893",
   "refs/heads/topic/docs-prerequisite-sources": "89005d5bc33e3d5c3ce14c19b77bff75cf252ef4",
@@ -67,6 +60,8 @@
   "refs/tags/0.11.1^{}": "57184ba79bf755c657adf994ec7fe7999107da4f",
   "refs/tags/0.11.2": "6cba63e7bb09d028aeb5ed35f08699a93428f5c7",
   "refs/tags/0.11.2^{}": "40f919130119ef9b5b161bf05fee454bf5ae07ba",
+  "refs/tags/0.11.3": "3d425b5e063bf8b0612b41954ddc618d5ee2f74c",
+  "refs/tags/0.11.3^{}": "2811816612ac7a784182423ced2ff8950f96af32",
   "refs/tags/0.2.0": "6f30d2041991849b4016739cb0a3be518616f19d",
   "refs/tags/0.2.0-rc.1": "21df8a7f0f0018bc8749dffb6956d31627cb8dcb",
   "refs/tags/0.2.0-rc.1^{}": "681b3d7c64d082d531be17c992e3b6d818be913e",
@@ -220,5 +215,7 @@
   "refs/tags/1.0.0-rc.3": "1c38ef0ec2a4039b39645348a03372eabc7d1067",
   "refs/tags/1.0.0-rc.3^{}": "5dbb1fa659d8642ee87fa066beeadbdbeca021a4",
   "refs/tags/1.0.0-rc.4": "a6af47a11402f331ba00eb54a0d91fdb2ea16353",
-  "refs/tags/1.0.0-rc.4^{}": "ae2d0692d1066c831b9c9c4de8c4cf5448c759b5"
+  "refs/tags/1.0.0-rc.4^{}": "ae2d0692d1066c831b9c9c4de8c4cf5448c759b5",
+  "refs/tags/1.0.0-rc.5": "591235251ab8ba424a6ec5ada2950eac27bfa482",
+  "refs/tags/1.0.0-rc.5^{}": "59ac700cc1ca93beaf4e5122b7c4cd029130b6c2"
 }
