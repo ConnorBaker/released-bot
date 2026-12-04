@@ -114,8 +114,8 @@ reads them). The recorded narHash is the hash of the archive with each such file
 fact names those files with their committed content (`exportSubst`). `lib.releases` writes them back in fetchzip's
 `postFetch`, so the fetch reproduces the hash whenever it runs.
 
-On nccl, 3 of the 7 recorded release commits have one (`bindings/nccl4py/.git_archival.txt`, whose `describe-name`
-holds an abbreviated hash). All 7 build through `lib.releases` from GitHub.
+NCCL source archives are hashed starting at the 2.25 release series. Starting with 2.32.3, NCCL archives include
+`bindings/nccl4py/.git_archival.txt`, whose `describe-name` comes from the nccl4py tags.
 
 ## Nix
 

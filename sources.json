@@ -178,7 +178,7 @@
     "id": "github/NVIDIA/nccl",
     "kind": "git",
     "url": "https://github.com/NVIDIA/nccl",
-    "releaseTags": "^v2\\.3[0-9]\\."
+    "releaseTags": "^v2\\.(2[5-9]|[3-9][0-9])\\."
   },
   {
     "id": "github/NVIDIA/nccl-tests",
