@@ -4,18 +4,11 @@
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 191 |  |
-| fail | 142 | 138 |
+| pass | 192 |  |
+| fail | 141 | 141 |
 | unverified | 24 | 24 |
 | no-repo | 14 |  |
 | no-tag | 3 | 3 |
-
-## Failing the run
-
-- pypi/nemo-relay 0.11.3: fail
-- pypi/nvidia-cutlass-dsl 4.9.0: fail
-- pypi/nvidia-cutlass-dsl-libs-base 4.9.0: fail
-- pypi/nvidia-cutlass-operators 0.4.0: fail
 
 ## Acknowledgments
 
@@ -41,7 +34,7 @@ What `acknowledged.json` accepts, by reason.
 - the sdist's pyproject.toml differs from the tag's; three files uploaded 7 and 11 days after the first
   - [nemo-relay](#nemo-relay) 0.6.0
 - Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
-  - [nemo-relay](#nemo-relay) 0.7.1, 0.7.2, 0.7.3, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.9.1, 0.9.2, 0.9.3, 0.9.4, 0.10.1, 0.10.2, 0.10.3, 0.10.4, 0.11.1, 0.11.2
+  - [nemo-relay](#nemo-relay) 0.7.1, 0.7.2, 0.7.3, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.9.1, 0.9.2, 0.9.3, 0.9.4, 0.10.1, 0.10.2, 0.10.3, 0.10.4, 0.11.1, 0.11.2, 0.11.3
 - left out, and loaded at run time: numba_cuda/numba/cuda/core/annotations/template.html
   - [numba-cuda](#numba-cuda) 0.20.0, 0.20.1, 0.21.1, 0.21.2, 0.21.3, 0.22.0, 0.22.1, 0.22.2, 0.23.0, 0.24.0, 0.26.0, 0.27.0, 0.28.0, 0.28.1, 0.28.2, 0.29.0, 0.30.0, 0.30.1, 0.30.2, 0.30.3, 0.30.4
 - no tag v0.2.2 exists
@@ -59,9 +52,11 @@ What `acknowledged.json` accepts, by reason.
 - hand-written files differ from the tag's, MLIR bindings no tag holds, and a .pth no tag holds; a file uploaded 7 days after the first
   - [nvidia-cutlass-dsl](#nvidia-cutlass-dsl) 4.3.3
 - a metapackage whose .pth, run at interpreter start, is written by packaging the repository lacks
-  - [nvidia-cutlass-dsl](#nvidia-cutlass-dsl) 4.6.0, 4.6.1, 4.6.2, 4.6.3, 4.7.0, 4.7.1, 4.8.0, 4.8.1
+  - [nvidia-cutlass-dsl](#nvidia-cutlass-dsl) 4.6.0, 4.6.1, 4.6.2, 4.6.3, 4.7.0, 4.7.1, 4.8.0, 4.8.1, 4.9.0
 - hand-written files differ from the tag's, and MLIR bindings and other files no tag holds
   - [nvidia-cutlass-dsl-libs-base](#nvidia-cutlass-dsl-libs-base) 4.4.0, 4.4.1, 4.4.2, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.6.0, 4.6.1, 4.6.2, 4.6.3, 4.7.0, 4.7.1, 4.8.0, 4.8.1
+- the tagged editable backend takes cutlass._mlir from the installed wheel and _mlir_helpers from the checkout; the released wheel contains MLIR bindings absent from the tag
+  - [nvidia-cutlass-dsl-libs-base](#nvidia-cutlass-dsl-libs-base) 4.9.0
 - matches none of the tags declaring it (v4.8.0, v4.8.1): cutlass/operators/heuristics/base.py, cutlass/operators/heuristics/nvmatmul/ranker.py differ
   - [nvidia-cutlass-operators](#nvidia-cutlass-operators) 0.3.0
 - the Windows wheels hold files no tag has (stale or extra)
@@ -733,7 +728,7 @@ What `acknowledged.json` accepts, by reason.
 
 #### 0.11.3: fail
 
-> **Fails the run:** not acknowledged.
+> Acknowledged: Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository
 
 8 artifact(s) indexed, compared with [0.11.3](https://github.com/NVIDIA/nemo-relay/tree/0.11.3) at [`2811816612`](https://github.com/NVIDIA/nemo-relay/commit/2811816612ac7a784182423ced2ff8950f96af32).
 
@@ -1024,10 +1019,9 @@ What `acknowledged.json` accepts, by reason.
 
 8 artifact(s) indexed, compared with [v4.3.1](https://github.com/NVIDIA/cutlass/tree/v4.3.1) at [`f88806b1e3`](https://github.com/NVIDIA/cutlass/commit/f88806b1e31dfa579842638740216dd41fc6c588).
 
-- 8 artifacts (all): 99 same, 5 differ, 51 not in tag, 9 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/runtime/__init__.py`
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/passmanager.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/distributed_helpers.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`, and 4 more
+- 8 artifacts (all): 99 same, 56 not in tag, 5 missing
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 51 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/distributed_helpers.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`
 
 #### 4.3.2: fail
 
@@ -1035,10 +1029,9 @@ What `acknowledged.json` accepts, by reason.
 
 8 artifact(s) indexed, compared with [v4.3.2](https://github.com/NVIDIA/cutlass/tree/v4.3.2) at [`5c149f52a4`](https://github.com/NVIDIA/cutlass/commit/5c149f52a436782210263fb2f19b354443a61c6a).
 
-- 8 artifacts (all): 99 same, 5 differ, 51 not in tag, 8 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/runtime/__init__.py`
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/passmanager.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`, `python/pycute/int_tuple.py`, and 3 more
+- 8 artifacts (all): 99 same, 56 not in tag, 4 missing
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 51 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`
 
 #### 4.3.3: fail
 
@@ -1046,10 +1039,9 @@ What `acknowledged.json` accepts, by reason.
 
 8 artifact(s) indexed, compared with [v4.3.3](https://github.com/NVIDIA/cutlass/tree/v4.3.3) at [`d55f6beeeb`](https://github.com/NVIDIA/cutlass/commit/d55f6beeebb6df501a250dc82827db97660f06e0).
 
-- 8 artifacts (all): 99 same, 5 differ, 51 not in tag, 8 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/runtime/__init__.py`
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/passmanager.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`, `python/pycute/int_tuple.py`, and 3 more
+- 8 artifacts (all): 99 same, 56 not in tag, 4 missing
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 51 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`
 - release problem: uploaded 7 day(s) after the version's first file: nvidia_cutlass_dsl-4.3.3-cp311-cp311-manylinux_2_28_aarch64.whl
 
 #### 4.3.4: fail
@@ -1058,10 +1050,9 @@ What `acknowledged.json` accepts, by reason.
 
 8 artifact(s) indexed, compared with [v4.3.4](https://github.com/NVIDIA/cutlass/tree/v4.3.4) at [`1810164f27`](https://github.com/NVIDIA/cutlass/commit/1810164f27f2c7a499fcfc86681392662375327d).
 
-- 8 artifacts (all): 99 same, 5 differ, 51 not in tag, 8 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/runtime/__init__.py`
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/passmanager.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`, `python/pycute/int_tuple.py`, and 3 more
+- 8 artifacts (all): 99 same, 56 not in tag, 4 missing
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 51 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`
 
 #### 4.3.5: fail
 
@@ -1069,10 +1060,10 @@ What `acknowledged.json` accepts, by reason.
 
 8 artifact(s) indexed, compared with [v4.3.5](https://github.com/NVIDIA/cutlass/tree/v4.3.5) at [`4faf1a1568`](https://github.com/NVIDIA/cutlass/commit/4faf1a1568cf1e4ad8ff71846a13e16f2a6a6f6b).
 
-- 8 artifacts (all): 98 same, 6 differ, 51 not in tag, 8 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/runtime/__init__.py`, and 1 more
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/passmanager.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`, `python/pycute/int_tuple.py`, and 3 more
+- 8 artifacts (all): 98 same, 1 differ, 56 not in tag, 4 missing
+  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/cute/algorithm.py`
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 51 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/utils/gemm_helper.py`
 
 #### 4.4.0: unverified
 
@@ -1204,7 +1195,7 @@ What `acknowledged.json` accepts, by reason.
 
 #### 4.9.0: fail
 
-> **Fails the run:** not acknowledged.
+> Acknowledged: a metapackage whose .pth, run at interpreter start, is written by packaging the repository lacks
 
 1 artifact(s) indexed, compared with [v4.9.0](https://github.com/NVIDIA/cutlass/tree/v4.9.0) at [`0383f97e16`](https://github.com/NVIDIA/cutlass/commit/0383f97e16189dd5872503395e2f9be7dcf26c3f).
 
@@ -1223,10 +1214,10 @@ What `acknowledged.json` accepts, by reason.
 
 8 artifact(s) indexed, compared with [v4.4.0](https://github.com/NVIDIA/cutlass/tree/v4.4.0) at [`c213bfdfc1`](https://github.com/NVIDIA/cutlass/commit/c213bfdfc1f4ffb156c69d51d07efcf7f367f2fb).
 
-- 8 artifacts (all): 51 same, 71 differ, 51 not in tag, 14 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, and 66 more
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 9 more
+- 8 artifacts (all): 51 same, 65 differ, 57 not in tag, 10 missing
+  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/compiler.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/dsl.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/env_manager.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/export/external_binary_module.py`, and 60 more
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, and 52 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 5 more
 
 #### 4.4.1: fail
 
@@ -1234,10 +1225,10 @@ What `acknowledged.json` accepts, by reason.
 
 8 artifact(s) indexed, compared with [v4.4.1](https://github.com/NVIDIA/cutlass/tree/v4.4.1) at [`4370102f9d`](https://github.com/NVIDIA/cutlass/commit/4370102f9dacab813282e1d67722fceb0b90a019).
 
-- 8 artifacts (all): 51 same, 71 differ, 51 not in tag, 14 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, and 66 more
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 9 more
+- 8 artifacts (all): 51 same, 65 differ, 57 not in tag, 10 missing
+  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/compiler.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/dsl.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/env_manager.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/export/external_binary_module.py`, and 60 more
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, and 52 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 5 more
 
 #### 4.4.2: fail
 
@@ -1245,10 +1236,10 @@ What `acknowledged.json` accepts, by reason.
 
 10 artifact(s) indexed, compared with [v4.4.2](https://github.com/NVIDIA/cutlass/tree/v4.4.2) at [`da5e086dab`](https://github.com/NVIDIA/cutlass/commit/da5e086dab31d63815acafdac9a9c5893b1c69e2).
 
-- 10 artifacts (all): 52 same, 71 differ, 51 not in tag, 14 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, and 66 more
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 9 more
+- 10 artifacts (all): 52 same, 65 differ, 57 not in tag, 10 missing
+  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/compiler.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/dsl.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/env_manager.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/export/external_binary_module.py`, and 60 more
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, and 52 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 5 more
 
 #### 4.5.0: fail
 
@@ -1256,10 +1247,10 @@ What `acknowledged.json` accepts, by reason.
 
 10 artifact(s) indexed, compared with [v4.5.0](https://github.com/NVIDIA/cutlass/tree/v4.5.0) at [`e406c186f5`](https://github.com/NVIDIA/cutlass/commit/e406c186f510a15091cce01f782020ceb7ba8eb5).
 
-- 10 artifacts (all): 49 same, 78 differ, 52 not in tag, 16 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, and 73 more
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 47 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 11 more
+- 10 artifacts (all): 49 same, 72 differ, 58 not in tag, 12 missing
+  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/_mlir_helpers/arith.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/arch.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/ast_preprocessor.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/dsl.py`, and 67 more
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, and 53 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 7 more
 
 #### 4.5.1: fail
 
@@ -1267,10 +1258,10 @@ What `acknowledged.json` accepts, by reason.
 
 10 artifact(s) indexed, compared with [v4.5.1](https://github.com/NVIDIA/cutlass/tree/v4.5.1) at [`2e602843e7`](https://github.com/NVIDIA/cutlass/commit/2e602843e75100d0e03934efb386b3e1e35d7907).
 
-- 10 artifacts (all): 50 same, 78 differ, 51 not in tag, 16 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, and 73 more
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 11 more
+- 10 artifacts (all): 50 same, 72 differ, 57 not in tag, 12 missing
+  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/_mlir_helpers/arith.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/arch.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/dsl.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/env_manager.py`, and 67 more
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, and 52 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 7 more
 
 #### 4.5.2: fail
 
@@ -1278,10 +1269,10 @@ What `acknowledged.json` accepts, by reason.
 
 12 artifact(s) indexed, compared with [v4.5.2](https://github.com/NVIDIA/cutlass/tree/v4.5.2) at [`db1c288993`](https://github.com/NVIDIA/cutlass/commit/db1c288993354c88e551c40c19a8fb93a774a241).
 
-- 12 artifacts (all): 50 same, 78 differ, 51 not in tag, 16 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, and 73 more
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 11 more
+- 12 artifacts (all): 50 same, 72 differ, 57 not in tag, 12 missing
+  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/_mlir_helpers/arith.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/arch.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/dsl.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/env_manager.py`, and 67 more
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, and 52 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 7 more
 
 #### 4.5.3: fail
 
@@ -1289,10 +1280,10 @@ What `acknowledged.json` accepts, by reason.
 
 12 artifact(s) indexed, compared with [v4.5.3](https://github.com/NVIDIA/cutlass/tree/v4.5.3) at [`4552152794`](https://github.com/NVIDIA/cutlass/commit/4552152794e8bd3bcfd63cf9b44369e590420dba).
 
-- 12 artifacts (all): 44 same, 84 differ, 51 not in tag, 16 missing
-  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/dialects/math.py`, and 79 more
-  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/ir.pyi`, and 46 more
-  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 11 more
+- 12 artifacts (all): 44 same, 78 differ, 57 not in tag, 12 missing
+  - differ: `nvidia_cutlass_dsl/python_packages/cutlass/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/_mlir_helpers/arith.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/_mlir_helpers/op.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/arch.py`, `nvidia_cutlass_dsl/python_packages/cutlass/base_dsl/ast_preprocessor.py`, and 73 more
+  - not in tag: `nvidia_cutlass_dsl.pth`, `nvidia_cutlass_dsl/LICENSE`, `nvidia_cutlass_dsl/include/CuteDSLRuntime.h`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/python_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/__init__.pyi`, and 52 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/tensor_descriptor.py`, `python/CuTeDSL/cutlass/cute/experimental/algorithm.py`, `python/CuTeDSL/cutlass/cute/experimental/core.py`, and 7 more
 
 #### 4.6.0: fail
 
@@ -1300,10 +1291,9 @@ What `acknowledged.json` accepts, by reason.
 
 12 artifact(s) indexed, compared with [v4.6.0](https://github.com/NVIDIA/cutlass/tree/v4.6.0) at [`e6233cbac5`](https://github.com/NVIDIA/cutlass/commit/e6233cbac5d7c7a865c19c91cd684ceece19513c).
 
-- 12 artifacts (all): 10 same, 14 differ, 67 not in tag, 19 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 9 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, and 62 more
-  - missing: `python/CuTeDSL/cutlass/base_dsl/runtime/cuda.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/dlpack_types.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/jit_arg_adapters.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/stream_adapter.py`, and 14 more
+- 12 artifacts (all): 10 same, 81 not in tag, 145 missing
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 76 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/address_space.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/address_space.py`, and 140 more
 
 #### 4.6.1: fail
 
@@ -1311,10 +1301,9 @@ What `acknowledged.json` accepts, by reason.
 
 12 artifact(s) indexed, compared with [v4.6.1](https://github.com/NVIDIA/cutlass/tree/v4.6.1) at [`e05f953a5b`](https://github.com/NVIDIA/cutlass/commit/e05f953a5b3d38adc240df2ff928e0421c2abba3).
 
-- 12 artifacts (all): 10 same, 14 differ, 67 not in tag, 19 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 9 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, and 62 more
-  - missing: `python/CuTeDSL/cutlass/base_dsl/runtime/cuda.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/dlpack_types.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/jit_arg_adapters.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/stream_adapter.py`, and 14 more
+- 12 artifacts (all): 10 same, 81 not in tag, 145 missing
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 76 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/address_space.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/address_space.py`, and 140 more
 
 #### 4.6.2: fail
 
@@ -1322,10 +1311,10 @@ What `acknowledged.json` accepts, by reason.
 
 12 artifact(s) indexed, compared with [v4.6.2](https://github.com/NVIDIA/cutlass/tree/v4.6.2) at [`6c65a17566`](https://github.com/NVIDIA/cutlass/commit/6c65a175668952f09bcbf66cb97a8de1b734b4a0).
 
-- 12 artifacts (all): 9 same, 15 differ, 67 not in tag, 19 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 10 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, and 62 more
-  - missing: `python/CuTeDSL/cutlass/base_dsl/runtime/cuda.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/dlpack_types.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/jit_arg_adapters.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/stream_adapter.py`, and 14 more
+- 12 artifacts (all): 9 same, 1 differ, 81 not in tag, 145 missing
+  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/math.py`
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 76 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/address_space.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/address_space.py`, and 140 more
 
 #### 4.6.3: fail
 
@@ -1333,10 +1322,10 @@ What `acknowledged.json` accepts, by reason.
 
 12 artifact(s) indexed, compared with [v4.6.3](https://github.com/NVIDIA/cutlass/tree/v4.6.3) at [`93d689c525`](https://github.com/NVIDIA/cutlass/commit/93d689c525b629c904715ab12977ac64370ed72c).
 
-- 12 artifacts (all): 9 same, 15 differ, 67 not in tag, 19 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 10 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, and 62 more
-  - missing: `python/CuTeDSL/cutlass/base_dsl/runtime/cuda.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/device_tensor.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/dlpack_types.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/jit_arg_adapters.py`, `python/CuTeDSL/cutlass/base_dsl/runtime/stream_adapter.py`, and 14 more
+- 12 artifacts (all): 9 same, 1 differ, 81 not in tag, 145 missing
+  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/math.py`
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 76 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/address_space.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/address_space.py`, and 140 more
 
 #### 4.7.0: fail
 
@@ -1344,10 +1333,10 @@ What `acknowledged.json` accepts, by reason.
 
 12 artifact(s) indexed, compared with [v4.7.0](https://github.com/NVIDIA/cutlass/tree/v4.7.0) at [`dcf215af68`](https://github.com/NVIDIA/cutlass/commit/dcf215af68a2d08d305076c152a06f201728cd53).
 
-- 12 artifacts (all): 10 same, 15 differ, 68 not in tag, 173 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 10 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_cf_ops_gen.py`, and 63 more
-  - missing: `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, `python/CuTeDSL/cutlass/base_dsl/ast_helpers.py`, and 168 more
+- 12 artifacts (all): 9 same, 1 differ, 83 not in tag, 176 missing
+  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/math.py`
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 78 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, and 171 more
 
 #### 4.7.1: fail
 
@@ -1355,10 +1344,9 @@ What `acknowledged.json` accepts, by reason.
 
 12 artifact(s) indexed, compared with [v4.7.1](https://github.com/NVIDIA/cutlass/tree/v4.7.1) at [`cb4247394d`](https://github.com/NVIDIA/cutlass/commit/cb4247394dd82148787aed73e5dc7cef33cbf862).
 
-- 12 artifacts (all): 11 same, 14 differ, 68 not in tag, 173 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 9 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_cf_ops_gen.py`, and 63 more
-  - missing: `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, `python/CuTeDSL/cutlass/base_dsl/ast_helpers.py`, and 168 more
+- 12 artifacts (all): 10 same, 83 not in tag, 176 missing
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 78 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, and 171 more
 
 #### 4.8.0: fail
 
@@ -1366,14 +1354,13 @@ What `acknowledged.json` accepts, by reason.
 
 18 artifact(s) indexed, compared with [v4.8.0](https://github.com/NVIDIA/cutlass/tree/v4.8.0) at [`098de2a652`](https://github.com/NVIDIA/cutlass/commit/098de2a652cf8f00fd70b2df54051c7eccbb855a).
 
-- 12 artifacts: 10 same, 17 differ, 68 not in tag, 200 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 12 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_cf_ops_gen.py`, and 63 more
-  - missing: `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, `python/CuTeDSL/cutlass/base_dsl/ast_helpers.py`, and 195 more
-- 6 artifacts: 10 same, 10 differ, 55 not in tag, 204 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 5 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_cf_ops_gen.py`, and 50 more
-  - missing: `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, `python/CuTeDSL/cutlass/base_dsl/ast_helpers.py`, and 199 more
+- 12 artifacts: 9 same, 2 differ, 84 not in tag, 204 missing
+  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/math.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/vector.py`
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 79 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, and 199 more
+- 6 artifacts: 9 same, 2 differ, 64 not in tag
+  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/math.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/vector.py`
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 59 more
 
 #### 4.8.1: fail
 
@@ -1381,32 +1368,29 @@ What `acknowledged.json` accepts, by reason.
 
 18 artifact(s) indexed, compared with [v4.8.1](https://github.com/NVIDIA/cutlass/tree/v4.8.1) at [`2c85f49754`](https://github.com/NVIDIA/cutlass/commit/2c85f497547eb441f0fe80bfb0fb2e6f9add1719).
 
-- 12 artifacts: 10 same, 17 differ, 68 not in tag, 200 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 12 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_cf_ops_gen.py`, and 63 more
-  - missing: `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, `python/CuTeDSL/cutlass/base_dsl/ast_helpers.py`, and 195 more
-- 6 artifacts: 10 same, 10 differ, 55 not in tag, 204 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/math.py`, and 5 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_cf_ops_gen.py`, and 50 more
-  - missing: `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, `python/CuTeDSL/cutlass/base_dsl/ast_helpers.py`, and 199 more
+- 12 artifacts: 9 same, 2 differ, 84 not in tag, 204 missing
+  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/math.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/vector.py`
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 79 more
+  - missing: `python/CuTeDSL/EULA.txt`, `python/CuTeDSL/cutlass/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/__init__.py`, `python/CuTeDSL/cutlass/base_dsl/arch.py`, `python/CuTeDSL/cutlass/base_dsl/array.py`, and 199 more
+- 6 artifacts: 9 same, 2 differ, 64 not in tag
+  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/math.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir_helpers/vector.py`
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 59 more
 
 #### 4.9.0: fail
 
-> **Fails the run:** not acknowledged.
+> Acknowledged: the tagged editable backend takes cutlass._mlir from the installed wheel and _mlir_helpers from the checkout; the released wheel contains MLIR bindings absent from the tag
 
 1 artifact(s) indexed, compared with [v4.9.0](https://github.com/NVIDIA/cutlass/tree/v4.9.0) at [`0383f97e16`](https://github.com/NVIDIA/cutlass/commit/0383f97e16189dd5872503395e2f9be7dcf26c3f).
 
-- `nvidia_cutlass_dsl_libs_base-4.9.0-py3-none-any.whl`: 13 same, 9 differ, 57 not in tag, 255 missing
-  - differ: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/arith.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/cuda.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/gpu/passes/__init__.py`, and 4 more
-  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_builtin_ops_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_cf_ops_gen.py`, and 52 more
-  - missing: `cutlass_cicd/README.md`, `cutlass_cicd/build.py`, `cutlass_cicd/common/__init__.py`, `cutlass_cicd/common/env.py`, `cutlass_cicd/common/execution.py`, and 250 more
+- `nvidia_cutlass_dsl_libs_base-4.9.0-py3-none-any.whl`: 12 same, 67 not in tag
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 62 more
 
 ### nvidia-cutlass-operators
 
 [PyPI](https://pypi.org/project/nvidia-cutlass-operators/) · [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass)
 
-- pass: 0.1.0, 0.1.1, 0.2.0
-- with findings: 0.3.0, 0.4.0
+- pass: 0.1.0, 0.1.1, 0.2.0, 0.4.0
+- with findings: 0.3.0
 
 #### 0.3.0: fail
 
@@ -1416,15 +1400,6 @@ What `acknowledged.json` accepts, by reason.
 
 - `nvidia_cutlass_operators-0.3.0-py3-none-any.whl`: 136 same, 2 differ
   - differ: `cutlass/operators/heuristics/base.py`, `cutlass/operators/heuristics/nvmatmul/ranker.py`
-
-#### 0.4.0: fail
-
-> **Fails the run:** not acknowledged.
-
-1 artifact(s) indexed, compared with [v4.9.0](https://github.com/NVIDIA/cutlass/tree/v4.9.0) at [`0383f97e16`](https://github.com/NVIDIA/cutlass/commit/0383f97e16189dd5872503395e2f9be7dcf26c3f) (the tags declaring the version: v4.9.0).
-
-- `nvidia_cutlass_operators-0.4.0-py3-none-any.whl`: 215 same, 1 missing
-  - missing: `operators/cutlass/profiler/README.md`
 
 ### nvidia-dali-cuda120
 
