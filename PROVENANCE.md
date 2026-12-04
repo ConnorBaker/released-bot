@@ -1,17 +1,18 @@
 # Provenance
 
-372 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
+374 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 190 |  |
-| fail | 141 | 138 |
+| pass | 191 |  |
+| fail | 142 | 138 |
 | unverified | 24 | 24 |
 | no-repo | 14 |  |
 | no-tag | 3 | 3 |
 
 ## Failing the run
 
+- pypi/nemo-relay 0.11.3: fail
 - pypi/nvidia-cutlass-dsl 4.9.0: fail
 - pypi/nvidia-cutlass-dsl-libs-base 4.9.0: fail
 - pypi/nvidia-cutlass-operators 0.4.0: fail
@@ -580,7 +581,7 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/nemo-relay/) · [NVIDIA/nemo-relay](https://github.com/NVIDIA/nemo-relay)
 
 - pass: 0.3.0, 0.4.0, 0.5.0, 0.7.0, 0.8.0, 0.9.0, 0.10.0, 0.11.0
-- with findings: 0.6.0, 0.7.1, 0.7.2, 0.7.3, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.9.1, 0.9.2, 0.9.3, 0.9.4, 0.10.1, 0.10.2, 0.10.3, 0.10.4, 0.11.1, 0.11.2
+- with findings: 0.6.0, 0.7.1, 0.7.2, 0.7.3, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.9.1, 0.9.2, 0.9.3, 0.9.4, 0.10.1, 0.10.2, 0.10.3, 0.10.4, 0.11.1, 0.11.2, 0.11.3
 
 #### 0.6.0: fail
 
@@ -729,6 +730,14 @@ What `acknowledged.json` accepts, by reason.
 8 artifact(s) indexed, compared with [0.11.2](https://github.com/NVIDIA/nemo-relay/tree/0.11.2) at [`40f9191301`](https://github.com/NVIDIA/nemo-relay/commit/40f919130119ef9b5b161bf05fee454bf5ae07ba).
 
 - release problem: 0.11.2 declares 0.11.0 in Cargo.toml
+
+#### 0.11.3: fail
+
+> **Fails the run:** not acknowledged.
+
+8 artifact(s) indexed, compared with [0.11.3](https://github.com/NVIDIA/nemo-relay/tree/0.11.3) at [`2811816612`](https://github.com/NVIDIA/nemo-relay/commit/2811816612ac7a784182423ced2ff8950f96af32).
+
+- release problem: 0.11.3 declares 0.11.0 in Cargo.toml
 
 ### numba-cuda
 
@@ -944,7 +953,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/nvidia-cudnn-frontend/) · [NVIDIA/cudnn-frontend](https://github.com/NVIDIA/cudnn-frontend)
 
-- pass: 1.28.0, 1.29.0, 1.31.0, 1.32.0, 1.32.3, 1.33.0
+- pass: 1.28.0, 1.29.0, 1.31.0, 1.32.0, 1.32.3, 1.33.0, 1.34.0
 - with findings: 1.29.1, 1.30.0, 1.32.1, 1.32.2
 
 #### 1.29.1: no-tag
