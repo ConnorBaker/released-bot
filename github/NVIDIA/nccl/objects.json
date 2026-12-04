@@ -14,6 +14,7 @@
   "0524aef7a0333bc79d885e392812519087eab71f": {
     "authored": "2025-04-22T13:50:40-07:00",
     "committed": "2025-04-22T13:50:40-07:00",
+    "narHash": "sha256-xKSekOXlDMTvX5Vfzh+h1ybWqxkSwJP5i4Su2KvKGv4=",
     "tree": "95264cdd0a3e74991dc81ee234eb86c544160840",
     "type": "commit"
   },
@@ -121,6 +122,7 @@
   "25368a7f78bae866f29e46938af94fa586c84484": {
     "authored": "2026-02-03T01:54:13+00:00",
     "committed": "2026-02-03T02:13:26+00:00",
+    "narHash": "sha256-Ei8DkO2oTDZE29WaO6u7y7n3nNItU0wYUE+iVohnilw=",
     "tree": "1ef0186a871abfda832a2367f5828115346c0f98",
     "type": "commit"
   },
@@ -139,6 +141,7 @@
   "3000e3c797b4b236221188c07aa09c1f3a0170d4": {
     "authored": "2025-04-22T13:55:13-07:00",
     "committed": "2025-04-22T13:55:13-07:00",
+    "narHash": "sha256-EFnxKa7fmiDrFH3MuYXvleg1dV7ZE8W7tAJL4MRk54w=",
     "tree": "e43c3911b679fea823b6980110d65a2911924cc6",
     "type": "commit"
   },
@@ -173,6 +176,7 @@
   "3ea7eedf3b9b94f1d9f99f4e55536dfcbd23c1ca": {
     "authored": "2025-06-18T10:34:47-07:00",
     "committed": "2025-06-18T10:34:47-07:00",
+    "narHash": "sha256-CK4diko61Ze5U0hAlyc7e7l8Z92YUjxYxOHGhySQjwk=",
     "tree": "f1648a2bf17e906b99bc4deb3fb5290c2e3a8586",
     "type": "commit"
   },
@@ -221,6 +225,7 @@
   "593de54e52679b51428571c13271e2ea9f91b1b1": {
     "authored": "2025-07-24T10:39:53-07:00",
     "committed": "2025-07-24T10:39:53-07:00",
+    "narHash": "sha256-mlZhcan/KqfFrpoHnesW1HEA7b0Uxg3PBkRyFlsk/ps=",
     "tree": "6df2c12325177eb335354279d1ba3421bf48c437",
     "type": "commit"
   },
@@ -282,6 +287,7 @@
   "72d2432094d6ae36abd6e511c3a16a2d052dbf94": {
     "authored": "2025-05-29T20:56:40-07:00",
     "committed": "2025-05-29T20:56:40-07:00",
+    "narHash": "sha256-7TKGX5d88CBixDxGuo6f2wGl39KbtM7rJNTm9nzEAjQ=",
     "tree": "3e987aa08020b65f009992872147dca8c0008eeb",
     "type": "commit"
   },
@@ -308,6 +314,7 @@
   "7c12c627c62ef4e5a2485777a8d9dce58f3f562f": {
     "authored": "2025-07-11T07:32:13-07:00",
     "committed": "2025-07-11T07:32:13-07:00",
+    "narHash": "sha256-/BiLSZaBbVIqOfd8nQlgUJub0YR3SR4B93x2vZpkeiU=",
     "tree": "7c38d8686f70956b4d596e3929021072086bffba",
     "type": "commit"
   },
@@ -326,12 +333,14 @@
   "80f6bda4378b99d99e82b4d76a633791cc45fef0": {
     "authored": "2025-01-27T03:30:22-08:00",
     "committed": "2025-01-27T03:33:57-08:00",
+    "narHash": "sha256-3snh0xdL9I5BYqdbqdl+noizJoI38mZRVOJChgEE1I8=",
     "tree": "4787c750bd2395320a444146e229886251303780",
     "type": "commit"
   },
   "8171af656bb3c47c8fc60b7cd49ae0c7494de664": {
     "authored": "2025-05-19T09:15:40-07:00",
     "committed": "2025-05-20T04:04:41-07:00",
+    "narHash": "sha256-vkWMGXCy+dIpYCecdafmOAGlnfRxIQ5Y2ZQuMjinraI=",
     "tree": "080ca41dbb0715c86ad6e5d4380435cc19a0f708",
     "type": "commit"
   },
@@ -426,6 +435,7 @@
   "ae7aed194dc63c65d1bf5c0385ba3d68d3b64c8c": {
     "authored": "2025-10-17T17:17:50-07:00",
     "committed": "2025-10-17T17:24:55-07:00",
+    "narHash": "sha256-NM19OiBBGmv3cGoVoRLKSh9Y59hiDoei9NIrRnTqWeA=",
     "tree": "8eaaf5963464dc0cf4c5951729e253b17c11c27f",
     "type": "commit"
   },
@@ -456,6 +466,7 @@
   "b91894bd5b190c874d98a017f93f5daa515b65d0": {
     "authored": "2026-02-27T19:24:41+00:00",
     "committed": "2026-02-27T19:35:46+00:00",
+    "narHash": "sha256-nC3jXN/OlMVZuH8nXBw8PKuh2lWDQrCn+9fRR9Xsd70=",
     "tree": "48257df4146163651a09fdf1416c6aca0c10f10a",
     "type": "commit"
   },
@@ -510,6 +521,7 @@
   "dbc86fd06e8b0c4517b95d8958a09ccacf9520c9": {
     "authored": "2025-11-10T17:57:32+00:00",
     "committed": "2025-11-10T17:58:58+00:00",
+    "narHash": "sha256-1nNLcS/F0HsGbYf327TLX+ZVI13YcrrhpLqbGVuml2g=",
     "tree": "8d674edc0b7ec3e90fe906a83279b08a6c129026",
     "type": "commit"
   },
@@ -534,12 +546,14 @@
   "ebd1e929285881cb4df02c3459588a2e12b2d8c0": {
     "authored": "2025-12-23T21:35:19+00:00",
     "committed": "2025-12-24T01:06:20+00:00",
+    "narHash": "sha256-spARD5jFliJnh0r8vMeDn8f/1kIJbsL//1ubkR/Y/rY=",
     "tree": "871796e66f96608a0ea92040c9fdbed544dab8ec",
     "type": "commit"
   },
   "f1308997d0420148b1be1c24d63f19d902ae589b": {
     "authored": "2025-09-02T13:21:14-07:00",
     "committed": "2025-09-02T13:53:34-07:00",
+    "narHash": "sha256-zVZKHYXxo5DdAKHJ1TnFYr+iVS26JmHN7gGpnG5Ujjk=",
     "tree": "14a0d5a559035413adaf661b5dbc79903f429ff1",
     "type": "commit"
   },
@@ -558,6 +572,7 @@
   "f44ac759fee12ecb3cc6891e9e739a000f66fd70": {
     "authored": "2025-03-12T13:46:21-07:00",
     "committed": "2025-03-12T13:46:21-07:00",
+    "narHash": "sha256-iLEuru3gaNLcAdH4V8VIv3gjdTGjgb2/Mr5UKOh69N4=",
     "tree": "bbf868ede7653af5529c9fa671962149d9e02427",
     "type": "commit"
   },
