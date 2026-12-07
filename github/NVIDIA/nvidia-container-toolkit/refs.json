@@ -15,7 +15,7 @@
   "refs/heads/backport-1741-to-release-1.19": "921db247818a4829645993c2b7188467a5edabd6",
   "refs/heads/bump-nri-0.12.5": "d6315ba4a0d19b6789d033d063454c36042bf4d3",
   "refs/heads/dependabot/docker/deployments/container/main/busybox-1.38.0-musl": "f42e09f8845d9661d74c4b53e2d100c1bb74f3d2",
-  "refs/heads/dependabot/docker/deployments/container/main/nvidia/distroless/go-v4.2.4": "9be09359f50c6705c5bd2d750b99e9e3ae8e405e",
+  "refs/heads/dependabot/docker/deployments/container/main/nvidia/distroless/go-v4.2.5": "edf722073cbf3989dc742249ab8637808d3f08d3",
   "refs/heads/dependabot/docker/deployments/container/release-1.20/busybox-1.38.0-musl": "c05564e269a248ef500c8854dea7448a71ecddcd",
   "refs/heads/dependabot/docker/deployments/container/release-1.20/nvidia/cuda-12.9.2-base-ubuntu20.04": "6530d2362546aeab35b6a4da30367e8f00f22e3a",
   "refs/heads/dependabot/docker/deployments/container/release-1.20/nvidia/distroless/go-v4.2.5": "d73cdfc7e425a4c151990f8a1b17a57d2e087946",
