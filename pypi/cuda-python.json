@@ -2378,5 +2378,12 @@
     "uploaded": "2026-11-05T12:17:47Z",
     "url": "https://files.pythonhosted.org/packages/1f/35/b8f202f657a692cbd37bcdb0d95ad21c10df5c71777a6603576b302bb8f1/cuda_python-13.5.0-py3-none-any.whl",
     "yanked": false
+  },
+  "cuda_python-13.5.1-py3-none-any.whl": {
+    "sha256": "daa778797f40ecaf4a311dabbf989bceb3e11a2da656ef99f4e857c4d636d9fa",
+    "size": 7595,
+    "uploaded": "2026-12-08T01:42:25Z",
+    "url": "https://files.pythonhosted.org/packages/6d/95/ccafaacb611941b32e0d8fbf28fae2ad3802b19f947c9548a13cc313b5a0/cuda_python-13.5.1-py3-none-any.whl",
+    "yanked": false
   }
 }
