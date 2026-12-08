@@ -1,14 +1,18 @@
 # Provenance
 
-374 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
+376 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 192 |  |
+| pass | 193 |  |
 | fail | 141 | 141 |
-| unverified | 24 | 24 |
+| unverified | 25 | 24 |
 | no-repo | 14 |  |
 | no-tag | 3 | 3 |
+
+## Failing the run
+
+- pypi/cuda-python 13.5.1: unverified
 
 ## Acknowledgments
 
@@ -95,7 +99,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/cuda-bindings/) · [NVIDIA/cuda-python](https://github.com/NVIDIA/cuda-python)
 
-- pass: 12.9.5, 12.9.6, 12.9.7, 12.9.8, 12.9.9, 12.9.10, 12.9.11, 13.0.0, 13.0.1, 13.0.2, 13.0.3, 13.1.0, 13.1.1, 13.2.0, 13.3.0, 13.3.1, 13.4.1, 13.4.2, 13.4.3, 13.4.4, 13.5.0
+- pass: 12.9.5, 12.9.6, 12.9.7, 12.9.8, 12.9.9, 12.9.10, 12.9.11, 13.0.0, 13.0.1, 13.0.2, 13.0.3, 13.1.0, 13.1.1, 13.2.0, 13.3.0, 13.3.1, 13.4.1, 13.4.2, 13.4.3, 13.4.4, 13.5.0, 13.5.1
 - no findings
 
 ### cuda-cccl
@@ -136,7 +140,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/cuda-python/) · [NVIDIA/cuda-python](https://github.com/NVIDIA/cuda-python)
 
-- with findings: 12.9.5, 12.9.6, 12.9.7, 12.9.10, 12.9.11, 13.0.0, 13.0.1, 13.0.2, 13.0.3, 13.1.0, 13.1.1, 13.2.0, 13.3.0, 13.3.1, 13.4.1, 13.4.4, 13.5.0
+- with findings: 12.9.5, 12.9.6, 12.9.7, 12.9.10, 12.9.11, 13.0.0, 13.0.1, 13.0.2, 13.0.3, 13.1.0, 13.1.1, 13.2.0, 13.3.0, 13.3.1, 13.4.1, 13.4.4, 13.5.0, 13.5.1
 
 #### 12.9.5: unverified
 
@@ -273,6 +277,14 @@ What `acknowledged.json` accepts, by reason.
 1 artifact(s) indexed, compared with [v13.5.0](https://github.com/NVIDIA/cuda-python/tree/v13.5.0) at [`3429cba9c4`](https://github.com/NVIDIA/cuda-python/commit/3429cba9c4a767f4b042f2eb8301401d3fbe8fe3).
 
 - `cuda_python-13.5.0-py3-none-any.whl`: 1 same (licenses only: nothing built is compared)
+
+#### 13.5.1: unverified
+
+> **Fails the run:** not acknowledged.
+
+1 artifact(s) indexed, compared with [v13.5.1](https://github.com/NVIDIA/cuda-python/tree/v13.5.1) at [`e0ee0ef910`](https://github.com/NVIDIA/cuda-python/commit/e0ee0ef91019adfd4fde9fb59b2ca813b4bf7e24).
+
+- `cuda_python-13.5.1-py3-none-any.whl`: 1 same (licenses only: nothing built is compared)
 
 ### cuda-tile
 
