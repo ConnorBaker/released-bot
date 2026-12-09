@@ -1020,5 +1020,201 @@
     "uploaded": "2026-11-16T23:09:43Z",
     "url": "https://files.pythonhosted.org/packages/42/f5/173d5f82bee03b7b4d66a92a638e9c9d6cff2e93c5e90c38a27790d90870/nvmath_python-1.0.1-cp314-cp314t-manylinux_2_28_x86_64.whl",
     "yanked": false
+  },
+  "nvmath_python-1.1.0-cp311-cp311-manylinux_2_28_aarch64.whl": {
+    "sha256": "49ff184cf1fc43ed721a70e50aa03ab8a9ec16b74c0c68e769dc525af6391f0f",
+    "size": 6046990,
+    "uploaded": "2026-12-09T15:03:11Z",
+    "url": "https://files.pythonhosted.org/packages/1a/da/d286770fb603ff975ce0d3670000b4b7f2817087b7a1c7b32f2dd775b8ab/nvmath_python-1.1.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl": {
+    "sha256": "6e3d034df2980279c763c253a882aab532fca8a149857d9186db953f08c15ba8",
+    "size": 6398382,
+    "uploaded": "2026-12-09T15:03:34Z",
+    "url": "https://files.pythonhosted.org/packages/49/d3/0dc3f9a1c767787574485990eb4b6629a5b8af9cda1a477cf8b846dd3db1/nvmath_python-1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp311-cp311-win_amd64.whl": {
+    "sha256": "22027f494df8f15b92213e168a232071f834dfd2791ed3269621265d9d81b5c9",
+    "size": 4917942,
+    "uploaded": "2026-12-09T15:03:54Z",
+    "url": "https://files.pythonhosted.org/packages/50/36/e45d7447f3b91c0275738cca45c9d3ced179d311a441d27b8d95536fb81c/nvmath_python-1.1.0-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp311-cp311-win_arm64.whl": {
+    "sha256": "36148598120516e29be23d9bf8f32f555ef1f35fe736211be877ec93c60f4b16",
+    "size": 4121549,
+    "uploaded": "2026-12-09T15:04:51Z",
+    "url": "https://files.pythonhosted.org/packages/08/84/52458991d54401c0c300746f04cc16f667f37c092e26ec4100e6487d52da/nvmath_python-1.1.0-cp311-cp311-win_arm64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp312-cp312-manylinux_2_28_aarch64.whl": {
+    "sha256": "1dbd67318cf2865257b1c598c6f0137a52fcc898b447a5e4ddd55538a905f1d0",
+    "size": 5826401,
+    "uploaded": "2026-12-09T15:05:09Z",
+    "url": "https://files.pythonhosted.org/packages/5f/76/d8dbd1eda1da26f470c06ca852f171c899c584dffad0b407bc113684f453/nvmath_python-1.1.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "sha256": "253162a8e26fd1a24e9d1342a31d7cf52a8df56a05fcdb230f55e4a1648be9c9",
+    "size": 6156530,
+    "uploaded": "2026-12-09T15:05:34Z",
+    "url": "https://files.pythonhosted.org/packages/3e/9e/1d84dbb2bfd2cb8961c1bfe19eb78aa01d9fa3a20cea1f805dbe38dfcc4f/nvmath_python-1.1.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp312-cp312-win_amd64.whl": {
+    "sha256": "1d1120219eb282c3261dbc40403a3844db6231449225483d99183978590572f5",
+    "size": 4747576,
+    "uploaded": "2026-12-09T15:05:55Z",
+    "url": "https://files.pythonhosted.org/packages/63/0a/169944b127b353c0bbfcf5c394070bffb96f191feb475f2fd7e09187af44/nvmath_python-1.1.0-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp312-cp312-win_arm64.whl": {
+    "sha256": "006c870e80c5815b1c01622ef8f0dbc50d4e9f48901caded00337f8f011a93a3",
+    "size": 4002546,
+    "uploaded": "2026-12-09T15:06:17Z",
+    "url": "https://files.pythonhosted.org/packages/bc/23/f07170f38d2634e2fac58b8612fcf801f64e2c2cb7fe12be4f2c52339f13/nvmath_python-1.1.0-cp312-cp312-win_arm64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp313-cp313-manylinux_2_28_aarch64.whl": {
+    "sha256": "8c1866be8611c6e4676a4f3cbfcc8cd0d586b822907742f6366367872e18aef9",
+    "size": 5831020,
+    "uploaded": "2026-12-09T15:06:39Z",
+    "url": "https://files.pythonhosted.org/packages/fa/12/047de49d72684fdb9f26457bdb55d696dae3a94611a4c0c9aafe54ccdbe6/nvmath_python-1.1.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp313-cp313-manylinux_2_28_x86_64.whl": {
+    "sha256": "11b246afb84aa06561d83e9b82c6293efd664f06de78b625f96ec2930f1d9d18",
+    "size": 6193319,
+    "uploaded": "2026-12-09T15:07:37Z",
+    "url": "https://files.pythonhosted.org/packages/13/38/59d12487228f1c9e8e5711181deff528ec7b300e94fb719032afae5f14da/nvmath_python-1.1.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp313-cp313-win_amd64.whl": {
+    "sha256": "e3493ea9637487188f9ff51e3d940354d6a27c03bc5de47be9f1eebd588e0113",
+    "size": 4727009,
+    "uploaded": "2026-12-09T15:08:08Z",
+    "url": "https://files.pythonhosted.org/packages/72/c0/23fb3d02f8e5b9a1bd03f57ff8b6d9e528d4c4fd76f369e57b2f1c8b04e4/nvmath_python-1.1.0-cp313-cp313-win_amd64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp313-cp313-win_arm64.whl": {
+    "sha256": "4a20b61668f35e057d6f2e3847f25b3d735b6477ade0b9e8e7760c87674e18de",
+    "size": 3985285,
+    "uploaded": "2026-12-09T15:08:24Z",
+    "url": "https://files.pythonhosted.org/packages/0e/e1/57d8f6b68b7cf0dda2d26a4b60e89507f13f5d1fd8f3bf81f57b5f47d21e/nvmath_python-1.1.0-cp313-cp313-win_arm64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp314-cp314-manylinux_2_28_aarch64.whl": {
+    "sha256": "3dcb6265e100b5c226225fd3efcb57cd03fad45cc7e04b6f8acaceb20a1463c7",
+    "size": 5883129,
+    "uploaded": "2026-12-09T15:08:50Z",
+    "url": "https://files.pythonhosted.org/packages/d8/2e/9d86d05f6b0e20a5a190c6211e536451d8f793bcb343324bf36d177c447a/nvmath_python-1.1.0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp314-cp314-manylinux_2_28_x86_64.whl": {
+    "sha256": "0edbfb80fa045202de431f79a1e9808d6b43c855d9a2eab01af34384c3f27075",
+    "size": 6221204,
+    "uploaded": "2026-12-09T15:09:10Z",
+    "url": "https://files.pythonhosted.org/packages/23/89/91fadc04aa06a84124232922b9463db999c8471f081cc872f9e9b5b16aca/nvmath_python-1.1.0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp314-cp314-win_amd64.whl": {
+    "sha256": "ddd1fca98d3bf8fbb46452e9407ecc774005f2dbe34230060fb79b4a5f41a4b4",
+    "size": 4859897,
+    "uploaded": "2026-12-09T15:09:35Z",
+    "url": "https://files.pythonhosted.org/packages/46/8c/817a17b59d02c4d01064127412db17bfdc2a78b8c2b6fd263813e7048d0c/nvmath_python-1.1.0-cp314-cp314-win_amd64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp314-cp314-win_arm64.whl": {
+    "sha256": "dcc30b6c40331daa372629550537f1da14eec776da8f45e37d2a3467f7ebaa9d",
+    "size": 4080661,
+    "uploaded": "2026-12-09T15:09:56Z",
+    "url": "https://files.pythonhosted.org/packages/75/04/7d6e4178cb316c70bc1cbed11ab144e1577489ec05886e06a1aa9cda342a/nvmath_python-1.1.0-cp314-cp314-win_arm64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp314-cp314t-manylinux_2_28_aarch64.whl": {
+    "sha256": "adf4ad276917cdf98002043e814eb7adbe7af470294194ec9bfc2fddab4a9e62",
+    "size": 5835248,
+    "uploaded": "2026-12-09T15:10:17Z",
+    "url": "https://files.pythonhosted.org/packages/26/d6/568ec50027a00450c2fb06ea1339b4901bad6aa6defc4a9a3958d62acfd9/nvmath_python-1.1.0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp314-cp314t-manylinux_2_28_x86_64.whl": {
+    "sha256": "8a14980d6c826288cb9348fd07f920ad8b4f136b89a1ac2f0e4e94c6d972fd4f",
+    "size": 6124145,
+    "uploaded": "2026-12-09T15:11:31Z",
+    "url": "https://files.pythonhosted.org/packages/10/09/ebda124b2c83305581bcb7af062ca7f4e1d75edd138cc012e0c6b983c9dd/nvmath_python-1.1.0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp314-cp314t-win_amd64.whl": {
+    "sha256": "82fe63617cd093c8933eab60764d9d14103f9af66bb59b1215da35e792d42771",
+    "size": 5544871,
+    "uploaded": "2026-12-09T15:11:56Z",
+    "url": "https://files.pythonhosted.org/packages/bf/05/3f50d66fbb485a1d5aa08f4f79a08f20bd03f4531cde09ec283d004a0e8f/nvmath_python-1.1.0-cp314-cp314t-win_amd64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp314-cp314t-win_arm64.whl": {
+    "sha256": "b220d3d06d9946ad7e997b2ffb82d039f2eb747872418aecc4da39398a21704c",
+    "size": 4346195,
+    "uploaded": "2026-12-09T15:12:16Z",
+    "url": "https://files.pythonhosted.org/packages/6d/a1/9b0a93cfff03a85c3e86f2e543f992f96483b339fadc8a81a45c7d4423e6/nvmath_python-1.1.0-cp314-cp314t-win_arm64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp315-cp315-manylinux_2_28_aarch64.whl": {
+    "sha256": "e8e1641a7b5566ae2809f946a6cee1ea42b269d99e178a26d17ac29cc4c48611",
+    "size": 5886921,
+    "uploaded": "2026-12-09T15:12:42Z",
+    "url": "https://files.pythonhosted.org/packages/da/ab/736cefa0ca8e0eff41c9773db805cae4cdedb6bce32d532b6ed17ae17473/nvmath_python-1.1.0-cp315-cp315-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp315-cp315-manylinux_2_28_x86_64.whl": {
+    "sha256": "09cbab6a0041c2fbf99d3fe72504145db474e0dfe660c16902a4bba3ed1450f8",
+    "size": 6199482,
+    "uploaded": "2026-12-09T15:12:59Z",
+    "url": "https://files.pythonhosted.org/packages/44/59/b5e80c94d9f24c74fd81570a0e85576231f06494b75cd04ab7f59dafab2f/nvmath_python-1.1.0-cp315-cp315-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp315-cp315-win_amd64.whl": {
+    "sha256": "cec0fe8921e712c1129317e32b776c2c6affc1353fdec26691d9a9c967e41405",
+    "size": 4860107,
+    "uploaded": "2026-12-09T15:13:24Z",
+    "url": "https://files.pythonhosted.org/packages/ff/cb/ab3e17faa87dd8f3f4c60c695357bea7f72d85833950d10e1baf1928f45e/nvmath_python-1.1.0-cp315-cp315-win_amd64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp315-cp315-win_arm64.whl": {
+    "sha256": "a2642a2cd29edc3ff2a9b15c8fe89858ebfad9cdc9bb09abab170963ae9fd682",
+    "size": 4079194,
+    "uploaded": "2026-12-09T15:13:47Z",
+    "url": "https://files.pythonhosted.org/packages/f8/16/00e469337e9c88528f7e9e1ffd7d9f3845e9f1d0b88412db2ba11de678d7/nvmath_python-1.1.0-cp315-cp315-win_arm64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp315-cp315t-manylinux_2_28_aarch64.whl": {
+    "sha256": "50b135c5a991b837fe8d9c525314485dc58f9d72a24865fc801db78941796c78",
+    "size": 5812459,
+    "uploaded": "2026-12-09T15:14:09Z",
+    "url": "https://files.pythonhosted.org/packages/dd/44/1dfe770021ac780f642985e467f98d2a9db618e7c87844ff1cb5e8ce44a3/nvmath_python-1.1.0-cp315-cp315t-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp315-cp315t-manylinux_2_28_x86_64.whl": {
+    "sha256": "cdca63fdee2c11910ccccef3f794248ec5b79867b92538270c2cb029f9136e8c",
+    "size": 6071171,
+    "uploaded": "2026-12-09T15:14:29Z",
+    "url": "https://files.pythonhosted.org/packages/73/6b/653def3d24183b0168f843d8479015e36aa380fe5772b09de3aa0d16f485/nvmath_python-1.1.0-cp315-cp315t-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp315-cp315t-win_amd64.whl": {
+    "sha256": "c887b20879d8e429c3ef76255014637d6ce4c13185b64f2bb2a0b20b75145b00",
+    "size": 5508880,
+    "uploaded": "2026-12-09T15:14:51Z",
+    "url": "https://files.pythonhosted.org/packages/6d/1e/5c2e5dade0e144c730db567323b256f8c1e23e91951cec1d7bb042c6a36c/nvmath_python-1.1.0-cp315-cp315t-win_amd64.whl",
+    "yanked": false
+  },
+  "nvmath_python-1.1.0-cp315-cp315t-win_arm64.whl": {
+    "sha256": "18580caa81a6c1ef5e88c5f29cde4a6f5d7b007beddd1c2f0555fc01cf205398",
+    "size": 4322093,
+    "uploaded": "2026-12-09T15:15:15Z",
+    "url": "https://files.pythonhosted.org/packages/2d/db/4dd43aa1cd7e283c266bef9ec32df084e94e7208bfa288231382ffa899e2/nvmath_python-1.1.0-cp315-cp315t-win_arm64.whl",
+    "yanked": false
   }
 }
