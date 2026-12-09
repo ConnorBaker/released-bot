@@ -1,6 +1,6 @@
 # Provenance
 
-376 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
+377 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
@@ -8,11 +8,12 @@
 | fail | 141 | 141 |
 | unverified | 25 | 24 |
 | no-repo | 14 |  |
-| no-tag | 3 | 3 |
+| no-tag | 4 | 3 |
 
 ## Failing the run
 
 - pypi/cuda-python 13.5.1: unverified
+- pypi/nvmath-python 1.1.0: no-tag
 
 ## Acknowledgments
 
@@ -1453,7 +1454,7 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/nvmath-python/) · [NVIDIA/nvmath-python](https://github.com/NVIDIA/nvmath-python)
 
 - pass: 1.0.0, 1.0.1
-- with findings: 0.8.0, 0.9.0
+- with findings: 0.8.0, 0.9.0, 1.1.0
 
 #### 0.8.0: fail
 
@@ -1474,6 +1475,14 @@ What `acknowledged.json` accepts, by reason.
 
 - 5 artifacts: 252 same, 6 not in tag
   - not in tag: `nvmath/sparse/ust/semiring_ops.py`, `nvmath/sparse/ust/tensor_drawer.py`, `nvmath/sparse/ust/tensor_emitter.py`, `nvmath/sparse/ust/tensor_jit.py`, `nvmath/sparse/ust/tensor_kernel.py`, and 1 more
+
+#### 1.1.0: no-tag
+
+> **Fails the run:** not acknowledged.
+
+28 artifact(s) indexed; no tag: v1.1.0.
+
+- the artifacts agree on 324 shared file(s)
 
 ### sphinx-llm
 
