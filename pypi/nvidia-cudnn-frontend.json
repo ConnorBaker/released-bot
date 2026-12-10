@@ -4297,6 +4297,174 @@
     "url": "https://files.pythonhosted.org/packages/43/1b/85a449ab1eb1d8fde54fbc69a71bab05f844e37ce2d7158264d15956eb34/nvidia_cudnn_frontend-1.34.0-cp315-cp315-win_arm64.whl",
     "yanked": false
   },
+  "nvidia_cudnn_frontend-1.35.0-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "d36eb7a82a71736504ec28f5e928c71d5ae9fd3954a599b770f73d5ec8b3fa7f",
+    "size": 30013160,
+    "uploaded": "2026-12-10T01:12:09Z",
+    "url": "https://files.pythonhosted.org/packages/4e/09/6961eb5ed970b1d13e9bec9ea4ac49f90710efc65963ab4258165261e688/nvidia_cudnn_frontend-1.35.0-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "8ae0687636762378cf1043c92636a6bec93074d4ed32dabe53f4ab1129c5a88e",
+    "size": 30209084,
+    "uploaded": "2026-12-10T01:12:33Z",
+    "url": "https://files.pythonhosted.org/packages/73/aa/48005ee038383cc52d23bc835c48c02be1895adbab2f835aa92e1234eec6/nvidia_cudnn_frontend-1.35.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp310-cp310-win_amd64.whl": {
+    "sha256": "52695a678656bd21edece22260a60d57d9772d065a55e0bed85ccdf16a080b0f",
+    "size": 29912590,
+    "uploaded": "2026-12-10T01:13:13Z",
+    "url": "https://files.pythonhosted.org/packages/9f/5b/3ca4ec00d6a7d92d6df61ba22ee3aff9dcca2faa5aa2d69facb9e704b346/nvidia_cudnn_frontend-1.35.0-cp310-cp310-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "329c1e53b31547eeebc03f36c4e2cd64eb6056d7a27e0d8ee9db7cf82a522e1a",
+    "size": 30013238,
+    "uploaded": "2026-12-10T01:13:47Z",
+    "url": "https://files.pythonhosted.org/packages/df/2c/c5d429ed986486cb4fb2be056d100f42540d3c61ea3000bf92148498e7d8/nvidia_cudnn_frontend-1.35.0-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "a613d8cf3bc9bfc675474da5d7dd9081b21409ddc1d211163a82948ad6eb7c02",
+    "size": 30209227,
+    "uploaded": "2026-12-10T01:14:09Z",
+    "url": "https://files.pythonhosted.org/packages/52/f6/9ae367a0a81e053c35ec1ef49f5eb1de1faf46591320130e1993c66a88a2/nvidia_cudnn_frontend-1.35.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp311-cp311-win_amd64.whl": {
+    "sha256": "1fcbc7a2d49b5897733e45aca4e7bbfd518787aaa2f563c2be28ab539d12b39d",
+    "size": 29913492,
+    "uploaded": "2026-12-10T01:14:30Z",
+    "url": "https://files.pythonhosted.org/packages/49/8d/bc02c17eb6f22ddf82a3d99c54657149095a58d58464f233e682e94e6e4a/nvidia_cudnn_frontend-1.35.0-cp311-cp311-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp311-cp311-win_arm64.whl": {
+    "sha256": "f30b0cfa5e9b68492e413255fc857ad86b3f7993cd9b4b171e8f928cd9cfc97b",
+    "size": 29957334,
+    "uploaded": "2026-12-10T01:14:54Z",
+    "url": "https://files.pythonhosted.org/packages/07/6c/d6cee0c42252885f7807195f3ff8f3a79e8c30b38f2ec4b47cd6f44ef55a/nvidia_cudnn_frontend-1.35.0-cp311-cp311-win_arm64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "51efbf040a66bdb08fe14c0fae19ac3ebd04d3b8f4fdd86acf0b818c1ad0a227",
+    "size": 30007659,
+    "uploaded": "2026-12-10T01:15:15Z",
+    "url": "https://files.pythonhosted.org/packages/88/5f/e2881c7decac4ce9e9d2505db86247ec1e3be65a1653bdd46b6fe8585089/nvidia_cudnn_frontend-1.35.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "eed03fe9550ea4dd8b6413c6b412b22a9ec4a4c4f9cd5aacccd7626b34e12318",
+    "size": 30209542,
+    "uploaded": "2026-12-10T01:15:37Z",
+    "url": "https://files.pythonhosted.org/packages/aa/b2/37e28bcca23475d7da633530701d577ed764ade5036f03bcabecaf820ff7/nvidia_cudnn_frontend-1.35.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp312-cp312-win_amd64.whl": {
+    "sha256": "4f42cb60889b9d021c01e2247adb91dfaac1b566a162bd0635117b35eb8aba6b",
+    "size": 29913864,
+    "uploaded": "2026-12-10T01:15:59Z",
+    "url": "https://files.pythonhosted.org/packages/09/26/8f4534c5a2c7bb7dea0fb4cb4f9dc5c625318ff9e77bdfc9242deed18296/nvidia_cudnn_frontend-1.35.0-cp312-cp312-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp312-cp312-win_arm64.whl": {
+    "sha256": "9ab819f1b3852e79ad57226b47799bc26e4088a192c6ced4d72b923aed94852b",
+    "size": 29957010,
+    "uploaded": "2026-12-10T01:16:21Z",
+    "url": "https://files.pythonhosted.org/packages/bc/a8/5d0a3ff0303ce46834074e4fcacb1392855dc45906215a3fae0c75a50895/nvidia_cudnn_frontend-1.35.0-cp312-cp312-win_arm64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "9bc4d547ad5adb1d5485fc9127a83ac62c28cfa422fc89e0655577d4a108ec9e",
+    "size": 30007455,
+    "uploaded": "2026-12-10T01:16:45Z",
+    "url": "https://files.pythonhosted.org/packages/a3/2d/59954f61a27e79a7447893bc2f4c2e1eb789aac26b00fa3400a5e8b2cb13/nvidia_cudnn_frontend-1.35.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "d9f278a4fabbfc210da51b6dd2f032d46e8d66b53495e6189cfa13d64bc493be",
+    "size": 30209618,
+    "uploaded": "2026-12-10T01:17:04Z",
+    "url": "https://files.pythonhosted.org/packages/0e/9d/9a76f814811b4d24eaa68c7f8ded535e416fd1ee12811b80d3d1da0501f9/nvidia_cudnn_frontend-1.35.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp313-cp313-win_amd64.whl": {
+    "sha256": "b4bfc43d0e7816305c3223ed5111ea90c8615bf799f8080f24f018d6ae58cb1c",
+    "size": 29913907,
+    "uploaded": "2026-12-10T01:17:30Z",
+    "url": "https://files.pythonhosted.org/packages/11/5e/2960f166a5a5e83b9a59a0e2862e5ea6b172be37fb694cd4046b8ca5612f/nvidia_cudnn_frontend-1.35.0-cp313-cp313-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp313-cp313-win_arm64.whl": {
+    "sha256": "3b0536b77bcd6ef55c1257940d869cc4aea6070688e2e845b459869aba34cf7f",
+    "size": 29957150,
+    "uploaded": "2026-12-10T01:17:49Z",
+    "url": "https://files.pythonhosted.org/packages/20/f9/37e17461a5246dab18360f232a968c77e52741fc255948e04c7aa9b79174/nvidia_cudnn_frontend-1.35.0-cp313-cp313-win_arm64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "74de87f1831818dd13036a867f063f9eb0f13947c4c7dcc79fb5db49b28a9717",
+    "size": 30009471,
+    "uploaded": "2026-12-10T01:18:10Z",
+    "url": "https://files.pythonhosted.org/packages/9d/57/d0e54d9cac215d2e5e32eec0ad95be1595929fd32e7d2f37656313cf5e2c/nvidia_cudnn_frontend-1.35.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "5260341422ae39e24a1e3c7fc752c8533b8b755f0288349473bf18cca1f90f9e",
+    "size": 30210485,
+    "uploaded": "2026-12-10T01:18:36Z",
+    "url": "https://files.pythonhosted.org/packages/2f/cf/1d7df99f7b3c8a043bccd349e8236af88afc48d844a9a7156917d662f760/nvidia_cudnn_frontend-1.35.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp314-cp314-win_amd64.whl": {
+    "sha256": "94085889a00ab6bbdb5ed20ceb23cabbbf4edd4710da584419871585d6728ec2",
+    "size": 29914384,
+    "uploaded": "2026-12-10T01:19:18Z",
+    "url": "https://files.pythonhosted.org/packages/a8/a2/4998b3c7682f21c39899caa9b92c3d2a06535ece54aaaaa2cb087e9279ea/nvidia_cudnn_frontend-1.35.0-cp314-cp314-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp314-cp314-win_arm64.whl": {
+    "sha256": "9df4693a99e0e60759a2063e3e7bec55f8eafc844c737dfe11b5d121ba66b951",
+    "size": 29886886,
+    "uploaded": "2026-12-10T01:19:37Z",
+    "url": "https://files.pythonhosted.org/packages/40/1d/3de7a2f579b5ab09b7ee1ae18aa9af327503913a56f0fd471effa6bdaa6f/nvidia_cudnn_frontend-1.35.0-cp314-cp314-win_arm64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp314-cp314t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "1a3e0223a27787d94f52a9e9216c7f4d4434402a15074b15c137e91a1d28d8d4",
+    "size": 30017197,
+    "uploaded": "2026-12-10T01:20:01Z",
+    "url": "https://files.pythonhosted.org/packages/b4/a1/79f8d8dd0114d6bd4b67a54a4a205522ddd151fa56729c497dc2b7b231ef/nvidia_cudnn_frontend-1.35.0-cp314-cp314t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "23829ba2c35e408499eb5ca103edec5579bcb2adab97833ca52d95c08d4239de",
+    "size": 30212934,
+    "uploaded": "2026-12-10T01:20:22Z",
+    "url": "https://files.pythonhosted.org/packages/fb/07/08f333a1d03f45730d4db3158c7fd9caed7475b17bda091ca8e4c88f831e/nvidia_cudnn_frontend-1.35.0-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp314-cp314t-win_amd64.whl": {
+    "sha256": "7449e9fac7a2cbe7050b751e714336eacde267260bee981e809f22779740ecdf",
+    "size": 29933191,
+    "uploaded": "2026-12-10T01:20:43Z",
+    "url": "https://files.pythonhosted.org/packages/2d/4d/3d3997c60c6f4ec12b25fe7e7f5ac9d7450df7e147aaf7afb552ccc405e1/nvidia_cudnn_frontend-1.35.0-cp314-cp314t-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp314-cp314t-win_arm64.whl": {
+    "sha256": "bc5718c787e827dfd4249e19c872dccce3201808d4def18fb61fba99b2199015",
+    "size": 29899341,
+    "uploaded": "2026-12-10T01:21:07Z",
+    "url": "https://files.pythonhosted.org/packages/0c/f1/fb4858c42af915809d36db3dde7459a937b6dd22e6af7d0c5e466e5f2c54/nvidia_cudnn_frontend-1.35.0-cp314-cp314t-win_arm64.whl",
+    "yanked": false
+  },
+  "nvidia_cudnn_frontend-1.35.0-cp315-cp315-win_arm64.whl": {
+    "sha256": "ce8ce0a683f09d2e149ada0333e095fce027a8cab36733bd9ef6be7df56dd398",
+    "size": 29887070,
+    "uploaded": "2026-12-10T01:22:10Z",
+    "url": "https://files.pythonhosted.org/packages/51/dc/1562650097ca127eff540b6d40b35d796fe7098a9e889e3df82e8e21702b/nvidia_cudnn_frontend-1.35.0-cp315-cp315-win_arm64.whl",
+    "yanked": false
+  },
   "nvidia_cudnn_frontend-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
     "sha256": "fe86f9854176b9dee8dcfb8c6153a151c6bd36a262f0843c747c9c6accf3cede",
     "size": 1070788,

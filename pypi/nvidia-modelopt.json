@@ -1231,6 +1231,27 @@
     "url": "https://files.pythonhosted.org/packages/b1/b9/5888b69f463f2a5246485d2f85a03d138226d849cdd18297f68e717caaac/nvidia_modelopt-0.48.0rc1-py3-none-any.whl",
     "yanked": false
   },
+  "nvidia_modelopt-0.48.1-py3-none-any.whl": {
+    "sha256": "61f42066d70836e1058dc1ec16cc67be18f9e2a128a62bfaf36a6518b6891305",
+    "size": 2653804,
+    "uploaded": "2026-12-09T20:46:21Z",
+    "url": "https://files.pythonhosted.org/packages/cd/46/216c1a7e62233ca6a2be4070e58a0b68456be82a8b3ea805b099cae66dde/nvidia_modelopt-0.48.1-py3-none-any.whl",
+    "yanked": false
+  },
+  "nvidia_modelopt-0.48.1rc0-py3-none-any.whl": {
+    "sha256": "860f51dba9674108232ed25223340fe4c1a307da597a7315ce68e26b7ea14fab",
+    "size": 2653837,
+    "uploaded": "2026-12-09T18:54:17Z",
+    "url": "https://files.pythonhosted.org/packages/d6/77/2f22ba64f66a880707f81881e34d757ee36e27c8716c393ce8fc3738e988/nvidia_modelopt-0.48.1rc0-py3-none-any.whl",
+    "yanked": false
+  },
+  "nvidia_modelopt-0.49.0-py3-none-any.whl": {
+    "sha256": "ef5e6ae7b3cbbe00ecdaf8837fd2adc1664a1755dc7d36b08a6064f5171e6101",
+    "size": 3117442,
+    "uploaded": "2026-12-09T22:21:34Z",
+    "url": "https://files.pythonhosted.org/packages/7b/54/0142a587f2cc15bb63ee5865415a4e7c994dff594c240b9e50406d63778b/nvidia_modelopt-0.49.0-py3-none-any.whl",
+    "yanked": false
+  },
   "nvidia_modelopt-0.49.0rc0-py3-none-any.whl": {
     "sha256": "f9f55094551c812102516089069acae3f19e09f0fcd9c739261de33ab057af4c",
     "size": 3047916,
