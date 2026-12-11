@@ -1,13 +1,13 @@
 # Provenance
 
-380 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
+381 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
 | pass | 197 |  |
 | fail | 141 | 141 |
 | unverified | 25 | 24 |
-| no-repo | 14 |  |
+| no-repo | 15 |  |
 | no-tag | 3 | 3 |
 
 ## Failing the run
@@ -1431,7 +1431,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/nvidia-ml-py/)
 
-- no-repo: 13.580.126, 13.590.44, 13.590.48, 13.595.45, 13.610.43, 13.615.71
+- no-repo: 13.580.126, 13.590.44, 13.590.48, 13.595.45, 13.610.43, 13.615.71, 13.620.70
 - no findings
 
 ### nvidia-modelopt
