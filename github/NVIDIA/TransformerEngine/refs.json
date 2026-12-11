@@ -3,7 +3,7 @@
   "refs/heads/dependabot/pip/docs/examples/te_llama/transformers-5.3.0": "7bf6d67b6c8618184c9ab5b957e26a4c2d402f4e",
   "refs/heads/fix_jax_mhc_oom": "5eee9e99ca144dd943a6ff1166e5ed5b22372ed9",
   "refs/heads/fix_triton_smem_oom": "020ba8c26555833b573337d58ffd435b955b4037",
-  "refs/heads/main": "0d4a663ca3cf97fd2a41ee997b0dcd66960b51b7",
+  "refs/heads/main": "4c138923868095879bb13c942ce58d680b6637b8",
   "refs/heads/pre-commit-ci-update-config": "a4c6c41f62742e4d9d2c3e5b141499abdba35672",
   "refs/heads/prep_release_v3.0": "0f65420f8e4065d8fea18d636244f7f10eb4e1a5",
   "refs/heads/release_v0.1": "996ea169cf42ba887437760d2001b26812ee95bc",
@@ -68,6 +68,7 @@
   "refs/heads/release_v2.7.post0": "c02ce2328df75c460fbd76afee0591b9cdde2ce1",
   "refs/heads/release_v2.8": "40c69e751a47ec87786283e125c5eb264101270f",
   "refs/heads/release_v2.9": "70f536662ae10a62a54f4ed1ba92e3314c5cfd69",
+  "refs/heads/release_v3.0.0": "e752e77531379038e52e4f0e86de0cfaba77a079",
   "refs/heads/revert-3004-expand_wheel_builds": "d638d4164bf70905dba056fca74c55b628a9c9de",
   "refs/heads/stable": "9165605edc9248029b3aaadc51a41e02c7b6f6f5",
   "refs/heads/te1_blackwell_ea": "98aa27adfb2be7361c450428bcf38e699e9f8e10",
@@ -205,5 +206,7 @@
   "refs/tags/v2.6": "c90a720765bc01ebb5ba1f70a7ce2d16b2e46d77",
   "refs/tags/v2.7": "fedd9ddc739a4f28b2ee705df5577d20d33400ec",
   "refs/tags/v2.8": "40c69e751a47ec87786283e125c5eb264101270f",
-  "refs/tags/v2.9": "70f536662ae10a62a54f4ed1ba92e3314c5cfd69"
+  "refs/tags/v2.9": "70f536662ae10a62a54f4ed1ba92e3314c5cfd69",
+  "refs/tags/v3.0.0-rc.1": "8bf2100314925bd2906c0d9ca18775df6259b371",
+  "refs/tags/v3.0.0-rc.1^{}": "e752e77531379038e52e4f0e86de0cfaba77a079"
 }
