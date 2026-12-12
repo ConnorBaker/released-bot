@@ -1,18 +1,20 @@
 # Provenance
 
-381 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
+383 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
 | pass | 197 |  |
-| fail | 141 | 141 |
+| fail | 142 | 141 |
 | unverified | 25 | 24 |
 | no-repo | 15 |  |
-| no-tag | 3 | 3 |
+| no-tag | 4 | 3 |
 
 ## Failing the run
 
 - pypi/cuda-python 13.5.1: unverified
+- pypi/nvidia-cudnn-frontend 1.35.1: no-tag
+- pypi/warp-lang 1.20.1: fail
 
 ## Acknowledgments
 
@@ -961,7 +963,7 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/nvidia-cudnn-frontend/) · [NVIDIA/cudnn-frontend](https://github.com/NVIDIA/cudnn-frontend)
 
 - pass: 1.28.0, 1.29.0, 1.31.0, 1.32.0, 1.32.3, 1.33.0, 1.34.0, 1.35.0
-- with findings: 1.29.1, 1.30.0, 1.32.1, 1.32.2
+- with findings: 1.29.1, 1.30.0, 1.32.1, 1.32.2, 1.35.1
 
 #### 1.29.1: no-tag
 
@@ -1003,6 +1005,14 @@ What `acknowledged.json` accepts, by reason.
   - not in tag: `cudnn/deepseek_sparse_attention/indexer_backward/indexer_backward_v2_sm100.py`, `cudnn/linear_attention/frost/common/steep_scratch.py`, `cudnn/moe_ep/_megamoe_backend/cutedsl_src/dgrad_config.py`, `cudnn/sdpa/bwd/kernels/sm80/staged_copy.py`, `cudnn/sdpa/bwd/staged_sm80.py`, and 7 more
   - missing: `python/cudnn/QSA/_metadata_fast.py`, `python/cudnn/QSA/kernels/_fprop_n64_ops.py`, `python/cudnn/QSA/kernels/fprop_n64_sm107.py`, `python/cudnn/block_sparse_attention/_kpage_api.py`, `python/cudnn/block_sparse_attention/csrc/bwd/sm100_blk128/bsa_bwd_sm100_kpage.py`, and 90 more
 - release problem: v1.32.2 declares 1.33.0 in python/cudnn/__init__.py
+
+#### 1.35.1: no-tag
+
+> **Fails the run:** not acknowledged.
+
+24 artifact(s) indexed; no tag: v1.35.1.
+
+- the artifacts agree on 3761 shared file(s)
 
 ### nvidia-cutlass
 
@@ -1829,7 +1839,7 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/warp-lang/) · [NVIDIA/warp](https://github.com/NVIDIA/warp)
 
 - pass: 1.13.0, 1.14.0, 1.15.0, 1.16.0, 1.17.0, 1.18.0
-- with findings: 1.10.1, 1.11.0, 1.11.1, 1.12.0, 1.12.1, 1.19.0, 1.20.0
+- with findings: 1.10.1, 1.11.0, 1.11.1, 1.12.0, 1.12.1, 1.19.0, 1.20.0, 1.20.1
 
 #### 1.10.1: fail
 
@@ -1897,6 +1907,17 @@ What `acknowledged.json` accepts, by reason.
   - differ: `warp/config.py`
 - artifacts disagree:
   - on: `warp/config.py: warp_lang-1.20.0-py3-none-macosx_11_0_arm64.whl and warp_lang-1.20.0-py3-none-win_arm64.whl differ`
+
+#### 1.20.1: fail
+
+> **Fails the run:** not acknowledged.
+
+5 artifact(s) indexed, compared with [v1.20.1](https://github.com/NVIDIA/warp/tree/v1.20.1) at [`74026ae841`](https://github.com/NVIDIA/warp/commit/74026ae841bef9dd2d33328078cd34da60c8ec2a).
+
+- `warp_lang-1.20.1-py3-none-win_arm64.whl`: 675 same, 1 differ
+  - differ: `warp/config.py`
+- artifacts disagree:
+  - on: `warp/config.py: warp_lang-1.20.1-py3-none-macosx_11_0_arm64.whl and warp_lang-1.20.1-py3-none-win_arm64.whl differ`
 
 ### warp-nn
 
