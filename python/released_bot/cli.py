@@ -52,6 +52,8 @@ def _summary(source_id: str, r: verify.VersionResult) -> str:
             f", {len(r.problems)} release problem(s)" if r.problems else ""
         )
     note = f" (acknowledged: {r.acknowledged})" if r.acknowledged else ""
+    if r.known_behavior and not r.acknowledged:
+        note = f" (known behavior: {r.known_behavior})"
     lines = [
         f"{source_id} {r.version} [{r.tag} {r.commit[:10] if r.commit else '-'}]: {r.verdict.upper()} {counts}{note}"
     ]

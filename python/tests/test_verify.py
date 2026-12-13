@@ -133,6 +133,88 @@ def test_an_artifact_with_nothing_to_compare_but_its_license_is_unverified(
     assert r.verdict == "unverified" and (r.artifacts[0].same, r.artifacts[0].licenses) == (same, same)
 
 
+@pytest.mark.parametrize("extra", [False, True])
+def test_license_only_wheel_is_non_blocking_only_with_packaging_metadata(tmp_path: Path, extra: bool) -> None:
+    up = tagged(tmp_path / "up", {"LICENSE": "terms\n"})
+    files = {"pkg-1.0.dist-info/licenses/LICENSE": b"terms\n", "pkg-1.0.dist-info/METADATA": b"Version: 1.0\n"}
+    if extra:
+        files["pkg/_c.so"] = b"\x7fELF"
+    root, source, repo = published(tmp_path, up, {WHEEL: files})
+    [result] = verified(root, source.model_copy(update={"known_behavior": "license-only-wheel"}), repo)
+    assert result.verdict == "unverified" and result.findings is not None
+    assert verify.fails(result) is extra
+
+
+@pytest.mark.parametrize("extra", [False, True])
+def test_warp_stamp_is_non_blocking_only_when_the_config_matches_byte_for_byte(tmp_path: Path, extra: bool) -> None:
+    config = "_git_commit_hash: str | None = None\n"
+    up = tagged(tmp_path / "up", {"warp/config.py": config, "warp/a.py": "a\n"})
+    stamp = config.replace("= None", f'= "{up.rev("v1.0")}"').encode()
+    if extra:
+        stamp += b"other_change = True\n"
+    root, source, repo = published(
+        tmp_path,
+        up,
+        {
+            WHEEL: {"warp/config.py": config.encode(), "warp/a.py": b"a\n"},
+            "pkg-1.0-py3-none-win_arm64.whl": {"warp/config.py": stamp, "warp/a.py": b"a\n"},
+        },
+    )
+    verified(root, source, repo)  # the next observation must backfill config.py for this recorded tree
+    [result] = verified(root, source.model_copy(update={"known_behavior": "warp-commit-stamp"}), repo)
+    assert result.verdict == "fail" and result.findings is not None and result.disagreements
+    assert verify.fails(result) is extra
+
+
+@pytest.mark.parametrize("extra", [False, True])
+@pytest.mark.parametrize(
+    ("behavior", "tag_path", "wheel_path", "tagged_content", "wheel_content", "pattern"),
+    [
+        ("cuda-tile-version", "src/cuda/tile/VERSION", "cuda/tile/VERSION", "9.9.99\n", "1.0.1", r"\A\s*(\S+)\s*\Z"),
+        (
+            "earth2studio-version",
+            "earth2studio/__init__.py",
+            "earth2studio/__init__.py",
+            '__version__ = "1.0.1rc0"\n',
+            '__version__ = "1.0.1"\n',
+            r'^__version__ = "([^"]+)"',
+        ),
+        (
+            "nemo-relay-patch-version",
+            "Cargo.toml",
+            "Cargo.toml",
+            '[workspace.package]\nversion = "1.0.0"\n',
+            '[workspace.package]\nversion = "1.0.0"\n',
+            r'^\[workspace\.package\]\nversion = "([^"]+)"',
+        ),
+    ],
+)
+def test_version_stamping_accepts_only_the_known_difference(
+    tmp_path: Path,
+    extra: bool,
+    behavior: str,
+    tag_path: str,
+    wheel_path: str,
+    tagged_content: str,
+    wheel_content: str,
+    pattern: str,
+) -> None:
+    package_path = tag_path.removesuffix(tag_path.rsplit("/", 1)[-1]) + "a.py"
+    wheel_code = wheel_path.removesuffix(wheel_path.rsplit("/", 1)[-1]) + "a.py"
+    up = tagged(tmp_path / "up", {tag_path: tagged_content, package_path: "a\n"}, "v1.0.1")
+    files = {wheel_path: wheel_content.encode(), wheel_code: b"a\n"}
+    if extra:
+        changed = wheel_code if behavior == "nemo-relay-patch-version" else wheel_path
+        files[changed] += b"# other change\n"
+    root, source, repo = published(tmp_path, up, {"pkg-1.0.1-py3-none-any.whl": files})
+    source = source.model_copy(
+        update={"known_behavior": behavior, "version": sources.VersionFile(file=tag_path, pattern=pattern)}
+    )
+    [result] = verified(root, source, repo)
+    assert result.verdict == "fail" and result.findings is not None and result.problems
+    assert verify.fails(result) is extra
+
+
 def test_an_annotated_tag_reports_its_commit(tmp_path: Path, released: Upstream) -> None:
     released.tag("v1.0", released.rev("v1.0"), annotated=True)
     root, source, repo = published(tmp_path, released, {WHEEL: {"pkg/a.py": b"release = True\n"}})

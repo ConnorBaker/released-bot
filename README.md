@@ -1,7 +1,7 @@
 # released-bot
 
 Watches upstream sources and records what they say, as files in git:
-- git repositories: their branches and tags;
+- git repositories: their branches and tags, plus published GitHub releases and uploaded assets for selected repos;
 - NVIDIA's CUDA redistributable manifests;
 - PyPI projects: the files each release publishes.
 
@@ -24,6 +24,7 @@ is derived from these files, by Nix or by the tool, and is not stored, but for o
 | File (on `data`) | What it holds | Key |
 |---|---|---|
 | `github/<o>/<r>/refs.json` | exactly what `git ls-remote --heads --tags` lists: ref → object ID, plus `<tag>^{}` → the peeled object for an annotated tag | ref name (changes) |
+| `github/<o>/<r>/releases.json` | published GitHub releases and their uploaded assets, including the download URL, size and SHA-256 when GitHub supplies it | GitHub release and asset IDs |
 | `github/<o>/<r>/objects.json` | a fact for every object `refs.json` has named: a commit's tree and its author and commit dates; a tag's target and date (a date git holds but a timestamp cannot is null); for a release commit, the narHash fetchzip verifies, and the export-subst files it was taken with (below) | object ID (keys append-only) |
 | `github/<o>/<r>/trees/<commit>` | a release commit's files as a build from a full checkout sees them (submodules included, Git LFS objects resolved), in index format; recorded at first sight for each commit `verify` may read (`verify.release_tags`) | commit ID (never changes) |
 | `github/<o>/<r>/blobs/<oid>` | a blob's content: the targets of those commits' own symlinks, and the file `declared` or `version` reads | blob ID (never changes) |
@@ -54,7 +55,7 @@ flake.
 | `observe [--commit]` | One pass over every source in `sources.json` (see below). Exits non-zero if any source failed. Its summary ends with how long the sources and the trees took, and which source (or redist version) was slowest. |
 | `index [--source ID] [--retry-unavailable] [--dry-run [--json]] [--plan FILE] [--from DIR] [--jobs N] [--commit]` | Builds, with Nix, the index of every artifact that has none and was not found unavailable (`--retry-unavailable`: those too). One `nix build` per artifact, `--jobs` at a time (default 4); each archive is deleted from the store right after its own build, and a line on stderr gives the artifact's size and how long its fetch and its index took. An artifact that cannot be fetched for good gets an `.unavailable` fact instead. `--dry-run --json` prints the plan; `--plan FILE` indexes exactly that plan; `--from DIR` writes the indexes and `.unavailable` facts another data root holds, each validated first. |
 | `diff <rev>:<path> <rev>:<path>` (or two files) | The archives added, removed and changed between two manifests. For a changed archive whose two indexes exist, it also gives the files added, removed and changed inside it. |
-| `verify [--json] [--raw] [--from FILE...] [--acknowledged FILE] [--markdown FILE] [--commit]` | For each PyPI source, checks every file of every version at or above the floor (including versions PyPI no longer lists) against the commit its tag names. It reads the data root alone: no network, no git history. Exits non-zero on a verdict other than `pass` or `no-repo` that `acknowledged.json` does not accept, and on an acknowledgment that no longer applies. `--raw` prints the results as JSON, acknowledges nothing and exits 0; `--from` takes results `--raw` wrote instead of verifying. `--markdown` also writes the report: every version's verdict, and each finding with the files it names, the tag and commit (linked), and the acknowledgment that accepts it. `--commit` writes it to the data root's `PROVENANCE.md` and commits it, if it changed. |
+| `verify [--json] [--raw] [--from FILE...] [--acknowledged FILE] [--markdown FILE] [--commit]` | For each PyPI source, checks every file of every version at or above the floor (including versions PyPI no longer lists) against the commit its tag names. It reads the data root alone: no network, no git history. Findings block the run unless they match a configured known behavior or an exact acknowledgment. Stale acknowledgments also block the run. `--raw` prints the results as JSON, acknowledges nothing and exits 0; `--from` takes results `--raw` wrote instead of verifying. `--markdown` writes the verdicts and findings, along with the files, the tag and commit, and any acknowledgment or known behavior. `--commit` writes it to the data root's `PROVENANCE.md` and commits it, if it changed. |
 | `check` | Validates the data root: the layout, every file's format (each manifest archive entry, each index and tree line, each `.unavailable` fact, each blob against its ID), and that every object `refs.json` names has a fact. |
 
 ## How a pass works
@@ -65,6 +66,9 @@ flake.
   - Fetching by ID means the facts describe exactly the listed objects, however the refs move meanwhile.
   - A release commit (a tag matching `releaseTags`, peeled) with no narHash gets one from
     `nix store prefetch-file --unpack` of its archive, taken with its export-subst files put back (see below).
+  - When `releaseAssetsSince` is set, the public GitHub Releases API also supplies published releases starting on
+    that UTC date. Uploaded archives in supported formats join the index plan when GitHub provides a SHA-256.
+    Other uploads, such as checksum text and package formats the indexer cannot read, are recorded as metadata.
 - **redist:** the versions are those the CDN lists at or above the floor, plus every version already recorded. Any
   manifest that is a JSON object is stored as served; its archive entries are checked where they are used (`index`,
   `check`), so a change in NVIDIA's schema is still recorded.
@@ -155,10 +159,10 @@ NCCL source archives are hashed starting at the 2.25 release series. Starting wi
 
 ## CI
 
-Every action is pinned to a commit. `ci.yml` writes to hestia's cache (the GitHub Actions cache), and so do
-`observe.yml`'s observe and record jobs (the verdicts). Hestia keeps one GC root per branch and system, which a later
-run replaces, so those two run a fork of hestia that keys roots per workflow too (Mic92/hestia#203, until it is
-released): their root does not replace `ci.yml`'s. The index jobs read the cache, read-only.
+Every action is pinned to a commit. `ci.yml` writes to Hestia's cache (the GitHub Actions cache), and so do
+`observe.yml`'s observe and record jobs (the verdicts). They use upstream Hestia with per-workflow GC roots
+([Mic92/hestia#203](https://github.com/Mic92/hestia/pull/203)). Until a release includes the change, observe builds
+the binary from the pinned upstream commit once per run and shares it with record. The index jobs read the cache.
 
 - **`ci.yml`** (pushes to `main`, pull requests, weekly): every flake check, through hestia's matrix. The flake is
   evaluated once, then each check that is not cached yet runs as its own job (GitHub's x86_64 Linux runners for public
@@ -249,7 +253,7 @@ A version's verdict is the first of these that applies:
 | `pass` | every artifact was compared, and everything matches |
 | `no-repo` | no repository configured: the artifacts agree with each other, and the release has no problem |
 
-**Acknowledgments.** Every known and accepted failure is in one file, `acknowledged.json`, grouped by reason:
+**Acknowledgments.** Exact acceptance of a release's findings goes in `acknowledged.json`, grouped by reason:
 `[{"reason": ..., "versions": {"<source id>": {"<version>": "<digest>"}}}]`. The digest covers everything the verdict
 rests on: the files PyPI lists for the version (name and sha256) and which are unindexed, the tag and commit, each
 artifact's failures, the disagreements and the release problems. `verify` prints it under each failing version. An
@@ -257,6 +261,17 @@ acknowledged version is still reported, but doesn't fail the command while its f
 file (indexed or not), a yank, a moved tag or another failure changes the digest, and the version fails again, with
 the old reason shown. So does an acknowledgment of a version that passes or no longer exists, so the file stays
 current.
+
+**Known behavior.** For sources with `known_behavior`, the report retains the verdict and finding while the run can
+succeed. `license-only-wheel` accepts a single wheel consisting of standard packaging metadata and licenses that
+match the tag. `warp-commit-stamp` accepts a Windows ARM64 wheel whose sole mismatch is the tagged commit written
+into `warp/config.py`. The verifier hashes the expected file using the tagged blob recorded by `observe`.
+The version-stamp rules accept only the tagged version mismatch and its expected artifact change.
+`cuda-tile-version` checks that every wheel replaced the `9.9.99` placeholder with the published version.
+`earth2studio-version` checks that each artifact's `__init__.py` changes only the prerelease suffix.
+`nemo-relay-patch-version` accepts a patch release whose tagged Cargo workspace still declares that minor
+release's base version and whose artifacts pass the file comparisons. All rules require a recorded tag tree,
+complete indexes, and no unrelated release problems.
 
 The current report is `PROVENANCE.md` on the `data` branch (`verify --commit`): each version's verdict, and each
 finding with the files it names, the tag and commit, and the acknowledgment that accepts it. It holds no time, so its
@@ -317,23 +332,24 @@ Acknowledged: every finding above, in `acknowledged.json` (148 versions, 32 reas
 
 | Kind | Fields |
 |---|---|
-| `git` | `id` (`github/<o>/<r>`), `url` (https, with no credentials, query or fragment), optional `releaseTags` |
+| `git` | `id` (`github/<o>/<r>`), `url` (https, with no credentials, query or fragment), optional `releaseTags` and `releaseAssetsSince` (the earliest GitHub publication date to observe, in `YYYY-MM-DD` form) |
 | `redist` | `id` (`redist/nvidia/<product>`), `product`, `floor` (versions below it are not discovered) |
 | `pypi` | `id` (`pypi/<project>`), `project`, `floor`, and optionally: `repo` (a git source's `id`) with either `tag` (and optionally `version`) or `declared`; `generated`, `varies` and `unshipped` (globs; see Provenance); `group` (projects one release is split across, sharing `repo` and `tag`); `prereleases` (default false: a, b, rc and dev versions are not indexed or verified) |
 
 - **`tag`:** the tags a version may have, tried in order (`["v{version}", "v{short}"]`). `{short}` drops one trailing
-  `.0`, as Transformer Engine's and cutlass's tags do.
+  `.0`, as Transformer Engine's and cutlass's tags do. `{padded}` pads the minor and patch components to two digits,
+  as in RAPIDS tags. `{base}` drops the fourth numeric component, as in nvImageCodec's wheel versions.
 - **`declared`:** `{"tags": <regex>, "file": <path>, "pattern": <regex with one group>}`. The release tags are those
   matching `tags` whose `file` declares the version.
 - **`version`:** `{"file": <path>, "pattern": <regex with one group>}`, with `tag`: the file the tag's tree declares
   the version in, which must be the version. Left out where the version comes from git or the build (setuptools-scm's
   `_version.py`, which `generated` names instead): the tree declares none.
 
-The PyPI sources are NVIDIA's Python projects that nixpkgs packages (30), plus transformer-engine-cu13 and
-transformer-engine-jax, the rest of the release nixpkgs builds Transformer Engine from. Each floor is the earliest
-release uploaded in the year before 2026-11-28, lowered to the version nixpkgs packages where that is older. cupti-python,
-nvidia-matmul-heuristics and nvidia-ml-py publish no source repository. nvidia-cutlass-operators is found by
-`declared`: its version is the `__version__` cutlass's tree declares in `operators/cutlass/operators/__init__.py`.
+The PyPI sources include NVIDIA's Python projects packaged in nixpkgs, the wheels published alongside them, and
+selected CUDA and RAPIDS libraries. Separate PyPI projects for different CUDA versions each need a source entry.
+Projects without a source tag mapping still have their files recorded and indexed. For nvidia-cutlass-operators,
+`declared` finds the version from the `__version__` cutlass's tree declares in
+`operators/cutlass/operators/__init__.py`.
 
 ## Promises, and where each is held
 
@@ -363,8 +379,8 @@ nvidia-matmul-heuristics and nvidia-ml-py publish no source repository. nvidia-c
   the build step that produces a file, or the packaging rule that leaves it out. They want the owner's review.
   nvidia-resiliency-ext's `attribution/legacy_logsage/**` is excluded by its own `pyproject.toml` and documented as
   source-checkout-only; the shipped code imports it only behind `--enable-legacy-logsage` and handles its absence.
-- **Release assets:** GitHub release assets are not observed yet. Checking uploaded source tarballs against tags needs
-  an authenticated API token.
+- **Release assets:** OpenShell and NVIDIA Container Toolkit are configured to record uploads from November 2026.
+  The asset indexes record archive contents. The provenance verifier compares PyPI releases to their tags.
 - **Index backlog:** 6,641 artifacts, about 863 GiB. With no window, `observe.yml` builds every missing index, so it
   clears the backlog itself: about 10 runner-hours, about 40 minutes across 16 runners.
 - **Line endings:** files over 64 MiB get no LF-normalized ID.

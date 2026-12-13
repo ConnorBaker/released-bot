@@ -85,6 +85,9 @@ _WINDOWS = re.compile(r"-win[0-9a-z_]*\.whl$")
 LATE = timedelta(days=1)
 # Verdicts that need nothing done: the version holds what its tag holds, or it has no source to hold it against.
 GOOD = ("pass", "no-repo")
+WARP_CONFIG = b"warp/config.py"
+_WARP_COMMIT = re.compile(rb"(?m)^(_git_commit_hash: str \| None = )None(?=\r?$)")
+_METAPACKAGE_METADATA = {b"METADATA", b"RECORD", b"WHEEL", b"top_level.txt"}
 
 
 def unverifiable(path: bytes, wheel: bool) -> bool:
@@ -130,11 +133,14 @@ class VersionResult:
     findings: str | None = None  # of a verdict other than pass or no-repo: the digest an acknowledgment names
     acknowledged: str | None = None  # the reason, when acknowledged.json accepts exactly these findings
     stale_acknowledgment: str | None = None  # the reason, when it accepted other findings, or a good verdict
+    known_behavior: str | None = None
 
 
 def fails(result: VersionResult) -> bool:
     """Whether a version fails the run: findings no acknowledgment accepts, or an acknowledgment of other findings."""
-    return (result.verdict not in GOOD and result.acknowledged is None) or result.stale_acknowledgment is not None
+    return result.stale_acknowledgment is not None or (
+        result.verdict not in GOOD and result.acknowledged is None and result.known_behavior is None
+    )
 
 
 def findings(result: VersionResult, listed: list[tuple[str, str]], unindexed: list[str]) -> str:
@@ -560,15 +566,17 @@ def declared_tags(
     return found, unread
 
 
-def _declares(root: Path, repo: str, tag: str, commit: str, version: str, file: sources.VersionFile) -> list[str]:
-    """The release problem, if any, of a tag whose tree does not declare the version it is the tag of."""
+def _declares(
+    root: Path, repo: str, tag: str, commit: str, version: str, file: sources.VersionFile
+) -> tuple[str | None, list[str]]:
+    """The tagged version and any problem with its declaration."""
     try:
         declared = declaration(root, repo, commit, file)
     except LookupError as unrecorded:
-        return [str(unrecorded)]
+        return None, [str(unrecorded)]
     if declared is None:
-        return [f"{tag} declares no version in {file.file}"]
-    return [] if declared == version else [f"{tag} declares {declared} in {file.file}"]
+        return None, [f"{tag} declares no version in {file.file}"]
+    return declared, [] if declared == version else [f"{tag} declares {declared} in {file.file}"]
 
 
 def _agreement(source: sources.PypiSource, artifacts: Artifacts) -> tuple[list[str], int]:
@@ -610,6 +618,131 @@ def _against(
         for result, reach in pairs:
             _missing(result, tree.files, reach, unshipped, tree.optional | covered)
     return {i: [result for result, _ in pairs] for i, pairs in compared.items()}
+
+
+def _tagged_blob(root: Path, repo: str, entry: indexer.Entry | None) -> bytes | None:
+    if entry is None or entry.mode != indexer.REGULAR:
+        return None
+    blob = facts.blob_path(root, repo, entry.blob)
+    if not blob.is_file():
+        return None
+    original = blob.read_bytes()
+    return original if indexer.blob_id(original) == entry.blob else None
+
+
+def _version_stamp_matches(artifact: ArtifactResult, files: dict[bytes, indexer.Entry], path: str, oid: str) -> bool:
+    entry = files.get(path.encode())
+    return (
+        artifact.differs == [path]
+        and entry is not None
+        and entry.mode == indexer.REGULAR
+        and oid in (entry.blob, entry.lf)
+    )
+
+
+def _known_version_stamp(
+    root: Path,
+    source: sources.PypiSource,
+    result: VersionResult,
+    indexed: dict[str, dict[bytes, indexer.Entry]],
+    tree: Tree,
+    declared: str,
+) -> str | None:
+    """Recognize only the tagged version mismatch and the exact artifact rewrite, where applicable."""
+    if (
+        not result.artifacts
+        or result.disagreements
+        or any(a.not_in_tag or a.missing or a.same == a.licenses for a in result.artifacts)
+    ):
+        return None
+    if source.known_behavior == "nemo-relay-patch-version":
+        patch_release = re.fullmatch(r"(\d+\.\d+)\.[1-9]\d*", result.version)
+        if patch_release and declared == patch_release[1] + ".0" and not any(a.differs for a in result.artifacts):
+            return "The tagged Cargo workspace declares the base minor version for this patch release."
+    if source.known_behavior == "cuda-tile-version" and declared == "9.9.99":
+        oid = indexer.blob_id(result.version.encode())
+        if all(
+            a.name.endswith(".whl") and _version_stamp_matches(a, indexed[a.name], "cuda/tile/VERSION", oid)
+            for a in result.artifacts
+        ):
+            return "Each wheel replaces the tagged VERSION placeholder with the published version."
+    if source.known_behavior == "earth2studio-version" and re.fullmatch(
+        re.escape(result.version) + r"(?:a|b|rc)\d+", declared
+    ):
+        assert source.repo is not None and source.version is not None
+        path = source.version.file
+        original = _tagged_blob(root, source.repo, tree.files.get(path.encode()))
+        if original is None:
+            return None
+        match = re.search(source.version.pattern.encode(), original, re.MULTILINE)
+        if match is None or match[1] != declared.encode():
+            return None
+        expected = original[: match.start(1)] + result.version.encode() + original[match.end(1) :]
+        oid = indexer.blob_id(expected)
+        if all(
+            _version_stamp_matches(
+                a,
+                indexed[a.name],
+                f"{a.name.removesuffix('.tar.gz')}/{path}" if a.name.endswith(".tar.gz") else path,
+                oid,
+            )
+            for a in result.artifacts
+        ):
+            return "Each artifact changes only the tagged prerelease version to the published version."
+    return None
+
+
+def _known_behavior(
+    root: Path,
+    source: sources.PypiSource,
+    result: VersionResult,
+    indexed: dict[str, dict[bytes, indexer.Entry]],
+    tree: Tree,
+    commit: str,
+) -> str | None:
+    if source.known_behavior == "license-only-wheel" and result.verdict == "unverified" and len(indexed) == 1:
+        artifact = result.artifacts[0]
+        if (
+            artifact.name.endswith(".whl")
+            and artifact.same == artifact.licenses > 0
+            and all(
+                entry.mode == indexer.REGULAR
+                and (
+                    _LICENSES.fullmatch(path)
+                    or (_WHEEL_METADATA.match(path) and path.split(b"/", 1)[1] in _METAPACKAGE_METADATA)
+                )
+                for path, entry in indexed[artifact.name].items()
+            )
+        ):
+            return "The metapackage wheel contains only packaging metadata and licenses matching the tag."
+        return None
+    if source.known_behavior != "warp-commit-stamp" or result.verdict != "fail":
+        return None
+    changed = [a for a in result.artifacts if a.failures()]
+    if len(changed) != 1:
+        return None
+    (wheel,) = changed
+    if (
+        not wheel.name.endswith("-win_arm64.whl")
+        or wheel.differs != ["warp/config.py"]
+        or wheel.not_in_tag
+        or wheel.missing
+        or any(a.same == a.licenses for a in result.artifacts)
+        or any(not d.startswith("warp/config.py: ") for d in result.disagreements)
+    ):
+        return None
+    tagged = tree.files.get(WARP_CONFIG)
+    stamped = indexed[wheel.name].get(WARP_CONFIG)
+    if stamped is None or stamped.mode != indexer.REGULAR:
+        return None
+    assert source.repo is not None
+    original = _tagged_blob(root, source.repo, tagged)
+    if original is None:
+        return None
+    expected, count = _WARP_COMMIT.subn(lambda m: m[1] + b'"' + commit.encode() + b'"', original)
+    if count == 1 and indexer.blob_id(expected) in (stamped.blob, stamped.lf):
+        return "The Windows ARM64 wheel's warp/config.py differs only by the build stamping the tagged commit."
+    return None
 
 
 def _release(
@@ -669,10 +802,12 @@ def _release(
             _, tag, commit, compared = min(attempts, key=lambda a: a[0])
         for i, source in present.items():
             disagreements, shared = _agreement(source, artifacts[i])
-            problems = release_problems(version, listed[i], files[i]) + unrecorded
+            other_problems = release_problems(version, listed[i], files[i]) + unrecorded
+            declared_version, declaration_problems = None, []
             if lead.version is not None and repo is not None and commit is not None and tag is not None:
-                problems += _declares(root, repo, tag, commit, version, lead.version)
-            problems += [f"not released as {o.project}" for o in members if o.id not in present]
+                declared_version, declaration_problems = _declares(root, repo, tag, commit, version, lead.version)
+            missing_members = [f"not released as {o.project}" for o in members if o.id not in present]
+            problems = other_problems + declaration_problems + missing_members
             r = VersionResult(version, tag, "", commit, tried, compared[i], disagreements, problems, shared)
             r.verdict = next(
                 verdict
@@ -689,6 +824,15 @@ def _release(
             if r.verdict not in GOOD:
                 listed_files = [(n, files[i][n].sha256) for n in listed[i]]
                 r.findings = findings(r, listed_files, [n for n in listed[i] if n not in indexed[i]])
+                if commit is not None and not (other_problems or missing_members) and len(indexed[i]) == len(listed[i]):
+                    selected_tree = trees[commit]
+                    assert selected_tree is not None
+                    if not declaration_problems:
+                        r.known_behavior = _known_behavior(root, source, r, indexed[i], selected_tree, commit)
+                    elif declared_version is not None:
+                        r.known_behavior = _known_version_stamp(
+                            root, source, r, indexed[i], selected_tree, declared_version
+                        )
             results.append((i, r))
     return results
 

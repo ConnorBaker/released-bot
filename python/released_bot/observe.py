@@ -2,7 +2,8 @@
 
 What a pass promises, per source:
   git     refs.json is the remote's listing. objects.json has a fact for every object refs.json names, and the narHash
-          of every release commit (a tag matching releaseTags) that could be hashed.
+          of every release commit (a tag matching releaseTags) that could be hashed. Opted-in sources record published
+          GitHub releases and their uploaded assets independently of the Git refs.
   redist  each version at or above the floor that the CDN lists, and each version already recorded, has its manifest as
           served, if it is a JSON object. A recorded version the CDN no longer lists and no longer serves (404) is
           removed.
@@ -26,7 +27,7 @@ from concurrent.futures import Future, ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import config, facts, git, http, indexer, manifest, nix, sources, verify
+from . import config, facts, git, github_releases, http, indexer, manifest, nix, sources, verify
 from .facts import CommitFact
 
 _VERSION = re.compile(r"^[0-9]+(\.[0-9]+)*$")
@@ -94,6 +95,12 @@ def observe(
                 observe_pypi(part, source)
         except Exception as error:  # noqa: BLE001  # isolation: every failure is the source's own, reported, and the pass goes on
             part.fail(source.id, error)
+        if isinstance(source, sources.GitSource) and source.releaseAssetsSince is not None:
+            try:
+                github_releases.observe(root / source.id, source, source.releaseAssetsSince)
+                part.downloaded += 1
+            except Exception as error:  # noqa: BLE001  # release assets and Git refs are independent
+                part.fail(f"{source.id} release assets", error)
         part.slowest = (time.monotonic() - start, source.id)
         return part, versions
 
@@ -238,6 +245,8 @@ def observe_trees(run: Run, repo: sources.GitSource, releases: list[list[sources
     wanted = {c for members in releases for c in verify.release_tags(run.root, members).values()}
     todo = sorted(c for c in wanted if not facts.tree_path(run.root, repo.id, c).is_file())
     named = {f.file.encode() for m in releases for f in (m[0].declared, m[0].version) if f is not None}
+    if any(source.known_behavior == "warp-commit-stamp" for members in releases for source in members):
+        named.add(verify.WARP_CONFIG)
     late: dict[str, str] = {}  # blob -> a recorded commit whose tree names it at one of those paths
     for commit in sorted(wanted - set(todo)) if named else []:
         tree = facts.tree_path(run.root, repo.id, commit).read_bytes().decode()  # written whole, so not parsed again

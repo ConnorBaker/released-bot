@@ -1,7 +1,7 @@
 """Artifact indexes: which artifacts the data names, which have no index yet, and building those.
 
-An artifact is a file with a known sha256: an archive in a redist manifest, or a file PyPI lists for a version at or
-above its source's floor. Its index (indexes/<aa>/<sha256>) is keyed by that sha256, so it never goes stale: an artifact
+An artifact is a file with a known sha256: an archive in a redist manifest, a GitHub release archive, or a file PyPI lists
+for a version at or above its source's floor. Its index (indexes/<aa>/<sha256>) is keyed by that sha256: an artifact
 NVIDIA re-publishes has a new sha256 and needs a new index, and the old one stays, as does the old archive's place in
 history. That is what lets a diff name the files a re-publish changed after the old archive is gone.
 """
@@ -85,6 +85,21 @@ def _pypi(root: Path, source: sources.PypiSource) -> list[Wanted]:
     ]
 
 
+_ARCHIVE_EXTENSIONS = (".zip", ".whl", ".tar", ".tar.gz", ".tgz", ".tar.bz2", ".tar.xz", ".tar.zst")
+
+
+def _github(root: Path, source: sources.GitSource) -> list[Wanted]:
+    path = root / source.id / "releases.json"
+    releases: dict[str, facts.GitHubRelease] = facts.read_json(path, facts.GITHUB_RELEASES, {})
+    origin = path.relative_to(root).as_posix()
+    return [
+        Wanted(asset.url, asset.sha256, asset.size, origin, release.tag.removeprefix("v"))
+        for release in releases.values()
+        for asset in release.assets.values()
+        if asset.sha256 is not None and asset.name.lower().endswith(_ARCHIVE_EXTENSIONS)
+    ]
+
+
 def wanted(
     root: Path, configured: list[sources.GitSource | sources.RedistSource | sources.PypiSource]
 ) -> tuple[list[Wanted], list[str]]:
@@ -101,6 +116,8 @@ def wanted(
                 problems += bad
         elif isinstance(source, sources.PypiSource):
             found += _pypi(root, source)
+        elif source.releaseAssetsSince is not None:
+            found += _github(root, source)
     unique = {w.sha256: w for w in found}  # one artifact can appear in several versions
     return sorted(unique.values(), key=lambda w: (release_key(w.version), w.origin, w.url), reverse=True), problems
 

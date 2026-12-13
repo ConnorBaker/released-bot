@@ -18,3 +18,8 @@ def cdn_base() -> str:
 def pypi_base() -> str:
     """Root of PyPI's simple index (PEP 503, served as JSON per PEP 691)."""
     return os.environ.get("RELEASED_BOT_PYPI", "https://pypi.org/simple").rstrip("/")
+
+
+def github_api_base() -> str:
+    """Root of GitHub's public REST API."""
+    return os.environ.get("RELEASED_BOT_GITHUB_API", "https://api.github.com").rstrip("/")

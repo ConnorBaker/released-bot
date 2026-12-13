@@ -3,6 +3,7 @@ to the tool's configuration, made by a person."""
 
 import re
 from collections.abc import Sequence
+from datetime import date
 from pathlib import Path
 from typing import Annotated, Literal
 
@@ -33,6 +34,10 @@ def _python_re(pattern: str) -> str:
     return pattern
 
 
+def _date(text: str) -> str:
+    return date.fromisoformat(text).isoformat()
+
+
 class _Source(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True, frozen=True)
 
@@ -44,6 +49,10 @@ class GitSource(_Source):
     # Tags matching this regex are releases: their commits get the narHash fetchFromGitHub verifies (nix/releases.nix
     # makes a package of every tag whose commit has one).
     releaseTags: Annotated[str, AfterValidator(_python_re)] | None = None
+    # Published GitHub releases at or after this UTC date, plus any releases already recorded.
+    releaseAssetsSince: (
+        Annotated[str, StringConstraints(pattern=r"^\d{4}-\d{2}-\d{2}$"), AfterValidator(_date)] | None
+    ) = None
 
 
 class RedistSource(_Source):
@@ -72,10 +81,11 @@ class PypiSource(_Source):
     project: Annotated[str, StringConstraints(pattern=r"^[a-z0-9][a-z0-9._-]*$")]  # normalized (PEP 503)
     # The git source the project is released from, and the tags a version may be released as, tried in order. In a
     # tag, `{version}` is the version and `{short}` the version without one trailing ".0", for projects whose tags drop
-    # it (2.12.0 is v2.12). A project with no public source has neither: its artifacts are only compared with each
-    # other.
+    # it (2.12.0 is v2.12). `{padded}` pads the minor and patch to two digits for calendar releases, and `{base}`
+    # drops the fourth numeric component for wheels that append a build number. With no source tag configured,
+    # artifacts are only compared with each other.
     repo: str | None = None
-    tag: list[Annotated[str, StringConstraints(pattern=r"^[^{}]*\{(version|short)\}[^{}]*$")]] = Field(
+    tag: list[Annotated[str, StringConstraints(pattern=r"^[^{}]*\{(version|short|padded|base)\}[^{}]*$")]] = Field(
         default_factory=list[str]
     )
     # Instead of tags: a version is released from the tags matching `tags` whose tree's `file` declares it (the first
@@ -99,19 +109,38 @@ class PypiSource(_Source):
     # Of the build outputs, those that may differ from one artifact of a version to another, as globs: Cython's C++
     # (which embeds the build's temporary paths), sources generated per platform. Every other file must agree.
     varies: list[str] = Field(default_factory=list[str])
+    known_behavior: (
+        Literal[
+            "license-only-wheel",
+            "warp-commit-stamp",
+            "cuda-tile-version",
+            "nemo-relay-patch-version",
+            "earth2studio-version",
+        ]
+        | None
+    ) = None
     # Projects one release is split across (Transformer Engine's Python layer, its library and its framework
     # extensions) share a group: a version is checked against one tree for all of them, and a tag file another project
     # of the group holds as it is, is not missing from this one. Members share their repo and tags.
     group: Annotated[str, StringConstraints(pattern=r"^[a-z0-9][a-z0-9._-]*$")] | None = None
 
     def tags_for(self, version: str) -> list[str]:
-        short = version.removesuffix(".0") if version.endswith(".0") and version.count(".") >= 2 else None
-        # A tag has one placeholder; a version with no trailing ".0" has no short tag.
-        return [
-            t.replace("{version}", version).replace("{short}", short or "")
-            for t in self.tag
-            if short is not None or "{short}" not in t
-        ]
+        spellings = {"version": version}
+        if version.endswith(".0") and version.count(".") >= 2:
+            spellings["short"] = version.removesuffix(".0")
+        if release := re.fullmatch(r"(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?", version):
+            major, minor, patch, build = release.groups()
+            if build is None:
+                spellings["padded"] = f"{major}.{minor.zfill(2)}.{patch.zfill(2)}"
+            else:
+                spellings["base"] = f"{major}.{minor}.{patch}"
+        tags: list[str] = []
+        for template in self.tag:
+            prefix, field = template.split("{")
+            key, suffix = field.split("}")
+            if key in spellings:
+                tags.append(f"{prefix}{spellings[key]}{suffix}")
+        return tags
 
 
 Source = Annotated[GitSource | RedistSource | PypiSource, Field(discriminator="kind")]

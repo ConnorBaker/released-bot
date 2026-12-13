@@ -27,7 +27,8 @@
         "13.3.1": "e5540c00aa944a17d2e94ddfbff9dabdb10f9df98fc2217025d9e5841cdab373",
         "13.4.1": "94c6a643c3b0a988ab41c8cb623c7b30081e2f8f2bb5e2afcac4b747d993f296",
         "13.4.4": "963718e466b4396c912e605abd5bb3e879e9de7a919714febd79ed64651a708c",
-        "13.5.0": "7f538dc3297bef5131f76cef2ae3e94aa003ea2559372968c4282dddfd2e0bcf"
+        "13.5.0": "7f538dc3297bef5131f76cef2ae3e94aa003ea2559372968c4282dddfd2e0bcf",
+        "13.5.1": "bf900a33d6d794461ebf05bdd54f1d31c2bf21d7601cc8c1e22c5cad167d2c72"
       },
       "pypi/nvidia-cutlass-dsl": {
         "4.4.0": "fd3736724132deae4586a7859aa993ebee236239a463423599d4e5b30c8204fd",
@@ -410,7 +411,8 @@
     "versions": {
       "pypi/warp-lang": {
         "1.19.0": "1e29d3a15acb397e9c0b70d0e240d827de7e6465a1a6b8a504ec75b9e6fca9c0",
-        "1.20.0": "76350f9997b90d249521fd475ca932f5eb830fcfc0f2b78d21f8fe1eba377466"
+        "1.20.0": "76350f9997b90d249521fd475ca932f5eb830fcfc0f2b78d21f8fe1eba377466",
+        "1.20.1": "da80ca7bf07b36587a7415281c850d35bddef120f3aec56aa0d24467b84c8e2b"
       }
     }
   }

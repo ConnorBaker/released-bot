@@ -76,3 +76,10 @@ def test_tags_are_tried_in_order_and_short_drops_one_trailing_zero() -> None:
     assert s.tags_for("4.2.0.0") == ["v4.2.0.0", "v4.2.0"]
     assert s.tags_for("2.14.1") == ["v2.14.1"]  # nothing to drop: no {short} tag
     assert s.tags_for("1.0") == ["v1.0"]  # never down to one component
+
+
+def test_tags_can_pad_calendar_versions_or_drop_a_wheel_build_component() -> None:
+    s = sources.PypiSource.model_validate(P | {"tag": ["v{padded}", "v{base}", "v{version}"]})
+    assert s.tags_for("26.2.1") == ["v26.02.01", "v26.2.1"]
+    assert s.tags_for("0.10.1.12") == ["v0.10.1", "v0.10.1.12"]
+    assert s.tags_for("26.2.1rc1") == ["v26.2.1rc1"]

@@ -7,6 +7,8 @@ Data branch layout (every file is written whole and atomically, as canonical JSO
     github/<owner>/<repo>/objects.json  facts about every object refs.json has named, keyed by object id. Objects
                                         are immutable, so an entry is kept and the fields it has never change; a
                                         release commit's entry gains narHash (and exportSubst) once that is taken.
+    github/<owner>/<repo>/releases.json
+                                        published GitHub releases and uploaded assets, keyed by their GitHub IDs.
     github/<owner>/<repo>/trees/<commit>
                                         the commit's files as a release built from a full checkout of it sees them
                                         (submodules included, Git LFS objects resolved), in indexer.py's format.
@@ -83,6 +85,34 @@ Fact = Annotated[CommitFact | TagFact | OtherFact, Field(discriminator="type")]
 
 REFS: TypeAdapter[dict[str, str]] = TypeAdapter(dict[RefName, Oid])
 OBJECTS: TypeAdapter[dict[str, CommitFact | TagFact | OtherFact]] = TypeAdapter(dict[Oid, Fact])
+
+
+GitHubId = Annotated[str, StringConstraints(pattern=r"^[1-9][0-9]*$")]
+ReleaseDownloadUrl = Annotated[
+    str,
+    StringConstraints(
+        pattern=r"^https://github\.com/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+/releases/download/[A-Za-z0-9._~%/+()-]+$"
+    ),
+]
+
+
+class GitHubAsset(_Fact):
+    name: str
+    url: ReleaseDownloadUrl
+    size: Annotated[int, Field(ge=0)]
+    sha256: Sha256 | None
+    created: Timestamp
+    updated: Timestamp
+
+
+class GitHubRelease(_Fact):
+    tag: str
+    published: Timestamp
+    prerelease: bool
+    assets: dict[GitHubId, GitHubAsset]
+
+
+GITHUB_RELEASES: TypeAdapter[dict[str, GitHubRelease]] = TypeAdapter(dict[GitHubId, GitHubRelease])
 
 
 class PypiFile(_Fact):

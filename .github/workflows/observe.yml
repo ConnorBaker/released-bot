@@ -25,8 +25,8 @@ env:
 # to plan), each in its own empty data root; record merges and pushes them, then verifies every release
 # (.github/verify-provenance). With nothing to index, observe verifies itself, and neither index nor record runs.
 # The tool comes from the hestia cache, which ci.yml writes. observe and record write to it too: the verdicts, so a
-# release whose data has not changed is not verified again. They run a hestia that keys GC roots per workflow
-# (Mic92/hestia#203, from a fork until that is released), so their root does not replace ci.yml's, which holds the
+# release whose data has not changed is not verified again. They run upstream Hestia with per-workflow GC roots
+# (Mic92/hestia#203), so their root does not replace ci.yml's, which holds the
 # tool. The index jobs only read it: the archives indexed never go near the cache.
 jobs:
   observe:
@@ -51,10 +51,15 @@ jobs:
           path: data
           persist-credentials: false
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
+      # Build the static Linux binary from the action's pinned commit until an upstream release includes #203.
+      - name: Build upstream Hestia
+        run: |
+          hestia=$(nix build --no-link --print-out-paths github:Mic92/hestia/868af1c7d53c7eba6142bf1271d9a3242159d151)
+          install -m 0755 "$hestia/bin/hestia" "$RUNNER_TEMP/hestia"
       # Writes the verdicts this job builds (when there is nothing to index), as record's does.
-      - uses: ConnorBaker/hestia@516d64b4d480967e9d4fed84b9f084c4e88841fc # v3.1.1-roots.1
+      - uses: Mic92/hestia@868af1c7d53c7eba6142bf1271d9a3242159d151 # Merge PR #203
         with:
-          version: v3.1.1-roots.1
+          binary: ${{ runner.temp }}/hestia
           no-closure: true
       - name: Get the tool
         working-directory: tool
@@ -92,6 +97,13 @@ jobs:
         with:
           name: plan
           path: plan.json
+          retention-days: 1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.plan.outputs.groups != '[]'
+        with:
+          name: hestia
+          path: ${{ runner.temp }}/hestia
+          if-no-files-found: error
           retention-days: 1
 
       # Nothing to index: verify here, rather than in a job that would set all of the above up again (record, below,
@@ -182,11 +194,15 @@ jobs:
           path: data
           persist-credentials: false
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: hestia
+          path: ${{ runner.temp }}/hestia-from-observe
       # Writes what this job builds under the root <branch>-observe.yml-<system>: the verdicts, and the slices they are
       # built from (no-closure: not the data files the slices link to, which no later run needs once it has a verdict).
-      - uses: ConnorBaker/hestia@516d64b4d480967e9d4fed84b9f084c4e88841fc # v3.1.1-roots.1
+      - uses: Mic92/hestia@868af1c7d53c7eba6142bf1271d9a3242159d151 # Merge PR #203
         with:
-          version: v3.1.1-roots.1 # the binary it runs, the fork's release of that commit
+          binary: ${{ runner.temp }}/hestia-from-observe/hestia
           no-closure: true
       - name: Get the tool
         working-directory: tool

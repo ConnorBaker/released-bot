@@ -55,6 +55,8 @@ def _version(r: verify.VersionResult, repo: str | None) -> list[str]:
         lines += [f"> Acknowledged: {r.acknowledged}", ""]
     elif r.stale_acknowledgment is not None:
         lines += [f"> **Fails the run.** Acknowledged for other findings: {r.stale_acknowledgment}", ""]
+    elif r.known_behavior is not None:
+        lines += [f"> Known behavior: {r.known_behavior}", ""]
     else:
         lines += ["> **Fails the run:** not acknowledged.", ""]
     where = f"{len(r.artifacts)} artifact(s) indexed"
@@ -106,8 +108,8 @@ def markdown(
         (
             f"{len(results)} version(s) of {len(by_source)} PyPI project(s), each artifact compared file by file with the "
             "tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the "
-            "[README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless "
-            "[`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it."
+            "[README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match "
+            "a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them."
         ),
         "",
         "| Verdict | Versions | Acknowledged |",

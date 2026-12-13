@@ -9,6 +9,7 @@ from . import facts, git, indexer, manifest, report, sources
 
 _LAYOUT = [
     (re.compile(r"^github/[^/]+/[^/]+/(refs|objects)\.json$"), "git"),
+    (re.compile(r"^github/[^/]+/[^/]+/releases\.json$"), "github-releases"),
     (re.compile(r"^github/[^/]+/[^/]+/trees/[0-9a-f]{40}$"), "index"),
     (re.compile(r"^github/[^/]+/[^/]+/blobs/[0-9a-f]{40}$"), "blob"),
     (re.compile(r"^redist/nvidia/[^/]+/[0-9]+(\.[0-9]+)*/manifest\.json$"), "manifest"),
@@ -50,6 +51,8 @@ def check(root: Path) -> list[str]:
                     ]
                 elif kind == "git":
                     facts.OBJECTS.validate_json(path.read_bytes())
+                elif kind == "github-releases":
+                    facts.GITHUB_RELEASES.validate_json(path.read_bytes())
                 elif kind == "manifest":
                     problems += [f"{rel}: {p}" for p in manifest.archives(manifest.parse(path.read_bytes()))[1]]
                 elif kind == "pypi":
