@@ -300,6 +300,7 @@ with subtest("PyPI files are indexed through Nix and verified against their tags
             "findings": findings,
             "acknowledged": None,
             "stale_acknowledgment": None,
+            "known_behavior": None,
         }
 
     status, out, err = bot(ALL, "verify", "--json")
