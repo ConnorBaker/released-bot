@@ -117,5 +117,19 @@
     "uploaded": "2026-10-26T07:57:25Z",
     "url": "https://files.pythonhosted.org/packages/86/49/0c72d41b8417b61fba4b732b3e7dd7c07a653d17c437640b2b6f7d2e1087/nvidia_dali_cuda130-2.4.0-py3-none-manylinux_2_28_x86_64.whl",
     "yanked": false
+  },
+  "nvidia_dali_cuda130-2.5.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "475065beded40e481001b2605913ca617af4eea3aeeb9911b6facc80f4edca05",
+    "size": 208635811,
+    "uploaded": "2026-12-14T15:11:12Z",
+    "url": "https://files.pythonhosted.org/packages/cc/03/a6a6274035cc0778a48288c3211d5d668e54bafce7be1f3351406a78315e/nvidia_dali_cuda130-2.5.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_dali_cuda130-2.5.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "fbe7629814265ba28c6baacb98ecc15673c0886450b8dc9e23dcd6eb408b7940",
+    "size": 216552504,
+    "uploaded": "2026-12-14T15:13:30Z",
+    "url": "https://files.pythonhosted.org/packages/b3/cd/9bb4f83e47cb62636d775777fc8cb2dc979b427f617a6ab3e8ed0fdd646e/nvidia_dali_cuda130-2.5.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
   }
 }
