@@ -1,11 +1,11 @@
 # Provenance
 
-409 version(s) of 55 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them.
+413 version(s) of 55 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 206 |  |
-| fail | 151 | 142 |
+| pass | 208 |  |
+| fail | 153 | 142 |
 | unverified | 25 | 25 |
 | no-repo | 23 |  |
 | no-tag | 4 | 3 |
@@ -13,6 +13,8 @@
 ## Failing the run
 
 - pypi/nvidia-cudnn-frontend 1.35.1: no-tag
+- pypi/nvidia-dali-cuda120 2.5.0: fail
+- pypi/nvidia-dali-cuda130 2.5.0: fail
 - pypi/nvidia-libmathdx-cu13 0.5.0.7: fail
 - pypi/nvidia-nvimgcodec-cu12 0.10.0.9: fail
 - pypi/nvidia-nvimgcodec-cu12 0.10.1.12: fail
@@ -142,7 +144,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/cuda-pathfinder/) · [NVIDIA/cuda-python](https://github.com/NVIDIA/cuda-python)
 
-- pass: 1.3.3, 1.3.4, 1.3.5, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.5.0, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6, 1.6.0, 1.6.1, 1.7.0, 1.8.0, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.9.0, 1.9.1
+- pass: 1.3.3, 1.3.4, 1.3.5, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.5.0, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6, 1.6.0, 1.6.1, 1.7.0, 1.8.0, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.9.0, 1.9.1, 1.10.0
 - no findings
 
 ### cuda-python
@@ -1491,14 +1493,32 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/nvidia-dali-cuda120/) · [NVIDIA/DALI](https://github.com/NVIDIA/DALI)
 
 - pass: 1.53.0, 2.0.0, 2.1.0, 2.1.1, 2.2.0, 2.3.0, 2.4.0
-- no findings
+- with findings: 2.5.0
+
+#### 2.5.0: fail
+
+> **Fails the run:** not acknowledged.
+
+2 artifact(s) indexed, compared with [v2.5.0](https://github.com/NVIDIA/DALI/tree/v2.5.0) at [`8051e0a370`](https://github.com/NVIDIA/DALI/commit/8051e0a3704791f7c65bddeaef21ea89f23b1838).
+
+- 2 artifacts (all): 1252 same, 1 not in tag
+  - not in tag: `nvidia/dali/include/dali/core/version.h`
 
 ### nvidia-dali-cuda130
 
 [PyPI](https://pypi.org/project/nvidia-dali-cuda130/) · [NVIDIA/DALI](https://github.com/NVIDIA/DALI)
 
 - pass: 2.4.0
-- no findings
+- with findings: 2.5.0
+
+#### 2.5.0: fail
+
+> **Fails the run:** not acknowledged.
+
+2 artifact(s) indexed, compared with [v2.5.0](https://github.com/NVIDIA/DALI/tree/v2.5.0) at [`8051e0a370`](https://github.com/NVIDIA/DALI/commit/8051e0a3704791f7c65bddeaef21ea89f23b1838).
+
+- 2 artifacts (all): 1252 same, 1 not in tag
+  - not in tag: `nvidia/dali/include/dali/core/version.h`
 
 ### nvidia-libmathdx-cu13
 
@@ -1721,7 +1741,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/sphinx-llm/) · [NVIDIA/sphinx-llm](https://github.com/NVIDIA/sphinx-llm)
 
-- pass: 0.3.0, 0.4.0, 0.4.1, 1.0.0, 1.1.0
+- pass: 0.3.0, 0.4.0, 0.4.1, 1.0.0, 1.1.0, 1.2.0
 - with findings: 0.1.4, 0.2.0, 0.2.1
 
 #### 0.1.4: fail
