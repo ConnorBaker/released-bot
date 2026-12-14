@@ -1,20 +1,27 @@
 # Provenance
 
-383 version(s) of 32 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). A finding fails the run unless [`acknowledged.json`](../../blob/main/acknowledged.json) accepts exactly it.
+409 version(s) of 55 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 197 |  |
-| fail | 142 | 141 |
-| unverified | 25 | 24 |
-| no-repo | 15 |  |
+| pass | 206 |  |
+| fail | 151 | 142 |
+| unverified | 25 | 25 |
+| no-repo | 23 |  |
 | no-tag | 4 | 3 |
 
 ## Failing the run
 
-- pypi/cuda-python 13.5.1: unverified
 - pypi/nvidia-cudnn-frontend 1.35.1: no-tag
-- pypi/warp-lang 1.20.1: fail
+- pypi/nvidia-libmathdx-cu13 0.5.0.7: fail
+- pypi/nvidia-nvimgcodec-cu12 0.10.0.9: fail
+- pypi/nvidia-nvimgcodec-cu12 0.10.1.12: fail
+- pypi/nvidia-nvimgcodec-cu13 0.10.0.9: fail
+- pypi/nvidia-nvimgcodec-cu13 0.10.1.12: fail
+- pypi/nvidia-nvimgcodec-tegra-cu12 0.10.0.9: fail
+- pypi/nvidia-nvimgcodec-tegra-cu12 0.10.1.12: fail
+- pypi/nvidia-nvshmem-cu12 3.9.1: fail
+- pypi/nvidia-nvshmem-cu13 3.9.1: fail
 
 ## Acknowledgments
 
@@ -23,7 +30,7 @@ What `acknowledged.json` accepts, by reason.
 - every file of the version is yanked from PyPI
   - [cuda-core](#cuda-core) 1.3.0
 - a metapackage: it holds only its license (the tag's) and its metadata, which no source tree can be compared with
-  - [cuda-python](#cuda-python) 12.9.5, 12.9.6, 12.9.7, 12.9.10, 12.9.11, 13.0.0, 13.0.1, 13.0.2, 13.0.3, 13.1.0, 13.1.1, 13.2.0, 13.3.0, 13.3.1, 13.4.1, 13.4.4, 13.5.0
+  - [cuda-python](#cuda-python) 12.9.5, 12.9.6, 12.9.7, 12.9.10, 12.9.11, 13.0.0, 13.0.1, 13.0.2, 13.0.3, 13.1.0, 13.1.1, 13.2.0, 13.3.0, 13.3.1, 13.4.1, 13.4.4, 13.5.0, 13.5.1
   - [nvidia-cutlass-dsl](#nvidia-cutlass-dsl) 4.4.0, 4.4.1, 4.4.2, 4.5.0, 4.5.1, 4.5.2, 4.5.3
 - tile/VERSION is rewritten outside the repository when releasing
   - [cuda-tile](#cuda-tile) 1.0.0, 1.0.1, 1.1.0, 1.2.0, 1.3.0, 1.4.0, 1.5.0, 1.6.0, 1.7.0, 1.8.0, 1.8.1
@@ -93,7 +100,7 @@ What `acknowledged.json` accepts, by reason.
 - left out, and loaded at run time: warp/native/libdevice/libdevice.10.bc
   - [warp-lang](#warp-lang) 1.10.1, 1.11.0, 1.11.1, 1.12.0, 1.12.1
 - the win_arm64 wheel's warp/config.py has _git_commit_hash set to the tag's commit, written by the GitHub Actions build (ci.yml, 'Record Git commit'); the other wheels, built elsewhere, have None
-  - [warp-lang](#warp-lang) 1.19.0, 1.20.0
+  - [warp-lang](#warp-lang) 1.19.0, 1.20.0, 1.20.1
 
 ## By project
 
@@ -282,7 +289,7 @@ What `acknowledged.json` accepts, by reason.
 
 #### 13.5.1: unverified
 
-> **Fails the run:** not acknowledged.
+> Acknowledged: a metapackage: it holds only its license (the tag's) and its metadata, which no source tree can be compared with
 
 1 artifact(s) indexed, compared with [v13.5.1](https://github.com/NVIDIA/cuda-python/tree/v13.5.1) at [`e0ee0ef910`](https://github.com/NVIDIA/cuda-python/commit/e0ee0ef91019adfd4fde9fb59b2ca813b4bf7e24).
 
@@ -409,6 +416,20 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/cupti-python/)
 
 - no-repo: 13.0.1, 13.2.0, 13.3.0, 13.3.1, 13.4.0, 13.5.0
+- no findings
+
+### cuvs-cu12
+
+[PyPI](https://pypi.org/project/cuvs-cu12/) · [NVIDIA/cuvs](https://github.com/NVIDIA/cuvs)
+
+- pass: 26.12.0
+- no findings
+
+### cuvs-cu13
+
+[PyPI](https://pypi.org/project/cuvs-cu13/) · [NVIDIA/cuvs](https://github.com/NVIDIA/cuvs)
+
+- pass: 26.12.0
 - no findings
 
 ### earth2studio
@@ -568,6 +589,48 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/hpccm/) · [NVIDIA/hpc-container-maker](https://github.com/NVIDIA/hpc-container-maker)
 
 - pass: 26.1.0, 26.5.0
+- no findings
+
+### libcuvs-cu12
+
+[PyPI](https://pypi.org/project/libcuvs-cu12/)
+
+- no-repo: 26.12.0
+- no findings
+
+### libcuvs-cu13
+
+[PyPI](https://pypi.org/project/libcuvs-cu13/)
+
+- no-repo: 26.12.0
+- no findings
+
+### libraft-cu12
+
+[PyPI](https://pypi.org/project/libraft-cu12/)
+
+- no-repo: 26.12.0
+- no findings
+
+### libraft-cu13
+
+[PyPI](https://pypi.org/project/libraft-cu13/)
+
+- no-repo: 26.12.0
+- no findings
+
+### librmm-cu12
+
+[PyPI](https://pypi.org/project/librmm-cu12/)
+
+- no-repo: 26.12.0
+- no findings
+
+### librmm-cu13
+
+[PyPI](https://pypi.org/project/librmm-cu13/)
+
+- no-repo: 26.12.0
 - no findings
 
 ### nccl4py
@@ -1430,6 +1493,29 @@ What `acknowledged.json` accepts, by reason.
 - pass: 1.53.0, 2.0.0, 2.1.0, 2.1.1, 2.2.0, 2.3.0, 2.4.0
 - no findings
 
+### nvidia-dali-cuda130
+
+[PyPI](https://pypi.org/project/nvidia-dali-cuda130/) · [NVIDIA/DALI](https://github.com/NVIDIA/DALI)
+
+- pass: 2.4.0
+- no findings
+
+### nvidia-libmathdx-cu13
+
+[PyPI](https://pypi.org/project/nvidia-libmathdx-cu13/)
+
+- with findings: 0.5.0.7
+
+#### 0.5.0.7: fail
+
+> **Fails the run:** not acknowledged.
+
+4 artifact(s) indexed.
+
+- the artifacts agree on 25 shared file(s)
+- artifacts disagree:
+  - on: `nvidia/cu13/lib/cublasdx.tilelib: nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_aarch64.whl and nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_x86_64.whl differ`, `nvidia/cu13/lib/cufftdx.tilelib: nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_aarch64.whl and nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_x86_64.whl differ`, `nvidia/cu13/lib/cusolverdx.tilelib: nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_aarch64.whl and nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_x86_64.whl differ`, `nvidia/cu13/lib/nvcompdx.tilelib: nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_aarch64.whl and nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_x86_64.whl differ`
+
 ### nvidia-matmul-heuristics
 
 [PyPI](https://pypi.org/project/nvidia-matmul-heuristics/)
@@ -1450,6 +1536,110 @@ What `acknowledged.json` accepts, by reason.
 
 - pass: 0.40.0, 0.41.0, 0.42.0, 0.43.0, 0.44.0, 0.45.0, 0.46.0, 0.46.1, 0.47.0, 0.47.1, 0.48.0, 0.48.1, 0.49.0
 - no findings
+
+### nvidia-nvimgcodec-cu12
+
+[PyPI](https://pypi.org/project/nvidia-nvimgcodec-cu12/) · [NVIDIA/nvImageCodec](https://github.com/NVIDIA/nvImageCodec)
+
+- with findings: 0.10.0.9, 0.10.1.12
+
+#### 0.10.0.9: fail
+
+> **Fails the run:** not acknowledged.
+
+3 artifact(s) indexed, compared with [v0.10.0](https://github.com/NVIDIA/nvImageCodec/tree/v0.10.0) at [`77a7d15b22`](https://github.com/NVIDIA/nvImageCodec/commit/77a7d15b22c47bf6eb5dde6afff9a26038e48788).
+
+- 3 artifacts (all): 9 same, 1 differ
+  - differ: `nvidia_nvimgcodec_cu12-0.10.0.9.dist-info/licenses/LICENSE.txt`
+
+#### 0.10.1.12: fail
+
+> **Fails the run:** not acknowledged.
+
+3 artifact(s) indexed, compared with [v0.10.1](https://github.com/NVIDIA/nvImageCodec/tree/v0.10.1) at [`66a43a0f88`](https://github.com/NVIDIA/nvImageCodec/commit/66a43a0f88de8896392e58b2027ea6e8cf4b7a25).
+
+- 3 artifacts (all): 9 same, 1 differ
+  - differ: `nvidia_nvimgcodec_cu12-0.10.1.12.dist-info/licenses/LICENSE.txt`
+
+### nvidia-nvimgcodec-cu13
+
+[PyPI](https://pypi.org/project/nvidia-nvimgcodec-cu13/) · [NVIDIA/nvImageCodec](https://github.com/NVIDIA/nvImageCodec)
+
+- with findings: 0.10.0.9, 0.10.1.12
+
+#### 0.10.0.9: fail
+
+> **Fails the run:** not acknowledged.
+
+3 artifact(s) indexed, compared with [v0.10.0](https://github.com/NVIDIA/nvImageCodec/tree/v0.10.0) at [`77a7d15b22`](https://github.com/NVIDIA/nvImageCodec/commit/77a7d15b22c47bf6eb5dde6afff9a26038e48788).
+
+- 3 artifacts (all): 9 same, 1 differ
+  - differ: `nvidia_nvimgcodec_cu13-0.10.0.9.dist-info/licenses/LICENSE.txt`
+
+#### 0.10.1.12: fail
+
+> **Fails the run:** not acknowledged.
+
+3 artifact(s) indexed, compared with [v0.10.1](https://github.com/NVIDIA/nvImageCodec/tree/v0.10.1) at [`66a43a0f88`](https://github.com/NVIDIA/nvImageCodec/commit/66a43a0f88de8896392e58b2027ea6e8cf4b7a25).
+
+- 3 artifacts (all): 9 same, 1 differ
+  - differ: `nvidia_nvimgcodec_cu13-0.10.1.12.dist-info/licenses/LICENSE.txt`
+
+### nvidia-nvimgcodec-tegra-cu12
+
+[PyPI](https://pypi.org/project/nvidia-nvimgcodec-tegra-cu12/) · [NVIDIA/nvImageCodec](https://github.com/NVIDIA/nvImageCodec)
+
+- with findings: 0.10.0.9, 0.10.1.12
+
+#### 0.10.0.9: fail
+
+> **Fails the run:** not acknowledged.
+
+1 artifact(s) indexed, compared with [v0.10.0](https://github.com/NVIDIA/nvImageCodec/tree/v0.10.0) at [`77a7d15b22`](https://github.com/NVIDIA/nvImageCodec/commit/77a7d15b22c47bf6eb5dde6afff9a26038e48788).
+
+- `nvidia_nvimgcodec_tegra_cu12-0.10.0.9-py3-none-manylinux_2_28_aarch64.whl`: 9 same, 1 differ
+  - differ: `nvidia_nvimgcodec_tegra_cu12-0.10.0.9.dist-info/licenses/LICENSE.txt`
+
+#### 0.10.1.12: fail
+
+> **Fails the run:** not acknowledged.
+
+1 artifact(s) indexed, compared with [v0.10.1](https://github.com/NVIDIA/nvImageCodec/tree/v0.10.1) at [`66a43a0f88`](https://github.com/NVIDIA/nvImageCodec/commit/66a43a0f88de8896392e58b2027ea6e8cf4b7a25).
+
+- `nvidia_nvimgcodec_tegra_cu12-0.10.1.12-py3-none-manylinux_2_28_aarch64.whl`: 9 same, 1 differ
+  - differ: `nvidia_nvimgcodec_tegra_cu12-0.10.1.12.dist-info/licenses/LICENSE.txt`
+
+### nvidia-nvshmem-cu12
+
+[PyPI](https://pypi.org/project/nvidia-nvshmem-cu12/)
+
+- with findings: 3.9.1
+
+#### 3.9.1: fail
+
+> **Fails the run:** not acknowledged.
+
+2 artifact(s) indexed.
+
+- the artifacts agree on 165 shared file(s)
+- artifacts disagree:
+  - on: `nvidia/nvshmem/lib/libnvshmem_device.bc: nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, `nvidia/nvshmem/lib/libnvshmem_device.ltoir.fatbin: nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, `nvidia/nvshmem/lib/libnvshmem_device_sm_100.bc: nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, `nvidia/nvshmem/lib/libnvshmem_device_sm_100.ltoir: nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, `nvidia/nvshmem/lib/libnvshmem_device_sm_120.ltoir: nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu12-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, and 8 more
+
+### nvidia-nvshmem-cu13
+
+[PyPI](https://pypi.org/project/nvidia-nvshmem-cu13/)
+
+- with findings: 3.9.1
+
+#### 3.9.1: fail
+
+> **Fails the run:** not acknowledged.
+
+2 artifact(s) indexed.
+
+- the artifacts agree on 167 shared file(s)
+- artifacts disagree:
+  - on: `nvidia/nvshmem/lib/libnvshmem_device.bc: nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, `nvidia/nvshmem/lib/libnvshmem_device.ltoir.fatbin: nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, `nvidia/nvshmem/lib/libnvshmem_device.tilelib: nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, `nvidia/nvshmem/lib/libnvshmem_device_sm_100.bc: nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, `nvidia/nvshmem/lib/libnvshmem_device_sm_100.ltoir: nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_aarch64.whl and nvidia_nvshmem_cu13-3.9.1-py3-none-manylinux_2_27_x86_64.whl differ`, and 10 more
 
 ### nvidia-resiliency-ext
 
@@ -1485,6 +1675,48 @@ What `acknowledged.json` accepts, by reason.
 - 5 artifacts: 252 same, 6 not in tag
   - not in tag: `nvmath/sparse/ust/semiring_ops.py`, `nvmath/sparse/ust/tensor_drawer.py`, `nvmath/sparse/ust/tensor_emitter.py`, `nvmath/sparse/ust/tensor_jit.py`, `nvmath/sparse/ust/tensor_kernel.py`, and 1 more
 
+### nvshmem4py-cu12
+
+[PyPI](https://pypi.org/project/nvshmem4py-cu12/) · [NVIDIA/nvshmem](https://github.com/NVIDIA/nvshmem)
+
+- pass: 0.5.0
+- no findings
+
+### nvshmem4py-cu13
+
+[PyPI](https://pypi.org/project/nvshmem4py-cu13/) · [NVIDIA/nvshmem](https://github.com/NVIDIA/nvshmem)
+
+- pass: 0.5.0
+- no findings
+
+### pylibraft-cu12
+
+[PyPI](https://pypi.org/project/pylibraft-cu12/) · [NVIDIA/raft](https://github.com/NVIDIA/raft)
+
+- pass: 26.12.0
+- no findings
+
+### pylibraft-cu13
+
+[PyPI](https://pypi.org/project/pylibraft-cu13/) · [NVIDIA/raft](https://github.com/NVIDIA/raft)
+
+- pass: 26.12.0
+- no findings
+
+### rmm-cu12
+
+[PyPI](https://pypi.org/project/rmm-cu12/) · [rapidsai/rmm](https://github.com/rapidsai/rmm)
+
+- pass: 26.12.0
+- no findings
+
+### rmm-cu13
+
+[PyPI](https://pypi.org/project/rmm-cu13/) · [rapidsai/rmm](https://github.com/rapidsai/rmm)
+
+- pass: 26.12.0
+- no findings
+
 ### sphinx-llm
 
 [PyPI](https://pypi.org/project/sphinx-llm/) · [NVIDIA/sphinx-llm](https://github.com/NVIDIA/sphinx-llm)
@@ -1518,6 +1750,20 @@ What `acknowledged.json` accepts, by reason.
 
 - `sphinx_llm-0.2.1.tar.gz`: 27 same, 1 not in tag
   - not in tag: `sphinx_llm-0.2.1/.vscode/settings.json`
+
+### tensorrt-cu12-bindings
+
+[PyPI](https://pypi.org/project/tensorrt-cu12-bindings/)
+
+- no-repo: 11.5.0.63
+- no findings
+
+### tensorrt-cu13-bindings
+
+[PyPI](https://pypi.org/project/tensorrt-cu13-bindings/)
+
+- no-repo: 11.5.0.63
+- no findings
 
 ### transformer-engine
 
@@ -1910,7 +2156,7 @@ What `acknowledged.json` accepts, by reason.
 
 #### 1.20.1: fail
 
-> **Fails the run:** not acknowledged.
+> Acknowledged: the win_arm64 wheel's warp/config.py has _git_commit_hash set to the tag's commit, written by the GitHub Actions build (ci.yml, 'Record Git commit'); the other wheels, built elsewhere, have None
 
 5 artifact(s) indexed, compared with [v1.20.1](https://github.com/NVIDIA/warp/tree/v1.20.1) at [`74026ae841`](https://github.com/NVIDIA/warp/commit/74026ae841bef9dd2d33328078cd34da60c8ec2a).
 
