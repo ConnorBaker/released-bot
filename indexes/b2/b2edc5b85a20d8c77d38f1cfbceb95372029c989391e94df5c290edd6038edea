@@ -1,0 +1,6 @@
+100644 blob ac68c3ac3328e1b3a41a915e91a9caf15da56f67	libnvidia_nscq-linux-sbsa-570.158.01-archive/LICENSE
+100755 blob d1cb41895f6ebb315234ae94713c633927336a14	libnvidia_nscq-linux-sbsa-570.158.01-archive/bin/nscq-cli
+120000 blob 384282881f676c3625f7890a57471e834cefcfb0	libnvidia_nscq-linux-sbsa-570.158.01-archive/lib/libnvidia-nscq.so
+120000 blob efad43762524de6b27916ae05a58abdf4f0dc72f	libnvidia_nscq-linux-sbsa-570.158.01-archive/lib/libnvidia-nscq.so.2
+120000 blob cdb2a080f6b16d1937c13b6bfcc7650dd350be9e	libnvidia_nscq-linux-sbsa-570.158.01-archive/lib/libnvidia-nscq.so.2.0
+100755 blob 9f7592dea0f6d29a72d7978cf05cc781ef281f59	libnvidia_nscq-linux-sbsa-570.158.01-archive/lib/libnvidia-nscq.so.570.158.01
