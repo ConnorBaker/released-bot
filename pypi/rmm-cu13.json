@@ -1,0 +1,254 @@
+{
+  "rmm_cu13-0.0.0a0-py2.py3-none-any.whl": {
+    "sha256": "2ba808d3880f65735b79ce7b3a6713acdf56a01f7d9f20b583d5d72ff24e6da6",
+    "size": 1015,
+    "uploaded": "2025-04-09T23:18:12Z",
+    "url": "https://files.pythonhosted.org/packages/5e/e3/bd5d321876afb7402f9f79679c8c19d003f9cdd6823595fce4776f639667/rmm_cu13-0.0.0a0-py2.py3-none-any.whl",
+    "yanked": false
+  },
+  "rmm_cu13-0.0.0a0.tar.gz": {
+    "sha256": "8cfc5c23f4b164282204e6e2aba281f578c2265f65cf24732807cb6333771046",
+    "size": 470,
+    "uploaded": "2025-04-09T23:21:34Z",
+    "url": "https://files.pythonhosted.org/packages/7a/a7/5a579886ad170983a6c787e40e5e6058390d08c05d4ed55824fcdc4b83bf/rmm_cu13-0.0.0a0.tar.gz",
+    "yanked": false
+  },
+  "rmm_cu13-25.10.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "4f608075b34097503611950c8a1ad44687bc289ede6bb251461d562348e3d4b6",
+    "size": 882208,
+    "uploaded": "2025-10-09T17:42:00Z",
+    "url": "https://files.pythonhosted.org/packages/a9/4c/1e5fc7a8a761bd7eccbbd247e0ee33a141d50efdbf95093d9074d619211d/rmm_cu13-25.10.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.10.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "6427b2052e12d17d57496a981a71f51efbe48c85d938553c7bac7008627d212d",
+    "size": 894469,
+    "uploaded": "2025-10-09T17:47:53Z",
+    "url": "https://files.pythonhosted.org/packages/30/42/4ef531f6302c6663f22f7b5bc8f3d696471f8c971a98a2b317107836a709/rmm_cu13-25.10.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.10.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "d5828afd7e4f936f975b9ffe65bbd8dec8d1834453e5b2899388118dcec8c8fe",
+    "size": 883934,
+    "uploaded": "2025-10-09T17:44:36Z",
+    "url": "https://files.pythonhosted.org/packages/ce/19/fc2be5c93979229c5c6d70239a6d38d61fd9509768421bb5ec2274501f62/rmm_cu13-25.10.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.10.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "e6302911b79f5880f0f5010140d09e87e8d77c7bcd34751ff267944d257c24b6",
+    "size": 896691,
+    "uploaded": "2025-10-09T17:46:24Z",
+    "url": "https://files.pythonhosted.org/packages/cd/ef/e263830989501161e4949efb2ada23bbd92adad3d89b2e20c1c244972aeb/rmm_cu13-25.10.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.10.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "4e4adc5335ab9891604dc55c8cf2199fdc4b9b23813ce0159b34e08b14a1b703",
+    "size": 871698,
+    "uploaded": "2025-10-09T17:42:38Z",
+    "url": "https://files.pythonhosted.org/packages/7c/b5/df0675381ee6d80568c3d7c8878491decbdefc24d0fddaa6f2c22397190a/rmm_cu13-25.10.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.10.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "584d769cd87739ac43f9abf0d0c5eb0d2cc23200d3ce601f3f39b803d8f73bf9",
+    "size": 889259,
+    "uploaded": "2025-10-09T17:46:06Z",
+    "url": "https://files.pythonhosted.org/packages/1c/eb/8e27aaf9c307c6a32d473ae119b977478b8257c5d379bf9c80c9298f707b/rmm_cu13-25.10.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.10.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "c92e0eb300c86fb5ec9f98d80881121d0c85fb3f6e46b316eb39735919a01383",
+    "size": 869606,
+    "uploaded": "2025-10-09T17:43:18Z",
+    "url": "https://files.pythonhosted.org/packages/1d/04/7437ffa1bfe9881bcaa7489b9d0fab36aea01ed9bb7bd86c2fa050589cdf/rmm_cu13-25.10.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.10.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "a4f8433f2fd0f96c6016cfb96160812283d53aa564d35d3bf483190967dafe51",
+    "size": 886169,
+    "uploaded": "2025-10-09T17:46:44Z",
+    "url": "https://files.pythonhosted.org/packages/07/cc/2635d22bac73117370926a1b51c54dd42244b47687dce2b321eaa25d4de7/rmm_cu13-25.10.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.12.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "073fb199809f393f8a260eebe529de79a43137821d37a2b03751c40d264cb746",
+    "size": 1172390,
+    "uploaded": "2025-12-11T19:44:06Z",
+    "url": "https://files.pythonhosted.org/packages/85/e0/9722481ddbd220982c4b3d069ea78427a69129147d7f654650340818a87b/rmm_cu13-25.12.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.12.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "c756b14c927dac809c564b4a19c6c5b760793eab2597cd7d76b53d83ee16542e",
+    "size": 1188132,
+    "uploaded": "2025-12-11T19:49:13Z",
+    "url": "https://files.pythonhosted.org/packages/1a/b2/72fac5f46482be2d4a6a224a69580eee34f33026bcd11a45d48a733583a2/rmm_cu13-25.12.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.12.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "2c17e78e4dc7eda29ed6b575431ccabc800b8a9c0ac054fc4250424a66d49b92",
+    "size": 1174490,
+    "uploaded": "2025-12-11T19:42:28Z",
+    "url": "https://files.pythonhosted.org/packages/b0/af/96ef71d48484ca49605eee7ce5385c69e2007da472250e962ae26ba3f163/rmm_cu13-25.12.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.12.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "713297eb430335c3759958a3eedb0562007354a770f97040efeeb7d377b68a89",
+    "size": 1191142,
+    "uploaded": "2025-12-11T19:47:22Z",
+    "url": "https://files.pythonhosted.org/packages/77/49/4962d342ad225a1732a2f09447c28b5777df627d32f3cfb1dc75123c9aa1/rmm_cu13-25.12.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.12.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "2902af4c68db86010f2d0e0f6b54dab30e131605ead7d4d873f378e039e60541",
+    "size": 1169932,
+    "uploaded": "2025-12-11T19:44:53Z",
+    "url": "https://files.pythonhosted.org/packages/5e/25/b050b5fcf290ed133f25ec18c51a128f776bed21c81e31a386dc789e362a/rmm_cu13-25.12.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.12.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "cf1c37be4d45868df6410565e5e96bd4b92682d3731298ab892fcbe07d5515e1",
+    "size": 1185851,
+    "uploaded": "2025-12-11T19:46:59Z",
+    "url": "https://files.pythonhosted.org/packages/83/de/937062f59e0cd216ad42c190bbf36f367500639db56a7a2d3169467969cb/rmm_cu13-25.12.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.12.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "ff0ad1a3010d366dec3aa804a7e492f243107315821ea554a08032a6350ddc7d",
+    "size": 1163786,
+    "uploaded": "2025-12-11T19:45:38Z",
+    "url": "https://files.pythonhosted.org/packages/59/5a/5049bf8ad57abf03aa1814c69e546c127aea2573b76aad798bdafad22ea6/rmm_cu13-25.12.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-25.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "b21e41900b2df556c415cd600649d26eb85b77dcc1fe789feeb0d003f1f8ba68",
+    "size": 1180335,
+    "uploaded": "2025-12-11T19:49:34Z",
+    "url": "https://files.pythonhosted.org/packages/d3/61/2752f08a82f9a32aa5d77bdbd85f8e3a67c204722ac31bcb093f1761558f/rmm_cu13-25.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.10.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "c15b9e3632f713e49912895ec3bc22d4cfb56fb6e9bddb21a635001dd9901322",
+    "size": 947652,
+    "uploaded": "2026-10-08T17:21:14Z",
+    "url": "https://files.pythonhosted.org/packages/f0/55/0d5fade8f7abdd0d80a65ec8e7679930fcfc3db53536809531b9b7498c22/rmm_cu13-26.10.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.10.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "93b82fc2a9e7ff3de4a872db864c90badbd32ac6a50536c02767a782b87e2cd8",
+    "size": 959092,
+    "uploaded": "2026-10-08T17:21:31Z",
+    "url": "https://files.pythonhosted.org/packages/0b/29/a9331c3148d80f7aa4cd9a041494125f2c3e1a2060df554649fdc7e773c4/rmm_cu13-26.10.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.12.0-cp312-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "6be860e6affc6decb0ddd2b32ef73b91e4f504aecf2a0b2d83ffe0de7ddbb522",
+    "size": 716417,
+    "uploaded": "2026-12-10T21:45:37Z",
+    "url": "https://files.pythonhosted.org/packages/0b/cb/c6d58d867aacd3bd4a8f9cebef491cf652d26200bf70803e666adcfd0187/rmm_cu13-26.12.0-cp312-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.12.0-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "639a84c04dac566216a6852e96e9efb911a3aba42d53eb4fe556eb4e5f450be3",
+    "size": 736535,
+    "uploaded": "2026-12-10T21:46:00Z",
+    "url": "https://files.pythonhosted.org/packages/8f/f6/db9345f0d0c730e1d30e9f783e0df224af7324185b9d5c4a8f107727c3ec/rmm_cu13-26.12.0-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.2.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "43c00fcb360a6eef9849b5b3a325144ebeeee7738587a638b1fa6f975842b891",
+    "size": 1242114,
+    "uploaded": "2026-02-07T04:27:24Z",
+    "url": "https://files.pythonhosted.org/packages/e2/3b/60f2520acba368ffe1e040635839859ecc2577c39e65d0f6007e8bb68acc/rmm_cu13-26.2.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.2.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "f434b06b63b709fd34d60ceaf59a24483c372de19109787f351b5ba63b7fa975",
+    "size": 1257422,
+    "uploaded": "2026-02-07T04:21:49Z",
+    "url": "https://files.pythonhosted.org/packages/42/b1/f6f0021303173a8942de1c0d3035f29d2a0fd04dad0847b95fee83812f6f/rmm_cu13-26.2.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.2.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "5cae9c3bb39fc0f29067826acaa3f2321b8853c1618c089de8a6d5b40b9dc8f6",
+    "size": 1244135,
+    "uploaded": "2026-02-07T04:28:59Z",
+    "url": "https://files.pythonhosted.org/packages/72/12/29d2d79ef524049dadf2379af830fcabd9d957e431e6546e4ac2531821dd/rmm_cu13-26.2.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.2.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "d3df98c13476eb9e458ce1a6ab64ed7f5c632b6d6023aa99af6e26633c74c179",
+    "size": 1260500,
+    "uploaded": "2026-02-07T04:24:06Z",
+    "url": "https://files.pythonhosted.org/packages/f9/e9/8d3c27c751a3f662c5567490ab60b8bcdf4f376be58e3163f3cd02743f33/rmm_cu13-26.2.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.2.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "d7f0d2d18155356d6a6e6b053e09d30c40f57d84120d6029c0fe27ad11b6535a",
+    "size": 1236424,
+    "uploaded": "2026-02-07T04:30:35Z",
+    "url": "https://files.pythonhosted.org/packages/58/df/1aa5f24568f57c4db3f68918e9970751a6d151cbbfbe179e336070a979bc/rmm_cu13-26.2.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "3401e37a6509e231d8c5bce7a1103c35402702d4be087456b8426f866dd90edb",
+    "size": 1254995,
+    "uploaded": "2026-02-07T04:22:57Z",
+    "url": "https://files.pythonhosted.org/packages/ab/5b/3d8bfb07a6ff370052b2928d2e6f509f6f71c789178d9c498fcad9ba0a5d/rmm_cu13-26.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.2.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "b97adafccc604006ef7e45951f3aadf46ef51c9691db75892195481286e6a76d",
+    "size": 1231542,
+    "uploaded": "2026-02-07T04:29:48Z",
+    "url": "https://files.pythonhosted.org/packages/b4/73/7d6e1bc4fca716c4346a064dc4bf5049e4ec841878b073ef3fa61d53c603/rmm_cu13-26.2.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "8f8167f4e348c549255b71c2ac913a5c1273ece8e8227e7d074b4325afa73566",
+    "size": 1250043,
+    "uploaded": "2026-02-07T04:24:29Z",
+    "url": "https://files.pythonhosted.org/packages/f4/a8/8bece3aca23016bf7b9e89dc7083749b72de9b7445e4565bc717822861df/rmm_cu13-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.4.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "afc337805c04570315ad26cdd865c768d21f3e8ad9bf0f23de7e201af90c0a3a",
+    "size": 1152415,
+    "uploaded": "2026-04-09T14:24:43Z",
+    "url": "https://files.pythonhosted.org/packages/8e/e9/22d12fc80c672c59f977aca30f9072364ea53a63b58019a11981bdb711ec/rmm_cu13-26.4.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.4.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "8a0fbb6c41c5bd1d914fd8f743ac44de3b146f41ce49ed83341006bcbc914046",
+    "size": 1158318,
+    "uploaded": "2026-04-09T14:21:45Z",
+    "url": "https://files.pythonhosted.org/packages/2b/f9/7ccaa1691a117dc3de2952e43d0506da2cbdb3b7d44a65f8aae137fa5b55/rmm_cu13-26.4.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.6.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "6e9990be37a501fa8e5278c6241d9ff36b4ad3ac157b7f99af61ac7048cc5bea",
+    "size": 908696,
+    "uploaded": "2026-06-09T15:05:15Z",
+    "url": "https://files.pythonhosted.org/packages/b2/a1/4bdf03cfe35999825266c3c4e01d2b1e7f1ab4f8a01749e0b65547bd7003/rmm_cu13-26.6.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.6.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "ead63feae409efaa9f092b586b6dc723ec35ef4d73b93f0230777ae386940366",
+    "size": 917696,
+    "uploaded": "2026-06-09T15:01:58Z",
+    "url": "https://files.pythonhosted.org/packages/29/93/c684ffad01407d60cc1bcf681cbd00deb4d985a297b1b6004b0e43ec56fe/rmm_cu13-26.6.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.8.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "d2f833a9c5a132941927d883da674f46da23074ea1bfde2aea7c00d005929042",
+    "size": 723061,
+    "uploaded": "2026-08-06T18:05:23Z",
+    "url": "https://files.pythonhosted.org/packages/ba/1e/fe0dc548034a480725c3064e21e867ceb71c63e8688512de65f4e46d3398/rmm_cu13-26.8.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "rmm_cu13-26.8.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "cf696080ee307d9067eb3e283f0bab84aef82302dcd844ad98229025ef0ff058",
+    "size": 737220,
+    "uploaded": "2026-08-06T18:05:47Z",
+    "url": "https://files.pythonhosted.org/packages/33/5a/8146d352b3232a637f2055b27462a7d08a7ed3698d2092bc7cd9f21982a0/rmm_cu13-26.8.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  }
+}

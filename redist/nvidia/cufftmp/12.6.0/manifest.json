@@ -1,0 +1,28 @@
+{
+    "release_date": "2026-11-23",
+    "release_label": "12.6.0",
+    "release_product": "cufftmp",
+    "libcufftmp": {
+        "name": "NVIDIA cufftmp library",
+        "version": "12.6.0.3",
+        "linux-x86_64": {
+            "cuda13": {
+                "relative_path": "libcufftmp/linux-x86_64/libcufftmp-linux-x86_64-12.6.0.3_cuda13-archive.tar.xz",
+                "sha256": "3177d29d0c14563a3b1844599a1dcbc46d7128b8a0e828cfd8b49a0c64ead437",
+                "md5": "575dffc0bf69d11ad066923c915ff373",
+                "size": "161465244"
+            }
+        },
+        "cuda_variant": [
+            "13"
+        ],
+        "linux-sbsa": {
+            "cuda13": {
+                "relative_path": "libcufftmp/linux-sbsa/libcufftmp-linux-sbsa-12.6.0.3_cuda13-archive.tar.xz",
+                "sha256": "6a085d5bc39113adfd92870f264ab95ad05202f79a7567b62d532d687e379f28",
+                "md5": "fd1320121313d24a38e8b67d1c5e9c97",
+                "size": "161807848"
+            }
+        }
+    }
+}

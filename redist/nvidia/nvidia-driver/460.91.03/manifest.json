@@ -1,0 +1,12 @@
+{
+   "fabricmanager" : {
+      "460.91.03" : {
+         "linux-x86_64" : "fabricmanager/linux-x86_64/fabricmanager-linux-x86_64-460.91.03.tar.gz"
+      }
+   },
+   "libnvidia_nscq" : {
+      "460.91.03" : {
+         "linux-x86_64" : "libnvidia_nscq/linux-x86_64/libnvidia_nscq-linux-x86_64-460.91.03.tar.gz"
+      }
+   }
+}

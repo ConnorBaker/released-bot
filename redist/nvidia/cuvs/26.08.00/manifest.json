@@ -1,0 +1,40 @@
+{
+    "release_date": "2026-08-13",
+    "release_label": "26.08.00",
+    "release_product": "cuvs",
+    "libcuvs": {
+        "version": "26.08.00.172769",
+        "linux-x86_64": {
+            "cuda12": {
+                "relative_path": "libcuvs/linux-x86_64/libcuvs-linux-x86_64-26.08.00.172769_cuda12-archive.tar.xz",
+                "sha256": "850c07e9530b0e257c0cb1fa2f87aa0285631dad627828e29465a9a796864502",
+                "md5": "e345c948220bb3e71c4d171586b8a6e5",
+                "size": "109502292"
+            },
+            "cuda13": {
+                "relative_path": "libcuvs/linux-x86_64/libcuvs-linux-x86_64-26.08.00.172769_cuda13-archive.tar.xz",
+                "sha256": "4419aaff1b73123fe676de3d5bc1605986e054f7d098e874afff50ea18107d78",
+                "md5": "5e1e038dc40f28a292ef4ecfe2a71ad7",
+                "size": "106371276"
+            }
+        },
+        "cuda_variant": [
+            "12",
+            "13"
+        ],
+        "linux-sbsa": {
+            "cuda12": {
+                "relative_path": "libcuvs/linux-sbsa/libcuvs-linux-sbsa-26.08.00.172769_cuda12-archive.tar.xz",
+                "sha256": "185e31bcee4f8b49afdaf6a8465ae31ae0698858bdb53bdeb298288692568b81",
+                "md5": "1c87f50842ddf38bac2eeee30fa6d9ea",
+                "size": "108513880"
+            },
+            "cuda13": {
+                "relative_path": "libcuvs/linux-sbsa/libcuvs-linux-sbsa-26.08.00.172769_cuda13-archive.tar.xz",
+                "sha256": "49498520a161d245730a47170c903f65d9317a5fd39df3a94fdd1ffbfd21a45a",
+                "md5": "446a600ab3077335401dd9d7d6f1e74a",
+                "size": "105071408"
+            }
+        }
+    }
+}

@@ -1,0 +1,144 @@
+{
+    "release_date": "2026-11-04",
+    "release_label": "620.70.06",
+    "release_product": "nvidia-driver",
+    "cuda_compat": {
+        "name": "CUDA Forward Compatability",
+        "license": "NVIDIA Driver",
+        "license_path": "cuda_compat/LICENSE.txt",
+        "version": "620.70.06",
+        "linux-x86_64": {
+            "cuda13.5": {
+                "relative_path": "cuda_compat/linux-x86_64/cuda_compat-linux-x86_64-620.70.06_cuda13.5-archive.tar.xz",
+                "sha256": "b7333482bfa55d450c63e60fb8c40d3c26e676ac53fbc31c0b0f7321cf0bb3da",
+                "md5": "1f0d27f494b6f437f83108537136451d",
+                "size": "105285384"
+            }
+        },
+        "cuda_variant": [
+            "13.5"
+        ],
+        "linux-sbsa": {
+            "cuda13.5": {
+                "relative_path": "cuda_compat/linux-sbsa/cuda_compat-linux-sbsa-620.70.06_cuda13.5-archive.tar.xz",
+                "sha256": "8fb793e20f9a1e252bee6b7caa0bab4e66d57b05e90bc39219cab060c91aa171",
+                "md5": "17f4f34ed6f34f064e44d0f3bfe7d965",
+                "size": "94962616"
+            }
+        }
+    },
+    "driver_assistant": {
+        "name": "NVIDIA Driver Assistant",
+        "license": "MIT",
+        "license_path": "driver_assistant/LICENSE.txt",
+        "version": "0.68.70.06",
+        "linux-all": {
+            "relative_path": "driver_assistant/source/driver_assistant-0.68.70.06-archive.tar.xz",
+            "sha256": "3381f57f2799510b95843846161e9ce1c1597d79aad4df2d1e804551118862d9",
+            "md5": "331ae99dcd3ff2c73aa12dae6b63b766",
+            "size": "40056"
+        }
+    },
+    "fabricmanager_snnvl": {
+        "name": "NVIDIA Fabric Manager SNNVL",
+        "license": "NVIDIA Driver",
+        "license_path": "fabricmanager_snnvl/LICENSE.txt",
+        "version": "2.0.0.rel106",
+        "linux-x86_64": {
+            "relative_path": "fabricmanager_snnvl/linux-x86_64/fabricmanager_snnvl-linux-x86_64-2.0.0.rel106-archive.tar.xz",
+            "sha256": "be15dd41122adb1c4ef4164dd1e683b1fddb157f34e9261b034af98ddd10442c",
+            "md5": "96dd592893b8ed09712a9ad303b3c3cd",
+            "size": "10072100"
+        },
+        "linux-sbsa": {
+            "relative_path": "fabricmanager_snnvl/linux-sbsa/fabricmanager_snnvl-linux-sbsa-2.0.0.rel106-archive.tar.xz",
+            "sha256": "268cb5922b8cb47d811b7166cae9fd38ab9439a4360b2ffdfe5e34fe86e7d3e9",
+            "md5": "a5088a1257d2c65aff3ce2f17d5e3cc2",
+            "size": "9146676"
+        }
+    },
+    "imex": {
+        "name": "NVIDIA IMEX",
+        "license": "NVIDIA Driver",
+        "license_path": "imex/LICENSE.txt",
+        "version": "2.0.0.rel49",
+        "linux-x86_64": {
+            "relative_path": "imex/linux-x86_64/imex-linux-x86_64-2.0.0.rel49-archive.tar.xz",
+            "sha256": "708b967731d42e5235608d3ac80a4f883e6f558273afd35e0c1a495e8e541a56",
+            "md5": "906b6c753cf822a0cde8050598f5b6fb",
+            "size": "11886996"
+        },
+        "linux-sbsa": {
+            "relative_path": "imex/linux-sbsa/imex-linux-sbsa-2.0.0.rel49-archive.tar.xz",
+            "sha256": "e464fa8fa096c07deed207ddde7eef098a98b94a2507696dde913fb7c2a742c2",
+            "md5": "e6199a4cddc90cd2b57abeaf3792497a",
+            "size": "10806120"
+        }
+    },
+    "libnvidia_nscq": {
+        "name": "NVIDIA NSCQ API",
+        "license": "NVIDIA Driver",
+        "license_path": "libnvidia_nscq/LICENSE.txt",
+        "version": "620.70.06",
+        "linux-x86_64": {
+            "relative_path": "libnvidia_nscq/linux-x86_64/libnvidia_nscq-linux-x86_64-620.70.06-archive.tar.xz",
+            "sha256": "9d2b39b95e480c1edb62eefd10d2f9829362c5a051f3c103c5007399a5ebd4e0",
+            "md5": "d95aa7890fd2de5a2955f03e67f68777",
+            "size": "386280"
+        },
+        "linux-sbsa": {
+            "relative_path": "libnvidia_nscq/linux-sbsa/libnvidia_nscq-linux-sbsa-620.70.06-archive.tar.xz",
+            "sha256": "22abee87213356cd4606b846f01b67fa06d8e30bd4530ed97b2135c5e1a5d0cd",
+            "md5": "47a797e77d89aa979d399fc4e0e3dfe2",
+            "size": "357084"
+        }
+    },
+    "libnvsdm": {
+        "name": "NVSDM",
+        "license": "NVIDIA Driver",
+        "license_path": "libnvsdm/LICENSE.txt",
+        "version": "620.70.06",
+        "linux-x86_64": {
+            "relative_path": "libnvsdm/linux-x86_64/libnvsdm-linux-x86_64-620.70.06-archive.tar.xz",
+            "sha256": "db52c10c87d32fd0873036bd894e2382f50f4dc08d978c4e164e216ed40a3ca1",
+            "md5": "9695d07c017c53e05329d8fa2dc6d17c",
+            "size": "555928"
+        }
+    },
+    "nvidia_driver": {
+        "name": "NVIDIA Linux Driver",
+        "license": "NVIDIA Driver",
+        "license_path": "nvidia_driver/LICENSE.txt",
+        "version": "620.70.06",
+        "linux-x86_64": {
+            "relative_path": "nvidia_driver/linux-x86_64/nvidia_driver-linux-x86_64-620.70.06-archive.tar.xz",
+            "sha256": "780b169105c440a91310f7d2c986199237370f4888fc9ed8ff955de6511236e1",
+            "md5": "8abb9e3c380191779aa313ab2edb1cad",
+            "size": "574361152"
+        },
+        "linux-sbsa": {
+            "relative_path": "nvidia_driver/linux-sbsa/nvidia_driver-linux-sbsa-620.70.06-archive.tar.xz",
+            "sha256": "9d70f61eece458222fe38bb30f852122b6b197be015c50ccfcd48c6f9665e92d",
+            "md5": "0e79e47ea823f7b031e190226b4e9263",
+            "size": "410435756"
+        }
+    },
+    "nvlsm": {
+        "name": "NVLSM SM component",
+        "license": "NVIDIA Proprietary",
+        "license_path": "nvlsm/LICENSE.txt",
+        "version": "2025.12.211",
+        "linux-x86_64": {
+            "relative_path": "nvlsm/linux-x86_64/nvlsm-linux-x86_64-2025.12.211-archive.tar.xz",
+            "sha256": "51c05d8955de659b6c5e6133c14bcf6d2a245da7138feceb2348009f8a65a785",
+            "md5": "482ed4525fe030121e025b173081fa5a",
+            "size": "10696996"
+        },
+        "linux-sbsa": {
+            "relative_path": "nvlsm/linux-sbsa/nvlsm-linux-sbsa-2025.12.211-archive.tar.xz",
+            "sha256": "18d3dad05a0be2411db7c064cbed5c61548428b7670e88f1eb324b879ebc44a7",
+            "md5": "f7df67a3fd9102e69470c69cd24889f2",
+            "size": "9895896"
+        }
+    }
+}

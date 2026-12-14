@@ -1,0 +1,36 @@
+{
+    "release_date": "2022-10-19",
+    "fabricmanager": {
+        "name": "NVIDIA Fabric Manager",
+        "license": "NVIDIA Driver",
+        "version": "450.203.08",
+        "linux-x86_64": {
+            "relative_path": "fabricmanager/linux-x86_64/fabricmanager-linux-x86_64-450.203.08-archive.tar.xz",
+            "sha256": "7b495c09c0f678eebcdab30dfc34d29767f5157df6bb36bcb8ad81ae0dcdc085",
+            "md5": "94e44e25f5ea13177ae4a0365b845d4f",
+            "size": "1110832"
+        }
+    },
+    "libnvidia_nscq": {
+        "name": "NVIDIA NSCQ API",
+        "license": "NVIDIA Driver",
+        "version": "450.203.08",
+        "linux-x86_64": {
+            "relative_path": "libnvidia_nscq/linux-x86_64/libnvidia_nscq-linux-x86_64-450.203.08-archive.tar.xz",
+            "sha256": "0419d5a4886b799d1deb06659266f8296ea9e79462a196048c5630ec598fde4e",
+            "md5": "510f1d83967cf3288e423e80da4c170e",
+            "size": "268412"
+        }
+    },
+    "nvidia_driver": {
+        "name": "NVIDIA Linux Driver",
+        "license": "NVIDIA Driver",
+        "version": "450.203.08",
+        "linux-x86_64": {
+            "relative_path": "nvidia_driver/linux-x86_64/nvidia_driver-linux-x86_64-450.203.08-archive.tar.xz",
+            "sha256": "8448f957774afd7e59488c6ad65bcb4cac30c9e9407ee2965fd440954903e8f5",
+            "md5": "694363bf7d81f4117fe119387a2f1e62",
+            "size": "140699260"
+        }
+    }
+}

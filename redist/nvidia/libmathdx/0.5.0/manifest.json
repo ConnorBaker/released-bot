@@ -1,0 +1,33 @@
+{
+    "release_date": "2026-11-16",
+    "release_label": "0.5.0",
+    "release_product": "libmathdx",
+    "libmathdx": {
+        "name": "NVIDIA libmathdx",
+        "version": "0.5.0.7",
+        "linux-x86_64": {
+            "relative_path": "libmathdx/linux-x86_64/libmathdx-linux-x86_64-0.5.0.7-archive.tar.xz",
+            "sha256": "4f85c104aab135ce8e47f1ada7a3625c07f5751a1595b2cf20ec36c069787c94",
+            "md5": "680b6466dcf9ed0d60586a0bef6cf761",
+            "size": "27337188"
+        },
+        "linux-sbsa": {
+            "relative_path": "libmathdx/linux-sbsa/libmathdx-linux-sbsa-0.5.0.7-archive.tar.xz",
+            "sha256": "ae9f027d8d17c986e689bd177c04eb8d025bd67629687c308174d0c0fd2a977d",
+            "md5": "031ff4db0be11c48a9a323d19c595bad",
+            "size": "27139480"
+        },
+        "windows-x86_64": {
+            "relative_path": "libmathdx/windows-x86_64/libmathdx-windows-x86_64-0.5.0.7-archive.zip",
+            "sha256": "e7356200304f617c999c45152565eca5ba019bd628091edc0e92f89b983315ef",
+            "md5": "ca162b08ab93c6b59bbb6eab3fab4d05",
+            "size": "34399055"
+        },
+        "windows-arm64": {
+            "relative_path": "libmathdx/windows-arm64/libmathdx-windows-arm64-0.5.0.7-archive.zip",
+            "sha256": "310842bed47dae0a2f51bd14e27498e30188e869babfcad5d6cbd0e456e1f15a",
+            "md5": "48a4fdc51ac2c50347319933694f44f9",
+            "size": "33989677"
+        }
+    }
+}

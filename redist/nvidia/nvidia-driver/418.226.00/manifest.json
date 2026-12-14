@@ -1,0 +1,20 @@
+{
+    "release_date": "2021-10-26",
+    "nvidia_driver": {
+        "name": "NVIDIA Linux Driver",
+        "license": "NVIDIA Driver",
+        "version": "418.226.00",
+        "linux-x86_64": {
+            "relative_path": "nvidia_driver/linux-x86_64/nvidia_driver-linux-x86_64-418.226.00-archive.tar.xz",
+            "sha256": "f60acdb021ae640b8985c11387433ef1f9695333c0ae509a281c24b63b39c19b",
+            "md5": "d4882bf406b1125c98878937cbcfb28e",
+            "size": "110147536"
+        },
+        "linux-ppc64le": {
+            "relative_path": "nvidia_driver/linux-ppc64le/nvidia_driver-linux-ppc64le-418.226.00-archive.tar.xz",
+            "sha256": "20dfdc9870f815fa31ddfe6b5578c667b3f8f4a88dede4407ee9f4bb092a89a5",
+            "md5": "be47e535f1c66c10b7df4292156bb451",
+            "size": "39086452"
+        }
+    }
+}

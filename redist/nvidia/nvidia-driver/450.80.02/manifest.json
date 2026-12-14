@@ -1,0 +1,14 @@
+{
+   "fabricmanager" : {
+      "450.80.02" : {
+         "linux-x86_64" : "fabricmanager/linux-x86_64/fabricmanager-linux-x86_64-450.80.02.tar.gz",
+         "release_date" : "2020-09-30"
+      }
+   },
+   "libnvidia_nscq" : {
+      "450.80.02" : {
+         "linux-x86_64" : "libnvidia_nscq/linux-x86_64/libnvidia_nscq-linux-x86_64-450.80.02.tar.gz",
+         "release_date" : "2020-09-30"
+      }
+   }
+}

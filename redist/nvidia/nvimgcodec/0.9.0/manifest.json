@@ -1,0 +1,65 @@
+{
+    "release_date": "2026-07-14",
+    "release_label": "0.9.0",
+    "release_product": "nvimgcodec",
+    "nvimgcodec": {
+        "name": "nvImageCodec Library",
+        "license": "nvImageCodec Library",
+        "license_path": "nvimgcodec/LICENSE.txt",
+        "version": "0.9.0.20",
+        "linux-x86_64": {
+            "cuda12": {
+                "relative_path": "nvimgcodec/linux-x86_64/nvimgcodec-linux-x86_64-0.9.0.20_cuda12-archive.tar.xz",
+                "sha256": "201c702ea2f5017ce7e6c025628b6c4e7e7253a859bc732a011946ba7b887c63",
+                "md5": "a78191e3ba9ea316df30e42da5e4d28b",
+                "size": "10712612"
+            },
+            "cuda13": {
+                "relative_path": "nvimgcodec/linux-x86_64/nvimgcodec-linux-x86_64-0.9.0.20_cuda13-archive.tar.xz",
+                "sha256": "dd6328a217324d87673391ab7436c89fa66a8945ca2557ab75fe57fd69fef8cb",
+                "md5": "1b2e8e0bc4486525e3e6047f993dfc0a",
+                "size": "7954392"
+            }
+        },
+        "cuda_variant": [
+            "12",
+            "13"
+        ],
+        "linux-sbsa": {
+            "cuda12": {
+                "relative_path": "nvimgcodec/linux-sbsa/nvimgcodec-linux-sbsa-0.9.0.20_cuda12-archive.tar.xz",
+                "sha256": "dc4595b53e9e4f9bd91c984a778ab1a91b6f55c859bd3a74d484ea7edf161b9a",
+                "md5": "70833cb6ab1c454530fabdae07a933d9",
+                "size": "7382592"
+            },
+            "cuda13": {
+                "relative_path": "nvimgcodec/linux-sbsa/nvimgcodec-linux-sbsa-0.9.0.20_cuda13-archive.tar.xz",
+                "sha256": "f69bcc314704d0e9dcd977b85f002f055bd3b3b1def10789b1937d0097595a7f",
+                "md5": "2d9e81c1f31e92911a0c4a84e52eb045",
+                "size": "6989536"
+            }
+        },
+        "windows-x86_64": {
+            "cuda12": {
+                "relative_path": "nvimgcodec/windows-x86_64/nvimgcodec-windows-x86_64-0.9.0.20_cuda12-archive.zip",
+                "sha256": "050c7d357db34884255d59fef1bfe4ff2645fac17d7608ef85b515e13947ed20",
+                "md5": "81ab036ec1b5a162bbe698349112b1c6",
+                "size": "17907582"
+            },
+            "cuda13": {
+                "relative_path": "nvimgcodec/windows-x86_64/nvimgcodec-windows-x86_64-0.9.0.20_cuda13-archive.zip",
+                "sha256": "4dcd99f226d9a5f6e1f41a3b612b6af9c75de59870e7295ac775c9c46112fd6a",
+                "md5": "dfc9b4c1416ce76c6d60da2e84dcc11b",
+                "size": "13054856"
+            }
+        },
+        "linux-aarch64": {
+            "cuda12": {
+                "relative_path": "nvimgcodec/linux-aarch64/nvimgcodec-linux-aarch64-0.9.0.20_cuda12-archive.tar.xz",
+                "sha256": "192b27327570c837fb301ff1dd6a8dd09b679c8c814e52a1592a3be027f2fa52",
+                "md5": "0f6ea7b726f3a7545c4d3fac780d3542",
+                "size": "5779404"
+            }
+        }
+    }
+}

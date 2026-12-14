@@ -1,0 +1,35 @@
+{
+    "release_date": "2026-04-13",
+    "release_label": "0.8.0",
+    "release_product": "nvimgcodec",
+    "nvimgcodec": {
+        "name": "nvImageCodec Library",
+        "license": "nvImageCodec Library",
+        "license_path": "nvimgcodec/LICENSE.txt",
+        "version": "0.8.0.22",
+        "linux-x86_64": {
+            "relative_path": "nvimgcodec/linux-x86_64/nvimgcodec-linux-x86_64-0.8.0.22-archive.tar.xz",
+            "sha256": "4da5a5ae724e5bb35e3c567babce9367bcdae6b594c03a4d7802e399f2d81342",
+            "md5": "94357c89c443418ea050a37b8258f775",
+            "size": "21495200"
+        },
+        "linux-sbsa": {
+            "relative_path": "nvimgcodec/linux-sbsa/nvimgcodec-linux-sbsa-0.8.0.22-archive.tar.xz",
+            "sha256": "b448b466db712f3a09652ff1699b6fc9f91368bd3fa82e35d8282c40ce69cda9",
+            "md5": "abf133c8795858798e2e02df58f1d906",
+            "size": "19208352"
+        },
+        "windows-x86_64": {
+            "relative_path": "nvimgcodec/windows-x86_64/nvimgcodec-windows-x86_64-0.8.0.22-archive.zip",
+            "sha256": "0c93fcfcda5071c24b23a2842ae4a8328ecd046fdf0cb44395dc0ef9cd766a03",
+            "md5": "2788057d9bb4d4669f778d4199929532",
+            "size": "20517459"
+        },
+        "linux-aarch64": {
+            "relative_path": "nvimgcodec/linux-aarch64/nvimgcodec-linux-aarch64-0.8.0.22-archive.tar.xz",
+            "sha256": "272ed5351d7daf3cd5c87eb63e209c762255225320bb1da800797be520cf395c",
+            "md5": "710c48c69e047995ffed242211fb3ce8",
+            "size": "6154988"
+        }
+    }
+}

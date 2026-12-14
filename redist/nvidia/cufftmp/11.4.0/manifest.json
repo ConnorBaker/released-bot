@@ -1,0 +1,30 @@
+{
+    "release_date": "2025-03-25",
+    "release_label": "11.4.0",
+    "release_product": "cufftmp",
+    "libcufftmp": {
+        "name": "NVIDIA cufftMp library",
+        "license": "cufftmp library",
+        "license_path": "libcufftmp/LICENSE.txt",
+        "version": "11.4.0.6",
+        "linux-x86_64": {
+            "cuda12": {
+                "relative_path": "libcufftmp/linux-x86_64/libcufftmp-linux-x86_64-11.4.0.6_cuda12-archive.tar.xz",
+                "sha256": "6a0597e10e698ab46ea9a607efe06f681ba6e2bf0d8eddd8a72a09c18a8f7253",
+                "md5": "24732995588f66df98c43963f21cde1a",
+                "size": "158124176"
+            }
+        },
+        "cuda_variant": [
+            "12"
+        ],
+        "linux-sbsa": {
+            "cuda12": {
+                "relative_path": "libcufftmp/linux-sbsa/libcufftmp-linux-sbsa-11.4.0.6_cuda12-archive.tar.xz",
+                "sha256": "c0f944fd6ef2e13ef5adfd48ef2e02660f5f573a69c515580096a9eaae13be16",
+                "md5": "a07fcdb26502df7f1f8e50474986ed4a",
+                "size": "158804776"
+            }
+        }
+    }
+}

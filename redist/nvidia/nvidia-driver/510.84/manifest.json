@@ -1,0 +1,48 @@
+{
+    "release_date": "2022-08-02",
+    "fabricmanager": {
+        "name": "NVIDIA Fabric Manager",
+        "license": "NVIDIA Driver",
+        "version": "510.84",
+        "linux-x86_64": {
+            "relative_path": "fabricmanager/linux-x86_64/fabricmanager-linux-x86_64-510.84-archive.tar.xz",
+            "sha256": "3656fa447735a88367ddc3522652760797b071312ac0f3f0b760c9943e7f2a28",
+            "md5": "cf6d4f7984bd52736e7f907d86353c3f",
+            "size": "1527000"
+        }
+    },
+    "libnvidia_nscq": {
+        "name": "NVIDIA NSCQ API",
+        "license": "NVIDIA Driver",
+        "version": "510.84",
+        "linux-x86_64": {
+            "relative_path": "libnvidia_nscq/linux-x86_64/libnvidia_nscq-linux-x86_64-510.84-archive.tar.xz",
+            "sha256": "3cf254db2d158c134b7ada94a3852e8f4a582fa8b85ebbac76b0d9aad49008df",
+            "md5": "4c0980ad6d01557dea6a08d093f2f0d4",
+            "size": "316936"
+        }
+    },
+    "nvidia_driver": {
+        "name": "NVIDIA Linux Driver",
+        "license": "NVIDIA Driver",
+        "version": "510.84",
+        "linux-x86_64": {
+            "relative_path": "nvidia_driver/linux-x86_64/nvidia_driver-linux-x86_64-510.84-archive.tar.xz",
+            "sha256": "887040cd88d1fed2b40dd92b1d9ec9fde3e3197991604523d9997c99fbc79b6c",
+            "md5": "a0d3882c9fc6934c412d26730c40c708",
+            "size": "327520468"
+        },
+        "linux-ppc64le": {
+            "relative_path": "nvidia_driver/linux-ppc64le/nvidia_driver-linux-ppc64le-510.84-archive.tar.xz",
+            "sha256": "d814aec9e42a1ef4a69639b4c10da49219540f423e76a744aef2e54b78ca36c1",
+            "md5": "35f59bceb0431cb0b1a731a19c352fce",
+            "size": "73641164"
+        },
+        "linux-sbsa": {
+            "relative_path": "nvidia_driver/linux-sbsa/nvidia_driver-linux-sbsa-510.84-archive.tar.xz",
+            "sha256": "336eae016955d96bf6e5e2d19710ad4fb580b35575177f916be9a180844dfafd",
+            "md5": "43b0c38d0f34dc7b917ee620d9a881df",
+            "size": "211917900"
+        }
+    }
+}

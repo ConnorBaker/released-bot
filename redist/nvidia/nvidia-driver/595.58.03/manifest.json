@@ -1,0 +1,216 @@
+{
+    "release_date": "2026-03-24",
+    "release_label": "595.58.03",
+    "release_product": "nvidia-driver",
+    "collectx_bringup": {
+        "name": "UFM telemetry CollectX Bringup",
+        "license": "NVIDIA Proprietary",
+        "license_path": "collectx_bringup/LICENSE.txt",
+        "version": "1.22.1",
+        "linux-x86_64": {
+            "relative_path": "collectx_bringup/linux-x86_64/collectx_bringup-linux-x86_64-1.22.1-archive.tar.xz",
+            "sha256": "ba1676715cc32ddf9695e1e59fe283c0489a9a18f6a0bfdd1b0104631766a1ca",
+            "md5": "e480e74d2ca1ec226c1f15f47d0fac30",
+            "size": "142950700"
+        },
+        "linux-sbsa": {
+            "relative_path": "collectx_bringup/linux-sbsa/collectx_bringup-linux-sbsa-1.22.1-archive.tar.xz",
+            "sha256": "8f7dd62d0adf8dfd0543aa82c1859f161fea23e8d5bb5b4b2bcc698508329a22",
+            "md5": "5e44cf49922aec1937414c0f54b2e491",
+            "size": "125513356"
+        }
+    },
+    "cuda_compat": {
+        "name": "CUDA Forward Compatability",
+        "license": "NVIDIA Driver",
+        "license_path": "cuda_compat/LICENSE.txt",
+        "version": "595.63",
+        "linux-x86_64": {
+            "cuda13.2": {
+                "relative_path": "cuda_compat/linux-x86_64/cuda_compat-linux-x86_64-595.63_cuda13.2-archive.tar.xz",
+                "sha256": "85c93b7054ecfd746fb33ed28ad5688b74b5456a044e6eb272fe38efa4e568d5",
+                "md5": "5486a7e806728eaa334d2f9ccb795aec",
+                "size": "96408784"
+            }
+        },
+        "cuda_variant": [
+            "13.2"
+        ],
+        "linux-sbsa": {
+            "cuda13.2": {
+                "relative_path": "cuda_compat/linux-sbsa/cuda_compat-linux-sbsa-595.63_cuda13.2-archive.tar.xz",
+                "sha256": "cacc9e2456bacccd4f3a371d2968c366bd92a74e114cc28465f8abab7840af67",
+                "md5": "54037cbbabb0816df2f425d2f795535e",
+                "size": "87942472"
+            }
+        }
+    },
+    "driver_assistant": {
+        "name": "NVIDIA Driver Assistant",
+        "license": "MIT",
+        "license_path": "driver_assistant/LICENSE.txt",
+        "version": "0.43.58.01",
+        "linux-all": {
+            "relative_path": "driver_assistant/source/driver_assistant-0.43.58.01-archive.tar.xz",
+            "sha256": "0f51214d6e1a60234fe9f01c1f29d635a016e150b5307d5c2a38582c524bc24d",
+            "md5": "ae7f73ef9593cd4aed59f748f69411e0",
+            "size": "39616"
+        }
+    },
+    "fabricmanager": {
+        "name": "NVIDIA Fabric Manager",
+        "license": "NVIDIA Driver",
+        "license_path": "fabricmanager/LICENSE.txt",
+        "version": "595.58.03",
+        "linux-x86_64": {
+            "relative_path": "fabricmanager/linux-x86_64/fabricmanager-linux-x86_64-595.58.03-archive.tar.xz",
+            "sha256": "ea86951987ced2c2bbed1a9a9037e917dd2268add0ec484db9216e843d8b7de8",
+            "md5": "8761b4b5f371b7e87b2b82141c901311",
+            "size": "8854556"
+        },
+        "linux-sbsa": {
+            "relative_path": "fabricmanager/linux-sbsa/fabricmanager-linux-sbsa-595.58.03-archive.tar.xz",
+            "sha256": "4e50d4040ae85922823378023d5977fba7b61c840eaa174f976d17c073d8ba83",
+            "md5": "dd5774a3e234894bdf3679380558558a",
+            "size": "8067844"
+        }
+    },
+    "imex": {
+        "name": "NVIDIA IMEX",
+        "license": "NVIDIA Driver",
+        "license_path": "imex/LICENSE.txt",
+        "version": "595.58.03",
+        "linux-x86_64": {
+            "relative_path": "imex/linux-x86_64/imex-linux-x86_64-595.58.03-archive.tar.xz",
+            "sha256": "fdd7d173ab9d7191679861fd82af04c337cdcaed2ab6d9d22ca5ff3716bc2da5",
+            "md5": "976db710b56febded478c632d2051d39",
+            "size": "7774160"
+        },
+        "linux-sbsa": {
+            "relative_path": "imex/linux-sbsa/imex-linux-sbsa-595.58.03-archive.tar.xz",
+            "sha256": "ae1c7769de5d6089cf253c125106ff5f0fe1536e82bb1987dce6ee6fefd98b0f",
+            "md5": "ea980d4922313e06292006968701e114",
+            "size": "7217600"
+        }
+    },
+    "libnvidia_nscq": {
+        "name": "NVIDIA NSCQ API",
+        "license": "NVIDIA Driver",
+        "license_path": "libnvidia_nscq/LICENSE.txt",
+        "version": "595.58.03",
+        "linux-x86_64": {
+            "relative_path": "libnvidia_nscq/linux-x86_64/libnvidia_nscq-linux-x86_64-595.58.03-archive.tar.xz",
+            "sha256": "1c008787111fc55a7fc1d3521a6d41c2523b8949354e5651eadb4498554e5469",
+            "md5": "5b559a614f2c2c79b6eb796b68b6fb0f",
+            "size": "380652"
+        },
+        "linux-sbsa": {
+            "relative_path": "libnvidia_nscq/linux-sbsa/libnvidia_nscq-linux-sbsa-595.58.03-archive.tar.xz",
+            "sha256": "a564cff1fd237031a38886882ce06d53b48750bfa4a18d719e470df9d2aeca0d",
+            "md5": "36760ab91e3de46150ae82acdeb0770e",
+            "size": "350836"
+        }
+    },
+    "libnvsdm": {
+        "name": "NVSDM",
+        "license": "NVIDIA Driver",
+        "license_path": "libnvsdm/LICENSE.txt",
+        "version": "595.58.03",
+        "linux-x86_64": {
+            "relative_path": "libnvsdm/linux-x86_64/libnvsdm-linux-x86_64-595.58.03-archive.tar.xz",
+            "sha256": "03d335c052355282e5115d18219b27108d822e5efd8d312e03baebe1bd78e46d",
+            "md5": "cf842f4fa516358988bf2be0655d5004",
+            "size": "508376"
+        }
+    },
+    "mft": {
+        "name": "NVLink 5 MFT",
+        "license": "NVIDIA Proprietary",
+        "license_path": "mft/LICENSE.txt",
+        "version": "4.34.1.12",
+        "linux-x86_64": {
+            "relative_path": "mft/linux-x86_64/mft-linux-x86_64-4.34.1.12-archive.tar.xz",
+            "sha256": "ea780986d5c83f877726c53f29ea5743ea562db0315cad34d645f007c6772fce",
+            "md5": "fe6c133221c8c8bae5521033919b56e0",
+            "size": "47099756"
+        },
+        "linux-sbsa": {
+            "relative_path": "mft/linux-sbsa/mft-linux-sbsa-4.34.1.12-archive.tar.xz",
+            "sha256": "f5cb79bb3f76047b88049d63d91322fa3127b64043dc280877b6c103d47a36c5",
+            "md5": "032caa84c7552e8c24e248b2e290490e",
+            "size": "35489392"
+        }
+    },
+    "mft_autocomplete": {
+        "name": "NVLink 5 MFT AUTOCOMPLETE",
+        "license": "NVIDIA Proprietary",
+        "license_path": "mft_autocomplete/LICENSE.txt",
+        "version": "4.34.1.12",
+        "linux-x86_64": {
+            "relative_path": "mft_autocomplete/linux-x86_64/mft_autocomplete-linux-x86_64-4.34.1.12-archive.tar.xz",
+            "sha256": "a0e13bb581758ed59a0bc67f2f81f985ddbcad39385694679c75e2c34bcbde98",
+            "md5": "530c23ca7aca773eaebde21d6aa65b27",
+            "size": "12172"
+        },
+        "linux-sbsa": {
+            "relative_path": "mft_autocomplete/linux-sbsa/mft_autocomplete-linux-sbsa-4.34.1.12-archive.tar.xz",
+            "sha256": "04e407680854f0cca5d0a4e52170d783ffcdee960f61bb189b6aa8d4c544204b",
+            "md5": "f85b4c2429a6f16a0314fef0caf2d772",
+            "size": "12176"
+        }
+    },
+    "mft_oem": {
+        "name": "NVLink 5 MFT OEM",
+        "license": "NVIDIA Proprietary",
+        "license_path": "mft_oem/LICENSE.txt",
+        "version": "4.34.1.12",
+        "linux-x86_64": {
+            "relative_path": "mft_oem/linux-x86_64/mft_oem-linux-x86_64-4.34.1.12-archive.tar.xz",
+            "sha256": "b61a33188df931ce8f1948e1c62e2ac64958151a9226c584d5526ce82f665403",
+            "md5": "17763d01cd170e14d01f1fec83053d53",
+            "size": "3003264"
+        },
+        "linux-sbsa": {
+            "relative_path": "mft_oem/linux-sbsa/mft_oem-linux-sbsa-4.34.1.12-archive.tar.xz",
+            "sha256": "a5970eb6528e4497fb0c9c4f11fa50ca2c12c4c3e0158ef74db78aec86f2fc19",
+            "md5": "8478b5bfef21fc6b9ed62dc1cf4b4c60",
+            "size": "2471524"
+        }
+    },
+    "nvidia_driver": {
+        "name": "NVIDIA Linux Driver",
+        "license": "NVIDIA Driver",
+        "license_path": "nvidia_driver/LICENSE.txt",
+        "version": "595.58.03",
+        "linux-x86_64": {
+            "relative_path": "nvidia_driver/linux-x86_64/nvidia_driver-linux-x86_64-595.58.03-archive.tar.xz",
+            "sha256": "b9d37e76ec810456d877ba63cffdc470f0e73f706ebd97a37faee02b7c64f52f",
+            "md5": "7185b510048eb752e0d49aca5e92ebe4",
+            "size": "520211200"
+        },
+        "linux-sbsa": {
+            "relative_path": "nvidia_driver/linux-sbsa/nvidia_driver-linux-sbsa-595.58.03-archive.tar.xz",
+            "sha256": "8d93da9dc25fc64dea72582bf0f0ef1971971783243bd4167215322c2229a303",
+            "md5": "4f02c43e5c3add438fdf6ac8a818faea",
+            "size": "374728672"
+        }
+    },
+    "nvlsm": {
+        "name": "NVLSM SM component",
+        "license": "NVIDIA Proprietary",
+        "license_path": "nvlsm/LICENSE.txt",
+        "version": "2025.10.11",
+        "linux-x86_64": {
+            "relative_path": "nvlsm/linux-x86_64/nvlsm-linux-x86_64-2025.10.11-archive.tar.xz",
+            "sha256": "4952d7a467e1e211e6154fb8c9bd9f69cc6ad6c62907dd96f396ea2038b858d5",
+            "md5": "564709b7f291ad05b58f3dfb9f218b74",
+            "size": "10433000"
+        },
+        "linux-sbsa": {
+            "relative_path": "nvlsm/linux-sbsa/nvlsm-linux-sbsa-2025.10.11-archive.tar.xz",
+            "sha256": "464a9a982da05188628c67198530a12026ca4be4621b77bfc69f6cc0fc028a40",
+            "md5": "79b05327720ab72a0748c0f66dce8b70",
+            "size": "9522724"
+        }
+    }
+}

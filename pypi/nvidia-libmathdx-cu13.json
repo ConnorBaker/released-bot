@@ -1,0 +1,191 @@
+{
+  "nvidia_libmathdx_cu13-0.0.0a0.tar.gz": {
+    "sha256": "f78652c834432683b668ace349386cb5189028aa064aa76b865ef8ccd425e1dd",
+    "size": 486,
+    "uploaded": "2025-06-11T18:01:15Z",
+    "url": "https://files.pythonhosted.org/packages/aa/89/20ec4f4a65ebb0bb902ba09c55bd255ceb0cb4b6afae0a50014a85befc79/nvidia_libmathdx_cu13-0.0.0a0.tar.gz",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.2.3.14.post1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "ffdaa59e17e6d6988e746fc57b37c498afeeb0d00f48488369223e2f02862452",
+    "size": 12380523,
+    "uploaded": "2025-11-14T00:40:02Z",
+    "url": "https://files.pythonhosted.org/packages/30/ff/771b14a38a08d3e51ddac2aca0244437712fedd3d074adbdb754368a361c/nvidia_libmathdx_cu13-0.2.3.14.post1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.2.3.14.post1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "c08d005fd2ea710bb53dace1d57ab9a72a11a9f182c47f52bb1601a87d559770",
+    "size": 12387645,
+    "uploaded": "2025-11-14T00:37:54Z",
+    "url": "https://files.pythonhosted.org/packages/c0/6d/2c41168552ecbf7a32a3a28ae03d0eedb0e8e05e49402e56a08df15f1f53/nvidia_libmathdx_cu13-0.2.3.14.post1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.2.3.14.post1-py3-none-win_amd64.whl": {
+    "sha256": "54bc76b1fabdec2a4497310ab9bf9d2a2e70e86bd59a206e8d35f80dfefc9a33",
+    "size": 11986209,
+    "uploaded": "2025-11-14T00:36:15Z",
+    "url": "https://files.pythonhosted.org/packages/03/9a/5b3e36c8b2a19bdace60261a1fdf4be649f111487c55fc94b2b9ff5c262c/nvidia_libmathdx_cu13-0.2.3.14.post1-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.3.0.13-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "90e65237b2273b96e78e96f0f2248e73abbf76d209c9bb6c7375bed1127ab897",
+    "size": 13009912,
+    "uploaded": "2025-12-18T19:40:11Z",
+    "url": "https://files.pythonhosted.org/packages/6b/b0/02ddbe26b38f6312eb6000db337604eefebb6eb0d8bf301d7af1cc45ac2a/nvidia_libmathdx_cu13-0.3.0.13-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.3.0.13-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "baa249319b8dabeaf87405decd0f8b52f4e9f8c4855be7a2e7d48c41c2e510c4",
+    "size": 13058147,
+    "uploaded": "2025-12-18T19:39:23Z",
+    "url": "https://files.pythonhosted.org/packages/5b/ea/49b3624bfae847ffd45062a1e55810db9348b53157fd187656ce50c70544/nvidia_libmathdx_cu13-0.3.0.13-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.3.0.13-py3-none-win_amd64.whl": {
+    "sha256": "06eba5b3e26776097820aa7f61246e823ef3433e90521f7095f68a9a6125774f",
+    "size": 12782815,
+    "uploaded": "2025-12-18T19:41:20Z",
+    "url": "https://files.pythonhosted.org/packages/34/90/4f40365ac42c41a49635732f70ab50263812db5489a1646748bba3806ac7/nvidia_libmathdx_cu13-0.3.0.13-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.3.1.9-py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "a3a9adca2066f01005aa449f06f244fd8d5919ea551d81d9e096cc8fbeae5125",
+    "size": 13033547,
+    "uploaded": "2026-01-16T20:20:10Z",
+    "url": "https://files.pythonhosted.org/packages/d2/06/9f7170886c7689ddf80e19342f6e17caaa91d669d54ead99978535f6dcca/nvidia_libmathdx_cu13-0.3.1.9-py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.3.1.9-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "2c25317451b2484a51c65b23d59f96048e49abef92fc1337b947fdf72aed75e6",
+    "size": 13083914,
+    "uploaded": "2026-01-16T20:19:23Z",
+    "url": "https://files.pythonhosted.org/packages/7a/e3/8d99035bf237038038210f0cbf8e5e17943681b023f8facd90bf2e2c0621/nvidia_libmathdx_cu13-0.3.1.9-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.3.1.9-py3-none-win_amd64.whl": {
+    "sha256": "535877c388e3f3da5f4a17270eb92dfd30cd755fee7a58dd370b150a6e3916e3",
+    "size": 12791410,
+    "uploaded": "2026-01-16T20:21:20Z",
+    "url": "https://files.pythonhosted.org/packages/73/dd/f2c96e0c3e1bb3f06719c4239674ccfd9a0c97dc756ec1a1d15adf0f25d9/nvidia_libmathdx_cu13-0.3.1.9-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.3.2.6-py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "bcb22cfc7cee9b9209f989a6168128a63d018e84f82a4cf177c584cc3e82ec86",
+    "size": 12914552,
+    "uploaded": "2026-03-31T17:53:32Z",
+    "url": "https://files.pythonhosted.org/packages/66/ba/9665d6f9abbf4dee856ac9521f6979264a0e06ba19ca313a75257345e1d7/nvidia_libmathdx_cu13-0.3.2.6-py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.3.2.6-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "08b050265dd1681d7ddc129ebbcd9a9c04b593585d34375babe8a45f8eedd098",
+    "size": 12955752,
+    "uploaded": "2026-03-31T17:58:31Z",
+    "url": "https://files.pythonhosted.org/packages/bc/51/7eb8982f909473bfd819232b6016998c5f062a91246325b9664a572ecd2c/nvidia_libmathdx_cu13-0.3.2.6-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.3.2.6-py3-none-win_amd64.whl": {
+    "sha256": "dcf1d60d7282b692f5f888c858129d6fa3a1fa177939a89735862686a49795af",
+    "size": 12566657,
+    "uploaded": "2026-03-31T17:59:37Z",
+    "url": "https://files.pythonhosted.org/packages/39/5d/147b7962cf33472bdfdd9df98652d128ae6e1cc9c18d6f798cf36ef2a7a2/nvidia_libmathdx_cu13-0.3.2.6-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.0.9-py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "b171168f70a6275aaf2b879db099557248d3c038c302b6f4f8a44025e9148222",
+    "size": 13156802,
+    "uploaded": "2026-07-01T17:28:33Z",
+    "url": "https://files.pythonhosted.org/packages/fc/d4/6aac02d25e31b732da07e20a69e12240a026fbc25b06d7d522d372bd3b4e/nvidia_libmathdx_cu13-0.4.0.9-py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.0.9-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "6190d61f65de393f46801455082aaccc609a4ef126b6d216d6af9c1ec59671e9",
+    "size": 13199501,
+    "uploaded": "2026-07-01T17:36:34Z",
+    "url": "https://files.pythonhosted.org/packages/d1/dc/92cad5150158470eacd9a43b6ff9f4aaee15f6eeae6fe44625540fdb5148/nvidia_libmathdx_cu13-0.4.0.9-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.0.9-py3-none-win_amd64.whl": {
+    "sha256": "ea1b5b0369713cf76332a1a65dc303213a63425fd2e20762526e6e3f232b6d86",
+    "size": 12851471,
+    "uploaded": "2026-07-01T17:36:38Z",
+    "url": "https://files.pythonhosted.org/packages/a3/be/34c1362ec5ada3addedc5d7db82e1df5cf2e4a1d415b5fa55faed033a679/nvidia_libmathdx_cu13-0.4.0.9-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.1.15-py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "d56a680f54ccd8ed5fc1d92f1935d2c541e68618be64d23a986eee69d390a502",
+    "size": 13912850,
+    "uploaded": "2026-08-03T17:21:14Z",
+    "url": "https://files.pythonhosted.org/packages/8a/e5/ef5c38c8679d2775115377adcee8ef3818952be2a05d5f4b589465c71a75/nvidia_libmathdx_cu13-0.4.1.15-py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.1.15-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "e1cf10947fe28a068f67baffa7c239a804342219f909fd3697bfaf05f50a3862",
+    "size": 13950480,
+    "uploaded": "2026-08-03T17:21:38Z",
+    "url": "https://files.pythonhosted.org/packages/7f/a8/321562c35eda0300736940bba13548f671ddb95f084ce35d157905dfef71/nvidia_libmathdx_cu13-0.4.1.15-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.1.15-py3-none-win_amd64.whl": {
+    "sha256": "35907a46a4f5aefee655bf2bcadb4ed33a0f0a422fc1a8629e162c0de06eb4a7",
+    "size": 13486343,
+    "uploaded": "2026-08-03T17:22:12Z",
+    "url": "https://files.pythonhosted.org/packages/24/b1/dcf5a420b46eec4377770e2de2cced267c9aaca0d9560da7a5b5e89a387a/nvidia_libmathdx_cu13-0.4.1.15-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.2.37-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "e6eadfaf1ecb930471a6c28f349ded7a894c2981b0740f9589c25d1db6c00c98",
+    "size": 13773884,
+    "uploaded": "2026-10-29T18:30:09Z",
+    "url": "https://files.pythonhosted.org/packages/7f/6f/b4c98f719a89bcead9cbf63f3af1dd6394d6d87829c7f7f47dcbb184adf2/nvidia_libmathdx_cu13-0.4.2.37-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.2.37-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "e91bb6e56e6086ca19b94f36c02a8845b3798c27124a2c60897befa95c030867",
+    "size": 13826237,
+    "uploaded": "2026-10-29T18:30:38Z",
+    "url": "https://files.pythonhosted.org/packages/ec/50/8a8df58b0be6773cb5a4786699cbd421504661acc9212cfcaa8c4aaa0941/nvidia_libmathdx_cu13-0.4.2.37-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.2.37-py3-none-win_amd64.whl": {
+    "sha256": "75caa5991e1196de6f65b3b49361db539d4c13afe5907804e0e3798696a8b0dc",
+    "size": 14201859,
+    "uploaded": "2026-10-29T18:31:01Z",
+    "url": "https://files.pythonhosted.org/packages/61/a0/3111950b7f835b077009620cea05a745adcdfacfd8302af6907719dfe2ad/nvidia_libmathdx_cu13-0.4.2.37-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.4.2.37-py3-none-win_arm64.whl": {
+    "sha256": "6db3639897db56ef01f7d0e8a0294d18bb6261b03a4695f74191459c6a43ab59",
+    "size": 13974995,
+    "uploaded": "2026-10-29T18:31:23Z",
+    "url": "https://files.pythonhosted.org/packages/a7/d0/781c5a95127871c764216cf7244f9202ea45d4fe467b8e6285f680f3cfca/nvidia_libmathdx_cu13-0.4.2.37-py3-none-win_arm64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "ea322d3703e2da3ccc98b2437cef2dc1874545c2a04ba43e0831826bb3ceeecf",
+    "size": 16172468,
+    "uploaded": "2026-11-16T22:13:17Z",
+    "url": "https://files.pythonhosted.org/packages/8e/95/a77601b79b1d9faa8361bcb120f2ea14a742bff4e68d9c83ef001137f792/nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "ac85a9785d7d352fd0581f4e68e41387d2a301f89fb1fe1368de8d5d328e8685",
+    "size": 16274350,
+    "uploaded": "2026-11-16T22:13:57Z",
+    "url": "https://files.pythonhosted.org/packages/78/cd/9e39d81520108b754940cf8276bb98a175d9789e72661e2d6a34b5100aa4/nvidia_libmathdx_cu13-0.5.0.7-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.5.0.7-py3-none-win_amd64.whl": {
+    "sha256": "dd3f73d44ba42264a9dc9ffe3a33718c1e4bbba014b843ae20da6f5bc1221d0c",
+    "size": 15942505,
+    "uploaded": "2026-11-16T22:14:18Z",
+    "url": "https://files.pythonhosted.org/packages/88/34/170803cf1159d10ee458a74e746504d938adc0309ecbb4dddb750a66475f/nvidia_libmathdx_cu13-0.5.0.7-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_libmathdx_cu13-0.5.0.7-py3-none-win_arm64.whl": {
+    "sha256": "205c62d7eb859fa519b2c59316635e42f9a771bb46fb69c6236c3ce018417e1b",
+    "size": 15465251,
+    "uploaded": "2026-11-16T22:14:43Z",
+    "url": "https://files.pythonhosted.org/packages/41/ce/5f58f918bc2e37bab02e170c0e9e25048b1f466d6cade8c2cf7a2a917c42/nvidia_libmathdx_cu13-0.5.0.7-py3-none-win_arm64.whl",
+    "yanked": false
+  }
+}

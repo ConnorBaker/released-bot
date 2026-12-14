@@ -1,0 +1,41 @@
+{
+    "release_date": "2026-10-22",
+    "release_label": "26.10.00",
+    "release_product": "cuvs",
+    "libcuvs": {
+        "name": "NVIDIA cuVS library",
+        "version": "26.10.00.198862",
+        "linux-x86_64": {
+            "cuda12": {
+                "relative_path": "libcuvs/linux-x86_64/libcuvs-linux-x86_64-26.10.00.198862_cuda12-archive.tar.xz",
+                "sha256": "f9532b61a0e6f0c67dd3cc959b2f01e8793f0f1cf3c1bfed9f98d33caed508ec",
+                "md5": "9a3a360d2ccb6e1d3b9a0f09d6c37d2f",
+                "size": "140150620"
+            },
+            "cuda13": {
+                "relative_path": "libcuvs/linux-x86_64/libcuvs-linux-x86_64-26.10.00.198862_cuda13-archive.tar.xz",
+                "sha256": "79fd5fcf9614c69acc676457ecc5d21e555d5e494d7977890f1066a27c8adf1f",
+                "md5": "548cdb430204fdeb7205d33f1980f85c",
+                "size": "133358364"
+            }
+        },
+        "cuda_variant": [
+            "12",
+            "13"
+        ],
+        "linux-sbsa": {
+            "cuda12": {
+                "relative_path": "libcuvs/linux-sbsa/libcuvs-linux-sbsa-26.10.00.198862_cuda12-archive.tar.xz",
+                "sha256": "743de473a0860a74d051d07eb0829add5141725e03cfe6a9cdfc5add418723d6",
+                "md5": "6544a94af3148c41f5ca71daf4a8edb7",
+                "size": "139307976"
+            },
+            "cuda13": {
+                "relative_path": "libcuvs/linux-sbsa/libcuvs-linux-sbsa-26.10.00.198862_cuda13-archive.tar.xz",
+                "sha256": "ebd7a105ca95a8f07ae2f92785a5053c7eeb676835a4e6b0f2ff6d26dabaddd5",
+                "md5": "e5269a8909f252f19cbe5e4821d19a17",
+                "size": "130352580"
+            }
+        }
+    }
+}

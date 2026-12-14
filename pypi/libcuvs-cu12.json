@@ -1,0 +1,128 @@
+{
+  "libcuvs_cu12-25.10.0.tar.gz": {
+    "sha256": "c5a2e06126f3a84d9cbb15eeac238d94aefac80c9ff25b08ab62dbdf8b29ff06",
+    "size": 4926,
+    "uploaded": "2025-10-09T09:07:27Z",
+    "url": "https://files.pythonhosted.org/packages/ee/43/870e39ac218b8895cc9f25f48e446f7a0d9dd3483014927c9d074c507074/libcuvs_cu12-25.10.0.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-25.12.0.tar.gz": {
+    "sha256": "e5e44b98f27a636ed13d8f8426b1eaeed62767bbb83b91a9d1d7faaa522951d0",
+    "size": 5010,
+    "uploaded": "2025-12-11T11:51:30Z",
+    "url": "https://files.pythonhosted.org/packages/e6/b9/450834f6c192bfe7735f588370a613bb8815f401ad51be488ecf727d1243/libcuvs_cu12-25.12.0.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-25.2.0.tar.gz": {
+    "sha256": "bc4c5c507feeaaf711a39ae12313c91386135655466b0cead216421ccd5ccc57",
+    "size": 4887,
+    "uploaded": "2025-02-14T18:26:43Z",
+    "url": "https://files.pythonhosted.org/packages/87/e1/5387af6f2f59aee38214ae2bae6d2bc0d0b353ea55d0f546cf1e03c0ce51/libcuvs_cu12-25.2.0.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-25.2.1.tar.gz": {
+    "sha256": "67bab4b782a0652085d0f6596c4b6f871c22b2f07cdbfc65d10e7a72c83ba066",
+    "size": 4889,
+    "uploaded": "2025-03-03T23:10:20Z",
+    "url": "https://files.pythonhosted.org/packages/23/84/c2eb279ed5f7c1c57c7f0bfaf73da4e0b8e45e647dba93584e1e43e75e6f/libcuvs_cu12-25.2.1.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-25.4.0.tar.gz": {
+    "sha256": "dc0d2cf8066ce9bb00b025d0d8f9d7d352683243d7491543837eb0f7f6f93326",
+    "size": 4887,
+    "uploaded": "2025-04-10T15:52:08Z",
+    "url": "https://files.pythonhosted.org/packages/6a/e3/3d11c64d550cc661bc47015e7502358959f80a082b365eaff02d9a4ff7a0/libcuvs_cu12-25.4.0.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-25.6.0.tar.gz": {
+    "sha256": "6728b3adde67866bfd2e5c0badbcf2765f6b22d2e7977635ac630ebb40bfc960",
+    "size": 4902,
+    "uploaded": "2025-06-06T14:32:24Z",
+    "url": "https://files.pythonhosted.org/packages/10/b6/3fc3c3824499c2c047ab60e0f48b0e2f124877defed9373762a9188717cc/libcuvs_cu12-25.6.0.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-25.6.1.tar.gz": {
+    "sha256": "e8c0c5e4e2d1bd00db32fcb86a9b3d27e6eec80dc5c4b684b35d7c28a856a893",
+    "size": 4903,
+    "uploaded": "2025-06-24T20:06:45Z",
+    "url": "https://files.pythonhosted.org/packages/a0/40/eb848e4299f1245f30942e8954fbdfac4a8e5657f8c0ae91e139c5a56594/libcuvs_cu12-25.6.1.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-25.8.0.tar.gz": {
+    "sha256": "cb25e1011f577b32da9f5e3942691946142929c2574fd399f99a050b1489fe55",
+    "size": 4885,
+    "uploaded": "2025-08-07T12:26:36Z",
+    "url": "https://files.pythonhosted.org/packages/58/d5/f0c58f03d550373d3317bb6afc44937a1bd1a4f1e645bc1ea75110545056/libcuvs_cu12-25.8.0.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.10.0-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "74f8f927320e05fd224422458463ebe0a20d8a3745ae657807385cf52185e1bf",
+    "size": 392185674,
+    "uploaded": "2026-10-08T17:19:23Z",
+    "url": "https://files.pythonhosted.org/packages/67/9d/6fcf7714ef01b54aad1bb78db74c51c106c8a2a897cefa18bb7a79a18680/libcuvs_cu12-26.10.0-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.10.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "3fc62c551bfc8d9995bf47718bd6afcc11b277b8fd70059ee8ec7a082d56dd79",
+    "size": 393156415,
+    "uploaded": "2026-10-08T17:20:06Z",
+    "url": "https://files.pythonhosted.org/packages/b5/70/f6978dcdbb37471ce794cadf2137e6c66ac03d2fe463eae407306a3ab371/libcuvs_cu12-26.10.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.12.0-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "9618a4f42f2bb78911243bd6040c7b7b83b6a2a4a5978de7339d1e4fcb4f575f",
+    "size": 369502822,
+    "uploaded": "2026-12-10T21:12:35Z",
+    "url": "https://files.pythonhosted.org/packages/6c/0d/b72808d3d6c19dd41dfaf2ab5e5d0058f6d3fa9d7c4575e63fbdd3733e30/libcuvs_cu12-26.12.0-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.12.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "93c0d9d57017c9b191c8c3314291facb1b13f9cd8fa3594164a702a339986e06",
+    "size": 370821485,
+    "uploaded": "2026-12-10T21:13:31Z",
+    "url": "https://files.pythonhosted.org/packages/60/c8/256a7dfb8b691584e54a3514d5c586cc048af20768a61a7db1ab10a2bbf1/libcuvs_cu12-26.12.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.2.0.tar.gz": {
+    "sha256": "9152a733460ce01d03bdc7b05e15993d0c009a0588c935357fa6952b144b529a",
+    "size": 5014,
+    "uploaded": "2026-02-06T20:47:24Z",
+    "url": "https://files.pythonhosted.org/packages/75/0d/a436f96221900bde0a5bc5244adccb2e841a4771920303a3a51b32dd9500/libcuvs_cu12-26.2.0.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.4.0.tar.gz": {
+    "sha256": "c6d974e09148b5099d85abb404f3335715bde98986cd6947f8f88e2d5f7a2f21",
+    "size": 4796,
+    "uploaded": "2026-04-09T10:27:23Z",
+    "url": "https://files.pythonhosted.org/packages/5e/07/10290a8c4539d3b720efaf1ab68d06a7e87082381386a14c2baad73f1111/libcuvs_cu12-26.4.0.tar.gz",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.6.0-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "3b98a059246ee377cd5dc7321c3fd529a6234c05ebc185096c314499c41502d7",
+    "size": 351008538,
+    "uploaded": "2026-06-09T13:13:34Z",
+    "url": "https://files.pythonhosted.org/packages/21/e8/943fb754ee6a505f848d598d10766f9f6ec1b14ed3c63e9ca9242990ca2e/libcuvs_cu12-26.6.0-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.6.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "2a853e70a2577a86dca0ad6a1605702dc5d8a02857f117d344a36229bbbfaf25",
+    "size": 352531415,
+    "uploaded": "2026-06-09T13:03:39Z",
+    "url": "https://files.pythonhosted.org/packages/74/be/14ae942bd229075141578104bf4bd045b6e0c1bb80243278f776a925ba48/libcuvs_cu12-26.6.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.8.1-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "103c8e31cdc38b6cb08cccb3d08b8b8ff1a4524df659ebfe7a1294d4bd38ec93",
+    "size": 367057635,
+    "uploaded": "2026-08-06T18:04:24Z",
+    "url": "https://files.pythonhosted.org/packages/7e/f5/20af1dccf43284de1c5cdc48b600176f71e5aa77c9b3c067f126a22d0cf7/libcuvs_cu12-26.8.1-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "libcuvs_cu12-26.8.1-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "ed2926666472a6be3371dacde4521bd76706a87f7dc9ca80b9b3b85cc95cfd27",
+    "size": 368688433,
+    "uploaded": "2026-08-06T18:05:36Z",
+    "url": "https://files.pythonhosted.org/packages/96/78/7f038fb0b1129d422dcbc393d896bac9f42a393938354cd80ba477e08094/libcuvs_cu12-26.8.1-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  }
+}

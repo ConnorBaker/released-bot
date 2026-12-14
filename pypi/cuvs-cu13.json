@@ -1,0 +1,100 @@
+{
+  "cuvs_cu13-0.0.0a0-py2.py3-none-any.whl": {
+    "sha256": "8e15a26a6c3f3cedc15fd4fffbb9ef78b8a5d1036f0a7ae1de7486d2a1bc5f4b",
+    "size": 1024,
+    "uploaded": "2025-04-08T22:32:46Z",
+    "url": "https://files.pythonhosted.org/packages/df/5c/ce5d7e1c65d772aac116fcb6074893936ee61e62d35724b4b5a954599ded/cuvs_cu13-0.0.0a0-py2.py3-none-any.whl",
+    "yanked": false
+  },
+  "cuvs_cu13-0.0.0a0.tar.gz": {
+    "sha256": "a6b8c2e4ebed0894235101ee31ce3726948371b213d47b03d2374ed2f6b9afc2",
+    "size": 474,
+    "uploaded": "2025-04-08T22:42:17Z",
+    "url": "https://files.pythonhosted.org/packages/73/e5/8a4f93e15a602f5e4229beb7dd01488e7c95b1cbb5dbacc267da7ce5c949/cuvs_cu13-0.0.0a0.tar.gz",
+    "yanked": false
+  },
+  "cuvs_cu13-25.10.0.tar.gz": {
+    "sha256": "0078a5b60072e2c871260b6defc7fd01f182f3f6da8cc79edab7e32bd027fb57",
+    "size": 1009,
+    "uploaded": "2025-10-09T09:10:57Z",
+    "url": "https://files.pythonhosted.org/packages/ce/bd/8f9cbc45a5829ddb23ef31593e5baa8819a964f7db0c169d62eb7478c054/cuvs_cu13-25.10.0.tar.gz",
+    "yanked": false
+  },
+  "cuvs_cu13-25.12.0.tar.gz": {
+    "sha256": "9cd340910307391c8a20603e27b86d055442cd27706cf2252c572dacc4ee2b01",
+    "size": 1015,
+    "uploaded": "2025-12-11T11:52:08Z",
+    "url": "https://files.pythonhosted.org/packages/3f/fc/f863688ea0f5ce86bf4c353235ecb0aec128cf34991a92544ef11f2b27f0/cuvs_cu13-25.12.0.tar.gz",
+    "yanked": false
+  },
+  "cuvs_cu13-26.10.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "3f2efbf9b23e7b3f2eae6e9523fc09d3f05dcb22e2b7a02a98951e473fd835ec",
+    "size": 1496448,
+    "uploaded": "2026-10-08T17:18:32Z",
+    "url": "https://files.pythonhosted.org/packages/42/e2/fd7a382003dc733b2ef663f5dd3b1ace763c3decc2cbbae8a8635b829828/cuvs_cu13-26.10.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cuvs_cu13-26.10.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "45248ce0f7e46b0a67951735f860223f2dd7bec3c3188a51cdbe1b0841df0606",
+    "size": 1577256,
+    "uploaded": "2026-10-08T17:18:57Z",
+    "url": "https://files.pythonhosted.org/packages/f9/21/31e18984319f19d99da33d5290aaf2828a130be7de87ac42f61e6269c47c/cuvs_cu13-26.10.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cuvs_cu13-26.12.0-cp312-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "762b97af5f6ad44b2bc3dd5d7278619ada6c05115b93f8a86d236bd02249ebe1",
+    "size": 1438816,
+    "uploaded": "2026-12-10T21:41:55Z",
+    "url": "https://files.pythonhosted.org/packages/72/6b/03ee898a802161aefccf3a589bf4ad487cbf9362fb7ae7c54823c1bb600b/cuvs_cu13-26.12.0-cp312-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cuvs_cu13-26.12.0-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "e8bb8f12d12f9e7a5e5c849c0d0eb790337d3f5a7b4c9eae712ed570d99cca38",
+    "size": 1547923,
+    "uploaded": "2026-12-10T21:42:19Z",
+    "url": "https://files.pythonhosted.org/packages/bf/75/534c050be57ba9693223183342bd4aba7c6ccbb5432dc832d30b459bca4f/cuvs_cu13-26.12.0-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cuvs_cu13-26.2.0.tar.gz": {
+    "sha256": "5fb8f00eeb0f25690fa5e1181f83312363947556eb8eb75492ae4ee6576390fe",
+    "size": 1015,
+    "uploaded": "2026-02-06T21:02:01Z",
+    "url": "https://files.pythonhosted.org/packages/be/98/b11f675b78f8bb8e7e4113d9294447e470b4950bf6090b4e204de23f662e/cuvs_cu13-26.2.0.tar.gz",
+    "yanked": false
+  },
+  "cuvs_cu13-26.4.0.tar.gz": {
+    "sha256": "4ef30a9272333ff407ca9bbadfaf3206961fdc6a3a757efbf67424cc6f9a7df6",
+    "size": 1014,
+    "uploaded": "2026-04-09T10:31:05Z",
+    "url": "https://files.pythonhosted.org/packages/4b/78/f50018a903aa2f421e1be784160bfbcbb465ae17032ea1012e0d25990abc/cuvs_cu13-26.4.0.tar.gz",
+    "yanked": false
+  },
+  "cuvs_cu13-26.6.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "af1dca3b6f5a4c846c863547690f767e3daaf1af4a0bf09296d7a6912e2a67e8",
+    "size": 1273035,
+    "uploaded": "2026-06-09T05:55:32Z",
+    "url": "https://files.pythonhosted.org/packages/28/28/fb75c08f43ad2b9a15c10288d368cf20e79c8464d0fa7f1c8a358c5520a5/cuvs_cu13-26.6.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cuvs_cu13-26.6.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "365185a7199c8f29696d05760cd21fa14b7668541f8b34cfa418e154e81f0077",
+    "size": 1344040,
+    "uploaded": "2026-06-09T04:01:55Z",
+    "url": "https://files.pythonhosted.org/packages/3a/39/50eea50184f4f95741b9e4c3725c871cd0a714a7013be63f75c2cdd2b9bf/cuvs_cu13-26.6.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "cuvs_cu13-26.8.1-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "84997a618b5045ebf88835699e245f331e4de998b8c992d3b1932bb568f462d6",
+    "size": 1458557,
+    "uploaded": "2026-08-06T18:03:38Z",
+    "url": "https://files.pythonhosted.org/packages/54/ab/6da0984e4d29a17ee7a1e37a03bd9d7fc56d4afcee437d1b01f76bf4b69b/cuvs_cu13-26.8.1-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "cuvs_cu13-26.8.1-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "072e71cbfdbcc90d669505f687665544c67eadfa105bed133962797a65f7177b",
+    "size": 1538446,
+    "uploaded": "2026-08-06T18:04:00Z",
+    "url": "https://files.pythonhosted.org/packages/ea/1a/11ce16ca42f626e5f5eade62e65ffe905aa567903e61fb42fe52c9468d06/cuvs_cu13-26.8.1-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  }
+}

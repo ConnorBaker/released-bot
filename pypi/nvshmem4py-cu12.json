@@ -1,0 +1,772 @@
+{
+  "nvshmem4py_cu12-0.1.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "0550ea5dc39456b34878c2494e60a024ca9ec20c3bdabf143081c3c66c47440d",
+    "size": 2478028,
+    "uploaded": "2025-06-18T23:00:31Z",
+    "url": "https://files.pythonhosted.org/packages/ec/e9/f8fb73475ecd23c4ef359e81d37a8a857342fd75ee04821928b83fa22e0c/nvshmem4py_cu12-0.1.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "13ebf9d8e1d5a0f829644e9d52a0f4e824a2487737fa963427dce1a2bb267a33",
+    "size": 2523830,
+    "uploaded": "2025-06-18T23:00:49Z",
+    "url": "https://files.pythonhosted.org/packages/1d/f2/412e0fce5c4b8998d3748ab976332cb39fbfe812189fba84eb97c1c78ff6/nvshmem4py_cu12-0.1.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "11515e1eb846f5bff6e9f09a6b6efcc42ee8a0ef41798c329796090915e38b74",
+    "size": 2597882,
+    "uploaded": "2025-07-14T20:48:39Z",
+    "url": "https://files.pythonhosted.org/packages/c7/b4/aa3a20bb7cf4539b810bd3e43a2fe92434bc815f3ec3d6b13d495cdfe6e2/nvshmem4py_cu12-0.1.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "1f5cf592a493ee24781f6020aa0410cab4d5f299a53f19c97d28da6e32138c91",
+    "size": 2562148,
+    "uploaded": "2025-07-14T18:41:55Z",
+    "url": "https://files.pythonhosted.org/packages/1b/ba/9ab5e6705a0eb4615e3722e52f2693c9fdfa9d0104e03fa9c034825a126e/nvshmem4py_cu12-0.1.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "9dc648384cda2a7b9ff050056d4e16eb9f840f1da46be8d6af4c2189b1dba81d",
+    "size": 2753835,
+    "uploaded": "2025-06-26T17:01:35Z",
+    "url": "https://files.pythonhosted.org/packages/2a/a6/03ea0eabfa005b0842bc7f6172a91b255c45ace90f0ffeddb2f7861dc87e/nvshmem4py_cu12-0.1.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "aebb27a92f22c1ebe032cb484c937e81318124433e7f151a5b2ddfebe7e8fc0f",
+    "size": 2478361,
+    "uploaded": "2025-06-26T17:00:24Z",
+    "url": "https://files.pythonhosted.org/packages/fa/cf/6d34429bcaac318a8ddae0ea7a97d69f663ea8b78d76e534a514153923cb/nvshmem4py_cu12-0.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "15e4ffaa7d67474ea6ab09fb6c42c79f863ddc43b338ec45cc718528029a363d",
+    "size": 2535390,
+    "uploaded": "2025-07-14T20:49:27Z",
+    "url": "https://files.pythonhosted.org/packages/40/95/7e92399b9a3acafcb866f745dbb46084fa7caf37ce9be7f50edaf70c7a8a/nvshmem4py_cu12-0.1.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "5022626f727e5cfa37f3085faf16d9c5acf06b255f3998c604cb96069a4b7f4b",
+    "size": 2628820,
+    "uploaded": "2025-07-14T18:42:19Z",
+    "url": "https://files.pythonhosted.org/packages/9d/3d/bd6a6a739c0c71c8b2b1d2cb2227643262511088ac3520b5b722b8a2fa0c/nvshmem4py_cu12-0.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "1d571f8e226b21c9312985032ed048fa0285cf151f79a0850167c5090ba9d4bb",
+    "size": 2658795,
+    "uploaded": "2025-06-26T17:02:05Z",
+    "url": "https://files.pythonhosted.org/packages/7b/d1/b1af5e90c3f233aca70696973cf3add7f89ee2f00f6afff319a005a638d5/nvshmem4py_cu12-0.1.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "4d20c53798408a68d9ca7cbab593b7a161ae89b649c1c3424dda2acb659f0a15",
+    "size": 2524203,
+    "uploaded": "2025-06-26T17:00:41Z",
+    "url": "https://files.pythonhosted.org/packages/ea/e4/bd5de43d89d591f3402ae0cf8e9a39ae1c069f04cad5aac22786e64738d9/nvshmem4py_cu12-0.1.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "c1d9e0240999f541af8e7de6738b4fb7375abb891844cb1c05b083da2d3654f5",
+    "size": 2603015,
+    "uploaded": "2025-09-10T04:48:52Z",
+    "url": "https://files.pythonhosted.org/packages/e9/26/206c3995f64dfc5464f5d6a6da572c181f1a95b2a43f44acbcecda610310/nvshmem4py_cu12-0.1.2-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "18884c9a193596ea6c3f25c904bbf9838ec83a3a8ef5f5a375dbdf2f2d5e7a60",
+    "size": 2566513,
+    "uploaded": "2025-09-10T04:03:14Z",
+    "url": "https://files.pythonhosted.org/packages/b2/76/505eca5a87b7527cb953b3a99045a2b37dee0d5d514049332602c3c935d2/nvshmem4py_cu12-0.1.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "049adb52f521d4c817b6459be1e230952b9f818927f30927ec50d38b8d1c831c",
+    "size": 2481008,
+    "uploaded": "2025-09-10T04:47:31Z",
+    "url": "https://files.pythonhosted.org/packages/d2/de/bf219e44a5a1ae6c3fc6e871396c9420ea9520c1b7cb8017701fb5d45167/nvshmem4py_cu12-0.1.2-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "e5313d335faf965c9db0352e0e7563ca5a27fe873bb353a6c7320b8dd6a07774",
+    "size": 2482675,
+    "uploaded": "2025-09-10T04:02:49Z",
+    "url": "https://files.pythonhosted.org/packages/57/72/5114d42a1aa74517d4c4e642731a9f3dabfeb95b07c16dccb033a1c9f110/nvshmem4py_cu12-0.1.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "b645026512d82e95654a26c32f27b7ef20273a6a1210296b473b48d612a96bc4",
+    "size": 2552025,
+    "uploaded": "2025-09-10T04:31:11Z",
+    "url": "https://files.pythonhosted.org/packages/9b/a3/3dfbe1e991d8b68fd9f6df1373f3f56db10f02c52358111648842e976991/nvshmem4py_cu12-0.1.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "014f5a1936837f95d6eefd2f110c33e36e0fa114393f62326bc56b85a971d6d5",
+    "size": 2633628,
+    "uploaded": "2025-09-10T04:04:01Z",
+    "url": "https://files.pythonhosted.org/packages/71/ff/281534c0595e2e1193a73272d68dee17e661d9d29e361daf2aad15bec68b/nvshmem4py_cu12-0.1.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "abaaac8bbbfa32aa7d2ca358470e4e72aa7ccccac22fbefb19ca15e27b749cec",
+    "size": 2623777,
+    "uploaded": "2025-09-10T04:48:15Z",
+    "url": "https://files.pythonhosted.org/packages/47/85/0c48d8d7519a63a943505376bd103cd2b317fb43f0ee97fc2ac6b7c17d57/nvshmem4py_cu12-0.1.2-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "8a2b9a6ad2574b4bcc8596d85cfeda58e6a02396242263e74da0413df3b85cdc",
+    "size": 2620933,
+    "uploaded": "2025-09-10T04:03:38Z",
+    "url": "https://files.pythonhosted.org/packages/0a/50/f1b68380b96cb4604425fc8e8a133be72be1cafa483c8d73e115e1bddc76/nvshmem4py_cu12-0.1.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "9d14084749faba52de65b5e606020761c4c9d366c9b76a5c822a9ec7a3953b54",
+    "size": 2557157,
+    "uploaded": "2025-09-10T04:38:52Z",
+    "url": "https://files.pythonhosted.org/packages/b3/98/e0a0e0cb3d07e7cc9439d9698694fbdca70875f27eff90b4a3b0ec3f2f48/nvshmem4py_cu12-0.1.2-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.2-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "15d238f5499100e1a44260d419d7fa34b29ec3e5f4157105a233813bd90a394a",
+    "size": 2526101,
+    "uploaded": "2025-09-10T04:02:28Z",
+    "url": "https://files.pythonhosted.org/packages/5e/dd/d8ba2e40d09e27fc5b1b141e07306603f33c1fbad28df2cca21bf343e472/nvshmem4py_cu12-0.1.2-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "4458176b55ecfa3ddfd71388121b3f96b1121079cce04dbad2d58861b426f24d",
+    "size": 2831252,
+    "uploaded": "2025-11-21T00:26:11Z",
+    "url": "https://files.pythonhosted.org/packages/49/15/600f1d4f4d13670178f899e8f48325cbf50484dd745db9ddd74afa4b467d/nvshmem4py_cu12-0.1.3-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "bc5349cf1695dbc9f47f94129200a22bf2bae61a728ec088737b6a3aadfc2ef5",
+    "size": 2785508,
+    "uploaded": "2025-11-21T00:22:30Z",
+    "url": "https://files.pythonhosted.org/packages/57/0d/0c2a4849c442eca2b998b406b0b487912046fc2d2ec90a3986959dca65c4/nvshmem4py_cu12-0.1.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "d560f71dc31c8d358e2786cbd6da8810dd3350572934b2d6fb1f4f799e858629",
+    "size": 2693358,
+    "uploaded": "2025-11-21T00:29:20Z",
+    "url": "https://files.pythonhosted.org/packages/f5/df/e7a24343ceb73ef7d86011b2748b0944eb3ce1395dfb913d02c98a4d0927/nvshmem4py_cu12-0.1.3-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "4e39b53ffd5acec6c2e2044d8947e18222d09a2189ad94e39a8f8ae4f254f367",
+    "size": 2691245,
+    "uploaded": "2025-11-21T00:21:14Z",
+    "url": "https://files.pythonhosted.org/packages/15/58/af1c07618aaac75283979f8263e0c23e2feab797d28594617abdf2525e52/nvshmem4py_cu12-0.1.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "4c4c395910a25e880385de492fd0bfc996eb4b9766b8e934ec7de4aeaceb9ea4",
+    "size": 2747699,
+    "uploaded": "2025-11-21T00:30:05Z",
+    "url": "https://files.pythonhosted.org/packages/5f/31/c8dad7fb6651299537d55951c71578a6097240259149a384eacae4ac0965/nvshmem4py_cu12-0.1.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "f6c01cc6a05ea8925036a53a23a3c7e54484a5a124ad7b0cc0fbf86bebc4dab0",
+    "size": 2866095,
+    "uploaded": "2025-11-21T00:20:30Z",
+    "url": "https://files.pythonhosted.org/packages/d1/24/889f1302d13355570c120dabf2da1f7b3ce436241fab5615b426c828f838/nvshmem4py_cu12-0.1.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "fe34218e8f3038920c82fea3e0db6b3dcbdeeb367e3cbd61284d23b097ba0ca9",
+    "size": 2843700,
+    "uploaded": "2025-11-21T00:28:22Z",
+    "url": "https://files.pythonhosted.org/packages/52/5f/844f2b004d17a30162fdfac00418ed741eb532eec3018c8a1d5490c04c94/nvshmem4py_cu12-0.1.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "2d88c457350514fc86598910cc5430a5640de5192fc571ca5ce4d471302cc5bb",
+    "size": 2852589,
+    "uploaded": "2025-11-21T00:20:52Z",
+    "url": "https://files.pythonhosted.org/packages/18/a7/6e68625a18ecabe4ff446a94c66ef97ee72c125bdd6a6020b2c85458e63f/nvshmem4py_cu12-0.1.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "e52f5df752e3ca9a61da8e636fcb3ea9606ef106377e7d88f81becb424d929bb",
+    "size": 2784128,
+    "uploaded": "2025-11-21T00:27:37Z",
+    "url": "https://files.pythonhosted.org/packages/77/ea/158dc019841b722f77ab7a31962afd1de740cca7bba8d16f711ada7fc9e2/nvshmem4py_cu12-0.1.3-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.1.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "d891aa916a6bf781a4ef1ccb3af3d349f668236b56bfeab13fc8be5ba7a639d9",
+    "size": 2740518,
+    "uploaded": "2025-11-21T00:22:08Z",
+    "url": "https://files.pythonhosted.org/packages/f9/36/5e13b59899ff236efa944e085e280be69ab715556bf7c4c01eda70363635/nvshmem4py_cu12-0.1.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "7602e9ee69be1788b2fab62bb7704ad839ee91b2b93731b97aefa22d24788cf3",
+    "size": 3095643,
+    "uploaded": "2025-11-20T21:56:46Z",
+    "url": "https://files.pythonhosted.org/packages/3e/64/cb20e5b73dc4b9a9a816eb9dedffaa89ed2cea271b7cfec331fd101603e9/nvshmem4py_cu12-0.2.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "7f58893e43914572dd325a6f6c5e8ce1012700856215aa190b5ee18e07d99650",
+    "size": 3052941,
+    "uploaded": "2025-11-20T21:42:01Z",
+    "url": "https://files.pythonhosted.org/packages/d9/0a/6b8606bff4166e7948177b160cf413bed4582e26d10bd5930e5b9ce4d943/nvshmem4py_cu12-0.2.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "75c388ebb1f12b2026d64e8f9444b6726ac3c25756431410d1d6da4a5435c488",
+    "size": 2955750,
+    "uploaded": "2025-11-20T21:57:39Z",
+    "url": "https://files.pythonhosted.org/packages/18/9d/dda95b6a3102bb2a5fc24d37f02945ca683e54053288d0e86af1fe5b2633/nvshmem4py_cu12-0.2.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "6d709e59c318245b1c757b0a251f64879780471a92925b4de07ee11d7f7872f5",
+    "size": 2953018,
+    "uploaded": "2025-11-20T21:43:23Z",
+    "url": "https://files.pythonhosted.org/packages/c5/29/e1421f2351efe17e3b7eb554a899711f75754bb6842ec3439e12971e952e/nvshmem4py_cu12-0.2.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "bb8dd888a9a632f1677592ccf99736403b4cf288f606f11b8cb58ba359d44683",
+    "size": 3012288,
+    "uploaded": "2025-11-20T21:58:27Z",
+    "url": "https://files.pythonhosted.org/packages/79/da/3f448fd348efd688fd2658f8200a773a54401916eb7d1aedba8888ebe1b7/nvshmem4py_cu12-0.2.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "ca6b1c3114d25533327b4bcaf6c3f9caeaf39cfcefdd871a6788532036cec278",
+    "size": 3131030,
+    "uploaded": "2025-11-20T21:41:39Z",
+    "url": "https://files.pythonhosted.org/packages/ad/e3/f8c8515ad8a13faeca3d2449a97325db05fb6a8ccafa1adbfd04c4c9e326/nvshmem4py_cu12-0.2.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "9539fe3baaf0314770d93e901cd7f9ec7bedce185e09a8a2245b4859495d9664",
+    "size": 3108380,
+    "uploaded": "2025-11-20T21:55:16Z",
+    "url": "https://files.pythonhosted.org/packages/2d/07/150254bacc62d64a1e31ede512a982222bf5cc4d1857f2405e8c6e93f3e0/nvshmem4py_cu12-0.2.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "924189578e5ea6d52746c3c9501e2883bfc86f9db5e6cc5254e1ddbfd2138afb",
+    "size": 3117706,
+    "uploaded": "2025-11-20T21:40:30Z",
+    "url": "https://files.pythonhosted.org/packages/50/e1/2040694b4d1f8e689a3f041fdb36075dfa8c616616aa43053590882f6f63/nvshmem4py_cu12-0.2.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "a0352dae10c8f3960b6d413411c6e4543438671d2805d8240fe6e5b175df17bb",
+    "size": 3048543,
+    "uploaded": "2025-11-20T21:56:00Z",
+    "url": "https://files.pythonhosted.org/packages/a2/57/1351b6a5331b066615c7b9a2a825f1f2eea4108f95226d482845e9d7badf/nvshmem4py_cu12-0.2.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "2514763b657e5f0062523ffdd81458bbe03b929c1ca7bcac92e36613bfae04a7",
+    "size": 3006130,
+    "uploaded": "2025-11-20T21:42:23Z",
+    "url": "https://files.pythonhosted.org/packages/49/68/e39fffba481973f822660956b490d2d4ea028b900950ab15a907db774593/nvshmem4py_cu12-0.2.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "6ecd7cd34bc9f03819124fa293d7fcf29febbce72b66d5cb4f4ef8af0a90a1de",
+    "size": 3105823,
+    "uploaded": "2026-01-02T19:31:24Z",
+    "url": "https://files.pythonhosted.org/packages/3e/93/1f8c39ada81d2d0b0b2e747edc429379e463df4eb9a3c2e112424ad762a9/nvshmem4py_cu12-0.2.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "55349a17988f78120b340e5f2ff6ed82c7a60d0634132e1d1e66e6d05ab063cb",
+    "size": 3063498,
+    "uploaded": "2026-01-02T19:31:23Z",
+    "url": "https://files.pythonhosted.org/packages/66/4f/625bd7d0698d4ad208d792e0b3c1ff45d7bf50b0ea2f94eaabff1ceee2c8/nvshmem4py_cu12-0.2.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "b67f9110bf0f2b1095f0f615b2501c760ba01709e56246073ef0d48cab184a90",
+    "size": 2964633,
+    "uploaded": "2026-01-02T19:31:18Z",
+    "url": "https://files.pythonhosted.org/packages/7c/71/59a22d80eb17427a3b4428cbe82d94191272532a64eeade1569257c32655/nvshmem4py_cu12-0.2.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "77a4af68b333586dbec05b7d12b34c5657d4c735a34714a5c55e73864bfef060",
+    "size": 2963771,
+    "uploaded": "2026-01-02T19:31:18Z",
+    "url": "https://files.pythonhosted.org/packages/c4/52/96d2d50f1ebd3fb6f11e9350585c58b7e43f4889edf34f16c4b3eb5634a2/nvshmem4py_cu12-0.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "bb10a556074e0cadbc371be427b4ac6f91ca1ebb1cad6d92814b9c9fd92d942b",
+    "size": 3022469,
+    "uploaded": "2026-01-02T19:31:53Z",
+    "url": "https://files.pythonhosted.org/packages/ca/0d/be6ba7adcfaa64d107178dabafc3e0d74a32c0f35d57b166f8859bfdad1b/nvshmem4py_cu12-0.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "0a4bc59145a33558fd0d4893638b1f4f0976d75669459c51734b65e370845ac1",
+    "size": 3140994,
+    "uploaded": "2026-01-02T19:31:21Z",
+    "url": "https://files.pythonhosted.org/packages/66/1a/ba551374766501ca2d85f95a48384993f2c7e38dfb3f27a07a762eb24cb8/nvshmem4py_cu12-0.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "08356f053c1ad2a52bb4c0099d0a7e5444ac56990e26a24bae68b631086a4802",
+    "size": 3117654,
+    "uploaded": "2026-01-02T19:31:15Z",
+    "url": "https://files.pythonhosted.org/packages/4b/55/57299672706aaccd21a906a6a81d0721546ff788f0e5f1b9c0416beea904/nvshmem4py_cu12-0.2.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "ff4b8c8f82be96f699275eddda9d84d41d739bed0508b0ae725d8e97dbfea123",
+    "size": 3129221,
+    "uploaded": "2026-01-02T19:31:15Z",
+    "url": "https://files.pythonhosted.org/packages/52/73/dbec8eee1e00744e650ca570863737aa8ba1977eb04ec22fd2c7bca6ba99/nvshmem4py_cu12-0.2.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "6226ca74e6b631b7a5b16894741e9825194f9ecb2356a68c44c2c50462b46455",
+    "size": 3058390,
+    "uploaded": "2026-01-02T19:10:05Z",
+    "url": "https://files.pythonhosted.org/packages/26/2c/ddb2dbd99eb2238c8e9994c1444a0b21761068b5de4de5bc2cff066885b5/nvshmem4py_cu12-0.2.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "e4dc9b6b8eb628b4b28e91808914ec818f058b8747a814e7f3c5c5b8895900ab",
+    "size": 3016704,
+    "uploaded": "2026-01-02T19:10:01Z",
+    "url": "https://files.pythonhosted.org/packages/e6/ff/1685e61504e549238fad32dc76fdb00bbe179d9d225c5f145c9baa21030c/nvshmem4py_cu12-0.2.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "8fc18831b0cd7bf78d87925713e0a60cdd864a6d6b499c1512d065ce860a1733",
+    "size": 3103694,
+    "uploaded": "2026-02-26T06:32:34Z",
+    "url": "https://files.pythonhosted.org/packages/63/d1/de608d121d725e627c4a6ca0210c9510fa8b7c157015e8f140130a6ce92d/nvshmem4py_cu12-0.2.2-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "a7377af1da905cb8d7269319be8849d002bb2c77791b3b55d636b81d48f98abc",
+    "size": 3062208,
+    "uploaded": "2026-02-26T06:32:30Z",
+    "url": "https://files.pythonhosted.org/packages/db/c1/009b7c630d129c2d0df423a187091c831a86f05117276276162bf336a285/nvshmem4py_cu12-0.2.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "0b78a226057733d3e9e61848771b1048cb0967ab00cccd3cd36fe05bbfec1582",
+    "size": 2960018,
+    "uploaded": "2026-02-26T06:32:31Z",
+    "url": "https://files.pythonhosted.org/packages/f3/10/4d29cfba75bacff7efa0735dba3bbc52317a06386fce51cec82c1be650a9/nvshmem4py_cu12-0.2.2-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "a6eb0c2e8ac5756c55a7fe1263805a386a2cfe0f154e5e797302806a12b8e1ac",
+    "size": 2963767,
+    "uploaded": "2026-02-26T06:32:35Z",
+    "url": "https://files.pythonhosted.org/packages/17/27/2490c8d8f2366e6d78c7fee0824f77d5d330f0d108fe5165a4d9077468ee/nvshmem4py_cu12-0.2.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "278b34097a2b58f0a17220baa7b2f725e82696e60c0d9526dc671a484000d94b",
+    "size": 3021397,
+    "uploaded": "2026-02-26T06:32:37Z",
+    "url": "https://files.pythonhosted.org/packages/b9/6a/8847479a783b1996e945b9e322959843d27c090593fc7387d6e22523e04d/nvshmem4py_cu12-0.2.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "987eca19f274fda7876c9e7b0d82c93f2dc53a62c552c9b7b8a022fc61c437a6",
+    "size": 3141323,
+    "uploaded": "2026-02-26T06:32:40Z",
+    "url": "https://files.pythonhosted.org/packages/31/02/d8fb9903228fc1cdedad4d7d759d05abf6615c0fb21a521fd2021aacfbe5/nvshmem4py_cu12-0.2.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "adcd8f85dbd0f5c01552ff7ded3b5117106edfbdd5f9234ec18736a3faf60fe8",
+    "size": 3114705,
+    "uploaded": "2026-02-26T06:32:36Z",
+    "url": "https://files.pythonhosted.org/packages/c6/f5/81ebdde28c8b2555c10551d1de6ae0e01a10d4a98b5435dd9cd148ee239e/nvshmem4py_cu12-0.2.2-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "2f57d4e57e40c439a1a33423f842bafcdb681aa2ec1ca2b9a405fd824a491252",
+    "size": 3128010,
+    "uploaded": "2026-02-26T06:32:36Z",
+    "url": "https://files.pythonhosted.org/packages/71/dd/e51a6896166e2ee3190ad41c4e4df4e6d615f85028782019b444d4a26fee/nvshmem4py_cu12-0.2.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "bbaa7ec52ddd1cabebd3869d52c5ff4dd500b1d4d5f9ed510b49c9da5808cefe",
+    "size": 3059332,
+    "uploaded": "2026-02-26T06:32:36Z",
+    "url": "https://files.pythonhosted.org/packages/db/dc/8e068b9ea04687509343b8cf5f33fa361da62de34d1631fff82234040ad0/nvshmem4py_cu12-0.2.2-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.2.2-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "9b51e768d74c6e6386ac3ecf49ef6e13c1a9b9e97d2b744e6fb427bc77c5db59",
+    "size": 3014583,
+    "uploaded": "2026-02-26T06:32:38Z",
+    "url": "https://files.pythonhosted.org/packages/82/c8/0656d80e508f6cfb702e84c81bb47869f6f88116bd73504cd3e50144df3b/nvshmem4py_cu12-0.2.2-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "1a0d5586e87efbb6266db30040f1f3d0cea1b1a93254a909bc489cd5d6b514b0",
+    "size": 3152115,
+    "uploaded": "2026-03-24T20:52:34Z",
+    "url": "https://files.pythonhosted.org/packages/29/b6/acaf293dad44d003af24d85eb24b9393f1134f7e2c32ec409e107d53d2e3/nvshmem4py_cu12-0.3.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "decf95d8dab285e3212f25fc5cdff302befad99bf256e8ce456880fc4894cde7",
+    "size": 3110917,
+    "uploaded": "2026-03-24T20:52:56Z",
+    "url": "https://files.pythonhosted.org/packages/25/b1/a8f3dda6004b5866c3a0fb36a2afb49bae4762535797aa6dee1f62fa913a/nvshmem4py_cu12-0.3.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "54626b47f489ca26141db96a85a6357958050ec34a1f849493d6ffba7ae7e2be",
+    "size": 3016734,
+    "uploaded": "2026-03-24T20:53:20Z",
+    "url": "https://files.pythonhosted.org/packages/3f/6f/6a2b7b808c3586e29de9e16727b3219da168b4844f75fc122ca9f702ce67/nvshmem4py_cu12-0.3.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "3b2e2b3ff106083e237c7cf2b5f9ea44d57d10d38a9ecbbe851fdc38fbb31d86",
+    "size": 3014722,
+    "uploaded": "2026-03-24T20:53:55Z",
+    "url": "https://files.pythonhosted.org/packages/13/ea/e1cecfab133208b7a09eceb1e6d00d3fa8e19e86b56554123c5934e216f4/nvshmem4py_cu12-0.3.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "ad131e316da51929250b985710e6b1e991dbebef13bbb9f3e0f6aa89664765be",
+    "size": 3070055,
+    "uploaded": "2026-03-24T20:54:15Z",
+    "url": "https://files.pythonhosted.org/packages/7c/34/483ff4ff758f337b2eb11cdef91e13ca9643e4a6f5d87b2ed63579c5ec5a/nvshmem4py_cu12-0.3.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "2f19f2c2bbfc07bcd1d550e1254c68e8cb3d5576cb95160eafa7cc5fdb9c09e4",
+    "size": 3190000,
+    "uploaded": "2026-03-24T20:54:54Z",
+    "url": "https://files.pythonhosted.org/packages/2a/a7/812e403994a947425b6d2f4c0f11455282b330f2387ee7d82cd45bc75e72/nvshmem4py_cu12-0.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "54e64903dbdc50c689d3996097d1e7dd64cd98ecc85eaddaed6b79a6d4f44c0f",
+    "size": 3163058,
+    "uploaded": "2026-03-24T20:55:26Z",
+    "url": "https://files.pythonhosted.org/packages/b7/b9/b67ba9d670d4798f96e7e41164738d212d5ebdf1a1bfdbe11153b151b1e3/nvshmem4py_cu12-0.3.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "7c0ef400c4ebe8cf2e1f5248666284b1a8d4c00b9b9eb4e5e8a25222539bf28e",
+    "size": 3175561,
+    "uploaded": "2026-03-24T20:56:03Z",
+    "url": "https://files.pythonhosted.org/packages/a0/f7/7ed1224db0fba93ba50792f5743ccb8ff26a7f29b655f6d26d2df6477f82/nvshmem4py_cu12-0.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "61b8c60b7cf8a829ae8d5fb87ce9fb1b32e439b7081dc697a0b1b885483e0cf3",
+    "size": 3104984,
+    "uploaded": "2026-03-24T20:56:21Z",
+    "url": "https://files.pythonhosted.org/packages/10/65/1cac5ff415dd90fabf3c13a1d54d4551c6c35f9abc48a180369f859c24c4/nvshmem4py_cu12-0.3.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "97e4dc71c679ac0ba9c83c62c9e4451d1c4b46c4181ff40e2afb066be75b4f0c",
+    "size": 3064524,
+    "uploaded": "2026-03-24T20:56:44Z",
+    "url": "https://files.pythonhosted.org/packages/3e/19/9e41d3a3647a13b0dd0db6dfef345e004f134b4173693c3318cf79fd51d3/nvshmem4py_cu12-0.3.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "7309a7cc34b31b3d9d90b47c3854f947878d9d1e4af98b8b23c464e2c946fc92",
+    "size": 3105449,
+    "uploaded": "2026-06-11T17:25:55Z",
+    "url": "https://files.pythonhosted.org/packages/62/55/a346de9b1a080e23d81541e2aee58565450507905ffef5a4857e62d269c5/nvshmem4py_cu12-0.3.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "1f49b28cb9552d019480ca776421aa5c5880903d6a388f81e91e854a856b9738",
+    "size": 3054434,
+    "uploaded": "2026-06-11T17:26:21Z",
+    "url": "https://files.pythonhosted.org/packages/55/0d/80b480a929f013c97348b0c8a91c98ee61c7c412ba79554bdf7614915666/nvshmem4py_cu12-0.3.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "b248c97b1fc0cc4a3f447fffe57bda31ce751c7912e96f70bfa94d07f9ff58eb",
+    "size": 2946223,
+    "uploaded": "2026-06-11T17:26:39Z",
+    "url": "https://files.pythonhosted.org/packages/70/08/797e266a1a7c1d99960e4992b73a8fa1027e93f350b0b273339a7f7f96f3/nvshmem4py_cu12-0.3.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "796da8806973872f21c0b2f09f8481c7ceae60b6ae077c7005235048c2603b4e",
+    "size": 2940271,
+    "uploaded": "2026-06-11T17:27:02Z",
+    "url": "https://files.pythonhosted.org/packages/1a/7e/da0a2a3238ab28f5642d28de9cfbd3d69987d188831802e503dc3e89991f/nvshmem4py_cu12-0.3.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "ba8a4ea82948c62f8f2267ea3609a4a77e63554d41a7671bfb62749ce1bd92bc",
+    "size": 3012967,
+    "uploaded": "2026-06-11T17:27:24Z",
+    "url": "https://files.pythonhosted.org/packages/4b/a4/2c58f77652d366317db0e6253d9cdd97a284b9c3b510e3d51249d18ff6c1/nvshmem4py_cu12-0.3.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "13eb6d04c69e82bc9bee79dde7ea57f7f01c4819e399a8f4abf6f2fe59494b0a",
+    "size": 3118333,
+    "uploaded": "2026-06-11T17:27:49Z",
+    "url": "https://files.pythonhosted.org/packages/f5/2f/ff0630434a93edb274a7b62e66fe7598cfc7e471adfadb28252b65a690f7/nvshmem4py_cu12-0.3.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "9dfb95c57d4a34cc607e6fa3d944332872b525ddf152afe60258953d428964b6",
+    "size": 3088071,
+    "uploaded": "2026-06-11T17:28:06Z",
+    "url": "https://files.pythonhosted.org/packages/7b/13/66693d8dcda942a71c09657740a8025ce6337dfac27faa5dfc88f0dcfac0/nvshmem4py_cu12-0.3.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.3.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "0cf12bd46ab7ff32e331b6cf96c84bb7610ad7118171931592016ac7fb5c48b4",
+    "size": 3104518,
+    "uploaded": "2026-06-11T17:28:31Z",
+    "url": "https://files.pythonhosted.org/packages/3b/66/5e4958e88da0670328544290fbc746ee35a9a41e86f2baa0a14dafecb1b7/nvshmem4py_cu12-0.3.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "b284541518c2d4e9bf48d6ce4a6193ca862ee5d4f829718ebd27251d920f1791",
+    "size": 4901832,
+    "uploaded": "2026-09-22T23:37:18Z",
+    "url": "https://files.pythonhosted.org/packages/09/99/3049d6ab09558f82324f423627c1c6b8aaf51ed17d140dcb4bd5b2bd83d1/nvshmem4py_cu12-0.4.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "863cfd54131d7291bd84ef5fef34e6a7f2b36850d7177dc72e9e9cf0f7ba044f",
+    "size": 4840469,
+    "uploaded": "2026-09-22T23:37:37Z",
+    "url": "https://files.pythonhosted.org/packages/bb/da/8fd01b7e78323f16f2bf23e955d58104f67fbe439ad8fa1ecbb5914886cc/nvshmem4py_cu12-0.4.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "c5a95feec2229bac3951f44f3dbf58af9e1b0a45250919c7015d4a846d84256b",
+    "size": 4708911,
+    "uploaded": "2026-09-22T23:38:00Z",
+    "url": "https://files.pythonhosted.org/packages/54/63/cefffc39253525ea6e3e4997ea509d29ba035d4e49bb68c0f4e8197292f2/nvshmem4py_cu12-0.4.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "ad1b091babdbad1d4e4bdadad1281349a2db5073b7153b61b9e6636caa631638",
+    "size": 4692169,
+    "uploaded": "2026-09-22T23:38:26Z",
+    "url": "https://files.pythonhosted.org/packages/b2/c0/b9cadac860670c5057e1ada312ef4f12276b6c0811464b9a29d709419525/nvshmem4py_cu12-0.4.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "c7e0548cf71c2f28b92d94f3faa401e83fb025f58931d4b22f79af0cd470f50e",
+    "size": 4753794,
+    "uploaded": "2026-09-22T23:38:48Z",
+    "url": "https://files.pythonhosted.org/packages/14/84/0a64bc13d4f5f3bd6700819ee852a7c12f99b0df67161a975827fb5f7183/nvshmem4py_cu12-0.4.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "fa6e1f28fb62d8f7b4fc920a5d465ffcc09d4985c48e732b50bd757845d60369",
+    "size": 4969033,
+    "uploaded": "2026-09-22T23:39:11Z",
+    "url": "https://files.pythonhosted.org/packages/80/27/9e1c5572b34f9181c9ac164459eb1562f1a2377fa069adb6463f7daed670/nvshmem4py_cu12-0.4.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "73a976f9b14091304618115a40ec4b93fa34f016f80570ef40f0ca805f9c2e75",
+    "size": 5013490,
+    "uploaded": "2026-09-22T23:39:32Z",
+    "url": "https://files.pythonhosted.org/packages/f9/c9/1aad4eff5189d3e157ed900283da21d85eb66029950e58d60a2d2d937f92/nvshmem4py_cu12-0.4.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "d9425852e3b970b7741cba5503928d2b9c49a62dc7e2a7edd78e86350a9d9df3",
+    "size": 4957632,
+    "uploaded": "2026-09-22T23:39:55Z",
+    "url": "https://files.pythonhosted.org/packages/0f/c2/0eb50cf72aafbcd619cd48a55a1a3e3933907634d34e7b4a405d26446809/nvshmem4py_cu12-0.4.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "20d86e7c665de410999d89eddb6a48ec2c5452e5f1be57554ab37245634e7ae6",
+    "size": 4899667,
+    "uploaded": "2026-10-15T15:40:00Z",
+    "url": "https://files.pythonhosted.org/packages/bc/22/7b5622132c29b7e4d9db33de5100088b940c5436e8696d328f02dba4b857/nvshmem4py_cu12-0.4.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "dceaff1fb43d5a09d8e08b1955c9d312450d8b62ada8194a09a760ffc93b6d24",
+    "size": 4838284,
+    "uploaded": "2026-10-15T15:40:23Z",
+    "url": "https://files.pythonhosted.org/packages/8c/22/d044ab2989390a16f110a5151c3bf7605eb28809e07cc93bac510499dae4/nvshmem4py_cu12-0.4.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "2db694a1a8dec53a432678b1737069e8a8cfacf2c92b92d78862f3ffdd131880",
+    "size": 4706764,
+    "uploaded": "2026-10-15T15:40:49Z",
+    "url": "https://files.pythonhosted.org/packages/e4/89/4ab1050ed511bfc1146e70eac7d2cfbb360473b45c8f4e73a6d40c39bc04/nvshmem4py_cu12-0.4.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "a77091e773ecaa9f57d2eb4035aab9d654b91e364ca1fd4c7dd8644818605cb0",
+    "size": 4690016,
+    "uploaded": "2026-10-15T15:41:11Z",
+    "url": "https://files.pythonhosted.org/packages/77/e8/fce8094fe85cf1e7a12a8cfa2e6b12eb357c90c708840dd5aa9ae3736052/nvshmem4py_cu12-0.4.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "3e44cd2cbbbee6692ae24f7fc0378dc4bc56e96a16aef50d2c40f35a1de7f352",
+    "size": 4751661,
+    "uploaded": "2026-10-15T15:41:30Z",
+    "url": "https://files.pythonhosted.org/packages/57/6d/cf0ba9f858ebfa1f5ba12f5f3e2c92b0643f9d307be71d6ba7145be4a687/nvshmem4py_cu12-0.4.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "2be8f8a7dd2a7b1222ce37734a844e08ae0f73fcd2792da0dd1ac5daaf004bd1",
+    "size": 4966930,
+    "uploaded": "2026-10-15T15:41:51Z",
+    "url": "https://files.pythonhosted.org/packages/d4/ff/9032117096b262481be2f43af6fdd4483739ee3e3f861a7e636264fbfa88/nvshmem4py_cu12-0.4.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "5b5a498fe9ee63762cc1475aaea5d1f847f5c7107d6430543b8fdcb95d5502cc",
+    "size": 5011315,
+    "uploaded": "2026-10-15T15:42:14Z",
+    "url": "https://files.pythonhosted.org/packages/c8/93/85ae8348c3e021a326a24f92318f0c11b04e9d9785585307c6c3d7cb2aee/nvshmem4py_cu12-0.4.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "c048c7c42a2b059f03dcaa7a25621c7ad0423b26dac9812c9252648681edff37",
+    "size": 4955519,
+    "uploaded": "2026-10-15T15:42:38Z",
+    "url": "https://files.pythonhosted.org/packages/26/47/c0ddce46fa1443ac53d084b78a2b792e983b7516be67f34c19797b5aa0e9/nvshmem4py_cu12-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "fda0f7670a2565198d98f90a10985d84198132a4cbd19bd9ff818a0538d15ae4",
+    "size": 4979758,
+    "uploaded": "2026-10-15T15:43:01Z",
+    "url": "https://files.pythonhosted.org/packages/28/cc/7d94108c19b11c539cc1a534f9299205a0fc7e052a3ade19497d265d3fcf/nvshmem4py_cu12-0.4.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "eff73a3964b8f6dcfa54ad781d17638224c9902de0bf551841b25dcfc9a05d2a",
+    "size": 4873095,
+    "uploaded": "2026-10-15T15:43:22Z",
+    "url": "https://files.pythonhosted.org/packages/2b/0c/da033648728f2b76ee67224328d0cd50a57e341e7e7c23f1d2bf207d03af/nvshmem4py_cu12-0.4.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "374f227353e8c3dec68dd5c49b7c584cc4f398451055c099c2e5b63e1b34617d",
+    "size": 4834319,
+    "uploaded": "2026-10-15T15:43:40Z",
+    "url": "https://files.pythonhosted.org/packages/6c/f8/3c7474be50d2307d0c4c9e68878bb4b2d7c3df9c6c5844e3a91214ed6596/nvshmem4py_cu12-0.4.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.4.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "bda4def2bbf81d013adfe7df4c39282395b834293df2847078e946e47ee3d7d8",
+    "size": 4768230,
+    "uploaded": "2026-10-15T15:44:04Z",
+    "url": "https://files.pythonhosted.org/packages/e1/d0/e3be334a3b84de7572b8494e8fd7c5e04ac10e79c641a108c37d7fe341bf/nvshmem4py_cu12-0.4.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "6c78a27064863f9ba8bb6b27d6570c9775aaa056c72cfe56227765390ef43df5",
+    "size": 4909532,
+    "uploaded": "2026-12-08T00:42:38Z",
+    "url": "https://files.pythonhosted.org/packages/89/73/772576792badf4afba39416b2cab279d8ef97a65bc29585b43518ff8a88b/nvshmem4py_cu12-0.5.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "8b418968f6cf32154d447cc5b0e923ddd416d6849d7a3deadbbb84062a2f8bd0",
+    "size": 4847399,
+    "uploaded": "2026-12-08T00:47:03Z",
+    "url": "https://files.pythonhosted.org/packages/e8/6a/ff8b06578ac1f3549e4bd934b8acea91db4889dd49cf46edfa86552ffdb0/nvshmem4py_cu12-0.5.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "544276afac749ce71b67a649d75816de97dff43ce201fb9a38b468f53d67b796",
+    "size": 4708354,
+    "uploaded": "2026-12-08T00:47:33Z",
+    "url": "https://files.pythonhosted.org/packages/cc/43/00d33ba0a0abea617915e3d1233f8b573f5988677751d820644a3e698f73/nvshmem4py_cu12-0.5.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "3e9bb2417178366380f39139626bc288ece8827df26e5be09e0e4662e66b93d5",
+    "size": 4699264,
+    "uploaded": "2026-12-08T00:47:51Z",
+    "url": "https://files.pythonhosted.org/packages/93/02/7551b57b3fd3b31d3484f58c923203d0fafb5bcde4edee2546338a15d6e5/nvshmem4py_cu12-0.5.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "29f7562985ed6005223eb1f77ef2e260380a7342888dbc8d72dbe8ff9a1fe7ae",
+    "size": 4759208,
+    "uploaded": "2026-12-08T00:48:15Z",
+    "url": "https://files.pythonhosted.org/packages/97/f3/427b695110a4a2ba1b7a641f3c9cf57d880b27d9c83d3a11d5840dad5f3d/nvshmem4py_cu12-0.5.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "4634ea3c0ad850fd15e1c3f436f9b976eff1083638b4a8a67fe3ce47c5144111",
+    "size": 4972322,
+    "uploaded": "2026-12-08T00:48:41Z",
+    "url": "https://files.pythonhosted.org/packages/7a/a5/e9ec7c00344dfc16335b00dbd03869a3547adb809aadc12daa883b0b2bd5/nvshmem4py_cu12-0.5.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "000c7c3328756f8f145e5911d3eda761357aa18fe152b348d1d6db05f96b4b03",
+    "size": 5020246,
+    "uploaded": "2026-12-08T00:49:04Z",
+    "url": "https://files.pythonhosted.org/packages/e4/3a/45b27c6dc0e8e383a37af64d33e054f4565cc5e1a384c9dd1eee817f4d17/nvshmem4py_cu12-0.5.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "5c2373e38ea4cd4ac85ea8f1459f049003e754b6d71b08274a46d396fa2f3fa9",
+    "size": 4962817,
+    "uploaded": "2026-12-08T00:49:21Z",
+    "url": "https://files.pythonhosted.org/packages/7a/4b/9b9777e550359aaee6bf9e6128224542d072d2c65dc7d401b899628117e4/nvshmem4py_cu12-0.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "3fe4bcfa39538c0e7418936b25c069881c26ebb0ba298e57e7ff5df56d772771",
+    "size": 4989856,
+    "uploaded": "2026-12-08T00:49:43Z",
+    "url": "https://files.pythonhosted.org/packages/98/9c/ed48048ca1adc31a972c52d24a2e20b0e16a56833f72de5313d21c21e436/nvshmem4py_cu12-0.5.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "6b1c14afaddad0ee3c8a667abae9529f2ae41ce11a80241d7dd66da3cc220843",
+    "size": 4879665,
+    "uploaded": "2026-12-08T00:50:03Z",
+    "url": "https://files.pythonhosted.org/packages/d6/43/8b5144a76838301bf83b6373ac51cc6dcff3db00280a23f23c83327c10a4/nvshmem4py_cu12-0.5.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl": {
+    "sha256": "75f2f7fcf0eece951c0179a29e2658aef560a67d4cb9932c28a3a85a687a0eef",
+    "size": 4842808,
+    "uploaded": "2026-12-08T00:50:27Z",
+    "url": "https://files.pythonhosted.org/packages/b7/48/de2f4383a90ad05f3645f589b689b2d52ca4db5c15d993ef55f029a91cb2/nvshmem4py_cu12-0.5.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_34_aarch64.whl",
+    "yanked": false
+  },
+  "nvshmem4py_cu12-0.5.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl": {
+    "sha256": "2532fc2119e15cd257ea18aadae495496410f03e9b82f5059b50e2794b637d14",
+    "size": 4782300,
+    "uploaded": "2026-12-08T00:50:49Z",
+    "url": "https://files.pythonhosted.org/packages/a7/59/2ee5e605f1f80fa9b34c182cedb0b34609df451fec530ee58c9a95bec2be/nvshmem4py_cu12-0.5.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_34_x86_64.whl",
+    "yanked": false
+  }
+}

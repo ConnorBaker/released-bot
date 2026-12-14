@@ -1,0 +1,247 @@
+{
+  "nvidia_nvimgcodec_cu12-0.10.0.9-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "d9ca100ae5b565bb82ef0586b54b1825b279acb1f5274c82db5f880ff54c58bc",
+    "size": 29712117,
+    "uploaded": "2026-11-03T17:28:01Z",
+    "url": "https://files.pythonhosted.org/packages/19/bf/f16382a979403e1a53238571936c69df51c9a78734462a65a2a971a70f4f/nvidia_nvimgcodec_cu12-0.10.0.9-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.10.0.9-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "c278d6d25296e49b0b3191271e0b584d6f84fc70e5b75fabadb11b3f86c3c3c1",
+    "size": 35395982,
+    "uploaded": "2026-11-03T17:28:33Z",
+    "url": "https://files.pythonhosted.org/packages/76/f8/ac525882409d24c6f89bb881bc6680e9557f349db2f6e00fa29b602ceebb/nvidia_nvimgcodec_cu12-0.10.0.9-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.10.0.9-py3-none-win_amd64.whl": {
+    "sha256": "cc86ecd0c42a5a16b048035ba0c19df2fcd111d06da8838a1683d7457ffe0f38",
+    "size": 20773845,
+    "uploaded": "2026-11-03T17:28:57Z",
+    "url": "https://files.pythonhosted.org/packages/a4/a5/ac7cc4c1b2427d6735c17f281b811c0706f21db84aeba907355d51438908/nvidia_nvimgcodec_cu12-0.10.0.9-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.10.1.12-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "c0a75be88b8313cbfce6e15c8ec0978fb0b197b43e4d111e697e6abbb2cb591f",
+    "size": 29712897,
+    "uploaded": "2026-11-18T21:07:38Z",
+    "url": "https://files.pythonhosted.org/packages/11/a6/6dbc7861da069e7794881f45529fdd584becdbfd08c38aa76cd801abd214/nvidia_nvimgcodec_cu12-0.10.1.12-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.10.1.12-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "70bd9c5d9670f61e006677f3bb380081ad156d7d173529cde05d8fda7d09bd3b",
+    "size": 35394739,
+    "uploaded": "2026-11-18T21:08:01Z",
+    "url": "https://files.pythonhosted.org/packages/69/14/cb9907c97e87d1f644f27599bab66108785232897bcec4cde0b6abac4e1b/nvidia_nvimgcodec_cu12-0.10.1.12-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.10.1.12-py3-none-win_amd64.whl": {
+    "sha256": "9308e049456a4eb53e03f89745d81bf9a7693fe929b77b49af64d8b3bdb0b8f3",
+    "size": 20774769,
+    "uploaded": "2026-11-18T21:08:24Z",
+    "url": "https://files.pythonhosted.org/packages/fb/15/fadae717dae94a0a0a15bd87e48b345c162d5cd85af93637cb4d5ee75425/nvidia_nvimgcodec_cu12-0.10.1.12-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.2.0.7-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "ec2a190598f49b328cae3015651d9cea351e5acf770231fc0027ec459dfd3e79",
+    "size": 12188126,
+    "uploaded": "2024-01-29T20:24:50Z",
+    "url": "https://files.pythonhosted.org/packages/a2/17/adc558478077fdc372db916311a6b94b819f4b23877abeb73eff23d342c9/nvidia_nvimgcodec_cu12-0.2.0.7-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.2.0.7-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "4f3987f12291f6da47988e7c98664056ed5b4a9e3068ebe0d03a3646405e2437",
+    "size": 13042494,
+    "uploaded": "2024-01-29T19:35:01Z",
+    "url": "https://files.pythonhosted.org/packages/74/27/614bcb521603e4ff39086a20bc9972cd861286375b9dc067307f21800789/nvidia_nvimgcodec_cu12-0.2.0.7-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.3.0.5-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "f8a4524913828ac07d80f9572c8e8b74d088698451ba5240ea1afb06bd29fe73",
+    "size": 9840874,
+    "uploaded": "2024-08-08T13:13:14Z",
+    "url": "https://files.pythonhosted.org/packages/09/e0/71abde334ac4fb0506d2ad6064b08b077f42bece682bda8ae55d45f1386f/nvidia_nvimgcodec_cu12-0.3.0.5-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.3.0.5-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "b038b17223bb09b70c846244e7a54ad4147da29f169ea5a95a3b9108e9e33b89",
+    "size": 10875872,
+    "uploaded": "2024-08-08T13:03:53Z",
+    "url": "https://files.pythonhosted.org/packages/67/6d/749eb173622a0f269c967abc0f946970899e90970427b1b8446e8b7ba8d1/nvidia_nvimgcodec_cu12-0.3.0.5-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.3.0.5-py3-none-win_amd64.whl": {
+    "sha256": "84aa3825f42c1a1ddd26e136cdd7f653115f84fe7cb943b8d7c8a096c7bd9251",
+    "size": 12863301,
+    "uploaded": "2024-08-08T13:18:52Z",
+    "url": "https://files.pythonhosted.org/packages/a3/0d/83588446b778ac87bbb9801df06863fd22d4aa33b36d9c6101de6dc9028f/nvidia_nvimgcodec_cu12-0.3.0.5-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.4.0.9-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "a3d853ea6b242929b3c18554527618bb2f03ba3a153090d0076b7b74c6de602c",
+    "size": 17845231,
+    "uploaded": "2024-11-12T17:07:14Z",
+    "url": "https://files.pythonhosted.org/packages/6b/ab/72011d2e45d7e21dcaaa6988c971f8d8480887703f1c3ff0c4358820ee2c/nvidia_nvimgcodec_cu12-0.4.0.9-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.4.0.9-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "254b594effa60c94e79bdcb379276fd66b1b56085a0c661902b211a263c50295",
+    "size": 23280718,
+    "uploaded": "2024-11-12T17:01:53Z",
+    "url": "https://files.pythonhosted.org/packages/38/31/3425e3daaabd2deea9754a533876a8c8c957244e3ab574287bd9d6a3744c/nvidia_nvimgcodec_cu12-0.4.0.9-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.4.0.9-py3-none-win_amd64.whl": {
+    "sha256": "882fafbf03fef19cd7fc3239608278bdd00ee24d7b6afb0ab948e21f031c1dff",
+    "size": 27492111,
+    "uploaded": "2024-11-12T17:01:01Z",
+    "url": "https://files.pythonhosted.org/packages/f3/85/4d42104a9c76d3a371eb8b6f561625ea19f5311cb8468e3715a788d8081b/nvidia_nvimgcodec_cu12-0.4.0.9-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.4.1.21-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "9bc771f81407e3b02b258161d7d13281f4abf90d1407389edfd5699389dacb01",
+    "size": 17876095,
+    "uploaded": "2024-12-30T15:59:13Z",
+    "url": "https://files.pythonhosted.org/packages/d3/63/8f3da84deda05c554681b64a4752b63494c1d90d6ad5f3ff4f52d0fd6a70/nvidia_nvimgcodec_cu12-0.4.1.21-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.4.1.21-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "3a4c64ea5cf832e908da8a2ff70e77115bcfa2f9b046dbaf5188319a91451220",
+    "size": 23312548,
+    "uploaded": "2024-12-30T16:00:08Z",
+    "url": "https://files.pythonhosted.org/packages/c0/c5/5b5fbd654aca6fc393766df0f15b7e078c982248a6b6fe5a35170ac898f0/nvidia_nvimgcodec_cu12-0.4.1.21-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.4.1.21-py3-none-win_amd64.whl": {
+    "sha256": "2defc4a8542ca5a774c93acdede749e90273056a9fb6bb82b9719dc6d5420530",
+    "size": 27520799,
+    "uploaded": "2024-12-30T16:01:04Z",
+    "url": "https://files.pythonhosted.org/packages/43/03/8d70ce35d3725c05eddddd8e0042db9d10df3d9f1e9f1860043c1f168449/nvidia_nvimgcodec_cu12-0.4.1.21-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.5.0.13-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "d76fadc2ed0f9075871627e45f2592c7807a0e944a0505afc21f87ccceb75caa",
+    "size": 17967646,
+    "uploaded": "2025-03-18T10:40:26Z",
+    "url": "https://files.pythonhosted.org/packages/28/9a/f6c9105cb045f52af2096417ce92e7e8fba4d24ffe24d2cc82eb9bbe5534/nvidia_nvimgcodec_cu12-0.5.0.13-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.5.0.13-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "24cf0a759b1b02a6c3c0aedf8bf6602643f74c4c6df68c4b1c3c4ec1d48d71b0",
+    "size": 23304465,
+    "uploaded": "2025-03-18T10:40:54Z",
+    "url": "https://files.pythonhosted.org/packages/f0/6d/1c9919912ee97a4f52674f1c2deec7ab80df8fdd9a8b76f8ed4d75ebf799/nvidia_nvimgcodec_cu12-0.5.0.13-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.5.0.13-py3-none-win_amd64.whl": {
+    "sha256": "331fc77cc844b982ab0d5c0e9d660b2e777e82c61471657c18f40ca3d15640c2",
+    "size": 27621245,
+    "uploaded": "2025-03-18T10:38:26Z",
+    "url": "https://files.pythonhosted.org/packages/3b/a8/58243c8f855b29116b1da9ee222b1afeb6a18a2120e66a0af2f85bee13ac/nvidia_nvimgcodec_cu12-0.5.0.13-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.6.0.32-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "3e758cc01581f3b809dd7c5e68dadde1a64020a835d3620dae54b98402d94419",
+    "size": 23915387,
+    "uploaded": "2025-08-11T20:47:40Z",
+    "url": "https://files.pythonhosted.org/packages/40/e2/5a986e7c43692e34f54ab1a2076081ec27109354d99b585334c96bb196d5/nvidia_nvimgcodec_cu12-0.6.0.32-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.6.0.32-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "2502fa37db0388a9133c34ad277e10e8d98fd30c4c4eebb9ec4072b2a5468eb4",
+    "size": 29294907,
+    "uploaded": "2025-08-11T20:48:10Z",
+    "url": "https://files.pythonhosted.org/packages/57/57/128d1f7ebc6390a2d1976a5bfb89ad54a9ad6ec0e6f44056a19b5bca0ac3/nvidia_nvimgcodec_cu12-0.6.0.32-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.6.0.32-py3-none-win_amd64.whl": {
+    "sha256": "7e73ec14a8f5c436108c9babbbf96b2e4ea928e3f8cb28b379bf4104e91775cd",
+    "size": 36986076,
+    "uploaded": "2025-08-11T20:39:19Z",
+    "url": "https://files.pythonhosted.org/packages/c8/54/b84a5bec22852279749ce7e4a8f68a6f771ed1c0f7864f5d9e575e529d43/nvidia_nvimgcodec_cu12-0.6.0.32-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.6.1.37-py3-none-manylinux2014_aarch64.whl": {
+    "sha256": "20067a5006be254afb363b8dc25ac793d935b012b4fd230102f977cbbff31fb3",
+    "size": 23919316,
+    "uploaded": "2025-11-04T17:19:45Z",
+    "url": "https://files.pythonhosted.org/packages/8e/61/f8439c719c7c97d7444ba4f2d9d386ebabab8566518e6a58228543a3421f/nvidia_nvimgcodec_cu12-0.6.1.37-py3-none-manylinux2014_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.6.1.37-py3-none-manylinux2014_x86_64.whl": {
+    "sha256": "3b72bc65cfd113ef8a599082ca7f80ef53df0577f13e8489d065ba31d2df78f7",
+    "size": 29301216,
+    "uploaded": "2025-11-04T17:21:07Z",
+    "url": "https://files.pythonhosted.org/packages/13/f4/36906056947347350a4b7441f7431355ff3fbc747c4ae3f9ec9d8e18cffc/nvidia_nvimgcodec_cu12-0.6.1.37-py3-none-manylinux2014_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.6.1.37-py3-none-win_amd64.whl": {
+    "sha256": "498fd5313376dd247386638ec88a9454835323c692dded4dca2d40b80d9d5c22",
+    "size": 36992220,
+    "uploaded": "2025-11-04T17:18:52Z",
+    "url": "https://files.pythonhosted.org/packages/51/f2/7706b324ea67519539cbbdf7269201ba2c2b746a4abda9d16120e98327ac/nvidia_nvimgcodec_cu12-0.6.1.37-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.7.0.11-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "52d834be8122bb5b8fc3151cc3bedb95368b3e7ac76af0c4561772ab2a847b2b",
+    "size": 27409358,
+    "uploaded": "2025-12-02T09:28:16Z",
+    "url": "https://files.pythonhosted.org/packages/63/48/74d33dd126f84a4212480e2cf07504f457b5bae5acd33c0f6bf839ea17d4/nvidia_nvimgcodec_cu12-0.7.0.11-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.7.0.11-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "32d3457859c5784e4c0f6a2f56b6a9afec8fe646cec1cbe4bb5c320948d92dfe",
+    "size": 33735220,
+    "uploaded": "2025-12-02T09:30:02Z",
+    "url": "https://files.pythonhosted.org/packages/73/b4/f06528ebcb82da84f4a96efe7a210c277767cb86ad2f61f8b1a17d17f251/nvidia_nvimgcodec_cu12-0.7.0.11-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.7.0.11-py3-none-win_amd64.whl": {
+    "sha256": "495e07e071fcb2115f7f1948a04f6c51f96d61b83c614af753f7cc1bf369a46c",
+    "size": 18448810,
+    "uploaded": "2025-12-02T09:20:33Z",
+    "url": "https://files.pythonhosted.org/packages/be/79/95b36049a9504d59d79929e9f3bec001b270f29aec8486e5fb9783a9502c/nvidia_nvimgcodec_cu12-0.7.0.11-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.8.0.22-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "221ac8707061f0aa7c3f6992dd13b199b4adde380fdbc7679ee654049d4d6f87",
+    "size": 28004594,
+    "uploaded": "2026-04-13T19:25:44Z",
+    "url": "https://files.pythonhosted.org/packages/5b/33/6a1d03f78555632adeb2a6ee0dff42e3d8811dc1914d40f82111997a0adf/nvidia_nvimgcodec_cu12-0.8.0.22-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.8.0.22-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "c146eeb5b1f6a59189aaa2d55859829fc5feabd4f850fa4cb1e175ef6545720b",
+    "size": 34334929,
+    "uploaded": "2026-04-13T19:40:13Z",
+    "url": "https://files.pythonhosted.org/packages/c3/85/ac4ce9273ed6c576b07e828f821f6319a7c63fd44417d601b8c500331c6d/nvidia_nvimgcodec_cu12-0.8.0.22-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.8.0.22-py3-none-win_amd64.whl": {
+    "sha256": "0b56e2a97bcc4ae7555913d4b1876f841f1450179db31a3410608943f21c70e1",
+    "size": 18739170,
+    "uploaded": "2026-04-13T19:39:09Z",
+    "url": "https://files.pythonhosted.org/packages/38/96/447b34d9907fb74de2dac0d2673a2633822218508482bcf7bac4a17b9288/nvidia_nvimgcodec_cu12-0.8.0.22-py3-none-win_amd64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.9.0.20-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "e2872c2a99e8a532cebaea852d4a96306e2e886706c1f384d8627371a013aca0",
+    "size": 26667617,
+    "uploaded": "2026-07-14T17:35:47Z",
+    "url": "https://files.pythonhosted.org/packages/e2/75/252519d599f387fda0cabb1deb796164c4f299c8fea26b8687ad1a21625c/nvidia_nvimgcodec_cu12-0.9.0.20-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.9.0.20-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "00627d63501ff83a7578683f784f03d07c6b69a1db6017fdabfacb0fc1c4cb8a",
+    "size": 32056593,
+    "uploaded": "2026-07-14T17:36:11Z",
+    "url": "https://files.pythonhosted.org/packages/ff/40/46399708f195b8926ec1eadc7f0bca118cc4e3e06a202af34d892f588027/nvidia_nvimgcodec_cu12-0.9.0.20-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "nvidia_nvimgcodec_cu12-0.9.0.20-py3-none-win_amd64.whl": {
+    "sha256": "9de1128539f24a0fe7e287011a59d0bbf24ea88f76d0eefe3fcbe83f58c18d8b",
+    "size": 18711553,
+    "uploaded": "2026-07-14T17:36:33Z",
+    "url": "https://files.pythonhosted.org/packages/52/d1/a0752532b771f5a3497ba5291db97b22498239346d6c71e7fa1c5a1c1657/nvidia_nvimgcodec_cu12-0.9.0.20-py3-none-win_amd64.whl",
+    "yanked": false
+  }
+}

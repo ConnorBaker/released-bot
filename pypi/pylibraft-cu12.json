@@ -1,0 +1,450 @@
+{
+  "pylibraft-cu12-23.10.0.tar.gz": {
+    "sha256": "3b38be27631ede97ae5e3cd6feec7a6919905d1e9996fba34c52b33fff76a620",
+    "size": 6828,
+    "uploaded": "2023-10-11T23:03:13Z",
+    "url": "https://files.pythonhosted.org/packages/53/ac/466beee0b4b68b286a03a9b8297e6b127d2530743ef3b724215573f093b7/pylibraft-cu12-23.10.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft-cu12-23.12.0.tar.gz": {
+    "sha256": "45d13ba014ef3199028024e84d13078cb3390a06a0b4b0778779c17ca01007b3",
+    "size": 6822,
+    "uploaded": "2023-12-07T18:48:57Z",
+    "url": "https://files.pythonhosted.org/packages/d0/31/2a462ba20623eb67294cc444107ce9cf549c842d1cac9e12e060f0ff40f7/pylibraft-cu12-23.12.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft-cu12-23.6.0.tar.gz": {
+    "sha256": "83e838adf86239b6b952ee5c5be5d6c674165c297fbac584a70b0c2914d536fe",
+    "size": 6821,
+    "uploaded": "2023-06-12T22:37:32Z",
+    "url": "https://files.pythonhosted.org/packages/0d/a6/51fc2670816e645287a76c01e522551744aedf78f6728767b9d4ac339ec0/pylibraft-cu12-23.6.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft-cu12-23.6.1.tar.gz": {
+    "sha256": "f52da1f49aaf0fa5d0d2a68044e4d09d7551300527554a77dc425667f050442f",
+    "size": 6786,
+    "uploaded": "2023-06-14T14:37:03Z",
+    "url": "https://files.pythonhosted.org/packages/c3/bf/bcd0c8df766a36a96b2b3248d24882d6945fa0c8fb98f5289fea0279e93d/pylibraft-cu12-23.6.1.tar.gz",
+    "yanked": false
+  },
+  "pylibraft-cu12-23.6.2.tar.gz": {
+    "sha256": "038fc1c28a55b11b37248589592ad843aae3f41dfef1a36722b67b01af4d7615",
+    "size": 6828,
+    "uploaded": "2023-07-05T19:19:08Z",
+    "url": "https://files.pythonhosted.org/packages/22/df/be44248caa672c9416d0d4c5df2db5363d8a129c77fedb2ea8f16092cf8d/pylibraft-cu12-23.6.2.tar.gz",
+    "yanked": false
+  },
+  "pylibraft-cu12-23.8.0.tar.gz": {
+    "sha256": "9b931352c5f0c3e0b4685595a61091ea083cfd5f8eae665e9513727a8e6bea4e",
+    "size": 6814,
+    "uploaded": "2023-08-10T17:43:57Z",
+    "url": "https://files.pythonhosted.org/packages/62/9e/b6adcd44a18416b65fc1e18a089463cdcb95515d26cf8ba928fb3b944ab9/pylibraft-cu12-23.8.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft-cu12-24.2.0.tar.gz": {
+    "sha256": "6158783c814bf7ffaab00919705caec06d13433e1e3f06de8f0c26b4295525c6",
+    "size": 6921,
+    "uploaded": "2024-02-13T21:54:23Z",
+    "url": "https://files.pythonhosted.org/packages/da/96/f7ee8b65275d0ce1e855096a3a6f380d6833ee08c08a24c2110e1a0060ef/pylibraft-cu12-24.2.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft_cu12-24.10.0.tar.gz": {
+    "sha256": "18d931b46c57d6c5003c020a6ec5795561f9451e989cc3fb09fb8105487900d2",
+    "size": 5807,
+    "uploaded": "2024-10-10T15:29:47Z",
+    "url": "https://files.pythonhosted.org/packages/f6/fa/0220f08749d94119280e2eac532dce526fb88abe1c0d7c34248a69080337/pylibraft_cu12-24.10.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft_cu12-24.12.0.tar.gz": {
+    "sha256": "88370c81ec6cad13c14f5b6df18845596cfb067f9c009d8d118fc0a2f3c78833",
+    "size": 5613,
+    "uploaded": "2024-12-12T17:11:01Z",
+    "url": "https://files.pythonhosted.org/packages/97/21/7528b474119607168aae1e94148614761effbec8c45ae31f323ea75e7d68/pylibraft_cu12-24.12.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft_cu12-24.4.0.tar.gz": {
+    "sha256": "b7ad6044217d74d6ef9ff888185cced85d5745ac7dd3876924d76f2b301f201c",
+    "size": 8256,
+    "uploaded": "2024-04-11T20:50:15Z",
+    "url": "https://files.pythonhosted.org/packages/c1/49/dd3f643bad4173af623df6a0beb2e6dac32b605b4449a0d5cdce10e1b1ad/pylibraft_cu12-24.4.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft_cu12-24.6.0.tar.gz": {
+    "sha256": "c9b3e2be9e3470de3a36ceaec5bc1c4adee5c3d718be3d4d2e88cb9d254e480a",
+    "size": 8140,
+    "uploaded": "2024-06-06T22:08:06Z",
+    "url": "https://files.pythonhosted.org/packages/44/ec/6a4696baa8be49fbcd1027245505a0d42cf30e1211eacd92b9684149a205/pylibraft_cu12-24.6.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft_cu12-24.8.1.tar.gz": {
+    "sha256": "774b56f43f6d839dd561af7bb2b2879873b95e7614d7f5b289591d8a921e8b80",
+    "size": 8138,
+    "uploaded": "2024-08-08T13:49:12Z",
+    "url": "https://files.pythonhosted.org/packages/0e/1d/91fee18eaf0009e2a9789139b37947523283af6e13e97d9813593d82b675/pylibraft_cu12-24.8.1.tar.gz",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.10.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "687528ea02641cbb41882a85fabf03c63a8e2d454d516b5b264190e2b0fb68da",
+    "size": 854587,
+    "uploaded": "2025-10-09T15:50:07Z",
+    "url": "https://files.pythonhosted.org/packages/3e/c6/5c0733ca96a71a02748da3dfa455d6dfb41a2360a8af5141c8f1950cea91/pylibraft_cu12-25.10.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.10.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "ee841810c09a5479038a5882109a74b443309f146188f3bdfb778bcd15998363",
+    "size": 850932,
+    "uploaded": "2025-10-09T15:42:31Z",
+    "url": "https://files.pythonhosted.org/packages/52/2c/9507c7dfb0e3e70631e93c0159c8169d52f65e8fbc94d8a9d4260d583754/pylibraft_cu12-25.10.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.10.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "266651a1b5057935b4ad6877d30f95e54bcae29e5be808d76d4b8f9905621543",
+    "size": 856548,
+    "uploaded": "2025-10-09T15:45:43Z",
+    "url": "https://files.pythonhosted.org/packages/d3/b0/ccedd593ee9d470423c54d206ab51363176567e6586b0dfbb9ba18559328/pylibraft_cu12-25.10.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.10.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "880a42ac879ce3933be3877cfa931528815664a3a9d8d51ca593535a2fa23644",
+    "size": 855236,
+    "uploaded": "2025-10-09T15:42:54Z",
+    "url": "https://files.pythonhosted.org/packages/07/06/ec43435258e8c3adc55b915f94989feb21e5a7d9c0cb95a692c621f370f0/pylibraft_cu12-25.10.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.10.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "cbfb1343d5f6db48d4d2c84ed25487d72030cd786e43d3895821a8cbf624e571",
+    "size": 854641,
+    "uploaded": "2025-10-09T15:47:26Z",
+    "url": "https://files.pythonhosted.org/packages/07/f9/78f7eba80d0b685ee5a720472d802d725b733004af77288df5bfc4408162/pylibraft_cu12-25.10.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.10.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "e94e6932ff08e4dfb2a65e54e6c64164b204ac1373194137b77873b9e79fc49e",
+    "size": 854440,
+    "uploaded": "2025-10-09T15:43:18Z",
+    "url": "https://files.pythonhosted.org/packages/c3/46/acd069f12821998c8f00a3638fecf55e67c7f7e5de5044c79989b2c38605/pylibraft_cu12-25.10.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.10.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "4a84d9d7cf9fd9e928f97982c2d54ad046909a5e635f611c58bc0bb588780dc2",
+    "size": 850450,
+    "uploaded": "2025-10-09T15:48:22Z",
+    "url": "https://files.pythonhosted.org/packages/13/97/1f5fda4b8833bbe472c481176ee75196f07c240d94d21f00d496a5a6fb89/pylibraft_cu12-25.10.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.10.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "f6dfdd69be1de88b036ab310791985bae4973727caa48e275f1c2a2ebb0518f8",
+    "size": 848999,
+    "uploaded": "2025-10-09T15:41:20Z",
+    "url": "https://files.pythonhosted.org/packages/29/87/300ca8d52778f730b2e1d94aa70cf65d9a8898e44ce91c2737bc3bf9d5f9/pylibraft_cu12-25.10.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.12.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "995830361bc6d8c26138fcb60b3d2abb9fff44e459fe7371b6c39cd9f8308395",
+    "size": 874386,
+    "uploaded": "2025-12-11T18:03:37Z",
+    "url": "https://files.pythonhosted.org/packages/41/38/c78a313a3c7c46d0671d9a18d7d32372b3b6afad51af852646543d56d96b/pylibraft_cu12-25.12.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.12.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "53aefb51c1667004e7030ace7740e78938bd7f2d5c3c9983229efe258b14b925",
+    "size": 882756,
+    "uploaded": "2025-12-11T18:08:54Z",
+    "url": "https://files.pythonhosted.org/packages/ce/58/ae4f385a67f6368d068fcffa92f07ceed70ae0d6a024be9c7437ef178483/pylibraft_cu12-25.12.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.12.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "d2c090520400cebaf3eb99697ffb8498ed9009b45759137012194b137ae5bcf7",
+    "size": 877591,
+    "uploaded": "2025-12-11T18:01:29Z",
+    "url": "https://files.pythonhosted.org/packages/96/7f/089c0a8d20bd414a678bbe61a5419e0f6cb02165dbcde5664ae6dfe84acd/pylibraft_cu12-25.12.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.12.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "a2cb208f80d4847bd38bb480f1f7c797b48ff8a20451a1dd973f3a3fb856dc8c",
+    "size": 885053,
+    "uploaded": "2025-12-11T18:07:07Z",
+    "url": "https://files.pythonhosted.org/packages/53/50/a10375c2941ea07df9c1069b56f911272dc6329726bc2100f199c025500c/pylibraft_cu12-25.12.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.12.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "cdb7ca0ad5e95e771e1dc95a20eb4df36271b48504f1ce08ef224d757b32e72f",
+    "size": 873087,
+    "uploaded": "2025-12-11T18:02:13Z",
+    "url": "https://files.pythonhosted.org/packages/af/62/722047feb6f9aba645beb3c85e2459b169d6cf253a0052ec48b4c615b37a/pylibraft_cu12-25.12.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.12.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "13a6e9663793d5920b86be797ed78d686baa7362886d4be0030bdf9cb333b7f0",
+    "size": 880366,
+    "uploaded": "2025-12-11T18:07:46Z",
+    "url": "https://files.pythonhosted.org/packages/2f/4c/05da3448623083ee265d77d15415ef9b321b15c4aaa37846b36b15dffc38/pylibraft_cu12-25.12.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.12.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "848bf25b2f66f4749613d4c94b861dcba649c48b045f00ccbef3c514d3e810d8",
+    "size": 869068,
+    "uploaded": "2025-12-11T18:04:24Z",
+    "url": "https://files.pythonhosted.org/packages/09/d4/69107c6007bf6517db32d0567d6a1c7cc597e9b7d3cc978a798d8c6e7224/pylibraft_cu12-25.12.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "85406504ead19c2b10dc367d3dc0dfbadc4501c40038d176bb83fb12c1d2f751",
+    "size": 875646,
+    "uploaded": "2025-12-11T18:08:32Z",
+    "url": "https://files.pythonhosted.org/packages/ec/83/cbd2990ee0847bbd277ee4bf6bb5fdceae383c1a0678afdf09ceb9678573/pylibraft_cu12-25.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.2.0.tar.gz": {
+    "sha256": "4566673cfe68252b9ead0626f1fb7d17679cce1329d233fff4b6bb19ae97daa7",
+    "size": 5586,
+    "uploaded": "2025-02-14T19:04:27Z",
+    "url": "https://files.pythonhosted.org/packages/4c/0b/6b79491e9c9bbe56d1e267a849e12ec2d362b47d94d75010b0d54dc9d427/pylibraft_cu12-25.2.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.4.0.tar.gz": {
+    "sha256": "2f8d17650ee66d9e976f9a73f1e97eb4a770677aeb72a62909028857e040f022",
+    "size": 5588,
+    "uploaded": "2025-04-10T14:26:52Z",
+    "url": "https://files.pythonhosted.org/packages/ea/f7/84aa4c83506622ddcdc00783d9c11972e8cb6c3896dea9786872bbf019ed/pylibraft_cu12-25.4.0.tar.gz",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.6.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "3cac6bb913004e77a85bb0f761583bb49c36be5261d6a3221cc2d5f1423ef3c1",
+    "size": 862361,
+    "uploaded": "2025-06-06T14:41:59Z",
+    "url": "https://files.pythonhosted.org/packages/dd/53/426cc1da4682f760f8301551825ca7654c40f8c046db6828960da7ca4b31/pylibraft_cu12-25.6.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.6.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "c5ac116e50e60f1ec4f87e664a9bcbfdf26a52e73eea2a997bd7aaca207222de",
+    "size": 874879,
+    "uploaded": "2025-06-06T14:51:17Z",
+    "url": "https://files.pythonhosted.org/packages/47/52/17d035bb3c8297714efbaaac0f31642a9cd547a83c0d6dec4524fb34b336/pylibraft_cu12-25.6.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.6.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "3f662c176c8a4d795cb8aa978ae752b2f3d999cc611022797e80d40d875949c2",
+    "size": 862683,
+    "uploaded": "2025-06-06T14:41:29Z",
+    "url": "https://files.pythonhosted.org/packages/89/49/5984f706c11b969b51bb8aa587e8f22251b1797ae8fe448075170430037d/pylibraft_cu12-25.6.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.6.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "c7b0f8914e84589f7365b5906ede10234bd43918782bff4522ea3a548f9e7eb7",
+    "size": 876041,
+    "uploaded": "2025-06-06T14:51:00Z",
+    "url": "https://files.pythonhosted.org/packages/dc/72/374c3adaf2222908fb6b847a38835331379d77b6ee0e8b7e6fe6f24cdc12/pylibraft_cu12-25.6.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.6.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "dc0c80b53f305c59c43669707b6d134c2fa9f229c586f8ae00c239c3f016edcb",
+    "size": 859825,
+    "uploaded": "2025-06-06T14:40:59Z",
+    "url": "https://files.pythonhosted.org/packages/5d/99/c324eb29037a0168a4745c90a58199c2df133782d8ed34cc3f1e7a0d16cc/pylibraft_cu12-25.6.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.6.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "6de032da7a19ffe5f22e120d15907d5d971e5ee15845abdd4ee0e4b946bbb860",
+    "size": 872381,
+    "uploaded": "2025-06-06T14:50:39Z",
+    "url": "https://files.pythonhosted.org/packages/c5/2c/00fa3a105d12f5d89ab3b3e849cbaa0b56ac99f3ab939bc155ba6b504017/pylibraft_cu12-25.6.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.6.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "c29613fcdba0b14bc53c59a50edae50d508b9b96cc9163b84a3c68e22d3eac20",
+    "size": 855987,
+    "uploaded": "2025-06-06T14:40:29Z",
+    "url": "https://files.pythonhosted.org/packages/0b/5b/9a74c5974e6c8f2533aae3a1fad28bf643d2576359ea00f36e601074f8cf/pylibraft_cu12-25.6.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.6.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "c717c728c22afcbb6ac2c882f9dbe73f78fe943716b099b04d6a5d95fa384471",
+    "size": 867592,
+    "uploaded": "2025-06-06T14:50:18Z",
+    "url": "https://files.pythonhosted.org/packages/97/c8/e4d3a243473276b6a58a70854cc34de1d92b0962942dab87c3d40b25a5b7/pylibraft_cu12-25.6.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.8.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "8fcfa98c47f547c74f59fe72b16853ee1f8d7049e7fd2abc868b6dcb78eb000e",
+    "size": 852472,
+    "uploaded": "2025-08-07T13:46:55Z",
+    "url": "https://files.pythonhosted.org/packages/c1/97/a0deaeb1a842d35d741d22a0e8d8c9dc995cd80446fdc04cb30e1e7030d2/pylibraft_cu12-25.8.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.8.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "3eb981d47eaa12165cf8ddde4887f7079adebccf631dd6d488d20e32fabdba44",
+    "size": 851672,
+    "uploaded": "2025-08-07T13:41:52Z",
+    "url": "https://files.pythonhosted.org/packages/d4/45/628bea12a49689269fad69045ba1b05dfdb5ef5507276bc6c36a36d549db/pylibraft_cu12-25.8.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.8.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "83dcc5b0b4052644047f4a53f7de27a32050026a8868433eba2001a0dd5897f0",
+    "size": 854911,
+    "uploaded": "2025-08-07T13:46:08Z",
+    "url": "https://files.pythonhosted.org/packages/9e/f8/e01fead1af55d4bb4982b127656880373b7265e03d8701030bb2230a71d3/pylibraft_cu12-25.8.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.8.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "9ff65817f1c3ff82d5244c4f16d56864194b439e397ec712b03055e88580d78a",
+    "size": 853211,
+    "uploaded": "2025-08-07T13:41:29Z",
+    "url": "https://files.pythonhosted.org/packages/1a/6d/b102b5dfd67590b184412c45556990cc06ef746c0d351ced62624672137d/pylibraft_cu12-25.8.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.8.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "e9445af2f518cd4abd7e1b6f32fa347864e766d87126ff1b73079604dc800ddd",
+    "size": 854193,
+    "uploaded": "2025-08-07T13:45:22Z",
+    "url": "https://files.pythonhosted.org/packages/7c/d5/56f89a52d01423faa5a44905e2917efc16cac0eda6ceed9b0fe9eeab8442/pylibraft_cu12-25.8.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.8.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "e29dcb3839556b3a3b22228c2376580da1f0de70292f664861881776458459e0",
+    "size": 853552,
+    "uploaded": "2025-08-07T13:41:06Z",
+    "url": "https://files.pythonhosted.org/packages/0b/23/23831eeead7ae5c41243617ab94dd6b83a8a38b3f8c3e0dc9e45c5219d50/pylibraft_cu12-25.8.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.8.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "1eb0d95309d404ace9b42d22587f8440bb8e8778c6f1a4d847604429264c685f",
+    "size": 848866,
+    "uploaded": "2025-08-07T13:44:35Z",
+    "url": "https://files.pythonhosted.org/packages/60/52/84402e816d0e6e2851752ce959f0ea4282800dedd9c11908810acca04af8/pylibraft_cu12-25.8.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-25.8.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "45048d6aff885d138db53a1809c5c731cd2f60627f528d80d8db888a63a8b3a0",
+    "size": 847870,
+    "uploaded": "2025-08-07T13:40:36Z",
+    "url": "https://files.pythonhosted.org/packages/cd/b8/15c3b746958e0618a69ef3bc1cb0ddf54511e770acfa1095a7f5ed239bcb/pylibraft_cu12-25.8.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.10.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "7c0880e725bc6b4b8d700c52463c18a7c99ef133edaca074e4e650322c0f4ab3",
+    "size": 945552,
+    "uploaded": "2026-10-08T17:20:30Z",
+    "url": "https://files.pythonhosted.org/packages/6e/57/01051c1987aa6ed0a0b01c4155515f5c6776fa314e648ecd36e28fda6cec/pylibraft_cu12-26.10.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.10.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "103b13d37424b2239237ed2d1fb1948bc4b296c4addf93c478eb791a89ca09d0",
+    "size": 959681,
+    "uploaded": "2026-10-08T17:20:54Z",
+    "url": "https://files.pythonhosted.org/packages/a1/b1/8c26bf70aeb562e1622331077a3e4649caef061fd483655cfea3a90af866/pylibraft_cu12-26.10.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.12.0-cp312-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "4e6c9e9ad7335e5b9546d6223c839887e7f86f8eea5e49b5423c120467fa4230",
+    "size": 934833,
+    "uploaded": "2026-12-10T21:44:04Z",
+    "url": "https://files.pythonhosted.org/packages/d0/c3/f40926ccc886d302aebf8770a8fbc2e3479c06080538823258968325656f/pylibraft_cu12-26.12.0-cp312-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.12.0-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "3350f1fba271682c286432be3c0d4fffeb330d4fe189b63c6f53849a7a74d782",
+    "size": 953719,
+    "uploaded": "2026-12-10T21:44:54Z",
+    "url": "https://files.pythonhosted.org/packages/21/c7/3d403ffdd2e7c9bb070ea2bcbd2ce2947be242355df3352a1994d0aac55a/pylibraft_cu12-26.12.0-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.2.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "2dee47d6fdf6e83b63b22bd6152dc834ce945660c9610b73bf9d9a372f349895",
+    "size": 894988,
+    "uploaded": "2026-02-07T01:49:27Z",
+    "url": "https://files.pythonhosted.org/packages/4d/da/8ab2450692db9b823a486c408dd084fb14ef9935ff53dda96acd0a0947cf/pylibraft_cu12-26.2.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.2.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "28cf0654755486e02d103a1c0baf0927dc0336426cbc196edabdc4343612454a",
+    "size": 902599,
+    "uploaded": "2026-02-07T01:43:13Z",
+    "url": "https://files.pythonhosted.org/packages/1b/b7/5617dc033b41d0da62d140496f3e573ada48d1fcb59fc4c7a70fbe9ebde1/pylibraft_cu12-26.2.0-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.2.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "7343b80b98b30d731f7270b510b691b98a1d304afca5c47f9cebd8be145cd547",
+    "size": 897098,
+    "uploaded": "2026-02-07T01:46:17Z",
+    "url": "https://files.pythonhosted.org/packages/cd/16/59bb2896e750ed381beab72ce288c8d3b182ece22e06b2e082ca24a48064/pylibraft_cu12-26.2.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.2.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "789b935752c0a358119aadfb71c7adcfe7980305e1ee673195b0607c9dfe6334",
+    "size": 904639,
+    "uploaded": "2026-02-07T01:40:59Z",
+    "url": "https://files.pythonhosted.org/packages/d2/05/dc210084a8252ec9fde5b2f7b54b0030a32455e1bd98375928e5b1caec23/pylibraft_cu12-26.2.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.2.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "5322a3209e2777f9e7a9775d9a9153a8e862b18abb2b24be43cb3c18f1a5c093",
+    "size": 893933,
+    "uploaded": "2026-02-07T01:47:06Z",
+    "url": "https://files.pythonhosted.org/packages/03/a7/5d4be115bd0c627e36e744841c3dcfeb98997ddac5117b6c524f7daba2d1/pylibraft_cu12-26.2.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "8b8388e759227b70cc0b46f58b49241f12af7d2955a18670fa64e670cbc2c9ce",
+    "size": 901305,
+    "uploaded": "2026-02-07T01:41:43Z",
+    "url": "https://files.pythonhosted.org/packages/e7/e5/877381ce72153dda4b09fb22f34511f68031b4d0373a38334c96147a60f2/pylibraft_cu12-26.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.2.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "ad11ad649a8d32840ec5f7bd2fc2e6d000024ec019586481619dcdcaaec451a3",
+    "size": 890290,
+    "uploaded": "2026-02-07T01:47:54Z",
+    "url": "https://files.pythonhosted.org/packages/1a/bb/111f340aea51748743f8c455da3e8e409cb934639d792da866240d19df31/pylibraft_cu12-26.2.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "522e778a1f5b7f56ca4dc0c14f75d4b5744d36d0f510fbdb34c23be20aef03bb",
+    "size": 896946,
+    "uploaded": "2026-02-07T01:42:05Z",
+    "url": "https://files.pythonhosted.org/packages/1e/14/866ebd2755bbd2d5dfc1e67dbdb89826e106c0003c2aff2b667c74950583/pylibraft_cu12-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.4.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "edd66382d5e98ed47bc5bcc3921a7b7a3ce1cd1c4b1e4198ab8fddeb7e57e7f2",
+    "size": 877290,
+    "uploaded": "2026-04-09T13:27:20Z",
+    "url": "https://files.pythonhosted.org/packages/ab/68/bd5cc51faae538d02cd4b17630a2efceb396c823df0172050c23ae26b8c7/pylibraft_cu12-26.4.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.4.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "0045ae1b29ed1535119358b7b8ac468335d27211eadebea182886ab55445afc6",
+    "size": 885764,
+    "uploaded": "2026-04-09T13:22:06Z",
+    "url": "https://files.pythonhosted.org/packages/84/81/5ae052343af71760eb7f2992d02b9500213ef1d4ef2f608bacf73e960948/pylibraft_cu12-26.4.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.6.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "14e824a6b5bc7002d48966ae67e19020532646f7c0b6a9cdc89495f49fcc235a",
+    "size": 919943,
+    "uploaded": "2026-06-09T14:24:30Z",
+    "url": "https://files.pythonhosted.org/packages/c6/81/847eee35ef2d186dde45ef427e0becf2300895094f57b7ca9ce9f87ea308/pylibraft_cu12-26.6.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.6.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "ad2eaafadf1d579041dfccbcf9599f5471ac1c40b2086c78eb1fb14f1e1609a9",
+    "size": 933423,
+    "uploaded": "2026-06-09T14:30:03Z",
+    "url": "https://files.pythonhosted.org/packages/8a/76/ca0d6f2e1148b1b3284715108ec92df7ada2713b5c02a7918c6ab896fa69/pylibraft_cu12-26.6.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.8.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl": {
+    "sha256": "cd220bc6e3ce87e2d6a6619516e17315c0aa3579ab16fc181a7b4766437cab5c",
+    "size": 924392,
+    "uploaded": "2026-08-06T18:05:00Z",
+    "url": "https://files.pythonhosted.org/packages/44/a3/9223404da001517a398720127c92ea3207c68e25c4cb3cce101b4d5cc0a9/pylibraft_cu12-26.8.0-cp311-abi3-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "pylibraft_cu12-26.8.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+    "sha256": "c6c5ba11d8a4ee7854c4289aecee72c0b632988c920a2956d2f6b26366cb4bae",
+    "size": 939974,
+    "uploaded": "2026-08-06T18:05:42Z",
+    "url": "https://files.pythonhosted.org/packages/0f/57/ea0d97e6be7eff6b78d8afa5db3e53d3c5a814e893474755f0e2a8ee154c/pylibraft_cu12-26.8.0-cp311-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false
+  }
+}

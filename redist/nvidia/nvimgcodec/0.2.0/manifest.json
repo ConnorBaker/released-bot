@@ -1,0 +1,23 @@
+{
+    "release_date": "2024-01-29",
+    "release_label": "0.2.0",
+    "release_product": "nvimgcodec-release-v0-2",
+    "nvimgcodec": {
+        "name": "nvImageCodec Library",
+        "license": "nvImageCodec Library",
+        "license_path": "nvimgcodec/LICENSE.txt",
+        "version": "0.2.0.6",
+        "linux-x86_64": {
+            "relative_path": "nvimgcodec/linux-x86_64/nvimgcodec-linux-x86_64-0.2.0.6-archive.tar.xz",
+            "sha256": "9616fb5c85f1401d21c631a56ca69f01b0277f25711f3e482719e2675450e7a3",
+            "md5": "190cb909001c8a363e76fe8a79e56f95",
+            "size": "14090072"
+        },
+        "linux-sbsa": {
+            "relative_path": "nvimgcodec/linux-sbsa/nvimgcodec-linux-sbsa-0.2.0.6-archive.tar.xz",
+            "sha256": "41caeaa8ffab9b817a5b419aa460e41842dee5982fa9451916472b7f19168111",
+            "md5": "4f7850db9264a13fe343cf739bd26865",
+            "size": "12128628"
+        }
+    }
+}

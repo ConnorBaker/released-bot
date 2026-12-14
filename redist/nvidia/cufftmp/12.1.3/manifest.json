@@ -1,0 +1,27 @@
+{
+    "release_date": "2025-11-13",
+    "release_label": "12.1.3",
+    "release_product": "cufftmp",
+    "libcufftmp": {
+        "version": "12.1.3.2",
+        "linux-x86_64": {
+            "cuda13": {
+                "relative_path": "libcufftmp/linux-x86_64/libcufftmp-linux-x86_64-12.1.3.2_cuda13-archive.tar.xz",
+                "sha256": "3f4e447d0fb3571ddd751cd7215f182a1c14dbc4ff23cdfc988ef491a6cc984a",
+                "md5": "8d49f6a254ebc3c3ff158b2f68235c81",
+                "size": "165297816"
+            }
+        },
+        "cuda_variant": [
+            "13"
+        ],
+        "linux-sbsa": {
+            "cuda13": {
+                "relative_path": "libcufftmp/linux-sbsa/libcufftmp-linux-sbsa-12.1.3.2_cuda13-archive.tar.xz",
+                "sha256": "17482614488d9ed190d576ba041762df8252b9a67768cbc118042c6603a78c19",
+                "md5": "c0fb9b25804c2043f481651a78e61250",
+                "size": "165688812"
+            }
+        }
+    }
+}

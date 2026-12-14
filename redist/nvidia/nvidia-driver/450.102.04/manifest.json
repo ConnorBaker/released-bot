@@ -1,0 +1,14 @@
+{
+   "fabricmanager" : {
+      "450.102.04" : {
+         "linux-x86_64" : "fabricmanager/linux-x86_64/fabricmanager-linux-x86_64-450.102.04.tar.gz",
+         "release_date" : "2021-01-19"
+      }
+   },
+   "libnvidia_nscq" : {
+      "450.102.04" : {
+         "linux-x86_64" : "libnvidia_nscq/linux-x86_64/libnvidia_nscq-linux-x86_64-450.102.04.tar.gz",
+         "release_date" : "2021-01-19"
+      }
+   }
+}

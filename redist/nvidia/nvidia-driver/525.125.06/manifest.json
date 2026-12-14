@@ -1,0 +1,60 @@
+{
+    "release_date": "2023-06-26",
+    "fabricmanager": {
+        "name": "NVIDIA Fabric Manager",
+        "license": "NVIDIA Driver",
+        "version": "525.125.06",
+        "linux-x86_64": {
+            "relative_path": "fabricmanager/linux-x86_64/fabricmanager-linux-x86_64-525.125.06-archive.tar.xz",
+            "sha256": "bc9d9a2114edf1eb48b462c8b7887b6ad02888440bb065727c3ffbbe13a2fec1",
+            "md5": "4a2c1b7ed1217eed26320652c6d43610",
+            "size": "1638128"
+        },
+        "linux-sbsa": {
+            "relative_path": "fabricmanager/linux-sbsa/fabricmanager-linux-sbsa-525.125.06-archive.tar.xz",
+            "sha256": "c67761dabd0fd51ae99a65e1d20d572807c49c3971befd25f42ec34fbd254a7c",
+            "md5": "df7921352e41a21a54df17c0963fb469",
+            "size": "1514364"
+        }
+    },
+    "libnvidia_nscq": {
+        "name": "NVIDIA NSCQ API",
+        "license": "NVIDIA Driver",
+        "version": "525.125.06",
+        "linux-x86_64": {
+            "relative_path": "libnvidia_nscq/linux-x86_64/libnvidia_nscq-linux-x86_64-525.125.06-archive.tar.xz",
+            "sha256": "c217f1142fbf65d0a2d2d441eaa581f288734d3849b57e6849031349d4d14fb1",
+            "md5": "e638dbb942514cb69dea11d462e769be",
+            "size": "558948"
+        },
+        "linux-sbsa": {
+            "relative_path": "libnvidia_nscq/linux-sbsa/libnvidia_nscq-linux-sbsa-525.125.06-archive.tar.xz",
+            "sha256": "6f03e065daf68c3725971fd8d44bc39e58fa543938de6aba4f86582d9752b4f5",
+            "md5": "e1514cde2d3506580e5086273f0219bc",
+            "size": "515376"
+        }
+    },
+    "nvidia_driver": {
+        "name": "NVIDIA Linux Driver",
+        "license": "NVIDIA Driver",
+        "version": "525.125.06",
+        "linux-x86_64": {
+            "relative_path": "nvidia_driver/linux-x86_64/nvidia_driver-linux-x86_64-525.125.06-archive.tar.xz",
+            "sha256": "31d2b5426664be847d503665d649de45f1f1ccb467ff99f5805ad0afbbde0c9d",
+            "md5": "866c80be09900235fb67057436796f5f",
+            "size": "417025064"
+        },
+        "linux-ppc64le": {
+            "relative_path": "nvidia_driver/linux-ppc64le/nvidia_driver-linux-ppc64le-525.125.06-archive.tar.xz",
+            "sha256": "aec404e36e055a3b17e9704e84514243305d31fdf61e5d719ed736f26e3e136d",
+            "md5": "a64d86523094f35df150f880429a1486",
+            "size": "97814788"
+        },
+        "linux-sbsa": {
+            "relative_path": "nvidia_driver/linux-sbsa/nvidia_driver-linux-sbsa-525.125.06-archive.tar.xz",
+            "sha256": "65217bdec5cb36499fd6e9315ba7304da1060c258e6a408bdc32764f56e3e271",
+            "md5": "905c893d39e063e200a333f3bbf2655f",
+            "size": "269262912"
+        }
+    }
+}

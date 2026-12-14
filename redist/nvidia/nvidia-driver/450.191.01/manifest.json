@@ -1,0 +1,48 @@
+{
+    "release_date": "2022-05-16",
+    "fabricmanager": {
+        "name": "NVIDIA Fabric Manager",
+        "license": "NVIDIA Driver",
+        "version": "450.191.01",
+        "linux-x86_64": {
+            "relative_path": "fabricmanager/linux-x86_64/fabricmanager-linux-x86_64-450.191.01-archive.tar.xz",
+            "sha256": "8eb670ca1f2e6726f0e639592e53c10fa91d827d29fa88dc48ad996fccec7035",
+            "md5": "0f2759a96ccb593694c91b282e94adad",
+            "size": "1107464"
+        }
+    },
+    "libnvidia_nscq": {
+        "name": "NVIDIA NSCQ API",
+        "license": "NVIDIA Driver",
+        "version": "450.191.01",
+        "linux-x86_64": {
+            "relative_path": "libnvidia_nscq/linux-x86_64/libnvidia_nscq-linux-x86_64-450.191.01-archive.tar.xz",
+            "sha256": "7323da21a8941cf7f99f6e7f9480ee3174a77069ff6f2e81c76ba5d672209dfd",
+            "md5": "b6c48af28050ed9e24a39aabc9d02eed",
+            "size": "268404"
+        }
+    },
+    "nvidia_driver": {
+        "name": "NVIDIA Linux Driver",
+        "license": "NVIDIA Driver",
+        "version": "450.191.01",
+        "linux-x86_64": {
+            "relative_path": "nvidia_driver/linux-x86_64/nvidia_driver-linux-x86_64-450.191.01-archive.tar.xz",
+            "sha256": "d3275d8a9518c2462b27a6a7ba62a162df3b2ed217de2e4cf8989a46a41b0aaf",
+            "md5": "61f74222420b4c3e28222565c45f5a62",
+            "size": "140808840"
+        },
+        "linux-ppc64le": {
+            "relative_path": "nvidia_driver/linux-ppc64le/nvidia_driver-linux-ppc64le-450.191.01-archive.tar.xz",
+            "sha256": "cda1a66f80380760b8d5430910df1444176d1039a185cc73bb58330d678bf58d",
+            "md5": "6c5eb46b7405c77de8457505ac9a737a",
+            "size": "41524916"
+        },
+        "linux-sbsa": {
+            "relative_path": "nvidia_driver/linux-sbsa/nvidia_driver-linux-sbsa-450.191.01-archive.tar.xz",
+            "sha256": "aaeb444294871c8814593cf82bd84a2684752262280233deda51ff31e1853675",
+            "md5": "441117f7d22d2c3923b71e28018e53d4",
+            "size": "80699352"
+        }
+    }
+}

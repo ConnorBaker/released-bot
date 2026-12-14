@@ -1,0 +1,30 @@
+{
+    "release_date": "2026-04-28",
+    "release_label": "13.4.1",
+    "release_product": "cublas",
+    "libcublas": {
+        "name": "CUDA cuBLAS",
+        "license": "cuBLAS library",
+        "license_path": "libcublas/LICENSE.txt",
+        "version": "13.4.1.2",
+        "linux-x86_64": {
+            "cuda13": {
+                "relative_path": "libcublas/linux-x86_64/libcublas-linux-x86_64-13.4.1.2_cuda13-archive.tar.xz",
+                "sha256": "7c2a8c9bab9e100a0f39ba1525f24f22bf7d82f7a7d5c5871b75ab43e35ab161",
+                "md5": "7e7245948f843d797f044d63f3907e47",
+                "size": "808277844"
+            }
+        },
+        "cuda_variant": [
+            "13"
+        ],
+        "linux-sbsa": {
+            "cuda13": {
+                "relative_path": "libcublas/linux-sbsa/libcublas-linux-sbsa-13.4.1.2_cuda13-archive.tar.xz",
+                "sha256": "06a61c2024252901d969a0912e779f48f54c2264d11b4ad4bf3123b93c1eff1e",
+                "md5": "ffc854eaa0631d53bd5515f485662c96",
+                "size": "1033896392"
+            }
+        }
+    }
+}
