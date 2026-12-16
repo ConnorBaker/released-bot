@@ -1,0 +1,2003 @@
+{
+  "433123898": {
+    "assets": {
+      "706805516": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "490993872ff31d0f886a0fd01238bf8498bb64f6d9df64db68121e736c69cbc2",
+        "size": 35020631,
+        "updated": "2026-11-03T19:24:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "706805517": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-gateway-aarch64-apple-darwin.tar.gz",
+        "sha256": "fe47a385c16c10cde8905bf1bf627e4a9fbf4a81bcf44b388dec4d22618fbb48",
+        "size": 37662670,
+        "updated": "2026-11-03T19:24:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-gateway-aarch64-apple-darwin.tar.gz"
+      },
+      "706805518": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-gateway-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "e1714dcfd85c949e2f53260bcfbf04b203f6f5cbd3a61e61c11c38cbc91cb102",
+        "size": 45974543,
+        "updated": "2026-11-03T19:24:35Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-gateway-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "706805519": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-gateway-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "eb0ba91efebbcc61e4cfae5fb18934c5fe308ece1a09ba16c999d00c452109dc",
+        "size": 44171547,
+        "updated": "2026-11-03T19:24:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-gateway-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "706805520": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-checksums-sha256.txt",
+        "sha256": "a53cd40267d57969f2a1c917ad93a1b7c280dc13826211e95b276f9bd2c62f7e",
+        "size": 1594,
+        "updated": "2026-11-03T19:24:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-checksums-sha256.txt"
+      },
+      "706805521": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "5c1adfcae797eac9b2e8b9280c66c1f75e4e84d9e31ce6938c5b994314ef6098",
+        "size": 10518809,
+        "updated": "2026-11-03T19:24:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "706805523": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell_0.1.7_amd64.snap",
+        "sha256": "0568e880963357a9ac9a38a9ea0712f5da55411d4492ce27872fe5a2d082af44",
+        "size": 63246336,
+        "updated": "2026-11-03T19:24:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell_0.1.7_amd64.snap"
+      },
+      "706805524": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell_0.1.7_arm64.snap",
+        "sha256": "bcbb5521bf2cba4b3c8fd8181ea129d5d0db2684b0f965c1b0132a6d8ae4cb84",
+        "size": 56643584,
+        "updated": "2026-11-03T19:24:35Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell_0.1.7_arm64.snap"
+      },
+      "706805525": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-prover-0.1.7-1.fc44.x86_64.rpm",
+        "sha256": "ce02cd41445bc772ac72df79a410ccd048d0d7e6c22fd5755cb93acf8da5d630",
+        "size": 11149206,
+        "updated": "2026-11-03T19:24:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-prover-0.1.7-1.fc44.x86_64.rpm"
+      },
+      "706805526": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell_0.1.7-1_amd64.deb",
+        "sha256": "c0bbac200db9a4cf691b0bc6dd23e1cf03c0e8156dd71f368ae6bf8e48405fe6",
+        "size": 84311522,
+        "updated": "2026-11-03T19:24:35Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell_0.1.7-1_amd64.deb"
+      },
+      "706805527": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-0.1.7-1.fc44.x86_64.rpm",
+        "sha256": "04c9018622ff0f30f5f1cfe2cca3b30a2d266597d6a60b07f92054ed05c4fde9",
+        "size": 6875324,
+        "updated": "2026-11-03T19:24:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-0.1.7-1.fc44.x86_64.rpm"
+      },
+      "706805528": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "696b523c263895b69eaa7c7e6afbb19b8af6c65cd79c7ffac7b685b6e3aa23da",
+        "size": 9747844,
+        "updated": "2026-11-03T19:24:32Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "706805529": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-prover-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "d50f3c852359655a46765586a59006cf7f81b71837ed3a7024a06316dc337e6d",
+        "size": 14572628,
+        "updated": "2026-11-03T19:24:32Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-prover-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "706805530": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-aarch64-apple-darwin.tar.gz",
+        "sha256": "c5899a2fe6b40c371e7d660bd8983cefb766d04658bd9193b12a80525b12c742",
+        "size": 9633057,
+        "updated": "2026-11-03T19:24:32Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-aarch64-apple-darwin.tar.gz"
+      },
+      "706805531": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-prover-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "f13d67f069ae0f9f89e33160d658dbcc4531342fd05a0d277713c7396e419af5",
+        "size": 14526554,
+        "updated": "2026-11-03T19:24:32Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-prover-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "706805533": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-0.1.7-py3-none-any.whl",
+        "sha256": "21de1816fd3dc5627c625782c616816ddb8cf6d40ed2aaf568c8d941fffb65c1",
+        "size": 167663,
+        "updated": "2026-11-03T19:24:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-0.1.7-py3-none-any.whl"
+      },
+      "706805534": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell.rb",
+        "sha256": "daa268c73d627cc72fb5c36b041e0e8625b1125cc83706f76772d52b5da081d7",
+        "size": 6434,
+        "updated": "2026-11-03T19:24:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell.rb"
+      },
+      "706805536": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-gateway-checksums-sha256.txt",
+        "sha256": "20fb91f0d63581d911ea98b41d0e07175eb859950bd5f032159c168fcdf7dc1a",
+        "size": 345,
+        "updated": "2026-11-03T19:24:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-gateway-checksums-sha256.txt"
+      },
+      "706805537": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "fb350f042546efc9c0ecf00bd59d3f96c23367fc450183f8d97326fadd124e21",
+        "size": 37221272,
+        "updated": "2026-11-03T19:24:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "706805538": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-prover-0.1.7-1.fc44.aarch64.rpm",
+        "sha256": "25341160dd79cbe4d1c4aa17c4a9c50234ee23d981f357cc7c9f7fd27b669a31",
+        "size": 10912397,
+        "updated": "2026-11-03T19:24:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-prover-0.1.7-1.fc44.aarch64.rpm"
+      },
+      "706805539": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-sandbox-checksums-sha256.txt",
+        "sha256": "f5070d63a49da60e801813ccadadc08e88cfecb5e781a7eef149d933ce144a9b",
+        "size": 235,
+        "updated": "2026-11-03T19:24:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-sandbox-checksums-sha256.txt"
+      },
+      "706805540": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-supervisor-checksums-sha256.txt",
+        "sha256": "986cfe8cc1da1fa2235db61340c8c401a2d15a183f17a03523055b9720aa53ea",
+        "size": 239,
+        "updated": "2026-11-03T19:24:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-supervisor-checksums-sha256.txt"
+      },
+      "706805541": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-gateway-0.1.7-1.fc44.x86_64.rpm",
+        "sha256": "6131b741381a7f2c1431936f10b9c885253e90f14a50a74d0de3fca33d337eaa",
+        "size": 31957063,
+        "updated": "2026-11-03T19:24:33Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-gateway-0.1.7-1.fc44.x86_64.rpm"
+      },
+      "706805542": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell_0.1.7-1_arm64.deb",
+        "sha256": "354f74db54b21ed34f7bacdc5c97ee35749e4d3690f2c3b83b3a6e32ac5bed05",
+        "size": 80525704,
+        "updated": "2026-11-03T19:24:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell_0.1.7-1_arm64.deb"
+      },
+      "706805543": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-0.1.7-1.fc44.aarch64.rpm",
+        "sha256": "88266546a698a7102e71b78b29a81b6dbc6594f6bcf63b1f4927380626083db7",
+        "size": 6473005,
+        "updated": "2026-11-03T19:24:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-0.1.7-1.fc44.aarch64.rpm"
+      },
+      "706805544": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-gateway-0.1.7-1.fc44.aarch64.rpm",
+        "sha256": "ef1ee5fd7c04e6131898de68fc9324147dab1ce4053913f42de784962c6fdc91",
+        "size": 30987530,
+        "updated": "2026-11-03T19:24:33Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-gateway-0.1.7-1.fc44.aarch64.rpm"
+      },
+      "706805545": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-prover-checksums-sha256.txt",
+        "sha256": "b29b913adac3c896228a64ff6b2678c01e8e484e6a1ca4a220f0b8803080a64e",
+        "size": 344,
+        "updated": "2026-11-03T19:24:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-prover-checksums-sha256.txt"
+      },
+      "706805547": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-sandbox-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "c1b3166d1c232948293ff84b0fac2d0419a24e4b694d354ba6aeb100efa2f039",
+        "size": 4698288,
+        "updated": "2026-11-03T19:24:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-sandbox-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "706805548": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-driver-vm-aarch64-apple-darwin.tar.gz",
+        "sha256": "d185c361649bba6e0221ebd637a5d27cd22fffee66bf739c6bdf5b82d033992b",
+        "size": 34478977,
+        "updated": "2026-11-03T19:24:33Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-driver-vm-aarch64-apple-darwin.tar.gz"
+      },
+      "706805549": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-sandbox-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "ed60eab7612f372a0f669186ac2637fe3223fe90a1c20ad51d747e1a87ca5c6d",
+        "size": 4324524,
+        "updated": "2026-11-03T19:24:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-sandbox-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "706805550": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "a33903b42a8333de73f4a0f051b0477559c632cf31188caeed0064b4c2048601",
+        "size": 19881709,
+        "updated": "2026-11-03T19:24:32Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "706805551": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "095d561df9ea40e0af55d8d3645cd13ee6ef9f92d2ccd2b78d76faaec4dec9f3",
+        "size": 18736041,
+        "updated": "2026-11-03T19:24:32Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "706805552": {
+        "created": "2026-11-03T19:24:30Z",
+        "name": "openshell-prover-aarch64-apple-darwin.tar.gz",
+        "sha256": "18a8457c9e3ebf023074a5cfa0fa159e245d4787799d53eea8ccf9c1fa142ce6",
+        "size": 8707222,
+        "updated": "2026-11-03T19:24:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.7/openshell-prover-aarch64-apple-darwin.tar.gz"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-11-03T19:24:39Z",
+    "tag": "v0.1.7"
+  },
+  "440732921": {
+    "assets": {
+      "732451079": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-0.1.8-1.fc44.aarch64.rpm",
+        "sha256": "9b723915290b5decf7e35dc3016b38e62def5a1766329ddf04275413782be6eb",
+        "size": 6486952,
+        "updated": "2026-11-10T18:14:37Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-0.1.8-1.fc44.aarch64.rpm"
+      },
+      "732451080": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell_0.1.8-1_amd64.deb",
+        "sha256": "b3339527085d9b44afc0d5e4f835c2d34e44e33d0b67d6a4cac9d96f25a656b1",
+        "size": 84681476,
+        "updated": "2026-11-10T18:14:42Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell_0.1.8-1_amd64.deb"
+      },
+      "732451081": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-checksums-sha256.txt",
+        "sha256": "96cafb3b9c1a776ff32c864a55609439befdd3faac40ba52e830be2d9400a956",
+        "size": 1495,
+        "updated": "2026-11-10T18:14:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-checksums-sha256.txt"
+      },
+      "732451082": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-gateway-checksums-sha256.txt",
+        "sha256": "a5b516d495e4389dd10466a425fb892d663236f5016c89469f77ea2756230a31",
+        "size": 345,
+        "updated": "2026-11-10T18:14:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-gateway-checksums-sha256.txt"
+      },
+      "732451083": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-prover-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "15b76841acc5bdc0155e07dff7d316641e794a292959d88c0190c1597c202d6d",
+        "size": 14521079,
+        "updated": "2026-11-10T18:14:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-prover-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "732451084": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-driver-vm-aarch64-apple-darwin.tar.gz",
+        "sha256": "ee37c081bdbaa91e566153d3a38d377284f8f890c8e62bae918f74d00ddca781",
+        "size": 34531052,
+        "updated": "2026-11-10T18:14:40Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-driver-vm-aarch64-apple-darwin.tar.gz"
+      },
+      "732451085": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "de520d05d17005efa4c110fb71e76f688a92bb7cddae77e9b7605106bfc89e34",
+        "size": 18787320,
+        "updated": "2026-11-10T18:14:39Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "732451086": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-gateway-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "d2e5e7f80811b7cfbad0d48f0b561ea5e301401d311e4402bbfc419b3d08cbd3",
+        "size": 46101072,
+        "updated": "2026-11-10T18:14:41Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-gateway-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "732451087": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-sandbox-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "ad62b050387a7e3e9d0537aaac6de4c31430d05a08964dbb261af9ba4ef6e6d4",
+        "size": 4723930,
+        "updated": "2026-11-10T18:14:37Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-sandbox-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "732451088": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-gateway-aarch64-apple-darwin.tar.gz",
+        "sha256": "6a4ccc70a957ae30bfb0e8ef19d43cf03bba7b673309a6c4d95cd9831d65ec2e",
+        "size": 37756680,
+        "updated": "2026-11-10T18:14:40Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-gateway-aarch64-apple-darwin.tar.gz"
+      },
+      "732451089": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "6e85ae05b7330520dbdc6589d30fc4825f76be7ff3ca7ed201243fe3eda37418",
+        "size": 37400209,
+        "updated": "2026-11-10T18:14:40Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "732451090": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-prover-0.1.8-1.fc44.x86_64.rpm",
+        "sha256": "fd436d2927ceac8df1d9d9034608a5a12598e39e6acc4fae3603df5cad9be4b4",
+        "size": 11149454,
+        "updated": "2026-11-10T18:14:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-prover-0.1.8-1.fc44.x86_64.rpm"
+      },
+      "732451091": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-prover-0.1.8-1.fc44.aarch64.rpm",
+        "sha256": "1ecdf7b2bc0deb27467a8e8a67dd0aa3c106d0cd5980da82359ff8b2cb7f0149",
+        "size": 10914381,
+        "updated": "2026-11-10T18:14:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-prover-0.1.8-1.fc44.aarch64.rpm"
+      },
+      "732451092": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-sandbox-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "c008c10bff200757184eff9904fca319c44d3fb6e0818578a1560545ea35b7ee",
+        "size": 4342334,
+        "updated": "2026-11-10T18:14:37Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-sandbox-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "732451095": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell_0.1.8_arm64.snap",
+        "sha256": "6ad2e3506572b0257b3bc66f0823a470308a27af9ee7465fda6e996252ed6c5d",
+        "size": 56934400,
+        "updated": "2026-11-10T18:14:41Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell_0.1.8_arm64.snap"
+      },
+      "732451096": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-0.1.8-1.fc44.x86_64.rpm",
+        "sha256": "88c212cb9d163f38be1c52a8e9755d17248072dc451427917a20327e4bde7a9a",
+        "size": 6901545,
+        "updated": "2026-11-10T18:14:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-0.1.8-1.fc44.x86_64.rpm"
+      },
+      "732451097": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-sandbox-checksums-sha256.txt",
+        "sha256": "e6e72191f1838db97cef72808dd120228db1821bb6864e9c7bd9f5370b9f2a39",
+        "size": 235,
+        "updated": "2026-11-10T18:14:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-sandbox-checksums-sha256.txt"
+      },
+      "732451098": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell.rb",
+        "sha256": "dfa9d043346fe86886de8f3d22f5712c344f58179a732875f8efc322daeb54c0",
+        "size": 6434,
+        "updated": "2026-11-10T18:14:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell.rb"
+      },
+      "732451099": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-prover-checksums-sha256.txt",
+        "sha256": "5fd3ed4a82bf63f1238fceec5c4d3cd80093cd15791ea38855f2fcecca790e01",
+        "size": 344,
+        "updated": "2026-11-10T18:14:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-prover-checksums-sha256.txt"
+      },
+      "732451102": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-gateway-0.1.8-1.fc44.aarch64.rpm",
+        "sha256": "7a3763edc2f06dc10132b1e743ec98c9509b22cbbd09ebbe22fffda9546ce65a",
+        "size": 31115281,
+        "updated": "2026-11-10T18:14:40Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-gateway-0.1.8-1.fc44.aarch64.rpm"
+      },
+      "732451103": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-supervisor-checksums-sha256.txt",
+        "sha256": "e948433f5cd41a725a245fbb7aeff1291422a2f516dfea5d316b53db41769e68",
+        "size": 239,
+        "updated": "2026-11-10T18:14:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-supervisor-checksums-sha256.txt"
+      },
+      "732451104": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "87f5c41d396dcd36b4c30a7b5e6f41643a656cb31a82b0edbb00319c9a719c2d",
+        "size": 10556549,
+        "updated": "2026-11-10T18:14:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "732451105": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "fe29a3f5083ea912f1855337ff5c6bdaa9e11897ea6a8446d7a737fc0cfcb6ba",
+        "size": 19930508,
+        "updated": "2026-11-10T18:14:39Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "732451106": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-prover-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "34123490c9934857089753e986d6173500542d67ed295b38772c9b67f25fe068",
+        "size": 14573814,
+        "updated": "2026-11-10T18:14:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-prover-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "732451108": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell_0.1.8_amd64.snap",
+        "sha256": "2f838dd6775158cc45075e5807815d9c6895b5cf269eb7279731d1e9e5b33072",
+        "size": 63352832,
+        "updated": "2026-11-10T18:14:41Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell_0.1.8_amd64.snap"
+      },
+      "732451111": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell_0.1.8-1_arm64.deb",
+        "sha256": "3d53db93dc2f130ae570a838c2dd48fda626bd1ab964ea1de895e13a21a667a9",
+        "size": 80730150,
+        "updated": "2026-11-10T18:14:42Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell_0.1.8-1_arm64.deb"
+      },
+      "732451112": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-gateway-0.1.8-1.fc44.x86_64.rpm",
+        "sha256": "726c6811c164df716c2c1b006943284d5d5c667eec3063795cccdd76c1126912",
+        "size": 32105086,
+        "updated": "2026-11-10T18:14:40Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-gateway-0.1.8-1.fc44.x86_64.rpm"
+      },
+      "732451113": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "9a2e8f522ccfb3fbd1ed1985a51191a60e083f3404903a56bd4813710a2c7080",
+        "size": 9759527,
+        "updated": "2026-11-10T18:14:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "732451115": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "9ac02b88741464d39b538d9b4d99ddb40fcc97004e46aa62f349f5bb150f1f04",
+        "size": 35108319,
+        "updated": "2026-11-10T18:14:40Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "732451116": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-aarch64-apple-darwin.tar.gz",
+        "sha256": "3c1f767d3afb55c308274da4a1b126542beecef5150b6c437727959b9bd01df8",
+        "size": 9682811,
+        "updated": "2026-11-10T18:14:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-aarch64-apple-darwin.tar.gz"
+      },
+      "732451117": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-prover-aarch64-apple-darwin.tar.gz",
+        "sha256": "45aeacb18805dcb5c6532d7fe9817a3f0a3548b8586aab0cb141ba53c1ee8539",
+        "size": 8706997,
+        "updated": "2026-11-10T18:14:38Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-prover-aarch64-apple-darwin.tar.gz"
+      },
+      "732451118": {
+        "created": "2026-11-10T18:14:36Z",
+        "name": "openshell-gateway-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "09de6844c014ed7fae7acfc91e9f1532ded1b3252a20261ad99e76ff8e26072f",
+        "size": 44480096,
+        "updated": "2026-11-10T18:14:41Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/openshell-gateway-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "752767872": {
+        "created": "2026-11-15T23:53:01Z",
+        "name": "OpenShell-Windows-0.1.8-x64.zip",
+        "sha256": "db8d321668208961dd35651af4a98d7885893151921cb98dfa2b3eded2d2117b",
+        "size": 59953037,
+        "updated": "2026-11-15T23:53:09Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/OpenShell-Windows-0.1.8-x64.zip"
+      },
+      "752767873": {
+        "created": "2026-11-15T23:53:01Z",
+        "name": "OpenShell-Windows-0.1.8-attestations.jsonl",
+        "sha256": "6e514eb2fb54cad04aba474a09b6b985436aeef08bbc65927a291608dde9d798",
+        "size": 42550,
+        "updated": "2026-11-15T23:53:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/OpenShell-Windows-0.1.8-attestations.jsonl"
+      },
+      "752767874": {
+        "created": "2026-11-15T23:53:01Z",
+        "name": "OpenShell-Windows-0.1.8-arm64.zip",
+        "sha256": "63c3aeb9b19f2cfeadfe9943629d7c53b783f34b3c735811dba21801eb0f275a",
+        "size": 55495163,
+        "updated": "2026-11-15T23:53:09Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/OpenShell-Windows-0.1.8-arm64.zip"
+      },
+      "752767878": {
+        "created": "2026-11-15T23:53:01Z",
+        "name": "OpenShell-Windows-0.1.8-validation.json",
+        "sha256": "9727eda6b5e77034678021ed3a4b69cc804ba25f832df322c6ae10774db37a50",
+        "size": 3178,
+        "updated": "2026-11-15T23:53:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/OpenShell-Windows-0.1.8-validation.json"
+      },
+      "752767879": {
+        "created": "2026-11-15T23:53:01Z",
+        "name": "OpenShell-Windows-0.1.8-SHA256SUMS",
+        "sha256": "28fa2babf6a7d35448a9d7d6b359e2904e218a7a5d1197b8e726e3265615e5db",
+        "size": 304,
+        "updated": "2026-11-15T23:53:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.8/OpenShell-Windows-0.1.8-SHA256SUMS"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-11-10T18:14:42Z",
+    "tag": "v0.1.8"
+  },
+  "449080302": {
+    "assets": {
+      "760295193": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-prover-0.1.9-1.fc44.x86_64.rpm",
+        "sha256": "2612495c189e0ac3d1bb57a4f44f71d0491e747dfe4723637bb182d116762b03",
+        "size": 11147755,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-prover-0.1.9-1.fc44.x86_64.rpm"
+      },
+      "760295196": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell_0.1.9_amd64.snap",
+        "sha256": "9522a8ffa970b3def5225d253e8cb74b1f6e1a81fafbc305cc3ab268bbf3e7d8",
+        "size": 64036864,
+        "updated": "2026-11-17T19:12:35Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell_0.1.9_amd64.snap"
+      },
+      "760295197": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "5b47695814cc3897e278f29f8d570c5238484ef27e13d7eecb05efe17e7c1baf",
+        "size": 22940733,
+        "updated": "2026-11-17T19:12:33Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "760295198": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-driver-vm-aarch64-apple-darwin.tar.gz",
+        "sha256": "92b90edd2f1795bf99bf708203a1b7fa13026486426a65435049f068e0393df7",
+        "size": 36484891,
+        "updated": "2026-11-17T19:12:33Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-driver-vm-aarch64-apple-darwin.tar.gz"
+      },
+      "760295199": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell_0.1.9_arm64.snap",
+        "sha256": "074f60a15e72910479f26d6a4d26a6077f245c01bd07e4a1eccecd41464ebe09",
+        "size": 57323520,
+        "updated": "2026-11-17T19:12:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell_0.1.9_arm64.snap"
+      },
+      "760295200": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-0.1.9-1.fc44.x86_64.rpm",
+        "sha256": "e13436babd3687f1cb494898dff490ac2ff266e303af7dfca1fec376ab74c957",
+        "size": 6896311,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-0.1.9-1.fc44.x86_64.rpm"
+      },
+      "760295201": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-0.1.9-1.fc44.aarch64.rpm",
+        "sha256": "9c645c428a1b576007df589ac0384e4dba486b7d6747e5cf01469463325f0a14",
+        "size": 6494505,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-0.1.9-1.fc44.aarch64.rpm"
+      },
+      "760295202": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "3856ac7b6b2e33d6c8ab72a1036444156516e7303da85a9b13f661a2aa63bd2d",
+        "size": 10566784,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "760295203": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-sandbox-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "01d4a311929a9a2a4a0c149340d0ac570ee49aeee9fcf56699735db8d9c52128",
+        "size": 4722046,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-sandbox-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "760295206": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "87bd26e5f49acdc4c6165aa463ad3964c40d5ef066125f99956f7e8eea0a0f65",
+        "size": 39212311,
+        "updated": "2026-11-17T19:12:33Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "760295207": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-prover-0.1.9-1.fc44.aarch64.rpm",
+        "sha256": "4d31d136c273bd73f9daf8c48da92b48b8cfbfd638ae7ccbedd5b1ba37ec8467",
+        "size": 10914234,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-prover-0.1.9-1.fc44.aarch64.rpm"
+      },
+      "760295208": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "cb923d08703b966f7e0e6b1483ed4ba6ed77bc10812c5502bcc1fb6ee0f6ad59",
+        "size": 9781412,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "760295209": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-gateway-checksums-sha256.txt",
+        "sha256": "f656fe163fd6a68957c4b06c88dd17dee0168359891d827ab189df32ea767ed7",
+        "size": 345,
+        "updated": "2026-11-17T19:12:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-gateway-checksums-sha256.txt"
+      },
+      "760295210": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-gateway-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "a41701c2dc7ac1aba13b0d48678dcb95090055aa42a2103b2ae712fb79338b1a",
+        "size": 44967763,
+        "updated": "2026-11-17T19:12:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-gateway-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "760295211": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-supervisor-checksums-sha256.txt",
+        "sha256": "5e50d1529a248e07f8cfc2de0a8f4c755b307026ececd83d39b9fd4d1f53047a",
+        "size": 239,
+        "updated": "2026-11-17T19:12:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-supervisor-checksums-sha256.txt"
+      },
+      "760295212": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell_0.1.9-1_arm64.deb",
+        "sha256": "3661dfd83aadd8dd7b94ccb35b52c120bea614c9a63b6b5182b9626187e19232",
+        "size": 83032940,
+        "updated": "2026-11-17T19:12:35Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell_0.1.9-1_arm64.deb"
+      },
+      "760295214": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-prover-aarch64-apple-darwin.tar.gz",
+        "sha256": "fb5af6346ff77d5d4508c4b8c4895d4363da834ab7fe5e6be2528c0820c71b4b",
+        "size": 8704849,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-prover-aarch64-apple-darwin.tar.gz"
+      },
+      "760295215": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-prover-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "02fe45d15debbcfd0671cc357629c472ae9c08ad6e4830e2b74017ed234afb2f",
+        "size": 14524126,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-prover-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "760295216": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-prover-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "59dc378db7fb0ca0c7cfaece88a67808bee9cbf7151f45b7c1e211653ae650b1",
+        "size": 14576420,
+        "updated": "2026-11-17T19:12:32Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-prover-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "760295217": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-prover-checksums-sha256.txt",
+        "sha256": "2d3614e5323bc4bc194273d519e05a947a391216088786ef8166b6f7d26fe621",
+        "size": 344,
+        "updated": "2026-11-17T19:12:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-prover-checksums-sha256.txt"
+      },
+      "760295218": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-gateway-0.1.9-1.fc44.x86_64.rpm",
+        "sha256": "2293b23e51bf87ff977dfe6f8456e421d66ce716790a74656fffbbde95580bcb",
+        "size": 32610744,
+        "updated": "2026-11-17T19:12:33Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-gateway-0.1.9-1.fc44.x86_64.rpm"
+      },
+      "760295219": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell_0.1.9-1_amd64.deb",
+        "sha256": "5d3c758fe1860625cd28b0791865b25e25912acacdc99c8ce1c6071a95ef360b",
+        "size": 86981276,
+        "updated": "2026-11-17T19:12:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell_0.1.9-1_amd64.deb"
+      },
+      "760295221": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-sandbox-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "903c5bf487295ddcd6a48af389496fc274d4abfe4f54e44d82b121c8f766737e",
+        "size": 4340710,
+        "updated": "2026-11-17T19:12:31Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-sandbox-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "760295222": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell.rb",
+        "sha256": "4864f608963a64b1ec94771f3bd93eec64a2371891ff443ad633a0cb6448015f",
+        "size": 6434,
+        "updated": "2026-11-17T19:12:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell.rb"
+      },
+      "760295223": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-sandbox-checksums-sha256.txt",
+        "sha256": "4e7425814306730302f5acb62e8e36aa7459d7fa30685c18499932509a091ffb",
+        "size": 235,
+        "updated": "2026-11-17T19:12:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-sandbox-checksums-sha256.txt"
+      },
+      "760295226": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-checksums-sha256.txt",
+        "sha256": "842ab0b6314367e13bc4bdc3c9f225623a6f09ed0c88082a4ce5f709ca36e7bf",
+        "size": 1495,
+        "updated": "2026-11-17T19:12:30Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-checksums-sha256.txt"
+      },
+      "760295227": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-gateway-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "c32085d64ccef037121c0e87bee1a57d6e886d77f77bb8b260cb08f0a6cce6a3",
+        "size": 46905888,
+        "updated": "2026-11-17T19:12:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-gateway-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "760295228": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-aarch64-apple-darwin.tar.gz",
+        "sha256": "355bf612159eaa0c5375facd8f27536d9cb54e5af030328ea839a927a7901da5",
+        "size": 9696154,
+        "updated": "2026-11-17T19:12:32Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-aarch64-apple-darwin.tar.gz"
+      },
+      "760295229": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-gateway-aarch64-apple-darwin.tar.gz",
+        "sha256": "b348a57b97dc755d6a668631d328dd03fa88dc1b3565f16a094c9c59a420c51a",
+        "size": 38249557,
+        "updated": "2026-11-17T19:12:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-gateway-aarch64-apple-darwin.tar.gz"
+      },
+      "760295230": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "3d4a95329550472477ad1f5c108b10de194490e3404d2261e5556201a0d2d33d",
+        "size": 37101110,
+        "updated": "2026-11-17T19:12:34Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "760295232": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "f7eec69dbd6f8f4e72a9b4b7c2507606160451071875aaf07cea2fb77954eeed",
+        "size": 21282676,
+        "updated": "2026-11-17T19:12:32Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "760295241": {
+        "created": "2026-11-17T19:12:30Z",
+        "name": "openshell-gateway-0.1.9-1.fc44.aarch64.rpm",
+        "sha256": "a31171a0cc7b6f269f704f4b93d0766d18c4f593bc693532a23d5a9c463793c5",
+        "size": 31405586,
+        "updated": "2026-11-17T19:12:33Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/openshell-gateway-0.1.9-1.fc44.aarch64.rpm"
+      },
+      "768747019": {
+        "created": "2026-11-19T18:15:36Z",
+        "name": "OpenShell-Windows-0.1.9-attestations.jsonl",
+        "sha256": "c2b59004d28569f444541d4d83e5e79c401a4d2694107b8ed438adcaa52f4386",
+        "size": 42434,
+        "updated": "2026-11-19T18:15:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/OpenShell-Windows-0.1.9-attestations.jsonl"
+      },
+      "768747020": {
+        "created": "2026-11-19T18:15:36Z",
+        "name": "OpenShell-Windows-0.1.9-x64.zip",
+        "sha256": "f95c30cfc957d1d3150269c6e681c5cadec4a717408956e7ff3a9d265056ffc4",
+        "size": 59504488,
+        "updated": "2026-11-19T18:15:46Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/OpenShell-Windows-0.1.9-x64.zip"
+      },
+      "768747021": {
+        "created": "2026-11-19T18:15:36Z",
+        "name": "OpenShell-Windows-0.1.9-arm64.zip",
+        "sha256": "253413c616685ca1633a9f9d279ae4514c493a1a996c057e88feb53d9dba8131",
+        "size": 55622751,
+        "updated": "2026-11-19T18:15:46Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/OpenShell-Windows-0.1.9-arm64.zip"
+      },
+      "768747024": {
+        "created": "2026-11-19T18:15:36Z",
+        "name": "OpenShell-Windows-0.1.9-SHA256SUMS",
+        "sha256": "a1a6b755755d90a479d9ae31aea8bc9415e1a3d3e2815ba6f0265365f879ebdd",
+        "size": 304,
+        "updated": "2026-11-19T18:15:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/OpenShell-Windows-0.1.9-SHA256SUMS"
+      },
+      "768747033": {
+        "created": "2026-11-19T18:15:36Z",
+        "name": "OpenShell-Windows-0.1.9-validation.json",
+        "sha256": "19c9c1ea46681dfe4256382932ed0eece6dede20ac0a8220c54bd0adfab01cf2",
+        "size": 3616,
+        "updated": "2026-11-19T18:15:36Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.9/OpenShell-Windows-0.1.9-validation.json"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-11-17T19:12:37Z",
+    "tag": "v0.1.9"
+  },
+  "456936095": {
+    "assets": {
+      "787679608": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "2467a09d839bb9af43bf1d649d72e77e596578cbd8e567b6e55a0c504c222f5f",
+        "size": 10993107,
+        "updated": "2026-11-24T15:12:46Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "787679610": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell_0.1.10-1_arm64.deb",
+        "sha256": "6df9429e13ac5a66569bb8a2e87de0e093a4a111cfbcb2217c08e445e81e8ea5",
+        "size": 85262740,
+        "updated": "2026-11-24T15:12:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell_0.1.10-1_arm64.deb"
+      },
+      "787679611": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "ff524d9f2c2ee770523a5c8d021c5de4a14fdc39d265ec550fc72d7ff78ab584",
+        "size": 21646058,
+        "updated": "2026-11-24T15:12:47Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "787679613": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-gateway-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "2d609a3fa586aacdd29834f66379bb6ec565549a6dc572285115d2c129d078ac",
+        "size": 49444270,
+        "updated": "2026-11-24T15:12:49Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-gateway-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "787679614": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "a6ad4833ca22a077d844e8405eae4092b32c9ae1e53b1b2151d77374117ff4c0",
+        "size": 10132705,
+        "updated": "2026-11-24T15:12:46Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "787679615": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-prover-0.1.10-1.fc44.aarch64.rpm",
+        "sha256": "6516c86580543c01938d5e8690db581ce45b2d392000c32c3b65276890aa808e",
+        "size": 10919863,
+        "updated": "2026-11-24T15:12:46Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-prover-0.1.10-1.fc44.aarch64.rpm"
+      },
+      "787679616": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell.rb",
+        "sha256": "149316257bdddcc381c1cdc7373472324a478929fb22dad02c113622052aeb7a",
+        "size": 6469,
+        "updated": "2026-11-24T15:12:44Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell.rb"
+      },
+      "787679617": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell_0.1.10-1_amd64.deb",
+        "sha256": "a0aac37b56683ba249cb281fcc99edbedc847381e1ae607e0d49b5cb7415a2db",
+        "size": 89075128,
+        "updated": "2026-11-24T15:12:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell_0.1.10-1_amd64.deb"
+      },
+      "787679618": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-prover-checksums-sha256.txt",
+        "sha256": "32c66f90b1a772f6674f0d0117d8005b93713f36e51126c4158d6533e6033ca9",
+        "size": 344,
+        "updated": "2026-11-24T15:12:44Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-prover-checksums-sha256.txt"
+      },
+      "787679620": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-aarch64-apple-darwin.tar.gz",
+        "sha256": "52ec0b11a183e69086d048c1dfd921a424e2c23617647d9df3e5938df3bf3caa",
+        "size": 10034303,
+        "updated": "2026-11-24T15:12:46Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-aarch64-apple-darwin.tar.gz"
+      },
+      "787679621": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-checksums-sha256.txt",
+        "sha256": "b3ce5e8c3f7af02d4b9b397c0a48dfecfc2d6839c3da6386fd1aad5f47332fda",
+        "size": 1503,
+        "updated": "2026-11-24T15:12:44Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-checksums-sha256.txt"
+      },
+      "787679622": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "0518338eb001ea8592c2700d657a2bdd73b2849e9f1ef63ca211b2e205585e67",
+        "size": 39635123,
+        "updated": "2026-11-24T15:12:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "787679623": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-prover-0.1.10-1.fc44.x86_64.rpm",
+        "sha256": "61ce67e2758f8f0db0bc96c670131e39eadb1b8b11e8806a6b65cfa26dd4e87d",
+        "size": 11149280,
+        "updated": "2026-11-24T15:12:46Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-prover-0.1.10-1.fc44.x86_64.rpm"
+      },
+      "787679624": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell_0.1.10_amd64.snap",
+        "sha256": "286ac188332b3b2cffee6e2239157c927e7a1550d20753de42ff4b122a2c8997",
+        "size": 66310144,
+        "updated": "2026-11-24T15:12:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell_0.1.10_amd64.snap"
+      },
+      "787679626": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-sandbox-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "4ee38fbf38a9d3f383f958f868f1eefabb31f1e095d4e08f44a1394ab0a0b95c",
+        "size": 4742247,
+        "updated": "2026-11-24T15:12:45Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-sandbox-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "787679628": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-prover-aarch64-apple-darwin.tar.gz",
+        "sha256": "3e42d92246c1467e430afc9d983d315b587d0253049faa67c772d5dd68d3f7f2",
+        "size": 8707092,
+        "updated": "2026-11-24T15:12:45Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-prover-aarch64-apple-darwin.tar.gz"
+      },
+      "787679629": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-gateway-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "d8ec5fd2646e482856d64fdac36940c7345314ada1ffd752b67aed3e440b2c5d",
+        "size": 47571855,
+        "updated": "2026-11-24T15:12:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-gateway-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "787679630": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-driver-vm-aarch64-apple-darwin.tar.gz",
+        "sha256": "509c68527483cedf6d4fc2459ad849b161b4630fde2dbde3aaa16bfbf9bfe563",
+        "size": 36807600,
+        "updated": "2026-11-24T15:12:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-driver-vm-aarch64-apple-darwin.tar.gz"
+      },
+      "787679631": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "dc48a397fd73fe894af87e0127a543e837793dbad903644634d52797faa45ca5",
+        "size": 37396958,
+        "updated": "2026-11-24T15:12:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "787679632": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-gateway-0.1.10-1.fc44.x86_64.rpm",
+        "sha256": "37504473d36a88e3c406b3d7e7c11977463219cc230471b353d2d14a983b02f8",
+        "size": 34303550,
+        "updated": "2026-11-24T15:12:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-gateway-0.1.10-1.fc44.x86_64.rpm"
+      },
+      "787679633": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-0.1.10-1.fc44.aarch64.rpm",
+        "sha256": "6dd1a5328d5f2ddc6043cea6dfbfca1fd04a740d2d5c5c5eba47d8dd79ba15b3",
+        "size": 6701257,
+        "updated": "2026-11-24T15:12:45Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-0.1.10-1.fc44.aarch64.rpm"
+      },
+      "787679635": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-0.1.10-1.fc44.x86_64.rpm",
+        "sha256": "fd9c189fa61c688f66c98101608f306d641ab62494f5af5e17197aad6a945260",
+        "size": 7137704,
+        "updated": "2026-11-24T15:12:45Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-0.1.10-1.fc44.x86_64.rpm"
+      },
+      "787679636": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "d7aa20027d37ec828969fc9179082aa99578ba270d617116ac348c008c7a6ef6",
+        "size": 23404748,
+        "updated": "2026-11-24T15:12:47Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "787679638": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-supervisor-checksums-sha256.txt",
+        "sha256": "3b9e201f203c55ddabd1161eb2eb70638da9e892ace2ca387c96fd98a5defe67",
+        "size": 239,
+        "updated": "2026-11-24T15:12:44Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-supervisor-checksums-sha256.txt"
+      },
+      "787679640": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-gateway-aarch64-apple-darwin.tar.gz",
+        "sha256": "57b40e9b9cdbf609aa209a0fdc2a5bf8a9c8116437bc1e6a288835b6d435e66b",
+        "size": 40768480,
+        "updated": "2026-11-24T15:12:51Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-gateway-aarch64-apple-darwin.tar.gz"
+      },
+      "787679641": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-sandbox-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "dcdded7d582ac004e552196958c39dbb8360b802ae3b062e6325c1b90ac83ebe",
+        "size": 4362357,
+        "updated": "2026-11-24T15:12:45Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-sandbox-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "787679642": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell_0.1.10_arm64.snap",
+        "sha256": "c4c560390e7aa7fafd4356cacbc4959080b1aeebab6a7ae3abd5cad579f3ab53",
+        "size": 59584512,
+        "updated": "2026-11-24T15:12:49Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell_0.1.10_arm64.snap"
+      },
+      "787679643": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-sandbox-checksums-sha256.txt",
+        "sha256": "7175a15606b4b7f06b10901a7fa7457737a8a0bfdf1c1e706942c5a9a90897da",
+        "size": 235,
+        "updated": "2026-11-24T15:12:44Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-sandbox-checksums-sha256.txt"
+      },
+      "787679644": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-gateway-0.1.10-1.fc44.aarch64.rpm",
+        "sha256": "8957a3d5b4fd16511893ec034612e948a6b6f826d52dfc8f289ef0a564c3b767",
+        "size": 33119316,
+        "updated": "2026-11-24T15:12:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-gateway-0.1.10-1.fc44.aarch64.rpm"
+      },
+      "787679645": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-gateway-checksums-sha256.txt",
+        "sha256": "44bfaeed7b58ed3f27d0b0696b6d982241ad7f20ca55a1f934211144901ecb7d",
+        "size": 345,
+        "updated": "2026-11-24T15:12:44Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-gateway-checksums-sha256.txt"
+      },
+      "787679647": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-prover-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "b69e516579de506dc1613af142feac28f41071ed293b137cdaf1ab62180c9bc1",
+        "size": 14574059,
+        "updated": "2026-11-24T15:12:46Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-prover-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "787679650": {
+        "created": "2026-11-24T15:12:44Z",
+        "name": "openshell-prover-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "5e540e3723e1ef750aae961e73ad973152890eafa2e1b4a85284a02795273f8b",
+        "size": 14524410,
+        "updated": "2026-11-24T15:12:46Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.10/openshell-prover-aarch64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-11-24T15:12:52Z",
+    "tag": "v0.1.10"
+  },
+  "465128751": {
+    "assets": {
+      "818460760": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-0.1.11-1.fc44.aarch64.rpm",
+        "sha256": "d65e4d5505c605e4c3dcc031ebd41fa277604b8cd0e2ae57c91a0432a8120615",
+        "size": 6927786,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-0.1.11-1.fc44.aarch64.rpm"
+      },
+      "818460761": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-gateway-0.1.11-1.fc44.x86_64.rpm",
+        "sha256": "9c714b47a61d06d470be1aa463d38899d3880c3df77682857a485f8dc37337a3",
+        "size": 42077139,
+        "updated": "2026-12-01T17:25:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-gateway-0.1.11-1.fc44.x86_64.rpm"
+      },
+      "818460763": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell_0.1.11-1_amd64.deb",
+        "sha256": "523f1dc8b7fce84fc7da5cfe868728eb95273b392168aa907fb85ec0bfe84825",
+        "size": 98063222,
+        "updated": "2026-12-01T17:25:52Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell_0.1.11-1_amd64.deb"
+      },
+      "818460764": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-aarch64-apple-darwin.tar.gz",
+        "sha256": "084df6eccc025af3ff73e9cb8adad6f8e0af87d2e5fb27756fe8595b70a0fcb8",
+        "size": 10395619,
+        "updated": "2026-12-01T17:25:49Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-aarch64-apple-darwin.tar.gz"
+      },
+      "818460765": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell_0.1.11_arm64.snap",
+        "sha256": "172cac6204da6975824a50c904c3c0f333a344802c1861feb2dc47967c3be2a0",
+        "size": 63123456,
+        "updated": "2026-12-01T17:25:51Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell_0.1.11_arm64.snap"
+      },
+      "818460766": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-gateway-aarch64-apple-darwin.tar.gz",
+        "sha256": "2c3652b46acc7a6b57938dcc72344677225cf91b8c1ce17bcee1870f3fe2b05a",
+        "size": 37744901,
+        "updated": "2026-12-01T17:25:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-gateway-aarch64-apple-darwin.tar.gz"
+      },
+      "818460768": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-driver-podman-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "a03a30fff93c214bd032d9f198c9b2da508ceb3930867121bbf9b8a22e25ea87",
+        "size": 6124790,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-driver-podman-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "818460769": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell_0.1.11_amd64.snap",
+        "sha256": "1103ca7b90d1db2e589585b860680e5d7d61851355e260d05051f3d420907396",
+        "size": 70258688,
+        "updated": "2026-12-01T17:25:52Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell_0.1.11_amd64.snap"
+      },
+      "818460770": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-prover-0.1.11-1.fc44.x86_64.rpm",
+        "sha256": "1639dc03e7a85e9b420d43c3cae1a807062146cd2aa5ad013fc223e20a9471f0",
+        "size": 11145465,
+        "updated": "2026-12-01T17:25:49Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-prover-0.1.11-1.fc44.x86_64.rpm"
+      },
+      "818460772": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-driver-podman-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "cb0fe4b009c055104d847877a5e2ad0d0e1bf3b13e69c4ab1d2c53950d0ed6a9",
+        "size": 5724213,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-driver-podman-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "818460774": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-sandbox-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "74205a8435b64313ccb9aae22822d2536763f6d4ff894a712c40a3c79e915279",
+        "size": 4822977,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-sandbox-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "818460775": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-gateway-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "924892e157eda4a886b1eacb5587872218f1118d9fb8ff1aee38b88edaa7fca1",
+        "size": 44442340,
+        "updated": "2026-12-01T17:25:51Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-gateway-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "818460776": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "d1aa7dc4c729ca40eece0491405120c545bc3e23150623a76c53ac3711e007b8",
+        "size": 10523878,
+        "updated": "2026-12-01T17:25:49Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "818460777": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-prover-0.1.11-1.fc44.aarch64.rpm",
+        "sha256": "e0ea4774f32069a0f56d2c132d91af68a2c4d1d897e7c266d1efd2ed1975827a",
+        "size": 10917505,
+        "updated": "2026-12-01T17:25:49Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-prover-0.1.11-1.fc44.aarch64.rpm"
+      },
+      "818460779": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-driver-docker-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "41b1c9097b5010d5936858514244eb094109e8bf2f14bb32531b4cbbe2168ba0",
+        "size": 7587998,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-driver-docker-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "818460780": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-sandbox-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "add9c6de47a099e9b963a8bfd4a467e03dd0528d393d27d34beca62f81770d56",
+        "size": 4438092,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-sandbox-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "818460781": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "e389615075956959b30fc3734db43252f19c4f6b4ff8b6ec6081e73e470d52aa",
+        "size": 22870482,
+        "updated": "2026-12-01T17:25:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "818460782": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-gateway-0.1.11-1.fc44.aarch64.rpm",
+        "sha256": "0f148e174ffe27114a97895fdbd833b70603ded6900c7a80dfc9d755b96e249c",
+        "size": 40470120,
+        "updated": "2026-12-01T17:25:51Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-gateway-0.1.11-1.fc44.aarch64.rpm"
+      },
+      "818460784": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-gateway-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "c8b298875cbcdaaf35227e081194db21ad65944e5da2814f31c1583d563a9b2a",
+        "size": 46043754,
+        "updated": "2026-12-01T17:25:51Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-gateway-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "818460785": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-prover-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "2cb8603c1a59802a6cf5a03ba9605cb2f784a5c3461b31549d90c9ba090bd54c",
+        "size": 14579673,
+        "updated": "2026-12-01T17:25:49Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-prover-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "818460786": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-driver-docker-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "434370a807c61f4eb61135d14fc6ea5200ce80c1fa783ccc8f95ab0e325964e0",
+        "size": 7098716,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-driver-docker-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "818460787": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell_0.1.11-1_arm64.deb",
+        "sha256": "9867812db3a1f2c75ec088343b4294562bfa8dfa3e28308c46b095dd5c5d3f8a",
+        "size": 93741272,
+        "updated": "2026-12-01T17:25:53Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell_0.1.11-1_arm64.deb"
+      },
+      "818460788": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-checksums-sha256.txt",
+        "sha256": "3bcc9c77aaf6f600d48a774bb8ae1eb93fa54a1079ed995b2b8cfdc1222c6efb",
+        "size": 2229,
+        "updated": "2026-12-01T17:25:47Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-checksums-sha256.txt"
+      },
+      "818460789": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell.rb",
+        "sha256": "d6b40a5d99ad09ef5204d2094ef1f2caa82939ba77ad7c972246864fbfab875e",
+        "size": 7191,
+        "updated": "2026-12-01T17:25:47Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell.rb"
+      },
+      "818460790": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-0.1.11-1.fc44.x86_64.rpm",
+        "sha256": "29125593fc787b3ba4a2bddc890b7d33c03418e8e81dd3e4c8b04adbf727264f",
+        "size": 7376376,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-0.1.11-1.fc44.x86_64.rpm"
+      },
+      "818460791": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-prover-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "1ba506b216ff72fd8e7e35384ae5f0ffd2a866cbaf2a778d71be6b414ff36f8d",
+        "size": 14524619,
+        "updated": "2026-12-01T17:25:49Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-prover-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "818460792": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "ae7942129355c73c1f6e7bc3dd6703c46ebe3e87b833e4a8d631a4fbb00da207",
+        "size": 24818826,
+        "updated": "2026-12-01T17:25:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "818460794": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-driver-podman-aarch64-apple-darwin.tar.gz",
+        "sha256": "48754fe4398db8760fa29de30acc3f3e41e7c31f199462b65a4fcf5f3d029961",
+        "size": 5623403,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-driver-podman-aarch64-apple-darwin.tar.gz"
+      },
+      "818460797": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "e1a04b78645c1fbd7b8c18cf2767ad339f770f423b242309761ee1ee44322c40",
+        "size": 38420057,
+        "updated": "2026-12-01T17:25:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "818460798": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-prover-aarch64-apple-darwin.tar.gz",
+        "sha256": "bf022a50a47906bf7ae7ccad06c1c8e69d6847b7127d24fcdd8de82b443e3de3",
+        "size": 8709133,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-prover-aarch64-apple-darwin.tar.gz"
+      },
+      "818460799": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-driver-docker-aarch64-apple-darwin.tar.gz",
+        "sha256": "e4bc0e36cae9766ca24ba08430ccbda00136938ac2dc230004a148ecb2869344",
+        "size": 6990039,
+        "updated": "2026-12-01T17:25:48Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-driver-docker-aarch64-apple-darwin.tar.gz"
+      },
+      "818460801": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-gateway-checksums-sha256.txt",
+        "sha256": "a33a3dd9ff76ef82787226097a5f96e085a8eeb3d8eb1f8c92d44b8f570877bb",
+        "size": 345,
+        "updated": "2026-12-01T17:25:47Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-gateway-checksums-sha256.txt"
+      },
+      "818460803": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "2e967c253b3dcd1a2e8a46d1fba87204e47959c3afa4bea5bd53d48e57481c00",
+        "size": 11423371,
+        "updated": "2026-12-01T17:25:49Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "818460805": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-driver-vm-aarch64-apple-darwin.tar.gz",
+        "sha256": "9b0f39817a8367201cc088741bed606e8b25783b596fc095739f2243b083bc04",
+        "size": 37770186,
+        "updated": "2026-12-01T17:25:50Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-driver-vm-aarch64-apple-darwin.tar.gz"
+      },
+      "818460807": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-sandbox-checksums-sha256.txt",
+        "sha256": "a997ec0fb162041a88039413ce2a0e7826fbf859c459448c7e0ed6ce205a7861",
+        "size": 235,
+        "updated": "2026-12-01T17:25:47Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-sandbox-checksums-sha256.txt"
+      },
+      "818460808": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-prover-checksums-sha256.txt",
+        "sha256": "5bcb69616c6e3f1160b50cd2daba94a3ac2dcba2063cc080c5604e3bd92688fb",
+        "size": 344,
+        "updated": "2026-12-01T17:25:47Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-prover-checksums-sha256.txt"
+      },
+      "818460810": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "397a9b6dacec67be66b4397017e4d7eed71f3e6e5887be3cc7635d49b3b6e28d",
+        "size": 40729828,
+        "updated": "2026-12-01T17:25:51Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "818460812": {
+        "created": "2026-12-01T17:25:47Z",
+        "name": "openshell-supervisor-checksums-sha256.txt",
+        "sha256": "c9f15d6fe63cd758d8cfeef32e97453a4d64b7f5cf3f4fc0e6511cc7be104dea",
+        "size": 239,
+        "updated": "2026-12-01T17:25:47Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/openshell-supervisor-checksums-sha256.txt"
+      },
+      "823559545": {
+        "created": "2026-12-02T18:38:50Z",
+        "name": "OpenShell-Windows-0.1.11-x64.zip",
+        "sha256": "e51fea4c29bf53f61e8a0a450aa16d4b525e46e48f5ce2778aaf24122dbe2ce4",
+        "size": 60545360,
+        "updated": "2026-12-02T18:39:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/OpenShell-Windows-0.1.11-x64.zip"
+      },
+      "823559547": {
+        "created": "2026-12-02T18:38:50Z",
+        "name": "OpenShell-Windows-0.1.11-arm64.zip",
+        "sha256": "f909d22f43f31ed2495239ead3a0cbbc5b0d4e0bf4b9a1af321e550c9d8d21e9",
+        "size": 56665908,
+        "updated": "2026-12-02T18:39:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/OpenShell-Windows-0.1.11-arm64.zip"
+      },
+      "823559549": {
+        "created": "2026-12-02T18:38:51Z",
+        "name": "OpenShell-Windows-0.1.11-validation.json",
+        "sha256": "acfef0a0420d4b22270e23da08820c1ff6baa76568e711e1262480e436ea25b6",
+        "size": 3725,
+        "updated": "2026-12-02T18:38:51Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/OpenShell-Windows-0.1.11-validation.json"
+      },
+      "823559551": {
+        "created": "2026-12-02T18:38:51Z",
+        "name": "OpenShell-Windows-0.1.11-SHA256SUMS",
+        "sha256": "d94da323d8402c6e154ebdd679d2f03239775e6596432d86ef75fbc09ead9625",
+        "size": 307,
+        "updated": "2026-12-02T18:38:51Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/OpenShell-Windows-0.1.11-SHA256SUMS"
+      },
+      "823559554": {
+        "created": "2026-12-02T18:38:51Z",
+        "name": "OpenShell-Windows-0.1.11-attestations.jsonl",
+        "sha256": "355e91b9cb98428e98065729e6a13026d974f5c2e8ba194d6d1d99992b14a75d",
+        "size": 43045,
+        "updated": "2026-12-02T18:38:51Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.11/OpenShell-Windows-0.1.11-attestations.jsonl"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-12-01T17:25:54Z",
+    "tag": "v0.1.11"
+  },
+  "474334235": {
+    "assets": {
+      "852299687": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-gateway-0.1.12-1.fc44.aarch64.rpm",
+        "sha256": "f78d8ced3086b76dd2a54107ea59c5b23a3c7ca53327bdaa90889e165c5a4e8c",
+        "size": 41603525,
+        "updated": "2026-12-08T21:06:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-gateway-0.1.12-1.fc44.aarch64.rpm"
+      },
+      "852299689": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-aarch64-apple-darwin.tar.gz",
+        "sha256": "d0d13a5a7b8e7b6d9d2a51ea626325c5fbb4f061b01b822d45310346c2677041",
+        "size": 10400659,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-aarch64-apple-darwin.tar.gz"
+      },
+      "852299691": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-driver-podman-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "51856d4912095fcad4e53daf86d9c9a2a0025040bb09e447266a5bead6d4266b",
+        "size": 5736116,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-driver-podman-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "852299692": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-gateway-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "bff0f1361bcf15a30f87785aff6ae8882ed9a087662b0a57edb7fd008fdc1599",
+        "size": 46352520,
+        "updated": "2026-12-08T21:06:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-gateway-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "852299694": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell_0.1.12-1_arm64.deb",
+        "sha256": "9c16016e9d1857c99f09087af6bbf02424205b4e01cb6168a288ecaa810b489d",
+        "size": 95023678,
+        "updated": "2026-12-08T21:06:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell_0.1.12-1_arm64.deb"
+      },
+      "852299695": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell_0.1.12_arm64.snap",
+        "sha256": "0dc5673a5e8b85756af2197043757c80d716f18af0c6aaf789dcc3b724275519",
+        "size": 64634880,
+        "updated": "2026-12-08T21:06:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell_0.1.12_arm64.snap"
+      },
+      "852299696": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "c7a405a031cd2900d04a6489980a01653b6adac003b821dba0d5cc0e46240b5d",
+        "size": 11423004,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "852299697": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "df6795e74153642dfcb41b4ea385029c9eff74f82f0acfc24cdd0f340a72fa46",
+        "size": 40846637,
+        "updated": "2026-12-08T21:06:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-driver-vm-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "852299698": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-prover-0.1.12-1.fc44.x86_64.rpm",
+        "sha256": "f4acf67867a62c412d6a4c0df71d58452119c7416cb8baed4be81aa2c83c4dfd",
+        "size": 11146205,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-prover-0.1.12-1.fc44.x86_64.rpm"
+      },
+      "852299699": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-gateway-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "7bc66d05fce1f374f5d1b3a03b85ffb3feeb89a90c3caec60fed597b7577b6b5",
+        "size": 47907761,
+        "updated": "2026-12-08T21:06:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-gateway-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "852299700": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-checksums-sha256.txt",
+        "sha256": "0b520b2ba92173a9dd17dc2f56cad89ea0d35d151c275f901e6a788a07c89831",
+        "size": 2229,
+        "updated": "2026-12-08T21:05:57Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-checksums-sha256.txt"
+      },
+      "852299701": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "be0f8bf2e8372c045631424a1254cd7f22259cb6dc2a7f4c768cd0dd2ddf9e13",
+        "size": 38570459,
+        "updated": "2026-12-08T21:06:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-driver-vm-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "852299702": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "8eb74835466f39ca82d053462441680704b858410eacc42a9d5d9b735ea9f6bd",
+        "size": 10531552,
+        "updated": "2026-12-08T21:05:59Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "852299703": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-driver-podman-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "e962ca10ab26b733dbbee164295d65f454513e2b256a0695e31b01300a873766",
+        "size": 6127734,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-driver-podman-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "852299705": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-0.1.12-1.fc44.x86_64.rpm",
+        "sha256": "04cd285e80627f1e62b368cd59a9918988bd4f86286899dffed2de49f3e7703e",
+        "size": 7397996,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-0.1.12-1.fc44.x86_64.rpm"
+      },
+      "852299706": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-driver-podman-aarch64-apple-darwin.tar.gz",
+        "sha256": "b8611d0a0f9d00010eeadbe6a39670dfa96cea39d28227534ddc179ca20165dc",
+        "size": 5627304,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-driver-podman-aarch64-apple-darwin.tar.gz"
+      },
+      "852299707": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-prover-aarch64-apple-darwin.tar.gz",
+        "sha256": "3803eab0272f3613de84fd1b74b66fd3aa894cc07a05269ea7938318a7f2f50a",
+        "size": 8710507,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-prover-aarch64-apple-darwin.tar.gz"
+      },
+      "852299708": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-prover-0.1.12-1.fc44.aarch64.rpm",
+        "sha256": "6c5165d0a39dbb84a071502452be8940cb7b1791b177e7da63aa811336011d05",
+        "size": 10919982,
+        "updated": "2026-12-08T21:05:59Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-prover-0.1.12-1.fc44.aarch64.rpm"
+      },
+      "852299709": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-sandbox-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "7e6c96f67a13edbbc6f2c7e15ba449301e8279757e22c9c0bc8c94735d3a994e",
+        "size": 4838806,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-sandbox-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "852299710": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-sandbox-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "07843e91676a078374b538fea167e7b2617215a7fb13426b10b3329718d43314",
+        "size": 4462436,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-sandbox-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "852299711": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-driver-vm-aarch64-apple-darwin.tar.gz",
+        "sha256": "f1c11371e44e00e1597b40b822dfb88ef1939ec04836a08e0e515d2700f22788",
+        "size": 37941118,
+        "updated": "2026-12-08T21:06:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-driver-vm-aarch64-apple-darwin.tar.gz"
+      },
+      "852299712": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-prover-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "4347d75c950208f1c6b180bee8f7c4e765d66a3afdc86fd17b2797d617cd5211",
+        "size": 14577453,
+        "updated": "2026-12-08T21:05:59Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-prover-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "852299713": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell_0.1.12-1_amd64.deb",
+        "sha256": "569556584c17f2a4e79a99ccf2ab0699a513819f640913b204715966ff1d7384",
+        "size": 99281602,
+        "updated": "2026-12-08T21:06:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell_0.1.12-1_amd64.deb"
+      },
+      "852299714": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "7f7fdc9a2766c9cdc49bd993f85b387c0f00788057379817482c6bd7b8122f3b",
+        "size": 23077077,
+        "updated": "2026-12-08T21:06:00Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "852299715": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-prover-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "217ce890dc99059bf14f70286431921bfc89db751b6af725a7c9d772fbc8d9ae",
+        "size": 14524674,
+        "updated": "2026-12-08T21:05:59Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-prover-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "852299716": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-driver-docker-aarch64-apple-darwin.tar.gz",
+        "sha256": "30d916b71fd0aac722815693044cd97f6a4ed624d4dd8e75bc9c26d401ea5ca7",
+        "size": 6992377,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-driver-docker-aarch64-apple-darwin.tar.gz"
+      },
+      "852299717": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-gateway-0.1.12-1.fc44.x86_64.rpm",
+        "sha256": "47018e07f75877b25ff84fd81a75e7a01c7a5940cdbef66805ecfcba7b212b6b",
+        "size": 43162873,
+        "updated": "2026-12-08T21:06:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-gateway-0.1.12-1.fc44.x86_64.rpm"
+      },
+      "852299718": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-gateway-checksums-sha256.txt",
+        "sha256": "19bc031d2480688274140063fa7f09e314aa08f4bd0664adca0de1299ada5aa2",
+        "size": 345,
+        "updated": "2026-12-08T21:05:57Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-gateway-checksums-sha256.txt"
+      },
+      "852299719": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell_0.1.12_amd64.snap",
+        "sha256": "a2a8a7bf3fb844ca2fee2eeb7555f7784cf9bb4f8f970bae66ef916b0510e126",
+        "size": 71860224,
+        "updated": "2026-12-08T21:06:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell_0.1.12_amd64.snap"
+      },
+      "852299720": {
+        "created": "2026-12-08T21:05:56Z",
+        "name": "openshell-gateway-aarch64-apple-darwin.tar.gz",
+        "sha256": "5b38d9f77a8ed0eee448dea8d2266dae0f4bbc880f6769e7604bf595c93ef6cc",
+        "size": 39403483,
+        "updated": "2026-12-08T21:06:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-gateway-aarch64-apple-darwin.tar.gz"
+      },
+      "852299721": {
+        "created": "2026-12-08T21:05:57Z",
+        "name": "openshell-0.1.12-1.fc44.aarch64.rpm",
+        "sha256": "3dd62e3796e9eabb0e0eb240f38e43f158d9f9c1db4e6a99afb807e47e6176d7",
+        "size": 6929357,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-0.1.12-1.fc44.aarch64.rpm"
+      },
+      "852299722": {
+        "created": "2026-12-08T21:05:57Z",
+        "name": "openshell-driver-docker-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "4e9e7d5cf543296038d632f5d9b785417246a631b7d93c766fc61215632632de",
+        "size": 7104293,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-driver-docker-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "852299723": {
+        "created": "2026-12-08T21:05:57Z",
+        "name": "openshell.rb",
+        "sha256": "d602ed1e8642345bb9723700d2fb35ad4f2761d04c4c7dc53b807076eede28a6",
+        "size": 7191,
+        "updated": "2026-12-08T21:05:57Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell.rb"
+      },
+      "852299725": {
+        "created": "2026-12-08T21:05:57Z",
+        "name": "openshell-prover-checksums-sha256.txt",
+        "sha256": "778a738231f700c30c187766332162e57fbb327e7dce809f27e880657cd24648",
+        "size": 344,
+        "updated": "2026-12-08T21:05:57Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-prover-checksums-sha256.txt"
+      },
+      "852299726": {
+        "created": "2026-12-08T21:05:57Z",
+        "name": "openshell-supervisor-checksums-sha256.txt",
+        "sha256": "044b43abc3c61bddd78fb0c8775d345d57b8ef23638919be35de6089fc6987f6",
+        "size": 239,
+        "updated": "2026-12-08T21:05:57Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-supervisor-checksums-sha256.txt"
+      },
+      "852299727": {
+        "created": "2026-12-08T21:05:57Z",
+        "name": "openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "a1030aa09f95ef680d671233cf2d7e5e5288eccdde06230855b047de270c095e",
+        "size": 25113829,
+        "updated": "2026-12-08T21:06:00Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "852299728": {
+        "created": "2026-12-08T21:05:57Z",
+        "name": "openshell-driver-docker-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "ac78851c1913aebde0fa952266f8cdd77515b67941ed3abaa165e81fd4733efc",
+        "size": 7590230,
+        "updated": "2026-12-08T21:05:58Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-driver-docker-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "852299736": {
+        "created": "2026-12-08T21:05:57Z",
+        "name": "openshell-sandbox-checksums-sha256.txt",
+        "sha256": "3a222a9298b6ce80fd905bbba3bba3411f3a58d015cdab93c9ecbc7c47ddfe82",
+        "size": 235,
+        "updated": "2026-12-08T21:05:57Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/openshell-sandbox-checksums-sha256.txt"
+      },
+      "862118685": {
+        "created": "2026-12-10T20:07:54Z",
+        "name": "OpenShell-Windows-0.1.12-arm64.zip",
+        "sha256": "2d2f79a83e82b043b44b8a6158a655d6be9ebe2412ec99a5f7be77511e57e506",
+        "size": 56704289,
+        "updated": "2026-12-10T20:08:00Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/OpenShell-Windows-0.1.12-arm64.zip"
+      },
+      "862119188": {
+        "created": "2026-12-10T20:08:01Z",
+        "name": "OpenShell-Windows-0.1.12-x64.zip",
+        "sha256": "5fb57ad5b4ec623df3514d3b5e6f60b9b3428314c27f9a0a9cc0ff50f6318879",
+        "size": 60554388,
+        "updated": "2026-12-10T20:08:11Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/OpenShell-Windows-0.1.12-x64.zip"
+      },
+      "862119922": {
+        "created": "2026-12-10T20:08:12Z",
+        "name": "OpenShell-Windows-0.1.12-SHA256SUMS",
+        "sha256": "f293d6133ac1cb357014a5373058c312b5250d7d2debe13089cb50b7044acc70",
+        "size": 307,
+        "updated": "2026-12-10T20:08:12Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/OpenShell-Windows-0.1.12-SHA256SUMS"
+      },
+      "862120060": {
+        "created": "2026-12-10T20:08:13Z",
+        "name": "OpenShell-Windows-0.1.12-validation.json",
+        "sha256": "c53172a7f4adb9cfd671e0c808171120ed1bc00a93f6c69f7a9a4db01084b176",
+        "size": 4380,
+        "updated": "2026-12-10T20:08:14Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/OpenShell-Windows-0.1.12-validation.json"
+      },
+      "862120170": {
+        "created": "2026-12-10T20:08:15Z",
+        "name": "OpenShell-Windows-0.1.12-attestations.jsonl",
+        "sha256": "6f100198e2bc3dbb9536b38e48081ffae8a95dddb7372966770dc9b70ec1ad64",
+        "size": 43228,
+        "updated": "2026-12-10T20:08:15Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.12/OpenShell-Windows-0.1.12-attestations.jsonl"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-12-08T21:06:04Z",
+    "tag": "v0.1.12"
+  },
+  "484149914": {
+    "assets": {
+      "888163887": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-aarch64-apple-darwin.tar.gz",
+        "sha256": "59fcd2d6c13460fef7a58323ff83a5df26d0aa3a94c7b8a170594630f7c139c0",
+        "size": 10415491,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-aarch64-apple-darwin.tar.gz"
+      },
+      "888163888": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-gateway-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "05caa64bc1880c2974aecc2b1f6202f46f5c21fa56b45bc32e1aaff12e0ac080",
+        "size": 46176746,
+        "updated": "2026-12-16T02:00:04Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-gateway-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "888163889": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "c636d4730db0a3923a6b05738c0f89495376a327c6b5087aced759deca674d58",
+        "size": 23872289,
+        "updated": "2026-12-16T02:00:04Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "888163890": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-prover-aarch64-apple-darwin.tar.gz",
+        "sha256": "e4410f4f95a592b1ed0a87cb5c7e3765e26a4f3e6cfd78763e588768194c96fa",
+        "size": 8704376,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-prover-aarch64-apple-darwin.tar.gz"
+      },
+      "888163891": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "7ecfbee3b9f2014673ba5efe8ac3be9d702d1b030bdff99573bbf29148d9c26d",
+        "size": 11419686,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "888163892": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-gateway-aarch64-apple-darwin.tar.gz",
+        "sha256": "7352803489ee67e0aa20b076cf309bad1a4257d66105c3896643cc19e2b98681",
+        "size": 39182567,
+        "updated": "2026-12-16T02:00:05Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-gateway-aarch64-apple-darwin.tar.gz"
+      },
+      "888163894": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "7b9de912cdd774dce4e1d7adb2272e5dad14a4acc2298b88779ad9d97ea5cbe1",
+        "size": 25910294,
+        "updated": "2026-12-16T02:00:04Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "888163895": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-prover-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "c1e3a25198000a63171fc08ddb9e4a1b65dec5ada9f0946df2ce26826498231a",
+        "size": 14525780,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-prover-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "888163896": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-sandbox-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "188a7a124536f1424db254461b5e8da4a02502653468822a170e184b1de8d974",
+        "size": 4844071,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-sandbox-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "888163897": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-sandbox-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "f8c484ec04a31e670bac1162ae9000891a7e23c0b9fff3ba293c2eb3c3dbd1d4",
+        "size": 4463606,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-sandbox-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "888163898": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "9efb180e0dc7df990c52410b0ca0264b941aa258efbac960289778173d77bb29",
+        "size": 10524726,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "888163900": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-gateway-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "db42ffe84f9e8fd83232e6b83aea72d160522a4e10cffbe75425034e921af2e9",
+        "size": 47447186,
+        "updated": "2026-12-16T02:00:04Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-gateway-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "888163902": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-sandbox-checksums-sha256.txt",
+        "sha256": "8bdd34e5eb7408fe9986a1be5625ba80cb2afd3d1f316752bf73f864913df2f2",
+        "size": 235,
+        "updated": "2026-12-16T02:00:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-sandbox-checksums-sha256.txt"
+      },
+      "888163903": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-prover-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "cef6779eea32e449379e664f150eb645f1a14422d998073bcb08c301d288b072",
+        "size": 14585177,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-prover-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "888163904": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-prover-checksums-sha256.txt",
+        "sha256": "43de79e332cd3a6ebef2bc8e92d7cb9f69be382f73e74d0f93085f53d591fb7b",
+        "size": 344,
+        "updated": "2026-12-16T02:00:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-prover-checksums-sha256.txt"
+      },
+      "888163906": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell.rb",
+        "sha256": "c26df7577f378d9c279a139e315d3fe9c00597278c3155a23a2c57e5d027fac9",
+        "size": 5555,
+        "updated": "2026-12-16T02:00:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell.rb"
+      },
+      "888163910": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-supervisor-checksums-sha256.txt",
+        "sha256": "d030d8bac8edb5c751723191abfc63f6fcac1e49ce66f087e01f4af0386cdb54",
+        "size": 239,
+        "updated": "2026-12-16T02:00:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-supervisor-checksums-sha256.txt"
+      },
+      "888163916": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-checksums-sha256.txt",
+        "sha256": "55eccc3b1da7225d1199cad33a77fa92e62c6adf4e3456db45e4f2399097cdc7",
+        "size": 323,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-checksums-sha256.txt"
+      },
+      "888163922": {
+        "created": "2026-12-16T02:00:02Z",
+        "name": "openshell-gateway-checksums-sha256.txt",
+        "sha256": "dd56e188460fcb2c83ac9b1437a33532d5e1d7e029bd2477cabb330c9d5c3afc",
+        "size": 345,
+        "updated": "2026-12-16T02:00:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.13/openshell-gateway-checksums-sha256.txt"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-12-16T02:00:05Z",
+    "tag": "v0.1.13"
+  }
+}

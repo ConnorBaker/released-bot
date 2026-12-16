@@ -1,0 +1,104 @@
+{
+  "439539335": {
+    "assets": {
+      "728678027": {
+        "created": "2026-11-09T19:22:47Z",
+        "name": "nvidia-container-toolkit_1.20.2_deb_amd64.tar.gz",
+        "sha256": "8faf7f3abbd13606d7a8519cec00f49fba407e136328850453ac1f0f94a0652f",
+        "size": 11170469,
+        "updated": "2026-11-09T19:22:48Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.2/nvidia-container-toolkit_1.20.2_deb_amd64.tar.gz"
+      },
+      "728678028": {
+        "created": "2026-11-09T19:22:47Z",
+        "name": "nvidia-container-toolkit_1.20.2_rpm_x86_64.tar.gz",
+        "sha256": "5d9b76ea73cd8ab00c4921980d4b048c59c30b78d4a23fc838a8a35feb654917",
+        "size": 16488754,
+        "updated": "2026-11-09T19:22:49Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.2/nvidia-container-toolkit_1.20.2_rpm_x86_64.tar.gz"
+      },
+      "728678029": {
+        "created": "2026-11-09T19:22:47Z",
+        "name": "nvidia-container-toolkit_1.20.2_checksums.txt",
+        "sha256": "41e7642f4a3b1c61b76dcd760de2e876b29e6e16b248739cae8dff451b6d97b1",
+        "size": 555,
+        "updated": "2026-11-09T19:22:47Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.2/nvidia-container-toolkit_1.20.2_checksums.txt"
+      },
+      "728678031": {
+        "created": "2026-11-09T19:22:47Z",
+        "name": "nvidia-container-toolkit_1.20.2_deb_arm64.tar.gz",
+        "sha256": "7c8cd2d655ce5470377f655640207eb257cba05068177133a17763106b2b9fac",
+        "size": 9650037,
+        "updated": "2026-11-09T19:22:48Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.2/nvidia-container-toolkit_1.20.2_deb_arm64.tar.gz"
+      },
+      "728678033": {
+        "created": "2026-11-09T19:22:47Z",
+        "name": "nvidia-container-toolkit_1.20.2_rpm_aarch64.tar.gz",
+        "sha256": "723b652edee38cf386d69ece61a89279c2f8782ac520b375cd6a3dec07d5a8d4",
+        "size": 14253299,
+        "updated": "2026-11-09T19:22:48Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.2/nvidia-container-toolkit_1.20.2_rpm_aarch64.tar.gz"
+      },
+      "881536589": {
+        "created": "2026-12-14T20:13:45Z",
+        "name": "THIRD_PARTY_NOTICES.md",
+        "sha256": "c3ebf0e843851d8cc6376f576940ac0562cf7e493b9068991eb1b85d270199ef",
+        "size": 431490,
+        "updated": "2026-12-14T20:13:46Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.2/THIRD_PARTY_NOTICES.md"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-11-17T06:32:16Z",
+    "tag": "v1.20.2"
+  },
+  "482253764": {
+    "assets": {
+      "881595962": {
+        "created": "2026-12-14T20:28:53Z",
+        "name": "nvidia-container-toolkit_1.20.3_deb_amd64.tar.gz",
+        "sha256": "59bd786c3d22f1ec03d8ce05c1f2df15022a547c27aaedee1e0aec93753aa690",
+        "size": 11289996,
+        "updated": "2026-12-14T20:28:54Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.3/nvidia-container-toolkit_1.20.3_deb_amd64.tar.gz"
+      },
+      "881595963": {
+        "created": "2026-12-14T20:28:53Z",
+        "name": "nvidia-container-toolkit_1.20.3_rpm_x86_64.tar.gz",
+        "sha256": "fe71124a682b6ef552013c26af3d041c2761298fa682e2c44d75646f91edd1ea",
+        "size": 16580025,
+        "updated": "2026-12-14T20:28:54Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.3/nvidia-container-toolkit_1.20.3_rpm_x86_64.tar.gz"
+      },
+      "881595965": {
+        "created": "2026-12-14T20:28:53Z",
+        "name": "nvidia-container-toolkit_1.20.3_rpm_aarch64.tar.gz",
+        "sha256": "6b90c53d6b0935e0ee62785a8ffc5cfe4a2e7774aea4ed54c0f9001ba5713ced",
+        "size": 14336437,
+        "updated": "2026-12-14T20:28:54Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.3/nvidia-container-toolkit_1.20.3_rpm_aarch64.tar.gz"
+      },
+      "881595967": {
+        "created": "2026-12-14T20:28:53Z",
+        "name": "nvidia-container-toolkit_1.20.3_checksums.txt",
+        "sha256": "cb454e3e2edd388055d499f4fd7dfe91877ab8b6fe0e6a0a78ad5d9755da5430",
+        "size": 555,
+        "updated": "2026-12-14T20:28:53Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.3/nvidia-container-toolkit_1.20.3_checksums.txt"
+      },
+      "881595968": {
+        "created": "2026-12-14T20:28:53Z",
+        "name": "nvidia-container-toolkit_1.20.3_deb_arm64.tar.gz",
+        "sha256": "f75de2a5da0c6ddcaf7a32e41274f725bbdf04d88986c13aa0e822684c82daeb",
+        "size": 9722782,
+        "updated": "2026-12-14T20:28:54Z",
+        "url": "https://github.com/NVIDIA/nvidia-container-toolkit/releases/download/v1.20.3/nvidia-container-toolkit_1.20.3_deb_arm64.tar.gz"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-12-14T21:56:06Z",
+    "tag": "v1.20.3"
+  }
+}
