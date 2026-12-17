@@ -4,16 +4,15 @@
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 208 |  |
+| pass | 209 |  |
 | fail | 154 | 142 |
 | unverified | 25 | 25 |
 | no-repo | 24 |  |
-| no-tag | 4 | 3 |
+| no-tag | 3 | 3 |
 
 ## Failing the run
 
 - pypi/nemo-relay 1.0.0: fail
-- pypi/nvidia-cudnn-frontend 1.35.1: no-tag
 - pypi/nvidia-dali-cuda120 2.5.0: fail
 - pypi/nvidia-dali-cuda130 2.5.0: fail
 - pypi/nvidia-libmathdx-cu13 0.5.0.7: fail
@@ -1038,8 +1037,8 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/nvidia-cudnn-frontend/) · [NVIDIA/cudnn-frontend](https://github.com/NVIDIA/cudnn-frontend)
 
-- pass: 1.28.0, 1.29.0, 1.31.0, 1.32.0, 1.32.3, 1.33.0, 1.34.0, 1.35.0
-- with findings: 1.29.1, 1.30.0, 1.32.1, 1.32.2, 1.35.1
+- pass: 1.28.0, 1.29.0, 1.31.0, 1.32.0, 1.32.3, 1.33.0, 1.34.0, 1.35.0, 1.35.1
+- with findings: 1.29.1, 1.30.0, 1.32.1, 1.32.2
 
 #### 1.29.1: no-tag
 
@@ -1081,14 +1080,6 @@ What `acknowledged.json` accepts, by reason.
   - not in tag: `cudnn/deepseek_sparse_attention/indexer_backward/indexer_backward_v2_sm100.py`, `cudnn/linear_attention/frost/common/steep_scratch.py`, `cudnn/moe_ep/_megamoe_backend/cutedsl_src/dgrad_config.py`, `cudnn/sdpa/bwd/kernels/sm80/staged_copy.py`, `cudnn/sdpa/bwd/staged_sm80.py`, and 7 more
   - missing: `python/cudnn/QSA/_metadata_fast.py`, `python/cudnn/QSA/kernels/_fprop_n64_ops.py`, `python/cudnn/QSA/kernels/fprop_n64_sm107.py`, `python/cudnn/block_sparse_attention/_kpage_api.py`, `python/cudnn/block_sparse_attention/csrc/bwd/sm100_blk128/bsa_bwd_sm100_kpage.py`, and 90 more
 - release problem: v1.32.2 declares 1.33.0 in python/cudnn/__init__.py
-
-#### 1.35.1: no-tag
-
-> **Fails the run:** not acknowledged.
-
-24 artifact(s) indexed; no tag: v1.35.1.
-
-- the artifacts agree on 3761 shared file(s)
 
 ### nvidia-cutlass
 
