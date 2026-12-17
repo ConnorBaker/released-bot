@@ -1,6 +1,6 @@
 {
-  "refs/heads/docs-website": "91239078279d557f135c102ba7dfe528ea4a7c9b",
-  "refs/heads/main": "c37dbfd76824245f867dbccb01adab9a3fe0260a",
+  "refs/heads/docs-website": "14c44f47ac22a20f7a5f6a08ebc3d36037c311c6",
+  "refs/heads/main": "814972da6289549d3ad650325498cb1fec25cc21",
   "refs/heads/pull-request/2072": "d440051d747e062fc378395009008982961adf00",
   "refs/heads/pull-request/2090": "2efc124c7869ccd6e4ddd975ac7173086215f9a7",
   "refs/heads/pull-request/2092": "1e99dd5a48df925afad34e297677ad1769241ed6",
@@ -8,6 +8,8 @@
   "refs/heads/pull-request/2094": "96f7f1244ebc90ac4d17d0633e9141e895a3c1d1",
   "refs/heads/pull-request/2095": "031b24020b80f1e2c3435b454f502649a98dccb5",
   "refs/heads/pull-request/2096": "874e944042b295d562ba8ce066ab06e08f58c084",
+  "refs/heads/pull-request/2164": "cc0d5b7a45b1537f792c7219e1c2ba7f3ae24d72",
+  "refs/heads/pull-request/2170": "58436b27ec9dd0d11c6f982e491353559c332cd9",
   "refs/heads/release/0.10": "84abdf6faa5336ce2f3ba2dd400f34d7176bddcc",
   "refs/heads/release/0.11": "2811816612ac7a784182423ced2ff8950f96af32",
   "refs/heads/release/0.2": "236c2974b64dad720d7e4109b82813b7738f5392",
@@ -18,7 +20,7 @@
   "refs/heads/release/0.7": "fb65369e1c81e51c093357c7cbd8b001601e89eb",
   "refs/heads/release/0.8": "6f0caf7aefc1363943badf51a643d4c5e52f020a",
   "refs/heads/release/0.9": "6c18fd25b442e26ee1d821e909a42a09ff072fee",
-  "refs/heads/release/1.0": "c0df811008292c6873d4eff20053e4a69171d1b4",
+  "refs/heads/release/1.0": "1a4485026233d91f0410ae3f508d3b78116f98ec",
   "refs/heads/topic/greysonlalonde/python-event-loops": "d6cb4cc4f637335f61edcda95365c192a6886f8d",
   "refs/heads/topic/greysonlalonde/python-native-module": "8d7e536a4789a87c9ddf4b435c8ec43ae0811441",
   "refs/tags/0.1.0": "4387869bf3c41b1029b2b37478b41097e40a11ca",
@@ -153,8 +155,6 @@
   "refs/tags/0.9.4": "a1aa75ef28ed9976fe6176d3189a9ecd74ed2403",
   "refs/tags/0.9.4^{}": "6c18fd25b442e26ee1d821e909a42a09ff072fee",
   "refs/tags/1.0.0": "53a7857d0d7f017bebab2b4ce5fc3ecf6c10ea50",
-  "refs/tags/1.0.0-alpha.20261116": "3d92147f4150eed2cd12ba1a6923e5304ba3da23",
-  "refs/tags/1.0.0-alpha.20261116^{}": "de20c6c207107d79c9701e61693d5a7cbbb7187a",
   "refs/tags/1.0.0-alpha.20261117": "5fc6d11a917e110e7eda9767181a4623f3ab89d8",
   "refs/tags/1.0.0-alpha.20261117^{}": "de20c6c207107d79c9701e61693d5a7cbbb7187a",
   "refs/tags/1.0.0-alpha.20261118": "f315beace66911fb04a8be275017e4a264853050",
@@ -229,5 +229,7 @@
   "refs/tags/1.0.0-rc.6^{}": "daae9adb282c96d9bc6a9f4ea51d9da1403ff287",
   "refs/tags/1.0.0-rc.7": "b92fb3dc6962883ba6aa2d827de01266dce78f66",
   "refs/tags/1.0.0-rc.7^{}": "1e37b57a452b16df29048e69dab7f08ecea6f115",
-  "refs/tags/1.0.0^{}": "ab39f46579b19233ebd53b7ccb77d14e3f27077f"
+  "refs/tags/1.0.0^{}": "ab39f46579b19233ebd53b7ccb77d14e3f27077f",
+  "refs/tags/1.1.0-alpha.20261217": "53b5ef43c62808d9915d8fe231c953ffff110e12",
+  "refs/tags/1.1.0-alpha.20261217^{}": "c37dbfd76824245f867dbccb01adab9a3fe0260a"
 }

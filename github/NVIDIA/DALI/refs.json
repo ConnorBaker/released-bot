@@ -100,6 +100,7 @@
   "refs/heads/release_v2.3": "68b40ed8bd2f77985c4cf114e50fcca065cb66d7",
   "refs/heads/release_v2.4": "3c14d036e5b911b192b8835f8008358c9b78b22a",
   "refs/heads/release_v2.5": "8051e0a3704791f7c65bddeaef21ea89f23b1838",
+  "refs/heads/skip_tests_when_test_lib_is_missing": "34ab57bfcc069d1d77b3be0c37f688764f1c5160",
   "refs/tags/0.10.0": "527e2fd037e5d49af1357037daeabe68ff3f84a1",
   "refs/tags/0.7.0": "51804e9c866880b53dd6476525dcacc02553a244",
   "refs/tags/v0.1.0": "f4087bcb386cd2a5ed0b88504aa552c07e21fd0a",
