@@ -300,6 +300,20 @@
     "url": "https://files.pythonhosted.org/packages/67/3e/39fffb84827358b4260239de8062e3abf02d9c580fb3f5d196ebf176e6cc/transformer_engine_cu12-2.21.0-py3-none-manylinux_2_28_x86_64.whl",
     "yanked": false
   },
+  "transformer_engine_cu12-2.22.0-py3-none-manylinux_2_28_aarch64.whl": {
+    "sha256": "0530d7be7180675c5e62a2217c2ad4ee9bef9bd89764c13307f20117e68ad8f3",
+    "size": 753542231,
+    "uploaded": "2026-12-18T21:07:50Z",
+    "url": "https://files.pythonhosted.org/packages/79/99/dfee2a7810662a1ee7a084ec526abd4b8d335fe9198e94bafa96131254f0/transformer_engine_cu12-2.22.0-py3-none-manylinux_2_28_aarch64.whl",
+    "yanked": false
+  },
+  "transformer_engine_cu12-2.22.0-py3-none-manylinux_2_28_x86_64.whl": {
+    "sha256": "2bdd13d3e11032d9375194019ea3e6a7adad6e534049fd807fa5630a6590a42c",
+    "size": 753656633,
+    "uploaded": "2026-12-18T21:08:52Z",
+    "url": "https://files.pythonhosted.org/packages/a8/40/82805c117e6db023985b723b92d647516f7befdddca82af65a70b14af980/transformer_engine_cu12-2.22.0-py3-none-manylinux_2_28_x86_64.whl",
+    "yanked": false
+  },
   "transformer_engine_cu12-2.3.0-py3-none-manylinux_2_28_aarch64.whl": {
     "sha256": "3b3632ef9e4ea94ba2a373e45aa98c2ff4aaa929e5418610d1397c59d0fbc3b8",
     "size": 266059296,

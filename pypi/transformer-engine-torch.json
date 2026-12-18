@@ -160,6 +160,13 @@
     "url": "https://files.pythonhosted.org/packages/d7/45/be8c62b8b577b168ad183f6971db65b4022e72eb015b449f334574103b7d/transformer_engine_torch-2.21.0.tar.gz",
     "yanked": false
   },
+  "transformer_engine_torch-2.22.0.tar.gz": {
+    "sha256": "7953fcff89f2c0576e9a64390c7faa351d501b0f3d897084d651c0025aa550d4",
+    "size": 544240,
+    "uploaded": "2026-12-18T21:15:56Z",
+    "url": "https://files.pythonhosted.org/packages/d2/c8/252c6f099b37e653f24e023a1f7ff776273f0d272904416d0908ee937dfd/transformer_engine_torch-2.22.0.tar.gz",
+    "yanked": false
+  },
   "transformer_engine_torch-2.3.0.tar.gz": {
     "sha256": "2b0adb75d7a5bf590cc5452276db6badb0963de99e6c50c7fde6a3a8a7c504e9",
     "size": 165832,
