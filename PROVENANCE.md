@@ -1,11 +1,11 @@
 # Provenance
 
-415 version(s) of 55 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them.
+422 version(s) of 55 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 209 |  |
-| fail | 154 | 142 |
+| pass | 210 |  |
+| fail | 160 | 142 |
 | unverified | 25 | 25 |
 | no-repo | 24 |  |
 | no-tag | 3 | 3 |
@@ -24,6 +24,11 @@
 - pypi/nvidia-nvimgcodec-tegra-cu12 0.10.1.12: fail
 - pypi/nvidia-nvshmem-cu12 3.9.1: fail
 - pypi/nvidia-nvshmem-cu13 3.9.1: fail
+- pypi/transformer-engine 2.22.0: fail
+- pypi/transformer-engine-cu12 2.22.0: fail
+- pypi/transformer-engine-torch 2.22.0: fail
+- pypi/transformer-engine-cu13 2.22.0: fail
+- pypi/transformer-engine-jax 2.22.0: fail
 
 ## Acknowledgments
 
@@ -144,7 +149,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/cuda-pathfinder/) · [NVIDIA/cuda-python](https://github.com/NVIDIA/cuda-python)
 
-- pass: 1.3.3, 1.3.4, 1.3.5, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.5.0, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6, 1.6.0, 1.6.1, 1.7.0, 1.8.0, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.9.0, 1.9.1, 1.10.0
+- pass: 1.3.3, 1.3.4, 1.3.5, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.5.0, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6, 1.6.0, 1.6.1, 1.7.0, 1.8.0, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.9.0, 1.9.1, 1.10.0, 1.10.1
 - no findings
 
 ### cuda-python
@@ -301,7 +306,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/cuda-tile/) · [NVIDIA/cutile-python](https://github.com/NVIDIA/cutile-python)
 
-- with findings: 1.0.0, 1.0.1, 1.1.0, 1.2.0, 1.3.0, 1.4.0, 1.5.0, 1.6.0, 1.7.0, 1.8.0, 1.8.1
+- with findings: 1.0.0, 1.0.1, 1.1.0, 1.2.0, 1.3.0, 1.4.0, 1.5.0, 1.6.0, 1.7.0, 1.8.0, 1.8.1, 1.9.0
 
 #### 1.0.0: fail
 
@@ -412,6 +417,16 @@ What `acknowledged.json` accepts, by reason.
 - 28 artifacts (all): 84 same, 1 differ
   - differ: `cuda/tile/VERSION`
 - release problem: v1.8.1 declares 9.9.99 in src/cuda/tile/VERSION
+
+#### 1.9.0: fail
+
+> Known behavior: Each wheel replaces the tagged VERSION placeholder with the published version.
+
+28 artifact(s) indexed, compared with [v1.9.0](https://github.com/NVIDIA/cutile-python/tree/v1.9.0) at [`5fb1e5ef49`](https://github.com/NVIDIA/cutile-python/commit/5fb1e5ef49280fbdbcf83056c233ac858fb72bdc).
+
+- 28 artifacts (all): 85 same, 1 differ
+  - differ: `cuda/tile/VERSION`
+- release problem: v1.9.0 declares 9.9.99 in src/cuda/tile/VERSION
 
 ### cupti-python
 
@@ -1792,20 +1807,38 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/transformer-engine/) · [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine)
 
 - pass: 2.10.0, 2.11.0, 2.12.0, 2.13.0, 2.14.0, 2.14.1, 2.15.0, 2.16.0, 2.16.1, 2.17.0, 2.17.1, 2.18.0, 2.19.0, 2.20.2, 2.21.0
-- no findings
+- with findings: 2.22.0
+
+#### 2.22.0: fail
+
+> **Fails the run:** not acknowledged.
+
+1 artifact(s) indexed, compared with [v2.22.0](https://github.com/NVIDIA/TransformerEngine/tree/v2.22.0) at [`25c4235227`](https://github.com/NVIDIA/TransformerEngine/commit/25c42352271bbd5e5d9751ff0b7ff4a14cd109cc).
+
+- `transformer_engine-2.22.0-py3-none-any.whl`: 252 same, 1 missing
+  - missing: `transformer_engine/pytorch/attention/sparse_attention/README.md`
 
 ### transformer-engine-cu12
 
 [PyPI](https://pypi.org/project/transformer-engine-cu12/) · [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine)
 
 - pass: 2.10.0, 2.11.0, 2.12.0, 2.13.0, 2.14.0, 2.14.1, 2.15.0, 2.16.0, 2.16.1, 2.17.0, 2.17.1, 2.18.0, 2.19.0, 2.20.2, 2.21.0
-- no findings
+- with findings: 2.22.0
+
+#### 2.22.0: fail
+
+> **Fails the run:** not acknowledged.
+
+2 artifact(s) indexed, compared with [v2.22.0](https://github.com/NVIDIA/TransformerEngine/tree/v2.22.0) at [`25c4235227`](https://github.com/NVIDIA/TransformerEngine/commit/25c42352271bbd5e5d9751ff0b7ff4a14cd109cc).
+
+- 2 artifacts (all): 308 same, 1 missing
+  - missing: `transformer_engine/pytorch/attention/sparse_attention/README.md`
 
 ### transformer-engine-torch
 
 [PyPI](https://pypi.org/project/transformer-engine-torch/) · [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine)
 
-- with findings: 2.10.0, 2.11.0, 2.12.0, 2.13.0, 2.14.0, 2.14.1, 2.15.0, 2.16.0, 2.16.1, 2.17.0, 2.17.1, 2.18.0, 2.19.0, 2.20.2, 2.21.0
+- with findings: 2.10.0, 2.11.0, 2.12.0, 2.13.0, 2.14.0, 2.14.1, 2.15.0, 2.16.0, 2.16.1, 2.17.0, 2.17.1, 2.18.0, 2.19.0, 2.20.2, 2.21.0, 2.22.0
 
 #### 2.10.0: fail
 
@@ -1948,18 +1981,37 @@ What `acknowledged.json` accepts, by reason.
 - `transformer_engine_torch-2.21.0.tar.gz`: 173 same, 5 not in tag
   - not in tag: `transformer_engine_torch-2.21.0/build_tools/__pycache__/__init__.cpython-310.pyc`, `transformer_engine_torch-2.21.0/build_tools/__pycache__/build_ext.cpython-310.pyc`, `transformer_engine_torch-2.21.0/build_tools/__pycache__/pytorch.cpython-310.pyc`, `transformer_engine_torch-2.21.0/build_tools/__pycache__/te_version.cpython-310.pyc`, `transformer_engine_torch-2.21.0/build_tools/__pycache__/utils.cpython-310.pyc`
 
+#### 2.22.0: fail
+
+> **Fails the run:** not acknowledged.
+
+1 artifact(s) indexed, compared with [v2.22.0](https://github.com/NVIDIA/TransformerEngine/tree/v2.22.0) at [`25c4235227`](https://github.com/NVIDIA/TransformerEngine/commit/25c42352271bbd5e5d9751ff0b7ff4a14cd109cc).
+
+- `transformer_engine_torch-2.22.0.tar.gz`: 176 same, 5 not in tag, 1 missing
+  - not in tag: `transformer_engine_torch-2.22.0/build_tools/__pycache__/__init__.cpython-310.pyc`, `transformer_engine_torch-2.22.0/build_tools/__pycache__/build_ext.cpython-310.pyc`, `transformer_engine_torch-2.22.0/build_tools/__pycache__/pytorch.cpython-310.pyc`, `transformer_engine_torch-2.22.0/build_tools/__pycache__/te_version.cpython-310.pyc`, `transformer_engine_torch-2.22.0/build_tools/__pycache__/utils.cpython-310.pyc`
+  - missing: `transformer_engine/pytorch/attention/sparse_attention/README.md`
+
 ### transformer-engine-cu13
 
 [PyPI](https://pypi.org/project/transformer-engine-cu13/) · [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine)
 
 - pass: 2.10.0, 2.11.0, 2.12.0, 2.13.0, 2.14.0, 2.14.1, 2.15.0, 2.16.0, 2.16.1, 2.17.0, 2.17.1, 2.18.0, 2.19.0, 2.20.2, 2.21.0
-- no findings
+- with findings: 2.22.0
+
+#### 2.22.0: fail
+
+> **Fails the run:** not acknowledged.
+
+2 artifact(s) indexed, compared with [v2.22.0](https://github.com/NVIDIA/TransformerEngine/tree/v2.22.0) at [`25c4235227`](https://github.com/NVIDIA/TransformerEngine/commit/25c42352271bbd5e5d9751ff0b7ff4a14cd109cc).
+
+- 2 artifacts (all): 308 same, 1 missing
+  - missing: `transformer_engine/pytorch/attention/sparse_attention/README.md`
 
 ### transformer-engine-jax
 
 [PyPI](https://pypi.org/project/transformer-engine-jax/) · [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine)
 
-- with findings: 2.10.0, 2.11.0, 2.12.0, 2.13.0, 2.14.0, 2.14.1, 2.15.0, 2.16.0, 2.16.1, 2.17.0, 2.17.1, 2.18.0, 2.19.0, 2.20.2, 2.21.0
+- with findings: 2.10.0, 2.11.0, 2.12.0, 2.13.0, 2.14.0, 2.14.1, 2.15.0, 2.16.0, 2.16.1, 2.17.0, 2.17.1, 2.18.0, 2.19.0, 2.20.2, 2.21.0, 2.22.0
 
 #### 2.10.0: fail
 
@@ -2101,6 +2153,15 @@ What `acknowledged.json` accepts, by reason.
 
 - `transformer_engine_jax-2.21.0.tar.gz`: 159 same, 5 not in tag
   - not in tag: `transformer_engine_jax-2.21.0/build_tools/__pycache__/__init__.cpython-310.pyc`, `transformer_engine_jax-2.21.0/build_tools/__pycache__/build_ext.cpython-310.pyc`, `transformer_engine_jax-2.21.0/build_tools/__pycache__/jax.cpython-310.pyc`, `transformer_engine_jax-2.21.0/build_tools/__pycache__/te_version.cpython-310.pyc`, `transformer_engine_jax-2.21.0/build_tools/__pycache__/utils.cpython-310.pyc`
+
+#### 2.22.0: fail
+
+> **Fails the run:** not acknowledged.
+
+1 artifact(s) indexed, compared with [v2.22.0](https://github.com/NVIDIA/TransformerEngine/tree/v2.22.0) at [`25c4235227`](https://github.com/NVIDIA/TransformerEngine/commit/25c42352271bbd5e5d9751ff0b7ff4a14cd109cc).
+
+- `transformer_engine_jax-2.22.0.tar.gz`: 162 same, 5 not in tag
+  - not in tag: `transformer_engine_jax-2.22.0/build_tools/__pycache__/__init__.cpython-310.pyc`, `transformer_engine_jax-2.22.0/build_tools/__pycache__/build_ext.cpython-310.pyc`, `transformer_engine_jax-2.22.0/build_tools/__pycache__/jax.cpython-310.pyc`, `transformer_engine_jax-2.22.0/build_tools/__pycache__/te_version.cpython-310.pyc`, `transformer_engine_jax-2.22.0/build_tools/__pycache__/utils.cpython-310.pyc`
 
 ### warp-lang
 
