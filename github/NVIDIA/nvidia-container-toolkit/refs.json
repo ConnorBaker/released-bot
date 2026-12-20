@@ -32,6 +32,8 @@
   "refs/heads/dependabot/go_modules/main/github.com/moby/sys/mountinfo-0.8.0": "38344bc4cbecbf57ff3c8e40e07692b68c0f78df",
   "refs/heads/dependabot/go_modules/main/github.com/moby/sys/symlink-0.3.1": "233e8e2c1c48fd30417fde3fb3c8bfe9a626450a",
   "refs/heads/dependabot/go_modules/main/github.com/urfave/cli/v3-3.15.2": "9570aab8fc492aa469dd087279abbc37e8c23dd9",
+  "refs/heads/dependabot/go_modules/release-1.20/github.com/NVIDIA/go-nvml-0.13.5-1": "2fcc9e2066e2fbd1769b51517a99d23885e802dc",
+  "refs/heads/dependabot/go_modules/release-1.20/github.com/moby/sys/symlink-0.3.1": "1bd017876660eacefa079893be47a072b8a69d95",
   "refs/heads/dependabot/go_modules/tests/main/github.com/onsi/ginkgo/v2-2.38.0": "4f55bdcc07666647740ef2b13a3fe0559f56443c",
   "refs/heads/dependabot/go_modules/tests/main/github.com/onsi/gomega-1.46.0": "aa8d324f330b91bfb5eb08414a3f3146034bc735",
   "refs/heads/dependabot/go_modules/tests/main/golang.org/x/crypto-0.62.0": "c66f1b16deed75ffaee2835ebbd6313a7f464513",
