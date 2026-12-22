@@ -1,11 +1,11 @@
 # Provenance
 
-422 version(s) of 55 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them.
+424 version(s) of 55 PyPI project(s), each artifact compared file by file with the tag its version claims, by `released-bot verify` from the data on this branch (the rules are in the [README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them.
 
 | Verdict | Versions | Acknowledged |
 |---|--:|--:|
-| pass | 210 |  |
-| fail | 160 | 142 |
+| pass | 211 |  |
+| fail | 161 | 142 |
 | unverified | 25 | 25 |
 | no-repo | 24 |  |
 | no-tag | 3 | 3 |
@@ -13,6 +13,7 @@
 ## Failing the run
 
 - pypi/nemo-relay 1.0.0: fail
+- pypi/nemo-relay 1.0.1: fail
 - pypi/nvidia-dali-cuda120 2.5.0: fail
 - pypi/nvidia-dali-cuda130 2.5.0: fail
 - pypi/nvidia-libmathdx-cu13 0.5.0.7: fail
@@ -149,7 +150,7 @@ What `acknowledged.json` accepts, by reason.
 
 [PyPI](https://pypi.org/project/cuda-pathfinder/) · [NVIDIA/cuda-python](https://github.com/NVIDIA/cuda-python)
 
-- pass: 1.3.3, 1.3.4, 1.3.5, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.5.0, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6, 1.6.0, 1.6.1, 1.7.0, 1.8.0, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.9.0, 1.9.1, 1.10.0, 1.10.1
+- pass: 1.3.3, 1.3.4, 1.3.5, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.5.0, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6, 1.6.0, 1.6.1, 1.7.0, 1.8.0, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.9.0, 1.9.1, 1.10.0, 1.10.1, 1.10.2
 - no findings
 
 ### cuda-python
@@ -670,7 +671,7 @@ What `acknowledged.json` accepts, by reason.
 [PyPI](https://pypi.org/project/nemo-relay/) · [NVIDIA/nemo-relay](https://github.com/NVIDIA/nemo-relay)
 
 - pass: 0.3.0, 0.4.0, 0.5.0, 0.7.0, 0.8.0, 0.9.0, 0.10.0, 0.11.0
-- with findings: 0.6.0, 0.7.1, 0.7.2, 0.7.3, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.9.1, 0.9.2, 0.9.3, 0.9.4, 0.10.1, 0.10.2, 0.10.3, 0.10.4, 0.11.1, 0.11.2, 0.11.3, 1.0.0
+- with findings: 0.6.0, 0.7.1, 0.7.2, 0.7.3, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.9.1, 0.9.2, 0.9.3, 0.9.4, 0.10.1, 0.10.2, 0.10.3, 0.10.4, 0.11.1, 0.11.2, 0.11.3, 1.0.0, 1.0.1
 
 #### 0.6.0: fail
 
@@ -837,6 +838,17 @@ What `acknowledged.json` accepts, by reason.
 - `nemo_relay-1.0.0.tar.gz`: 747 same, 3 differ, 110 missing
   - differ: `nemo_relay-1.0.0/crates/model-pricing/Cargo.toml`, `nemo_relay-1.0.0/crates/observability/Cargo.toml`, `nemo_relay-1.0.0/crates/resource-metrics/Cargo.toml`
   - missing: `AI_POLICY.md`, `crates/adaptive/tests/documentation_examples.rs`, `crates/model-pricing/tests/documentation_examples.rs`, `crates/plugin-abi/tests/binary_compatibility.rs`, `crates/plugin-abi/tests/fixtures/baseline-host/Cargo.lock`, and 105 more
+
+#### 1.0.1: fail
+
+> **Fails the run:** not acknowledged.
+
+8 artifact(s) indexed, compared with [1.0.1](https://github.com/NVIDIA/nemo-relay/tree/1.0.1) at [`2e709eebed`](https://github.com/NVIDIA/nemo-relay/commit/2e709eebed567dce512d61e4a0f1d4776bb7f48a).
+
+- `nemo_relay-1.0.1.tar.gz`: 746 same, 3 differ, 110 missing
+  - differ: `nemo_relay-1.0.1/crates/model-pricing/Cargo.toml`, `nemo_relay-1.0.1/crates/observability/Cargo.toml`, `nemo_relay-1.0.1/crates/resource-metrics/Cargo.toml`
+  - missing: `AI_POLICY.md`, `crates/adaptive/tests/documentation_examples.rs`, `crates/model-pricing/tests/documentation_examples.rs`, `crates/plugin-abi/tests/binary_compatibility.rs`, `crates/plugin-abi/tests/fixtures/baseline-host/Cargo.lock`, and 105 more
+- release problem: 1.0.1 declares 1.0.0 in Cargo.toml
 
 ### numba-cuda
 
