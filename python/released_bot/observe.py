@@ -27,7 +27,7 @@ from concurrent.futures import Future, ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import config, facts, git, github_releases, http, indexer, manifest, nix, sources, verify
+from . import config, facts, git, github_releases, http, indexer, manifest, nix, sources, transforms, verify
 from .facts import CommitFact
 
 _VERSION = re.compile(r"^[0-9]+(\.[0-9]+)*$")
@@ -245,6 +245,9 @@ def observe_trees(run: Run, repo: sources.GitSource, releases: list[list[sources
     wanted = {c for members in releases for c in verify.release_tags(run.root, members).values()}
     todo = sorted(c for c in wanted if not facts.tree_path(run.root, repo.id, c).is_file())
     named = {f.file.encode() for m in releases for f in (m[0].declared, m[0].version) if f is not None}
+    for members in releases:
+        for source in members:
+            named.update(transforms.inputs(source.transforms))
     if any(source.known_behavior == "warp-commit-stamp" for members in releases for source in members):
         named.add(verify.WARP_CONFIG)
     late: dict[str, str] = {}  # blob -> a recorded commit whose tree names it at one of those paths

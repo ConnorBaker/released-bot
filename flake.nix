@@ -141,6 +141,7 @@
           checks =
             import ./nix/checks.nix { inherit pkgs; }
             // {
+              workflow-tests = import ./nix/workflow-tests.nix { inherit pkgs tool; };
               # The tests, and the fixtures they read, against the installed package.
               unit-tests =
                 pkgs.runCommand "released-bot-unit-tests"
@@ -155,6 +156,7 @@
                       root = ./.;
                       fileset = lib.fileset.unions [
                         ./python/tests
+                        ./sources.json
                         ./tests/fixtures/cuda-13.4.3
                       ];
                     };
@@ -180,6 +182,9 @@
           };
 
           formatter = config.treefmt.build.wrapper;
+
+          # Local KVM hosts can run the same tests on either architecture without adding ARM VM jobs to CI.
+          legacyPackages.vmTests = vmTests;
 
           # Not checks: they judge the data given as the `data` input (nix/verdicts.nix).
           legacyPackages.verdicts = import ./nix/verdicts.nix {

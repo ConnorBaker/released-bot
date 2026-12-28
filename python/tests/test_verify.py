@@ -564,7 +564,12 @@ def test_an_unindexed_artifact_makes_the_version_unindexed_but_masks_no_failure(
     [after] = verified(root, source, repo)
     assert after.verdict == verdict and after.findings not in (None, before.findings)
     config = sources_json(tmp_path, repo.model_dump() | {"url": "https://example.invalid/o/r"}, source)
-    assert cli.main(["--data", str(root), "--sources", str(config), "verify"]) == 1
+    assert (
+        cli.main(
+            ["--data", str(root), "--sources", str(config), "verify", "--acknowledged", str(tmp_path / "none.json")]
+        )
+        == 1
+    )
 
 
 # Acknowledgments
@@ -595,7 +600,12 @@ def test_verify_exits_non_zero_unless_every_version_passes_or_is_acknowledged(
 ) -> None:
     root, source, repo = published(tmp_path, released, {"pkg-1.2-py3-none-any.whl": {"pkg/a.py": b"x"}})  # no tag
     config = sources_json(tmp_path, repo.model_dump() | {"url": "https://example.invalid/o/r"}, source)
-    assert cli.main(["--data", str(root), "--sources", str(config), "verify"]) == 1
+    assert (
+        cli.main(
+            ["--data", str(root), "--sources", str(config), "verify", "--acknowledged", str(tmp_path / "none.json")]
+        )
+        == 1
+    )
     [r] = verified(root, source, repo)
     assert r.findings is not None
     acks = tmp_path / "acknowledged.json"
@@ -669,3 +679,62 @@ def test_verify_commits_the_report_to_the_data_branch_only_when_it_changes(tmp_p
     assert cli.main([*run, "--commit"]) == 1
     assert log() == ["provenance"]  # the same findings: nothing to commit
     assert check.check(root) == []  # the layout has it
+
+
+@pytest.mark.parametrize("extension", [".tar.gz", ".zip"])
+@pytest.mark.parametrize("change", [False, True])
+def test_agreement_compares_exact_sdist_wrapper_with_wheel_without_a_repo(
+    tmp_path: Path, released: Upstream, extension: str, change: bool
+) -> None:
+    name = "pkg-1.0" + extension
+    files = {
+        WHEEL: {"pkg-1.0.data/purelib/pkg/a.py": b"x\n", "pkg/b.py": b"b"},
+        name: {"pkg-1.0/pkg/a.py": b"y\n" if change else b"x\r\n", "pkg-1.0/pkg/b.py": b"b"},
+    }
+    root, source, _ = published(tmp_path, released, files)
+    source = source.model_copy(update={"repo": None, "tag": []})
+    [result] = verified(root, source)
+    assert result.shared == 2
+    assert verify.fails(result) is change
+    assert result.conflicting_paths == (["pkg/a.py"] if change else [])
+    source = source.model_copy(update={"varies": ["pkg-1.0/pkg/a.py"]})
+    [excused] = verified(root, source)
+    assert excused.shared == 1 and not verify.fails(excused)
+
+
+@pytest.mark.parametrize("prefix", ["other-1.0/", "pkg-1.0/src/", "pkg-1.0/other/"])
+def test_agreement_does_not_guess_source_layouts(tmp_path: Path, released: Upstream, prefix: str) -> None:
+    root, source, _ = published(
+        tmp_path, released, {WHEEL: {"pkg/a.py": b"a"}, "pkg-1.0.tar.gz": {prefix + "pkg/a.py": b"b"}}
+    )
+    [result] = verified(root, source.model_copy(update={"repo": None, "tag": []}))
+    assert result.shared == 0 and not result.disagreements
+
+
+def test_agreement_normalization_leaves_tag_mapping_alone(tmp_path: Path, released: Upstream) -> None:
+    root, source, repo = published(
+        tmp_path,
+        released,
+        {WHEEL: {"pkg/a.py": b"release = True\n"}, "pkg-1.0.tar.gz": {"pkg-1.0/pkg/a.py": b"release = True\n"}},
+    )
+    [result] = verified(root, source, repo)
+    assert result.verdict == "pass" and result.shared == 1
+    [sdist] = [a for a in result.artifacts if a.name.endswith(".tar.gz")]
+    # All distributions of one release learn a single set of source rules.
+    assert sdist.path_map == {"pkg-1.0/": "python/", "pkg/": "python/pkg/"}
+
+
+def test_version_declaration_can_be_an_executable_script_but_must_match_the_recorded_blob(tmp_path: Path) -> None:
+    from released_bot import indexer
+
+    root, source, repo = published(tmp_path, _bumped(tmp_path, "1.0"), {WHEEL: {"pkg/a.py": b"release = True\n"}})
+    source = source.model_copy(update={"version": VERSIONED})
+    [result] = verified(root, source, repo)
+    assert result.commit is not None
+    tree = facts.tree_path(root, repo.id, result.commit)
+    oid = indexer.blob_at(tree.read_text(), PYPROJECT.encode())
+    assert oid is not None
+    tree.write_text(tree.read_text().replace(f"100644 blob {oid}", f"100755 blob {oid}"))
+    assert verified(root, source, repo)[0].verdict == "pass"
+    facts.blob_path(root, repo.id, oid).write_text('[project]\nversion = "1.0"\n# modified\n')
+    assert verify.fails(verified(root, source, repo)[0])

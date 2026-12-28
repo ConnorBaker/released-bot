@@ -10,26 +10,6 @@
   {
     "reason": "a metapackage: it holds only its license (the tag's) and its metadata, which no source tree can be compared with",
     "versions": {
-      "pypi/cuda-python": {
-        "12.9.5": "c83202fa68236b4fa9bef03bacb1e4e4f4f07f540818c3848f1451a7570ae2f1",
-        "12.9.6": "d3800a65226eaea848d9f94123987bd1af459c860b5d5842a5a6e0b4aa6e8aa0",
-        "12.9.7": "c5e0485e4e6ac24ee5135bf1d806898f8a93e64aa0d3fe6d6f118d7a875a9b5e",
-        "12.9.10": "6de8a498ee5b1536f85572be2f4eca4234752fd5bb9dcfc7ed6f0e483da3ce0f",
-        "12.9.11": "09ba42e5716d2e7076f48c0e949c1f03ce5841b202a17b8d8476e783ac9f474c",
-        "13.0.0": "3e4d92f9b33a758fcd8f23da9c4605b030a59f821dcd41c816440a0b7d7d03c8",
-        "13.0.1": "d81dcd3e7fe95fede682a77037c8c0c539677135daa4ee482bef7f1cd6173a04",
-        "13.0.2": "a7792d5c913eea11d5780226822664ba236f43f950a5721a9f8d9fb77499f138",
-        "13.0.3": "c43b7cfca917ddbc79caeb785b62ffd9008d34b4c4f245dabac9c7492a249f9a",
-        "13.1.0": "ae749f5d87f6e81b02a84010f78fd576fbd5d05531cf2028591d4985f91cbb64",
-        "13.1.1": "0a7f06f803a9da6bd0117fc77724099a46f9b5a260956741a2379be2fb8483b3",
-        "13.2.0": "5f595459a294fa1f0cbf49969a10a29f249256710b03d5535a3d316d1b8b79ad",
-        "13.3.0": "92212d387db24df25e9aab49474ebb73bdc60dcae6efb5fcf285a3317dbab9f5",
-        "13.3.1": "e5540c00aa944a17d2e94ddfbff9dabdb10f9df98fc2217025d9e5841cdab373",
-        "13.4.1": "94c6a643c3b0a988ab41c8cb623c7b30081e2f8f2bb5e2afcac4b747d993f296",
-        "13.4.4": "963718e466b4396c912e605abd5bb3e879e9de7a919714febd79ed64651a708c",
-        "13.5.0": "7f538dc3297bef5131f76cef2ae3e94aa003ea2559372968c4282dddfd2e0bcf",
-        "13.5.1": "bf900a33d6d794461ebf05bdd54f1d31c2bf21d7601cc8c1e22c5cad167d2c72"
-      },
       "pypi/nvidia-cutlass-dsl": {
         "4.4.0": "fd3736724132deae4586a7859aa993ebee236239a463423599d4e5b30c8204fd",
         "4.4.1": "f29832273fe3accf4faedf1b5c87ca1c123723f58e31915e87bbd40a3bd7fd5f",
@@ -38,40 +18,6 @@
         "4.5.1": "cbb640217168cb87181146bb148a756d288ea45f1fece16bf4b5018225c408c9",
         "4.5.2": "3c52e819349e8a72bb660e409056ddce558574a67d39912d0b73de3b131a45c3",
         "4.5.3": "5b3fb906766aaab313adf509288df639ad2200cfc72c397af5d5e1c0c74807cd"
-      }
-    }
-  },
-  {
-    "reason": "tile/VERSION is rewritten outside the repository when releasing",
-    "versions": {
-      "pypi/cuda-tile": {
-        "1.0.0": "0e9f3c2b69d5a0ecb66b23b5a5acaec204c12cb30f6ace557e3e4bb158d46c2b",
-        "1.0.1": "cf379845169d90d416999f4590bf55b162380f0145b879369ca1d493d0d9c916",
-        "1.1.0": "a390d17e326d341037d21d45cd4de829dfe9fd71300f77053a04f62c4a5764a2",
-        "1.2.0": "b1e6756360a645fa87baf4ea23fcb8eb2ebbeddf20c2b3f5c6fcbc6d2e16d9b2",
-        "1.3.0": "0a21c58dc8e84634dc428538f040b33b9321fafb59f2b371401a3b8d648b9f88",
-        "1.4.0": "b51a68856341867ee80ec3ab086e1fd0fa0913184ab1160bf2282ac7dd621f1b",
-        "1.5.0": "84ef23a8bbf497020be1c38948715c0aeb0dcc8590432fccd2ae466373e8d725",
-        "1.6.0": "36eebbba75ab8acf7ecd8ea656455720d6337e921e585e1d62ecfa17576ef5d7",
-        "1.7.0": "e548af778865ff538d3a20f591f231889fc1999b7bbcabae268a3cdf9d3c5902",
-        "1.8.0": "c25e22476012702aab78e030a73c0c797a0c2e8f8e7789b197c77ee5bd46b724",
-        "1.8.1": "a7fb1cd8c97a8cbdf53dd530ea60720cd4692fdeae2ce08b012193ce76b7fe63"
-      }
-    }
-  },
-  {
-    "reason": "__init__.py's version is rewritten from the tag's pre-release version",
-    "versions": {
-      "pypi/earth2studio": {
-        "0.12.0": "09e080c5012d00c8d12cd3aca2172fa9f1dfba96904fa4e1562b683557f4d8b8",
-        "0.12.1": "383819fdded1a7a5c28e2adb0f1140b90c7535d9a8f7b2db0369064a0b7b1b46",
-        "0.13.0": "5c9a22d82a0914dd34d18082de2779a83dde6e5f94b9f256512c77147bfe7591",
-        "0.14.0": "574788d2ecaef9508ff9179b3127fd955587a00736796b93a4e3a6d5aa5bbe5a",
-        "0.15.0": "db3a0ada5867ad569605109eaccff1388be9879bd37e1f697127a8bfc14184f8",
-        "0.16.0": "953fb790be73f8994003cd3d97d18ffab46db527abd69cef9b1b99b787f3bb7c",
-        "0.18.0": "5c9fa6b5f1946f8fdc5bacd29d9b62985a2f018ec38f0ee51ae64446a6042efd",
-        "0.19.0": "c45af395ed9cae52a4ed96f55dc77f0ca9a746abd1516e6b4db392b15a771f9a",
-        "1.0.0": "47f9a3262a129022fe029cf135db7259460125267b109eb5f6b0f8fbda68b7a2"
       }
     }
   },
@@ -112,31 +58,6 @@
     "versions": {
       "pypi/nemo-relay": {
         "0.6.0": "94543290dca16cd8406950f7deb79abc9a019dd1ee5cb43abefe16283182a03f"
-      }
-    }
-  },
-  {
-    "reason": "Cargo.toml's [workspace.package] version stays at the minor release's X.Y.0 in the tag; the release sets the patch version outside the repository",
-    "versions": {
-      "pypi/nemo-relay": {
-        "0.7.1": "c7044ca99654b71d28e96c0fbf4d6c8642970ecbe34d5ac60f960fecf8a941a6",
-        "0.7.2": "86ebd80c5922579ada6e00d6a48f940324ea07db7c9ede5a36aafc553c0eb20d",
-        "0.7.3": "b50bff91f182b82dcecafcf5d47011e3c18409d23c894fb00464f79fdd57013c",
-        "0.8.1": "41fa69b16e4756ce91fe3e2b91a07803c66f83e697c8ebfa8549d291b440955e",
-        "0.8.2": "36a1fdc608fc56ee68776979434443b248e21d272e993919030e02b37cc18ffa",
-        "0.8.3": "590f5f86cf69f2955f08e97b2031941e08363307cc11d7f00813f1500b205f08",
-        "0.8.4": "cc7ee7fc172d0d430a1e39470ffa5a3fa9351d52f75138d49e42d6a5947d8961",
-        "0.9.1": "bf8e9d4052ec465fd635352a2452c255b38ccad474200764865fb1dea9d880d2",
-        "0.9.2": "ec07a27e407365cecefceadd9cb6206f5cd22e1e91d4da2f757bda88e0c16ceb",
-        "0.9.3": "9dc0d0efcb9ba50fdd51ead97993faf902c6342dc143288863822526f48e625e",
-        "0.9.4": "79e9f0f50cdd72371b564e93319ea496e586b005e1b94712f6980512e0d12675",
-        "0.10.1": "287f7067f1b9fffe9fc1fc665f62fbeeaed57e4b7d1309f8be98f958ea9b0b9f",
-        "0.10.2": "20c6f8349c0ef75dacaf562f833c063450ed54cbb9dddd5aa7a88435bded1339",
-        "0.10.3": "a380ae5c56d157b8371c147ba79e48ebd4c8a76bc4b214a10e3613108b0e2245",
-        "0.10.4": "af3d4fa1d45388657af14faf1ed12071e854b9d233ce17b12239b37d55950691",
-        "0.11.1": "0f1d8e8a7aa63e56f9f3a5e14b9eb4468eb1af0c2935ca1628c5b824b1e8b541",
-        "0.11.2": "72066b1d6c475e4c687b6ba87ce73b4714fc054406c9f21a4360535f8c909632",
-        "0.11.3": "6d3c3849f5684c2757f635438bbfcfeb57cc2fd3d7c7b6073de67bfbc88908ec"
       }
     }
   },
@@ -395,6 +316,17 @@
     }
   },
   {
+    "reason": "Each 2.22.0 sdist contains five unexpected CPython 3.10 cache files under build_tools/__pycache__. All ten matched recompilation of tag-verified source after accounting for the build paths, timestamps and CPython string references. See RELEASE-REVIEW.md.",
+    "versions": {
+      "pypi/transformer-engine-jax": {
+        "2.22.0": "0c3bd7a75244db6c30ea13abd43ecba53e71f076c5da7a9e6fb1d24079a0e66b"
+      },
+      "pypi/transformer-engine-torch": {
+        "2.22.0": "d4cc16b4bc1de163017a0cc85dfa2bde3859caed3ec5f447c3361dddec0b2ab4"
+      }
+    }
+  },
+  {
     "reason": "left out, and loaded at run time: warp/native/libdevice/libdevice.10.bc",
     "versions": {
       "pypi/warp-lang": {
@@ -407,12 +339,21 @@
     }
   },
   {
-    "reason": "the win_arm64 wheel's warp/config.py has _git_commit_hash set to the tag's commit, written by the GitHub Actions build (ci.yml, 'Record Git commit'); the other wheels, built elsewhere, have None",
+    "reason": "The four Linux .tilelib differences are platform-specific: all 16 wheel library entries match the corresponding NVIDIA mathdx-tile 0.5.0 (build 0.5.0.7) redistribution for Linux x86_64/SBSA and Windows x86_64/ARM64.",
     "versions": {
-      "pypi/warp-lang": {
-        "1.19.0": "1e29d3a15acb397e9c0b70d0e240d827de7e6465a1a6b8a504ec75b9e6fca9c0",
-        "1.20.0": "76350f9997b90d249521fd475ca932f5eb830fcfc0f2b78d21f8fe1eba377466",
-        "1.20.1": "da80ca7bf07b36587a7415281c850d35bddef120f3aec56aa0d24467b84c8e2b"
+      "pypi/nvidia-libmathdx-cu13": {
+        "0.5.0.7": "98ffc84ee2c01efc3272177beb7d0d1834b168c90a0344c2f5e5892a692fdec9"
+      }
+    }
+  },
+  {
+    "reason": "The differing device libraries match NVIDIA’s nvshmem 3.9.1 libnvshmem redistribution for each Linux target (SBSA or x86_64) and CUDA variant: 56/56 entries including libnvshmem_device.bc resolved to libnvshmem_device_sm_90.bc.",
+    "versions": {
+      "pypi/nvidia-nvshmem-cu12": {
+        "3.9.1": "8b5aca19f68c007ba2129318f6bb34ac1b9bc2bd91d8eae8a0eff478be80a566"
+      },
+      "pypi/nvidia-nvshmem-cu13": {
+        "3.9.1": "b42eff4343182a5176f219566131d726468a3f9e189cf7a114828caa08029cdb"
       }
     }
   }

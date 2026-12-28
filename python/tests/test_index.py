@@ -151,10 +151,106 @@ def test_index_plans_builds_elsewhere_and_merges(tmp_path: Path, monkeypatch: py
     assert cli.main(["--data", str(elsewhere), "--sources", str(config), "index", "--plan", str(plan)]) == 1
     (elsewhere / "indexes/zz").mkdir()
     (elsewhere / "indexes/zz/stray").write_text("x")  # not one of the layout's: left out
-    assert cli.main([*run, "--from", str(elsewhere), "--commit"]) == 1
+    assert cli.main([*run, "--from", str(elsewhere), "--plan", str(plan), "--commit"]) == 1
     assert facts.index_path(root, "a" * 64).is_file() and facts.unavailable_path(root, "b" * 64).is_file()
     assert not (root / "indexes/zz").exists()
     assert git.run(["-C", str(root), "log", "--format=%s"]).decode().split("\n")[0] == "index 1 artifact(s)"
     with contextlib.redirect_stdout(io.StringIO()) as out:
         assert cli.main([*run, "--dry-run", "--json"]) == 0
     assert json.loads(out.getvalue()) == []  # nothing left: b is unavailable
+
+
+def test_failed_retry_preserves_the_first_marker_and_merge_refuses_to_rewrite_indexes(
+    root: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    sha = "a" * 64
+    _manifest(root, "1.0", [sha])
+    marker = facts.unavailable_path(root, sha)
+    original = facts.Unavailable(observed="2026-01-01T00:00:00Z", error="410")
+    facts.write_json(marker, facts.UNAVAILABLE, original)
+    fake = FakeNix(tmp_path, {"a": "fetch"})
+    monkeypatch.setattr(nix, "index_derivations", fake.derivations)
+    monkeypatch.setattr(nix, "build", fake.build)
+    monkeypatch.setattr(nix, "delete", fake.delete)
+    retry = index.missing(root, index.wanted(root, [CUDA])[0], retry_unavailable=True)
+    assert index.build(root, retry)[1]
+    assert facts.UNAVAILABLE.validate_json(marker.read_bytes()) == original
+    incoming = tmp_path / "incoming"
+    facts.write_json(
+        facts.unavailable_path(incoming, sha), facts.UNAVAILABLE, original.model_copy(update={"error": "404"})
+    )
+    assert index.merge(root, incoming, retry) == ([], [f"{sha}: unavailable"])
+    facts.unavailable_path(incoming, sha).unlink()
+    facts.write(facts.index_path(incoming, sha), b"")
+    assert index.merge(root, incoming, retry) == ([sha], [])
+    assert facts.UNAVAILABLE.validate_json(marker.read_bytes()) == original
+    facts.write(facts.index_path(incoming, sha), f"100644 blob {'1' * 40}\tf\n".encode())
+    assert "conflicts" in index.merge(root, incoming, retry)[1][0]
+    assert facts.index_path(root, sha).read_bytes() == b""
+
+
+def test_merge_accounts_for_the_whole_plan_even_if_no_worker_returned(
+    tmp_path: Path, root: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    planned = [c * 64 for c in "abcdef"]
+    _manifest(root, "1.0", planned)
+    plan = index.wanted(root, [CUDA])[0]
+    worker, status = tmp_path / "worker", tmp_path / "status.json"
+    written, problems = index.merge(root, worker, plan, outcomes=status)
+    assert written == [] and len(problems) == 6
+    assert json.loads(status.read_text()) == dict.fromkeys(planned, "missing")
+    with pytest.raises(ValueError, match="duplicate"):
+        index.merge(root, worker, plan + plan)
+    fake = FakeNix(tmp_path, {"b": "fetch", "c": "fetch transient", "d": "index", "e": "invalid"})
+    monkeypatch.setattr(nix, "index_derivations", fake.derivations)
+    monkeypatch.setattr(nix, "build", fake.build)
+    monkeypatch.setattr(nix, "delete", fake.delete)
+    receipt = worker / "outcomes" / "worker.json"
+    assert index.build(worker, plan, outcomes=receipt)[0] == [planned[0], planned[-1]]
+    facts.index_path(worker, planned[-1]).unlink()  # upload lost, even though the builder said success
+    written, problems = index.merge(root, worker, plan, outcomes=status)
+    assert written == [planned[0]] and len(problems) == 5
+    assert json.loads(status.read_text()) == dict(
+        zip(planned, ["indexed", "unavailable", "fetch-failed", "index-failed", "index-failed", "missing"], strict=True)
+    )
+    assert facts.index_path(root, planned[0]).exists() and facts.unavailable_path(root, planned[1]).exists()
+    assert not (root / "outcomes").exists()
+    assert {w.sha256 for w in index.missing(root, plan)} == set(planned[2:])
+
+
+def test_merge_rejects_unplanned_duplicate_and_conflicting_deliveries(tmp_path: Path, root: Path) -> None:
+    a, b, c, d, e = (x * 64 for x in "abcde")
+    _manifest(root, "1.0", [a, b, c, d])
+    plan = index.wanted(root, [CUDA])[0]
+    built = tmp_path / "built"
+    for sha in (a, b, c, d, e):
+        facts.write(facts.index_path(built, sha), b"")
+    facts.write_json(
+        facts.unavailable_path(built, b), facts.UNAVAILABLE, {"observed": "2026-01-01T00:00:00Z", "error": "404"}
+    )
+    facts.write(built / "outcomes/1.json", json.dumps({c: "fetch-failed", d: "indexed"}).encode())
+    facts.write(built / "outcomes/2.json", json.dumps({d: "indexed"}).encode())
+    written, problems = index.merge(root, built, plan)
+    assert written == [a] and not facts.index_path(root, e).exists()
+    for error in ["not in plan", "both an index", "contradicts", "duplicate result"]:
+        assert any(error in p for p in problems)
+
+
+def test_cli_merge_requires_plan_and_preserves_partial_work(tmp_path: Path, root: Path) -> None:
+    git.run(["init", "-q", str(root)])
+    _manifest(root, "1.0", ["a" * 64, "b" * 64])
+    args = ["--data", str(root), "--sources", str(sources_json(tmp_path, CUDA)), "index"]
+    plan = tmp_path / "plan.json"
+    built = tmp_path / "built"
+    with plan.open("w") as out, contextlib.redirect_stdout(out):
+        assert cli.main([*args, "--dry-run", "--json"]) == 0
+    cmd = [*args, "--from", str(built), "--commit"]
+    with pytest.raises(SystemExit):
+        cli.main(cmd)
+    cmd += ["--plan", str(plan)]
+    assert cli.main(cmd) == 1
+    facts.write(facts.index_path(built, "a" * 64), b"")
+    assert cli.main(cmd) == 1
+    assert git.run(["-C", str(root), "show", "HEAD:indexes/aa/" + "a" * 64]) == b""
+    facts.write(facts.index_path(built, "b" * 64), b"")
+    assert cli.main(cmd) == 0

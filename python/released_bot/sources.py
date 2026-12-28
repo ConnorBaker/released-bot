@@ -10,6 +10,7 @@ from typing import Annotated, Literal
 from pydantic import (
     AfterValidator,
     BaseModel,
+    BeforeValidator,
     ConfigDict,
     # pydantic's first Field overload annotates `default` with the unresolved name `ellipsis` (fields.py), so pyright
     # reports the symbol as partly unknown. The use sites are fine; this is the library's annotation.
@@ -19,7 +20,9 @@ from pydantic import (
     ValidationError,
 )
 
-# Every pattern is anchored: pydantic finds a pattern anywhere in the string unless it is.
+from . import transforms as recipes
+
+# Anchor whole-string patterns: pydantic otherwise finds a match anywhere in the string.
 # An https URL with a host and nothing that can carry a credential: no userinfo, query or fragment.
 HttpsUrl = Annotated[str, StringConstraints(pattern=r"^https://[A-Za-z0-9.-]+(:[0-9]+)?(/[A-Za-z0-9._~%/-]*)?$")]
 Version = Annotated[str, StringConstraints(pattern=r"^[0-9]+(\.[0-9]+)*$")]
@@ -75,6 +78,26 @@ class Declared(VersionFile):
     tags: Annotated[str, AfterValidator(_python_re)]
 
 
+class GlobRule(BaseModel):
+    """One packaging assumption shared by consecutive globs. This documents policy, not proof of the build step."""
+
+    model_config = ConfigDict(extra="forbid", strict=True, frozen=True)
+    reason: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1)]
+    globs: Annotated[list[Annotated[str, StringConstraints(pattern=r"\S")]], Field(min_length=1)]
+
+
+_GLOB_RULES: TypeAdapter[list[GlobRule] | list[str]] = TypeAdapter(list[GlobRule] | list[str])
+
+
+def _globs(raw: object) -> list[str]:
+    # Reasons live in sources.json. The verifier takes the paths in order, as it did for plain lists of globs.
+    rules = _GLOB_RULES.validate_python(raw, strict=True)
+    return [glob for rule in rules for glob in (rule.globs if isinstance(rule, GlobRule) else [rule])]
+
+
+Globs = Annotated[list[str], BeforeValidator(_globs)]
+
+
 class PypiSource(_Source):
     id: Annotated[str, StringConstraints(pattern=r"^pypi/[a-z0-9][a-z0-9._-]*$")]
     kind: Literal["pypi"]
@@ -104,11 +127,12 @@ class PypiSource(_Source):
     # source (setuptools-scm's _version.py, Cython's .cpp), so the tag cannot hold them; `unshipped`, of the tag, are
     # files a release need not hold (tests, CI). Neither is compared. Everything else must match: a file an artifact has
     # and the tag lacks, has differently, or the tag has where the artifact maps and the artifact lacks, is a failure.
-    generated: list[str] = Field(default_factory=list[str])
-    unshipped: list[str] = Field(default_factory=list[str])
+    generated: Globs = Field(default_factory=list[str])
+    unshipped: Globs = Field(default_factory=list[str])
     # Of the build outputs, those that may differ from one artifact of a version to another, as globs: Cython's C++
     # (which embeds the build's temporary paths), sources generated per platform. Every other file must agree.
-    varies: list[str] = Field(default_factory=list[str])
+    varies: Globs = Field(default_factory=list[str])
+    transforms: list[recipes.Rule] = Field(default_factory=list[recipes.Rule])
     known_behavior: (
         Literal[
             "license-only-wheel",
@@ -143,7 +167,47 @@ class PypiSource(_Source):
         return tags
 
 
-Source = Annotated[GitSource | RedistSource | PypiSource, Field(discriminator="kind")]
+PolicyId = Annotated[str, StringConstraints(pattern=r"^policy/[a-z0-9][a-z0-9._-]*$")]
+
+
+class PackagingPolicy(_Source):
+    """A named, non-recursive prefix of reviewed rules. It cannot affect identity, version selection or grouping."""
+
+    id: PolicyId
+    kind: Literal["policy"]
+    generated: list[GlobRule] = Field(default_factory=list[GlobRule])
+    unshipped: list[GlobRule] = Field(default_factory=list[GlobRule])
+    varies: list[GlobRule] = Field(default_factory=list[GlobRule])
+    transforms: list[recipes.Rule] = Field(default_factory=list[recipes.Rule])
+
+
+class _Project(PypiSource):
+    policy: PolicyId | None = None
+
+    def expand(self, policies: dict[str, PackagingPolicy]) -> PypiSource:
+        fields = self.model_dump(exclude={"policy"})
+        if self.policy is not None:
+            if self.policy not in policies:
+                raise ValueError(f"{self.id}: unknown policy {self.policy}")
+            shared = policies[self.policy]
+            fields["generated"] = _globs(shared.generated) + self.generated
+            fields["unshipped"] = _globs(shared.unshipped) + self.unshipped
+            fields["varies"] = _globs(shared.varies) + self.varies
+            fields["transforms"] = shared.transforms + self.transforms
+        return PypiSource.model_validate(fields)
+
+
+Source = Annotated[GitSource | RedistSource | _Project | PackagingPolicy, Field(discriminator="kind")]
+
+
+def _expand(entries: list[Source]) -> list[GitSource | RedistSource | PypiSource]:
+    policies: dict[str, PackagingPolicy] = {}
+    for entry in entries:
+        if isinstance(entry, PackagingPolicy):
+            if entry.id in policies:
+                raise ValueError(f"duplicate policy {entry.id}")
+            policies[entry.id] = entry
+    return [e.expand(policies) if isinstance(e, _Project) else e for e in entries if not isinstance(e, PackagingPolicy)]
 
 
 def _rules(sources: list[GitSource | RedistSource | PypiSource]) -> list[GitSource | RedistSource | PypiSource]:
@@ -158,6 +222,10 @@ def _rules(sources: list[GitSource | RedistSource | PypiSource]) -> list[GitSour
         if (s.repo is None) != (not s.tag and s.declared is None) or (bool(s.tag) and s.declared is not None)
     ]
     problems += [f"{s.id}: version goes with tag" for s in pypi if s.version is not None and not s.tag]
+    for source in pypi:
+        for rule in source.transforms:
+            if not source.repo or (isinstance(rule, recipes.VersionHeader) and not source.version):
+                problems.append(f"{source.id}: {rule.kind} needs a repository and version headers need a version file")
     groups: dict[str, list[PypiSource]] = {}
     for s in pypi:
         if s.group is not None:
@@ -173,7 +241,7 @@ def _rules(sources: list[GitSource | RedistSource | PypiSource]) -> list[GitSour
 
 
 SOURCES: TypeAdapter[list[GitSource | RedistSource | PypiSource]] = TypeAdapter(
-    Annotated[list[Source], AfterValidator(_rules)]
+    Annotated[list[Source], AfterValidator(_expand), AfterValidator(_rules)]
 )
 
 

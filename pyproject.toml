@@ -25,6 +25,7 @@ released_bot = ["index.nix"]
 pythonVersion = "3.14"
 typeCheckingMode = "strict"
 include = ["python/released_bot", "python/tests"]
+extraPaths = ["python", "python/tests"]
 
 [tool.ruff]
 line-length = 120

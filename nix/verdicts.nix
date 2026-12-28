@@ -35,9 +35,20 @@ let
     members:
     let
       repo = (builtins.head members).repo or null;
+      policies = map (id: byId.${id}) (
+        lib.unique (lib.concatMap (m: lib.optional (m ? policy) m.policy) members)
+      );
       listings = map (m: "${m.id}.json") members;
       listed = lib.concatMap (rel: builtins.attrValues (json rel)) listings;
-      indexes = map (f: "indexes/${builtins.substring 0 2 f.sha256}/${f.sha256}") listed;
+      indexes = lib.unique (
+        map (
+          f:
+          let
+            rel = "indexes/${builtins.substring 0 2 f.sha256}/${f.sha256}";
+          in
+          if exists rel then rel else "${rel}.unavailable"
+        ) listed
+      );
       tags = lib.optionalAttrs (repo != null) (
         lib.filterAttrs (ref: _: lib.hasPrefix "refs/tags/" ref) (json "${repo}/refs.json")
       );
@@ -46,11 +57,11 @@ let
         {
           name = "sources.json";
           path = pkgs.writeText "sources.json" (
-            builtins.toJSON (lib.optional (repo != null) byId.${repo} ++ members)
+            builtins.toJSON (lib.optional (repo != null) byId.${repo} ++ policies ++ members)
           );
         }
       ]
-      ++ lib.optionals (repo != null) [
+      ++ lib.optionals (repo != null && exists "${repo}/refs.json") [
         {
           name = "${repo}/refs.json";
           path = pkgs.writeText "refs.json" (builtins.toJSON tags);

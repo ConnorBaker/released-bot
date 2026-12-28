@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 import pytest
-from fakes import E
+from fakes import E, pypi_file
 from pydantic import JsonValue
 from released_bot import check, diff, facts, git, indexer, manifest
 
@@ -141,3 +141,185 @@ def test_check_reports_what_the_branch_tracks_outside_the_layout(tmp_path: Path)
     (tmp_path / ".pre-commit-config.yaml").symlink_to("/nix/store/x-pre-commit-config.json")
     git.run(["-C", str(tmp_path), "add", "README.md", ".pre-commit-config.yaml"])
     assert check.check(tmp_path) == [".pre-commit-config.yaml: tracked, and not a file the layout has"]
+
+
+# Append-only checks compare a real working tree, not just two revisions.
+
+_OBJECTS = "github/o/r/objects.json"
+_PYPI = "pypi/pkg.json"
+_COMMIT = facts.CommitFact(type="commit", tree="1" * 40, authored=None, committed=None)
+_HASH = "sha256-" + "A" * 43 + "="
+_SEEN = "2026-01-02T00:00:00Z"
+
+
+def _base(root: Path) -> str:
+    git.run(["init", "-q", str(root)])
+    assert git.commit(root, "before", [])
+    return git.run(["-C", str(root), "rev-parse", "HEAD"]).decode().strip()
+
+
+def test_append_only_accepts_additions_enrichment_and_mutable_listings(root: Path) -> None:
+    oid, other = "a" * 40, "b" * 40
+    facts.write_json(root / _OBJECTS, facts.OBJECTS, {oid: _COMMIT, other: _COMMIT})
+    refs = root / "github/o/r/refs.json"
+    releases = root / "github/o/r/releases.json"
+    manifest = root / "redist/nvidia/cuda/1.0/manifest.json"
+    facts.write_json(refs, facts.REFS, {"refs/heads/main": oid})
+    facts.write(releases, b"{}")
+    facts.write(manifest, b"{}")
+    facts.write_json(facts.unavailable_path(root, "a" * 64), facts.UNAVAILABLE, {"observed": _SEEN, "error": "404"})
+    base = _base(root)
+    assert check.append_only(root, "HEAD") == []
+
+    facts.write_json(
+        root / _OBJECTS,
+        facts.OBJECTS,
+        {
+            oid: _COMMIT.model_copy(update={"narHash": _HASH}),
+            other: _COMMIT.model_copy(update={"narHash": _HASH, "exportSubst": {"v": "$Format:%H$"}}),
+            "c" * 40: {"type": "tree"},
+        },
+    )
+    facts.write_json(refs, facts.REFS, {"refs/heads/main": other})
+    releases.unlink()
+    manifest.unlink()
+    facts.write(facts.index_path(root, "a" * 64), b"")  # successful retry, keeping the original marker
+    assert check.check(root) == []
+    assert check.append_only(root, base) == []
+    assert git.commit(root, "after", [])
+    assert check.append_only(root, base) == []
+
+
+def test_append_only_rejects_dropped_and_rewritten_objects_even_if_valid_and_unreferenced(root: Path) -> None:
+    hashed = _COMMIT.model_copy(update={"narHash": _HASH})
+    exported = hashed.model_copy(update={"exportSubst": {"v": "$Format:%H$"}})
+    tag = facts.TagFact(type="tag", object="a" * 40, objectType="commit", tagged=None)
+    old = [_COMMIT, _COMMIT, _COMMIT, tag, hashed, exported, exported, hashed, _COMMIT]
+    new = [
+        _COMMIT.model_copy(update={"tree": "2" * 40, "narHash": _HASH}),
+        _COMMIT.model_copy(update={"authored": _SEEN}),
+        _COMMIT.model_copy(update={"exportSubst": {"v": "content"}}),  # no hash
+        tag.model_copy(update={"object": "b" * 40}),
+        exported,  # cannot add files after taking the hash
+        hashed,
+        exported.model_copy(update={"exportSubst": {"v": "changed"}}),
+        _COMMIT,
+        # last object gone entirely
+    ]
+    facts.write_json(root / _OBJECTS, facts.OBJECTS, {str(i) * 40: f for i, f in enumerate(old)})
+    base = _base(root)
+    facts.write_json(root / _OBJECTS, facts.OBJECTS, {str(i) * 40: f for i, f in enumerate(new)})
+    assert check.check(root) == []
+    problems = check.append_only(root, base)
+    assert len(problems) == len(old)
+    for i, problem in enumerate(problems):
+        assert problem.startswith(f"{_OBJECTS}: {str(i) * 40}: ")
+    assert "tree" in problems[0] and "narHash" not in problems[0]
+    assert "exportSubst" in problems[6] and "narHash" in problems[7] and "removed" in problems[8]
+
+
+def test_append_only_keeps_pypi_file_names_and_ordered_hash_history_not_current_metadata(root: Path) -> None:
+    a, b, c, d = (s * 64 for s in "abcd")
+    file = pypi_file(c).model_copy(update={"previous": [a, b]})
+    old = {"x": file, "y": pypi_file(a), "z": file.model_copy(update={"removed": _SEEN})}
+    facts.write_json(root / _PYPI, facts.PYPI, old)
+    base = _base(root)
+    new = facts.listing(old, {"x": pypi_file(a), "z": pypi_file(c, yanked="broken"), "n": pypi_file()}, _SEEN)
+    facts.write_json(root / _PYPI, facts.PYPI, new)
+    assert check.append_only(root, base) == []  # y disappeared, z reappeared, x went back to a
+    again = facts.listing(new, {"x": pypi_file(d)}, _SEEN)
+    facts.write_json(root / _PYPI, facts.PYPI, again)
+    assert check.append_only(root, base) == []  # a is already in previous, so it needn't be appended twice
+    damaged = {
+        "x": pypi_file(d).model_copy(update={"previous": [a, b]}),
+        "z": file.model_copy(update={"previous": [b, a]}),
+    }
+    facts.write_json(root / _PYPI, facts.PYPI, damaged)
+    assert check.check(root) == []
+    problems = check.append_only(root, base)
+    assert [p.split(": ")[1] for p in problems] == ["x", "y", "z"]
+    assert "previous" in problems[0] and "removed" in problems[1] and "previous" in problems[2]
+
+
+def test_append_only_checks_immutable_bytes_and_whole_file_deletions(root: Path) -> None:
+    index = facts.index_path(root, "1" * 64)
+    tree = facts.tree_path(root, "github/o/r", "2" * 40)
+    blob = facts.blob_path(root, "github/o/r", indexer.blob_id(b"content"))
+    unavailable = facts.unavailable_path(root, "3" * 64)
+    files = [index, tree, blob, unavailable, root / _OBJECTS, root / _PYPI]
+    facts.write(index, b"")
+    facts.write(tree, b"")
+    facts.write(blob, b"content")
+    facts.write_json(unavailable, facts.UNAVAILABLE, {"observed": _SEEN, "error": "404"})
+    for path in files[4:]:
+        facts.write(path, b"{}")
+    base = _base(root)
+    facts.write(index, indexer.format_lines([E(b"entry", path=b"p")]).encode())
+    git.run(["-C", str(root), "add", "indexes"])
+    facts.write(tree, index.read_bytes())
+    facts.write(blob, b"changed")
+    facts.write_json(unavailable, facts.UNAVAILABLE, {"observed": _SEEN, "error": "410"})
+    changed = check.append_only(root, base)
+    assert sorted(changed) == sorted(f"{p.relative_to(root)}: immutable file changed" for p in files[:4])
+
+    for path in files:
+        path.unlink()
+    facts.write(facts.index_path(root, "4" * 64), b"")  # a rename cannot hide the loss
+    git.run(["-C", str(root), "add", "-A"])
+    git.run(["-C", str(root), "commit", "-q", "-m", "removed"])
+    assert sorted(check.append_only(root, base)) == sorted(f"{p.relative_to(root)}: removed" for p in files)
+    assert check.append_only(root, "HEAD") == []
+
+
+def test_append_only_reports_unavailable_base_and_invalid_documents(root: Path) -> None:
+    assert check.append_only(root, "HEAD")  # not a checkout
+    facts.write(root / _OBJECTS, b"{}")
+    facts.write(root / _PYPI, b"{")
+    base = _base(root)
+    assert check.append_only(root, "no-such-commit")
+    assert check.append_only(root, "HEAD^{tree}")
+    facts.write(root / _OBJECTS, b"{")
+    facts.write(root / _PYPI, b"{}")
+    assert [p.split(": ")[0] for p in check.append_only(root, base)] == [_OBJECTS, _PYPI]
+
+
+def test_incremental_rechecks_changed_committed_staged_and_untracked_inputs(root: Path) -> None:
+    from released_bot import cli
+
+    path = root / _OBJECTS
+    oid = "a" * 40
+    facts.write_json(path, facts.OBJECTS, {oid: _COMMIT})
+    refs = path.with_name("refs.json")
+    facts.write_json(refs, facts.REFS, {"refs/heads/main": oid})
+    base = _base(root)
+    args = ["--data", str(root), "check", "--incremental"]
+    with pytest.raises(SystemExit):
+        cli.main(args)
+    cmd = [*args, "--against", base, "--storage-only"]
+    assert cli.main(cmd) == 0
+    facts.write_json(path, facts.OBJECTS, {})
+    assert any("lacks" in p for p in check.check(root, changed_since=base))
+    assert cli.main(cmd) == 1
+    facts.write_json(path, facts.OBJECTS, {oid: _COMMIT})
+    new = facts.index_path(root, "1" * 64)
+    facts.write(new, b"malformed")
+    assert cli.main(cmd) == 1
+    git.run(["-C", str(root), "add", "indexes"])
+    assert cli.main(cmd) == 1
+    git.commit(root, "new index", [])
+    assert cli.main(cmd) == 1
+    assert check.check(root, changed_since=base) == check.check(root)
+    facts.write(new, b"")
+    assert cli.main(cmd) == 0
+    git.commit(root, "repaired", [])
+    new.unlink()
+    assert cli.main([*args, "--against", "HEAD"]) == 1
+
+
+def test_incremental_uses_trusted_baseline_full_check_still_detects_older_damage(root: Path) -> None:
+    facts.write(facts.index_path(root, "a" * 64), b"bad index")
+    base = _base(root)
+    assert check.check(root, changed_since=base) == []
+    assert check.check(root) and check.check(root, changed_since="not-a-base")
+    (root / "indexes/stray").symlink_to("absent")
+    assert any("regular" in p for p in check.check(root, changed_since=base))

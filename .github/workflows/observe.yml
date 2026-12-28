@@ -30,6 +30,7 @@ env:
 # tool. The index jobs only read it: the archives indexed never go near the cache.
 jobs:
   observe:
+    name: Collect and plan
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
@@ -37,6 +38,9 @@ jobs:
       actions: read
     outputs:
       observed: ${{ steps.observe.outcome }}
+      integrity: ${{ steps.integrity.outcome }}
+      verification: ${{ steps.verify.outcome }}
+      blocking: ${{ steps.verify.outputs.blocking }}
       planned: ${{ steps.plan.outcome }}
       groups: ${{ steps.plan.outputs.groups }}
     steps:
@@ -70,11 +74,22 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      - name: Remember the data baseline
+        id: baseline
+        run: |
+          base=$(git -C data rev-parse HEAD)
+          echo "commit=$base" >> "$GITHUB_OUTPUT"
       # Writes what upstream says, the trees of new release tags included, and commits it.
       - name: Observe upstream
         id: observe
         continue-on-error: true
         run: '"$RUNNER_TEMP/tool/bin/released-bot" --data data --sources tool/sources.json observe --commit'
+      # Validate storage here. Index planning reports schema changes without losing the observed bytes.
+      - name: Validate data and immutable facts
+        id: integrity
+        env:
+          BASE: ${{ steps.baseline.outputs.commit }}
+        run: '"$RUNNER_TEMP/tool/bin/released-bot" --data data check --storage-only --incremental --against "$BASE"'
       - name: Push the record
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -91,7 +106,7 @@ jobs:
           echo "groups=$(jq -c '[.[].sha256[0:1]] | unique' plan.json)" >> "$GITHUB_OUTPUT"
           jq -r '"\(length) artifact(s), \(map(.size // 0) | add // 0 | . / 1073741824 | floor) GiB"' plan.json
           exit "$status"
-      # Only the index jobs read the plan, and they run only when there are groups to index.
+      # Both the builders and the merger read this same plan.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: steps.plan.outputs.groups != '' && steps.plan.outputs.groups != '[]'
         with:
@@ -99,7 +114,7 @@ jobs:
           path: plan.json
           retention-days: 1
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        if: steps.plan.outputs.groups != '[]'
+        if: steps.plan.outputs.groups != '' && steps.plan.outputs.groups != '[]'
         with:
           name: hestia
           path: ${{ runner.temp }}/hestia
@@ -108,22 +123,24 @@ jobs:
 
       # Nothing to index: verify here, rather than in a job that would set all of the above up again (record, below,
       # does it when there are indexes to record first).
-      - name: Verify provenance
+      - name: Compute and validate verdicts
         id: verify
-        if: steps.plan.outputs.groups == '[]'
-        continue-on-error: true
+        if: steps.plan.outputs.groups == '' || steps.plan.outputs.groups == '[]'
         working-directory: tool
         run: .github/verify-provenance
       - name: Push the report
-        if: steps.plan.outputs.groups == '[]'
+        if: steps.plan.outputs.groups == '' || steps.plan.outputs.groups == '[]'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: tool/.github/push-data data
-      - name: Fail if a step failed
-        if: >-
-          steps.plan.outputs.groups == '[]' &&
-          (steps.observe.outcome == 'failure' || steps.plan.outcome == 'failure' || steps.verify.outcome == 'failure')
-        run: exit 1
+      - name: Publish complete verification results
+        if: ${{ !cancelled() && steps.verify.outcome == 'success' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: provenance
+          path: ${{ runner.temp }}/provenance/
+          retention-days: 14
+          if-no-files-found: error
 
   index:
     needs: observe
@@ -164,7 +181,7 @@ jobs:
           jq --arg g "$GROUP" '[.[] | select(.sha256 | startswith($g))] | sort_by(-(.size // 0))' plan.json > group.json
           mkdir built
           "$RUNNER_TEMP/tool/bin/released-bot" --data built --sources tool/sources.json \
-            index --plan group.json --jobs 4
+            index --plan group.json --jobs 4 --outcomes "built/outcomes/$GROUP.json"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
@@ -175,9 +192,16 @@ jobs:
 
   record:
     needs: [observe, index]
-    # After the indexes, however they went; not when observe itself did not run to its end, nor when it found nothing
-    # to index (it verified then itself). A plan that failed gives no groups, so record verifies.
-    if: always() && needs.observe.result == 'success' && needs.observe.outputs.groups != '[]'
+    # Keep good indexes even if another group failed. Empty or absent plans are verified in observe.
+    name: Merge and verify
+    if: >-
+      !cancelled() && needs.observe.result == 'success' &&
+      needs.observe.outputs.groups != '' && needs.observe.outputs.groups != '[]'
+    outputs:
+      merged: ${{ steps.index.outcome }}
+      integrity: ${{ steps.integrity.outcome }}
+      verification: ${{ steps.verify.outcome }}
+      blocking: ${{ steps.verify.outputs.blocking }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
@@ -214,34 +238,123 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: plan
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         if: needs.index.result != 'skipped'
         with:
           pattern: index-*
           path: built
           merge-multiple: true
+      - name: Remember the data baseline
+        id: baseline
+        run: |
+          base=$(git -C data rev-parse HEAD)
+          echo "commit=$base" >> "$GITHUB_OUTPUT"
       # Each index and .unavailable fact is validated before it is written.
       - name: Record the indexes
         id: index
         if: needs.index.result != 'skipped'
         continue-on-error: true
-        run: '"$RUNNER_TEMP/tool/bin/released-bot" --data data --sources tool/sources.json index --from built --commit'
+        run: |
+          "$RUNNER_TEMP/tool/bin/released-bot" --data data --sources tool/sources.json index \
+            --from built --plan plan.json --outcomes "$RUNNER_TEMP/index-outcomes.json" --commit
+      # Validate storage here. Index planning reports schema changes without losing the observed bytes.
+      - name: Validate data and immutable facts
+        id: integrity
+        env:
+          BASE: ${{ steps.baseline.outputs.commit }}
+        run: '"$RUNNER_TEMP/tool/bin/released-bot" --data data check --storage-only --incremental --against "$BASE"'
       - name: Push the record
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: tool/.github/push-data data
 
-      - name: Verify provenance
+      - name: Compute and validate verdicts
         id: verify
-        continue-on-error: true
         working-directory: tool
         run: .github/verify-provenance
       - name: Push the report
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: tool/.github/push-data data
+      - name: Publish complete verification results
+        if: ${{ !cancelled() && steps.verify.outcome == 'success' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: provenance
+          path: ${{ runner.temp }}/provenance/
+          retention-days: 14
+          if-no-files-found: error
 
-      - name: Fail if a step failed
-        if: >-
-          needs.observe.outputs.observed == 'failure' || needs.observe.outputs.planned == 'failure' ||
-          needs.index.result == 'failure' || steps.index.outcome == 'failure' || steps.verify.outcome == 'failure'
-        run: exit 1
+  # Independent checks, without a second checkout, build or write token. Skipped work is not a pass.
+  # A failed source or partial index build must not discard the successful work of the other sources.
+  observation:
+    name: Observation
+    needs: observe
+    if: >-
+      !cancelled() && (needs.observe.outputs.observed == 'success' || needs.observe.outputs.observed == 'failure')
+    runs-on: ubuntu-24.04
+    steps:
+      - run: test "${{ needs.observe.outputs.observed }}" = success
+
+  indexing:
+    name: Indexing
+    needs: [observe, index, record]
+    if: >-
+      !cancelled() && (needs.observe.outputs.planned == 'success' || needs.observe.outputs.planned == 'failure')
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check the plan, all builds and the merge
+        env:
+          PLANNED: ${{ needs.observe.outputs.planned }}
+          GROUPS_JSON: ${{ needs.observe.outputs.groups }}
+          BUILT: ${{ needs.index.result }}
+          MERGED: ${{ needs.record.outputs.merged }}
+        run: |
+          test "$PLANNED" = success
+          if [[ "$GROUPS_JSON" != '[]' ]]; then
+            test "$BUILT" = success
+            test "$MERGED" = success
+          fi
+
+  integrity:
+    name: Data integrity
+    needs: [observe, record]
+    # Setup/upload errors that prevented the matrix check are not integrity verdicts.
+    if: >-
+      !cancelled() && (needs.observe.outputs.integrity == 'failure' ||
+      needs.record.outputs.integrity == 'failure' ||
+      (needs.observe.outputs.integrity == 'success' &&
+      (needs.observe.outputs.groups == '[]' || needs.observe.outputs.groups == '' ||
+      needs.record.outputs.integrity == 'success')))
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          test "${{ needs.observe.outputs.integrity }}" = success
+          test "${{ needs.record.outputs.integrity }}" != failure
+
+  verification:
+    name: Verification
+    needs: [observe, record]
+    if: >-
+      !cancelled() && (needs.observe.outputs.verification == 'success' || needs.observe.outputs.verification == 'failure' ||
+      needs.record.outputs.verification == 'success' || needs.record.outputs.verification == 'failure')
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Require a completed analysis on either path
+        run: test "${{ needs.observe.outputs.verification == 'success' || needs.record.outputs.verification == 'success' }}" = true
+
+  provenance:
+    name: Provenance
+    needs: [observe, record]
+    if: >-
+      !cancelled() && (needs.observe.outputs.verification == 'success' || needs.record.outputs.verification == 'success')
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Fail only for outstanding findings
+        env:
+          BLOCKING: ${{ needs.observe.outputs.blocking || needs.record.outputs.blocking }}
+        run: |
+          echo "$BLOCKING blocking finding(s); see the verification summary and provenance artifact."
+          test "$BLOCKING" = 0

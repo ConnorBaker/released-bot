@@ -1,15 +1,30 @@
 #!/usr/bin/env bash
-# Verify every release, from the tool's checkout, against the data checkout `$GITHUB_WORKSPACE/data`. Each release is
-# one derivation over the slice of the data it reads (nix/verdicts.nix), built or substituted from the cache; `verify
-# --from` reports on their results. Findings fail the run unless a configured known behavior or exact acknowledgment
-# (acknowledged.json) accepts them.
-# The report, every version's verdict and every finding with what accepts it, is committed to the data checkout
-# (PROVENANCE.md) when it changes, and is the run's summary page.
-#
-#   verify-provenance    (the tool at $RUNNER_TEMP/tool)
+# Run from the tool checkout. A completed analysis with findings is not a build or verifier failure.
+# Never publish a report or a gate output on a failed build, bad bundle, or interrupted analysis.
 set -euo pipefail
+out="$RUNNER_TEMP/provenance"
+mkdir "$out"
 nix build .#legacyPackages.x86_64-linux.verdicts.all --out-link "$RUNNER_TEMP/verdicts" --no-write-lock-file \
   --override-input data "git+file://$GITHUB_WORKSPACE/data?shallow=1"
+extra=()
+if [[ -f "$RUNNER_TEMP/index-outcomes.json" ]]; then
+  cp "$RUNNER_TEMP/index-outcomes.json" "$out/"
+  extra=(--index-outcomes "$out/index-outcomes.json")
+fi
+rc=0
 "$RUNNER_TEMP/tool/bin/released-bot" --data "$GITHUB_WORKSPACE/data" --sources sources.json \
-  verify --acknowledged acknowledged.json --commit --markdown "$GITHUB_STEP_SUMMARY" \
-  --from "$RUNNER_TEMP"/verdicts/*.json
+  verify --acknowledged acknowledged.json --commit --json --markdown "$out/PROVENANCE.md" \
+  --status "$out/status.json" --summary "$out/summary.md" \
+  "${extra[@]}" --from "$RUNNER_TEMP"/verdicts/*.json > "$out/results.json" || rc=$?
+# A traceback also exits 1. Only a completion file written after the report commit distinguishes the two.
+if [[ ! -f "$out/status.json" ]]; then
+  echo "Verification did not complete (exit $rc); no provenance result." >&2
+  exit 1
+fi
+blocking=$(jq -er '.blocking | select(type == "number" and . >= 0 and floor == .)' "$out/status.json")
+if (( rc != (blocking > 0) )); then
+  echo "Verifier exit $rc does not match $blocking blocking findings" >&2
+  exit 1
+fi
+cat "$out/summary.md" >> "$GITHUB_STEP_SUMMARY"
+echo "blocking=$blocking" >> "$GITHUB_OUTPUT"

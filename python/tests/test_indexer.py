@@ -16,7 +16,7 @@ from typing import Literal
 
 import pytest
 from fakes import sh
-from hypothesis import given
+from hypothesis import example, given
 from hypothesis import strategies as st
 from released_bot import indexer
 
@@ -278,10 +278,12 @@ def test_quoting_round_trips(name: bytes) -> None:
 
 
 @given(st.lists(st.lists(_COMPONENT, min_size=1, max_size=3).map(b"/".join), min_size=1, max_size=6, unique=True))
+@example(paths=[b"\r\n"])
 def test_quoting_and_order_match_git(tmp_path_factory: pytest.TempPathFactory, paths: list[bytes]) -> None:
     # A path may not also be a directory of another (git and indexer both refuse that), so keep only leaves.
     leaves = [p for p in paths if not any(q.startswith(p + b"/") for q in paths)]
-    spec: Spec = [(p, "100644", p) for p in leaves]
+    # The oracle emits only blob lines. Keep arbitrary paths (including CRLF) and unique, binary contents.
+    spec: Spec = [(p, "100644", b"\0" + p) for p in leaves]
     tmp = tmp_path_factory.mktemp("q")
     assert indexer.format_lines(indexer.index(tar_of(tmp / "a.tar", spec))) == git_listing(tmp, spec)
 

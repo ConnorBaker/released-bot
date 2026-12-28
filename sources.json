@@ -418,6 +418,344 @@
     "floor": "0"
   },
   {
+    "id": "policy/cutlass-dsl",
+    "kind": "policy",
+    "unshipped": [
+      {
+        "reason": "The DSL package need not include the separate C++ generator and operator projects.",
+        "globs": [
+          "python/cutlass_cppgen/**",
+          "operators/**"
+        ]
+      },
+      {
+        "reason": "Allow omission of editable-install helpers, the path hook and build configuration from the installed DSL.",
+        "globs": [
+          "python/CuTeDSL/prep_editable_install.py",
+          "python/CuTeDSL/setup.sh",
+          "python/CuTeDSL/requirements*.txt",
+          "python/CuTeDSL/pyproject.toml",
+          "python/CuTeDSL/cutlass/_pth_hook.py"
+        ]
+      },
+      {
+        "reason": "README files document the DSL source tree and need not ship with the package.",
+        "globs": [
+          "python/CuTeDSL/**/README.md"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "policy/cuvs",
+    "kind": "policy",
+    "generated": [
+      {
+        "reason": "Treat the packaged Git revision and version files as RAPIDS build stamps, not copies of tagged files.",
+        "globs": [
+          "cuvs/GIT_COMMIT",
+          "cuvs/VERSION"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "policy/dali",
+    "kind": "policy",
+    "generated": [
+      {
+        "reason": "Treat the bundled AWS S3 shared library as a binary dependency, despite its nonstandard .so.0unstable suffix.",
+        "globs": [
+          "nvidia/dali/.libs/libaws-c-s3-*.so.0unstable"
+        ]
+      },
+      {
+        "reason": "Treat the DALI package initializer as the configured output of the __init__.py.in template.",
+        "globs": [
+          "nvidia/dali/__init__.py"
+        ]
+      },
+      {
+        "reason": "Treat in-package notices as assembled for the DALI bundle, not necessarily verbatim copies from the tag.",
+        "globs": [
+          "nvidia/dali/Acknowledgements.txt",
+          "nvidia/dali/COPYRIGHT",
+          "nvidia/dali/LICENSE"
+        ]
+      },
+      {
+        "reason": "Treat operator API type stubs as generated from the built DALI operator set.",
+        "globs": [
+          "nvidia/dali/fn/**/__init__.pyi",
+          "nvidia/dali/ops/**/__init__.pyi",
+          "nvidia/dali/experimental/dynamic/**/__init__.pyi"
+        ]
+      },
+      {
+        "reason": "Treat the cuFile shim and half-precision header as build-selected overlays in the installed include tree.",
+        "globs": [
+          "nvidia/dali/include/dali/core/dynlink_cufile.inl",
+          "nvidia/dali/include/dali/util/half.hpp"
+        ]
+      }
+    ],
+    "unshipped": [
+      {
+        "reason": "The binary wheel need not ship native sources, CMake build files or protocol definitions used to build DALI.",
+        "globs": [
+          "dali/**/*.cc",
+          "dali/**/*.cu",
+          "dali/**/*.cpp",
+          "dali/**/CMakeLists.txt",
+          "dali/**/*.proto"
+        ]
+      },
+      {
+        "reason": "Native test headers are optional in the installed header bundle.",
+        "globs": [
+          "dali/**/*test*.h"
+        ]
+      },
+      {
+        "reason": "Treat the selected kernel implementations and utility headers as internal, not required in the installed headers.",
+        "globs": [
+          "dali/kernels/imgproc/convolution/cutlass/**",
+          "dali/kernels/imgproc/warp/**",
+          "dali/kernels/mask/**",
+          "dali/util/fits.h",
+          "dali/util/pybind.h"
+        ]
+      },
+      {
+        "reason": "The manifest, templates and bundling script are wheel build inputs rather than installed Python files.",
+        "globs": [
+          "dali/python/MANIFEST.in",
+          "dali/python/__init__.py.in",
+          "dali/python/setup.py.in",
+          "dali/python/bundle-wheel.sh"
+        ]
+      },
+      {
+        "reason": "Allow the nvidia namespace package to omit a top-level initializer.",
+        "globs": [
+          "dali/python/nvidia/__init__.py"
+        ]
+      },
+      {
+        "reason": "Treat the separate AutoGraph version marker as vendoring metadata, not required runtime data.",
+        "globs": [
+          "dali/python/nvidia/dali/_autograph/VERSION"
+        ]
+      }
+    ],
+    "varies": [
+      {
+        "reason": "Operator sets can differ by build, so allow differences in the generated package type stubs.",
+        "globs": [
+          "nvidia/dali/**/__init__.pyi"
+        ]
+      }
+    ],
+    "transforms": [
+      {
+        "kind": "version-header",
+        "template": "dali/core/version.h.in",
+        "output": "nvidia/dali/include/dali/core/version.h",
+        "variable": "DALI_VERSION",
+        "reason": "CMakeLists.txt configures the installed version header from this template and VERSION."
+      }
+    ]
+  },
+  {
+    "id": "policy/nvimgcodec",
+    "kind": "policy",
+    "generated": [
+      {
+        "reason": "Allow the nvImageCodec build to tailor the package initializer to the bundled native bindings.",
+        "globs": [
+          "nvidia/nvimgcodec/__init__.py"
+        ]
+      },
+      {
+        "reason": "Treat the installed version header as the configured output of nvimgcodec_version.h.in.",
+        "globs": [
+          "nvidia/nvimgcodec/include/nvimgcodec_version.h"
+        ]
+      }
+    ],
+    "unshipped": [
+      {
+        "reason": "The wheel can ship the configured version header instead of its input template.",
+        "globs": [
+          "include/nvimgcodec_version.h.in"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "policy/nvshmem4py",
+    "kind": "policy",
+    "generated": [
+      {
+        "reason": "Treat these C++ files as Cython translations of the extension sources.",
+        "globs": [
+          "nvshmem/bindings/_internal/nvshmem.cpp",
+          "nvshmem/bindings/ask_smem.cpp",
+          "nvshmem/bindings/cynvshmem.cpp"
+        ]
+      },
+      {
+        "reason": "Treat the CuTe and Numba device binding modules as Python wrappers generated for those backends.",
+        "globs": [
+          "nvshmem/bindings/device/cute/_cuteast.py",
+          "nvshmem/bindings/device/numba/_numbast.py",
+          "nvshmem/bindings/device/numba_cuda_mlir/_numbast.py"
+        ]
+      },
+      {
+        "reason": "Treat these C++ files as Cython translations of the extension sources.",
+        "globs": [
+          "nvshmem/bindings/nvshmem.cpp"
+        ]
+      },
+      {
+        "reason": "Treat the Python tile operation families as generated device API wrappers.",
+        "globs": [
+          "nvshmem/core/device/tile/amo.py",
+          "nvshmem/core/device/tile/collective.py",
+          "nvshmem/core/device/tile/direct.py",
+          "nvshmem/core/device/tile/generated.py",
+          "nvshmem/core/device/tile/mem.py",
+          "nvshmem/core/device/tile/rma.py"
+        ]
+      },
+      {
+        "reason": "Treat the Python version module as a release stamp written during packaging.",
+        "globs": [
+          "nvshmem/version.py"
+        ]
+      }
+    ],
+    "varies": [
+      {
+        "reason": "Cython can embed build-specific paths in the C++ it emits.",
+        "globs": [
+          "nvshmem/bindings/_internal/nvshmem.cpp",
+          "nvshmem/bindings/ask_smem.cpp",
+          "nvshmem/bindings/cynvshmem.cpp"
+        ]
+      },
+      {
+        "reason": "Allow generated CuTe and Numba device bindings to reflect the target build environment.",
+        "globs": [
+          "nvshmem/bindings/device/cute/_cuteast.py",
+          "nvshmem/bindings/device/numba/_numbast.py",
+          "nvshmem/bindings/device/numba_cuda_mlir/_numbast.py"
+        ]
+      },
+      {
+        "reason": "Cython can embed build-specific paths in the C++ it emits.",
+        "globs": [
+          "nvshmem/bindings/nvshmem.cpp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "policy/pylibraft",
+    "kind": "policy",
+    "generated": [
+      {
+        "reason": "Treat the packaged Git revision and version files as RAPIDS build stamps, not copies of tagged files.",
+        "globs": [
+          "pylibraft/GIT_COMMIT",
+          "pylibraft/VERSION"
+        ]
+      }
+    ],
+    "unshipped": [
+      {
+        "reason": "The runtime wheel need not include the pylibraft test suite.",
+        "globs": [
+          "python/pylibraft/pylibraft/tests/**"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "policy/rmm",
+    "kind": "policy",
+    "generated": [
+      {
+        "reason": "Treat the packaged Git revision and version files as RAPIDS build stamps, not copies of tagged files.",
+        "globs": [
+          "rmm/GIT_COMMIT",
+          "rmm/VERSION"
+        ]
+      }
+    ],
+    "unshipped": [
+      {
+        "reason": "The runtime wheel need not include the RMM or pylibrmm test suites.",
+        "globs": [
+          "python/rmm/rmm/pylibrmm/tests/**",
+          "python/rmm/rmm/tests/**"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "policy/transformer-engine-libs",
+    "kind": "policy",
+    "generated": [
+      {
+        "reason": "Treat the bundled NCCL EP configuration header as a product of configuring the native library.",
+        "globs": [
+          "transformer_engine/wheel_lib/nccl_ep/include/nccl_ep/config.h"
+        ]
+      }
+    ],
+    "unshipped": [
+      {
+        "reason": "The library wheel need not include CMake instructions or the linker version script.",
+        "globs": [
+          "transformer_engine/common/CMakeLists.txt",
+          "transformer_engine/common/libtransformer_engine.version"
+        ]
+      },
+      {
+        "reason": "The compiled Transformer Engine library can ship without its C++ and CUDA sources or private headers.",
+        "globs": [
+          "transformer_engine/common/*.cu",
+          "transformer_engine/common/*.cuh",
+          "transformer_engine/common/*.cpp",
+          "transformer_engine/common/*.h",
+          "transformer_engine/common/[!i]*/**/*.cu",
+          "transformer_engine/common/[!i]*/**/*.cuh",
+          "transformer_engine/common/[!i]*/**/*.cpp",
+          "transformer_engine/common/[!i]*/**/*.cc",
+          "transformer_engine/common/[!i]*/**/*.h",
+          "transformer_engine/common/[!i]*/**/*.hpp",
+          "transformer_engine/common/[!i]*/**/*.h.in"
+        ]
+      },
+      {
+        "reason": "CMake instructions for the NVSHMEM API are build inputs rather than installed headers.",
+        "globs": [
+          "transformer_engine/common/nvshmem_api/CMakeLists.txt"
+        ]
+      },
+      {
+        "reason": "Allow the built library to omit the NCCL EP dependency's device kernels, adapter and JIT source tree.",
+        "globs": [
+          "3rdparty/nccl-extensions/nccl_ep/device/*.cu",
+          "3rdparty/nccl-extensions/nccl_ep/device/ht_ep_adapter.cuh",
+          "3rdparty/nccl-extensions/nccl_ep/device/jit/**"
+        ]
+      }
+    ]
+  },
+  {
     "id": "pypi/cuda-bindings",
     "kind": "pypi",
     "project": "cuda-bindings",
@@ -427,92 +765,132 @@
     ],
     "floor": "12.9.5",
     "generated": [
-      "cuda/bindings/_version.py",
-      "cuda/bindings/_bindings/cydriver.pxd",
-      "cuda/bindings/_bindings/cydriver.pyx",
-      "cuda/bindings/_bindings/cynvrtc.pxd",
-      "cuda/bindings/_bindings/cynvrtc.pyx",
-      "cuda/bindings/_bindings/cyruntime.pxd",
-      "cuda/bindings/_bindings/cyruntime.pyx",
-      "cuda/bindings/_bindings/cyruntime_ptds.pxd",
-      "cuda/bindings/_bindings/cyruntime_ptds.pyx",
-      "cuda/bindings/_internal/_nvml.pyx",
-      "cuda/bindings/_internal/cufile.pyx",
-      "cuda/bindings/_internal/driver.pyx",
-      "cuda/bindings/_internal/nvfatbin.pyx",
-      "cuda/bindings/_internal/nvjitlink.pyx",
-      "cuda/bindings/_internal/nvml.pyx",
-      "cuda/bindings/_internal/nvrtc.pyx",
-      "cuda/bindings/_internal/nvvm.pyx",
-      "cuda/bindings/_lib/cyruntime/cyruntime.pxd",
-      "cuda/bindings/_lib/cyruntime/cyruntime.pyx",
-      "cuda/bindings/_lib/cyruntime/utils.pxd",
-      "cuda/bindings/_lib/cyruntime/utils.pyx",
-      "cuda/bindings/_lib/utils.pxd",
-      "cuda/bindings/_lib/utils.pxi",
-      "cuda/bindings/_lib/utils.pyx",
-      "cuda/bindings/cydriver.pxd",
-      "cuda/bindings/cydriver.pyx",
-      "cuda/bindings/cynvrtc.pxd",
-      "cuda/bindings/cynvrtc.pyx",
-      "cuda/bindings/cyruntime.pxd",
-      "cuda/bindings/cyruntime.pyx",
-      "cuda/bindings/cyruntime_functions.pxi",
-      "cuda/bindings/cyruntime_types.pxi",
-      "cuda/bindings/driver.pxd",
-      "cuda/bindings/driver.pyx",
-      "cuda/bindings/nvrtc.pxd",
-      "cuda/bindings/nvrtc.pyx",
-      "cuda/bindings/runtime.pxd",
-      "cuda/bindings/runtime.pyx",
-      "cuda/bindings/utils/_get_handle.pyx",
-      "cuda/bindings/_bindings/cydriver.cpp",
-      "cuda/bindings/_bindings/cynvrtc.cpp",
-      "cuda/bindings/_bindings/cyruntime.cpp",
-      "cuda/bindings/_bindings/cyruntime_ptds.cpp",
-      "cuda/bindings/_internal/_nvml.cpp",
-      "cuda/bindings/_internal/cufile.cpp",
-      "cuda/bindings/_internal/nvjitlink.cpp",
-      "cuda/bindings/_internal/nvvm.cpp",
-      "cuda/bindings/_internal/utils.cpp",
-      "cuda/bindings/_lib/cyruntime/cyruntime.cpp",
-      "cuda/bindings/_lib/cyruntime/utils.cpp",
-      "cuda/bindings/_lib/utils.cpp",
-      "cuda/bindings/_nvml.cpp",
-      "cuda/bindings/cufile.cpp",
-      "cuda/bindings/cy_nvml.cpp",
-      "cuda/bindings/cycufile.cpp",
-      "cuda/bindings/cydriver.cpp",
-      "cuda/bindings/cynvjitlink.cpp",
-      "cuda/bindings/cynvrtc.cpp",
-      "cuda/bindings/cynvvm.cpp",
-      "cuda/bindings/cyruntime.cpp",
-      "cuda/bindings/driver.cpp",
-      "cuda/bindings/nvjitlink.cpp",
-      "cuda/bindings/nvrtc.cpp",
-      "cuda/bindings/nvvm.cpp",
-      "cuda/bindings/runtime.cpp",
-      "cuda/bindings/utils/_get_handle.cpp",
-      "cuda/ccuda.cpp",
-      "cuda/ccudart.cpp",
-      "cuda/cnvrtc.cpp",
-      "cuda/cuda.cpp",
-      "cuda/cudart.cpp",
-      "cuda/nvrtc.cpp",
-      "cuda_bindings.libs/.load-order-cuda_bindings-*"
+      {
+        "reason": "Treat the Python version module as a release stamp written during packaging.",
+        "globs": [
+          "cuda/bindings/_version.py"
+        ]
+      },
+      {
+        "reason": "Treat the Cython binding implementations, declarations and includes as outputs of CUDA API template expansion.",
+        "globs": [
+          "cuda/bindings/_bindings/cydriver.pxd",
+          "cuda/bindings/_bindings/cydriver.pyx",
+          "cuda/bindings/_bindings/cynvrtc.pxd",
+          "cuda/bindings/_bindings/cynvrtc.pyx",
+          "cuda/bindings/_bindings/cyruntime.pxd",
+          "cuda/bindings/_bindings/cyruntime.pyx",
+          "cuda/bindings/_bindings/cyruntime_ptds.pxd",
+          "cuda/bindings/_bindings/cyruntime_ptds.pyx",
+          "cuda/bindings/_internal/_nvml.pyx",
+          "cuda/bindings/_internal/cufile.pyx",
+          "cuda/bindings/_internal/driver.pyx",
+          "cuda/bindings/_internal/nvfatbin.pyx",
+          "cuda/bindings/_internal/nvjitlink.pyx",
+          "cuda/bindings/_internal/nvml.pyx",
+          "cuda/bindings/_internal/nvrtc.pyx",
+          "cuda/bindings/_internal/nvvm.pyx",
+          "cuda/bindings/_lib/cyruntime/cyruntime.pxd",
+          "cuda/bindings/_lib/cyruntime/cyruntime.pyx",
+          "cuda/bindings/_lib/cyruntime/utils.pxd",
+          "cuda/bindings/_lib/cyruntime/utils.pyx",
+          "cuda/bindings/_lib/utils.pxd",
+          "cuda/bindings/_lib/utils.pxi",
+          "cuda/bindings/_lib/utils.pyx",
+          "cuda/bindings/cydriver.pxd",
+          "cuda/bindings/cydriver.pyx",
+          "cuda/bindings/cynvrtc.pxd",
+          "cuda/bindings/cynvrtc.pyx",
+          "cuda/bindings/cyruntime.pxd",
+          "cuda/bindings/cyruntime.pyx",
+          "cuda/bindings/cyruntime_functions.pxi",
+          "cuda/bindings/cyruntime_types.pxi",
+          "cuda/bindings/driver.pxd",
+          "cuda/bindings/driver.pyx",
+          "cuda/bindings/nvrtc.pxd",
+          "cuda/bindings/nvrtc.pyx",
+          "cuda/bindings/runtime.pxd",
+          "cuda/bindings/runtime.pyx",
+          "cuda/bindings/utils/_get_handle.pyx"
+        ]
+      },
+      {
+        "reason": "Treat these C++ files as Cython translations of the extension sources.",
+        "globs": [
+          "cuda/bindings/_bindings/cydriver.cpp",
+          "cuda/bindings/_bindings/cynvrtc.cpp",
+          "cuda/bindings/_bindings/cyruntime.cpp",
+          "cuda/bindings/_bindings/cyruntime_ptds.cpp",
+          "cuda/bindings/_internal/_nvml.cpp",
+          "cuda/bindings/_internal/cufile.cpp",
+          "cuda/bindings/_internal/nvjitlink.cpp",
+          "cuda/bindings/_internal/nvvm.cpp",
+          "cuda/bindings/_internal/utils.cpp",
+          "cuda/bindings/_lib/cyruntime/cyruntime.cpp",
+          "cuda/bindings/_lib/cyruntime/utils.cpp",
+          "cuda/bindings/_lib/utils.cpp",
+          "cuda/bindings/_nvml.cpp",
+          "cuda/bindings/cufile.cpp",
+          "cuda/bindings/cy_nvml.cpp",
+          "cuda/bindings/cycufile.cpp",
+          "cuda/bindings/cydriver.cpp",
+          "cuda/bindings/cynvjitlink.cpp",
+          "cuda/bindings/cynvrtc.cpp",
+          "cuda/bindings/cynvvm.cpp",
+          "cuda/bindings/cyruntime.cpp",
+          "cuda/bindings/driver.cpp",
+          "cuda/bindings/nvjitlink.cpp",
+          "cuda/bindings/nvrtc.cpp",
+          "cuda/bindings/nvvm.cpp",
+          "cuda/bindings/runtime.cpp",
+          "cuda/bindings/utils/_get_handle.cpp",
+          "cuda/ccuda.cpp",
+          "cuda/ccudart.cpp",
+          "cuda/cnvrtc.cpp",
+          "cuda/cuda.cpp",
+          "cuda/cudart.cpp",
+          "cuda/nvrtc.cpp"
+        ]
+      },
+      {
+        "reason": "Treat the DLL load order as metadata produced when bundling Windows dependencies.",
+        "globs": [
+          "cuda_bindings.libs/.load-order-cuda_bindings-*"
+        ]
+      }
     ],
     "unshipped": [
-      "cuda_bindings/cuda/bindings/**/*.pyx.in",
-      "cuda_bindings/cuda/bindings/**/*.pxd.in",
-      "cuda_bindings/cuda/bindings/**/*.pxi.in",
-      "cuda_bindings*/cuda/**/*.pyx",
-      "cuda_bindings/cuda/bindings/_bindings/loader.cpp"
+      {
+        "reason": "The wheel can ship expanded Cython bindings instead of their input templates.",
+        "globs": [
+          "cuda_bindings/cuda/bindings/**/*.pyx.in",
+          "cuda_bindings/cuda/bindings/**/*.pxd.in",
+          "cuda_bindings/cuda/bindings/**/*.pxi.in"
+        ]
+      },
+      {
+        "reason": "Compiled bindings need not include the Cython sources or the C++ loader source.",
+        "globs": [
+          "cuda_bindings*/cuda/**/*.pyx",
+          "cuda_bindings/cuda/bindings/_bindings/loader.cpp"
+        ]
+      }
     ],
     "varies": [
-      "**/*.cpp",
-      "cuda/bindings/*.pyx",
-      "cuda/bindings/_bindings/*.pyx",
-      "cuda/bindings/_internal/*.pyx"
+      {
+        "reason": "Cython can embed build-specific paths in the C++ it emits.",
+        "globs": [
+          "**/*.cpp"
+        ]
+      },
+      {
+        "reason": "CUDA binding generation targets the platform of each wheel, so the Cython wrappers can differ.",
+        "globs": [
+          "cuda/bindings/*.pyx",
+          "cuda/bindings/_bindings/*.pyx",
+          "cuda/bindings/_internal/*.pyx"
+        ]
+      }
     ]
   },
   {
@@ -525,12 +903,32 @@
     ],
     "floor": "0.4.0",
     "generated": [
-      "cuda/cccl/headers/lib/cmake/*/*-header-search.cmake",
-      "cuda/compute/_build_info.py"
+      {
+        "reason": "Treat the CMake header search paths as configured for the installed header layout.",
+        "globs": [
+          "cuda/cccl/headers/lib/cmake/*/*-header-search.cmake"
+        ]
+      },
+      {
+        "reason": "Treat the compute build information module as metadata from the package build.",
+        "globs": [
+          "cuda/compute/_build_info.py"
+        ]
+      }
     ],
     "unshipped": [
-      "lib/cmake/*/*-header-search.cmake*",
-      "cub/cub/detail/ptx-json/README.md"
+      {
+        "reason": "Installing the configured CMake search files need not include the source-tree versions or templates.",
+        "globs": [
+          "lib/cmake/*/*-header-search.cmake*"
+        ]
+      },
+      {
+        "reason": "The CUB header bundle need not include the PTX JSON documentation.",
+        "globs": [
+          "cub/cub/detail/ptx-json/README.md"
+        ]
+      }
     ]
   },
   {
@@ -543,23 +941,63 @@
     ],
     "floor": "0.5.0",
     "generated": [
-      "cuda/core/_version.py",
-      "cuda/core/cu*/_version.py",
-      "cuda/core/cu*/__init__.py",
-      "cuda/core/cu*/*.cpp",
-      "cuda/core/cu*/_memory/*.cpp",
-      "cuda/core/cu*/_utils/*.cpp"
+      {
+        "reason": "Treat the common and CUDA-specific version modules as build-time release stamps.",
+        "globs": [
+          "cuda/core/_version.py",
+          "cuda/core/cu*/_version.py"
+        ]
+      },
+      {
+        "reason": "Treat the initializer of each CUDA-specific package as part of assembling that variant.",
+        "globs": [
+          "cuda/core/cu*/__init__.py"
+        ]
+      },
+      {
+        "reason": "Treat these C++ files as Cython translations of the extension sources.",
+        "globs": [
+          "cuda/core/cu*/*.cpp",
+          "cuda/core/cu*/_memory/*.cpp",
+          "cuda/core/cu*/_utils/*.cpp"
+        ]
+      }
     ],
     "unshipped": [
-      "cuda_core/cuda/core/**/*.pyx",
-      "cuda_core/cuda/core/system/*.pxi",
-      "cuda_core/cuda/core/_cpp/**/*.cpp",
-      "cuda_core/cuda/core/_cpp/tensor_map_cccl.h",
-      "cuda_core/cuda/core/_cpp/**/*.md",
-      "cuda_core/cuda/core/_include/aoti_shim.def"
+      {
+        "reason": "The wheel can ship compiled extensions without the Cython sources and include files.",
+        "globs": [
+          "cuda_core/cuda/core/**/*.pyx",
+          "cuda_core/cuda/core/system/*.pxi"
+        ]
+      },
+      {
+        "reason": "The native extension build can consume the C++ sources and tensor map header without installing them.",
+        "globs": [
+          "cuda_core/cuda/core/_cpp/**/*.cpp",
+          "cuda_core/cuda/core/_cpp/tensor_map_cccl.h"
+        ]
+      },
+      {
+        "reason": "Developer notes beside the C++ sources are optional in the installed package.",
+        "globs": [
+          "cuda_core/cuda/core/_cpp/**/*.md"
+        ]
+      },
+      {
+        "reason": "The linker can consume the AOTI export definitions without shipping the definition file.",
+        "globs": [
+          "cuda_core/cuda/core/_include/aoti_shim.def"
+        ]
+      }
     ],
     "varies": [
-      "cuda/core/cu*/**/*.cpp"
+      {
+        "reason": "Cython can embed build-specific paths in the C++ it emits.",
+        "globs": [
+          "cuda/core/cu*/**/*.cpp"
+        ]
+      }
     ]
   },
   {
@@ -572,10 +1010,20 @@
     ],
     "floor": "1.3.3",
     "generated": [
-      "cuda/pathfinder/_version.py"
+      {
+        "reason": "Treat the Python version module as a release stamp written during packaging.",
+        "globs": [
+          "cuda/pathfinder/_version.py"
+        ]
+      }
     ],
     "unshipped": [
-      "cuda_pathfinder/cuda/pathfinder/README.md"
+      {
+        "reason": "The pathfinder package need not install its source-directory README.",
+        "globs": [
+          "cuda_pathfinder/cuda/pathfinder/README.md"
+        ]
+      }
     ]
   },
   {
@@ -619,10 +1067,7 @@
       "v{padded}"
     ],
     "floor": "26.12.0",
-    "generated": [
-      "cuvs/GIT_COMMIT",
-      "cuvs/VERSION"
-    ]
+    "policy": "policy/cuvs"
   },
   {
     "id": "pypi/cuvs-cu13",
@@ -633,10 +1078,7 @@
       "v{padded}"
     ],
     "floor": "26.12.0",
-    "generated": [
-      "cuvs/GIT_COMMIT",
-      "cuvs/VERSION"
-    ]
+    "policy": "policy/cuvs"
   },
   {
     "id": "pypi/earth2studio",
@@ -653,42 +1095,92 @@
     },
     "floor": "0.11.0",
     "unshipped": [
-      ".agents/**",
-      ".claude/**",
-      ".claude-plugin/**",
-      ".cursor/**",
-      ".cursor-plugin/**",
-      ".github/**",
-      ".licenses/**",
-      ".opencode/**",
-      "dev/**",
-      "docs/**",
-      "examples/**",
-      "recipes/**",
-      "serve/**",
-      "skills/**",
-      "test/**",
-      ".gitlab-ci.yml",
-      ".markdownlint.yaml",
-      ".pre-commit-config.yaml",
-      "AGENTS.md",
-      "CHANGELOG.md",
-      "CITATION.cff",
-      "CLAUDE.md",
-      "CONTRIBUTING.md",
-      "MIGRATION.md",
-      "Makefile",
-      "SECURITY.md",
-      "greptile.json",
-      "mkdocs.yml",
-      "requirements.txt",
-      "setup.py",
-      "sonar-project.properties",
-      "tox-full.ini",
-      "tox-min.ini",
-      "tox-smoke.ini",
-      "tox.ini",
-      "uv.lock"
+      {
+        "reason": "Editor, assistant and GitHub workflow files configure the checkout, not the Python package.",
+        "globs": [
+          ".agents/**",
+          ".claude/**",
+          ".claude-plugin/**",
+          ".cursor/**",
+          ".cursor-plugin/**",
+          ".github/**"
+        ]
+      },
+      {
+        "reason": "Allow the repository license metadata directory to be left out of the distribution.",
+        "globs": [
+          ".licenses/**"
+        ]
+      },
+      {
+        "reason": "Local assistant and development tooling need not accompany the library.",
+        "globs": [
+          ".opencode/**",
+          "dev/**"
+        ]
+      },
+      {
+        "reason": "Documentation, examples and recipes are optional material for users of the library.",
+        "globs": [
+          "docs/**",
+          "examples/**",
+          "recipes/**"
+        ]
+      },
+      {
+        "reason": "The library distribution need not include the separate serving and skills trees.",
+        "globs": [
+          "serve/**",
+          "skills/**"
+        ]
+      },
+      {
+        "reason": "Tests, CI and lint configuration are for checking the checkout, not running the library.",
+        "globs": [
+          "test/**",
+          ".gitlab-ci.yml",
+          ".markdownlint.yaml",
+          ".pre-commit-config.yaml"
+        ]
+      },
+      {
+        "reason": "Project history, citation, migration and contributor guidance need not be installed with the library.",
+        "globs": [
+          "AGENTS.md",
+          "CHANGELOG.md",
+          "CITATION.cff",
+          "CLAUDE.md",
+          "CONTRIBUTING.md",
+          "MIGRATION.md"
+        ]
+      },
+      {
+        "reason": "Repository automation, security policy, review and documentation configuration can stay in the checkout.",
+        "globs": [
+          "Makefile",
+          "SECURITY.md",
+          "greptile.json",
+          "mkdocs.yml"
+        ]
+      },
+      {
+        "reason": "The distribution carries package metadata rather than requiring the setup script and checkout dependency list.",
+        "globs": [
+          "requirements.txt",
+          "setup.py"
+        ]
+      },
+      {
+        "reason": "Static analysis, test matrices and the locked development environment need not ship with the library.",
+        "globs": [
+          "sonar-project.properties",
+          "tox-full.ini",
+          "tox-min.ini",
+          "tox-smoke.ini",
+          "tox.ini",
+          "uv.lock"
+        ]
+      }
     ]
   },
   {
@@ -705,14 +1197,34 @@
     },
     "floor": "26.1.0",
     "generated": [
-      "hpccm-*/setup.cfg"
+      {
+        "reason": "Allow setuptools to write setup.cfg with distribution metadata when assembling the sdist.",
+        "globs": [
+          "hpccm-*/setup.cfg"
+        ]
+      }
     ],
     "unshipped": [
-      ".github/**",
-      ".gitignore",
-      "hpccm.sh",
-      "pydocmd.yml",
-      "runtests.sh"
+      {
+        "reason": "Git and GitHub repository settings are not required by the Python distribution.",
+        "globs": [
+          ".github/**",
+          ".gitignore"
+        ]
+      },
+      {
+        "reason": "The Python package need not bundle the standalone shell wrapper.",
+        "globs": [
+          "hpccm.sh"
+        ]
+      },
+      {
+        "reason": "Documentation configuration and the test runner are checkout tools.",
+        "globs": [
+          "pydocmd.yml",
+          "runtests.sh"
+        ]
+      }
     ]
   },
   {
@@ -761,13 +1273,23 @@
     ],
     "floor": "0.1.1",
     "unshipped": [
-      "bindings/nccl4py/nccl/bindings/**/*.pyx",
-      "bindings/nccl4py/nccl/bindings/**/*.pxd",
-      "nccl4py/nccl/bindings/**/*.pyx",
-      "nccl4py/nccl/bindings/**/*.pxd",
-      "contrib/nccl_ep/device/*.cu",
-      "contrib/nccl_ep/device/hybridep_adapter.cuh",
-      "contrib/nccl_ep/device/jit/**"
+      {
+        "reason": "Under either repository layout, compiled bindings need not include their Cython sources and declarations.",
+        "globs": [
+          "bindings/nccl4py/nccl/bindings/**/*.pyx",
+          "bindings/nccl4py/nccl/bindings/**/*.pxd",
+          "nccl4py/nccl/bindings/**/*.pyx",
+          "nccl4py/nccl/bindings/**/*.pxd"
+        ]
+      },
+      {
+        "reason": "Treat the NCCL EP device kernels, adapter and JIT tree as native build inputs outside the Python payload.",
+        "globs": [
+          "contrib/nccl_ep/device/*.cu",
+          "contrib/nccl_ep/device/hybridep_adapter.cuh",
+          "contrib/nccl_ep/device/jit/**"
+        ]
+      }
     ]
   },
   {
@@ -785,67 +1307,199 @@
     },
     "floor": "0.3.0",
     "generated": [
-      "nemo_relay-0.[7-9].*/pyproject.toml",
-      "nemo_relay-0.[1-9][0-9].*/pyproject.toml",
-      "nemo_relay-[1-9]*/pyproject.toml",
-      "nemo_relay-*/Cargo.toml",
-      "nemo_relay-*/Cargo.lock",
-      "nemo_relay-*/crates/plugin/Cargo.toml",
-      "nemo_relay-*/crates/types/Cargo.toml",
-      "nemo_relay-*/crates/worker-proto/Cargo.toml"
+      {
+        "reason": "From 0.7, allow the sdist build to rewrite the Python project manifest; earlier releases still compare it.",
+        "globs": [
+          "nemo_relay-0.[7-9].*/pyproject.toml",
+          "nemo_relay-0.[1-9][0-9].*/pyproject.toml",
+          "nemo_relay-[1-9]*/pyproject.toml"
+        ]
+      },
+      {
+        "reason": "Allow the sdist to carry a repackaged Rust workspace manifest and dependency lock for the included crates.",
+        "globs": [
+          "nemo_relay-*/Cargo.toml",
+          "nemo_relay-*/Cargo.lock"
+        ]
+      },
+      {
+        "reason": "Pre-1.0 distributions carry adapted crate manifests. For 1.x require the exact README insertion instead.",
+        "globs": [
+          "nemo_relay-0.*/crates/plugin/Cargo.toml",
+          "nemo_relay-0.*/crates/types/Cargo.toml",
+          "nemo_relay-0.*/crates/worker-proto/Cargo.toml"
+        ]
+      }
     ],
     "unshipped": [
-      ".github/**",
-      ".gitlab-ci.yml",
-      ".audit-ci.jsonc",
-      ".coderabbit.yaml",
-      ".config/**",
-      ".git-blame-ignore-revs",
-      ".gitattributes",
-      ".gitignore",
-      ".pre-commit-config.yaml",
-      ".prettierrc.json",
-      "codecov.yml",
-      "sonar-project.properties",
-      "deny.toml",
-      "about.toml",
-      "clippy.toml",
-      "buf.yaml",
-      "rust-toolchain.toml",
-      "justfile",
-      "package.json",
-      "package-lock.json",
-      "uv.lock",
-      ".agents/**",
-      ".claude/**",
-      ".claude-plugin/**",
-      "AGENTS.md",
-      "CLAUDE.md",
-      "skills/**",
-      "docs/**",
-      "fern/**",
-      "README.md",
-      "CONTRIBUTING.md",
-      "RELEASING.md",
-      "SECURITY.md",
-      "ATTRIBUTIONS-*.md",
-      "install.sh",
-      "install.ps1",
-      "uninstall.sh",
-      "uninstall.ps1",
-      "go/**",
-      "crates/node/**",
-      "crates/ffi/**",
-      "crates/cli/**",
-      "crates/worker/**",
-      "crates/switchyard/**",
-      "crates/core/tests/fixtures/**",
-      "python/cli-bin/**",
-      "python/plugin/**",
-      "python/tests/**",
-      "integrations/**",
-      "examples/**",
-      "scripts/**"
+      {
+        "reason": "Repository settings, CI, formatting, review and code-quality checks are outside the Python distribution.",
+        "globs": [
+          ".github/**",
+          ".gitlab-ci.yml",
+          ".audit-ci.jsonc",
+          ".coderabbit.yaml",
+          ".config/**",
+          ".git-blame-ignore-revs",
+          ".gitattributes",
+          ".gitignore",
+          ".pre-commit-config.yaml",
+          ".prettierrc.json",
+          "codecov.yml",
+          "sonar-project.properties"
+        ]
+      },
+      {
+        "reason": "The distribution need not include checkout tooling for Rust policy checks, code generation and build tasks.",
+        "globs": [
+          "deny.toml",
+          "about.toml",
+          "clippy.toml",
+          "buf.yaml",
+          "rust-toolchain.toml",
+          "justfile"
+        ]
+      },
+      {
+        "reason": "The Python package need not carry Node dependencies or the checkout environment lock.",
+        "globs": [
+          "package.json",
+          "package-lock.json",
+          "uv.lock"
+        ]
+      },
+      {
+        "reason": "Coding assistant configuration and instructions are for working in the checkout.",
+        "globs": [
+          ".agents/**",
+          ".claude/**",
+          ".claude-plugin/**",
+          "AGENTS.md",
+          "CLAUDE.md",
+          "skills/**"
+        ]
+      },
+      {
+        "reason": "The documentation site, project guides and attribution reports need not accompany the Python package.",
+        "globs": [
+          "docs/**",
+          "fern/**",
+          "README.md",
+          "CONTRIBUTING.md",
+          "RELEASING.md",
+          "SECURITY.md",
+          "ATTRIBUTIONS-*.md"
+        ]
+      },
+      {
+        "reason": "PyPI installation need not include the standalone shell and PowerShell installers or uninstallers.",
+        "globs": [
+          "install.sh",
+          "install.ps1",
+          "uninstall.sh",
+          "uninstall.ps1"
+        ]
+      },
+      {
+        "reason": "Allow a Python distribution to include only part of the workspace, omitting Go and these sibling Rust crates.",
+        "globs": [
+          "go/**",
+          "crates/node/**",
+          "crates/ffi/**",
+          "crates/cli/**",
+          "crates/worker/**",
+          "crates/switchyard/**"
+        ]
+      },
+      {
+        "reason": "Core test fixtures are only required to exercise the Rust code.",
+        "globs": [
+          "crates/core/tests/fixtures/**"
+        ]
+      },
+      {
+        "reason": "Allow the Python CLI binary and plugin subprojects to be packaged separately.",
+        "globs": [
+          "python/cli-bin/**",
+          "python/plugin/**"
+        ]
+      },
+      {
+        "reason": "Tests, external integrations, examples and development scripts are optional for the core Python package.",
+        "globs": [
+          "python/tests/**",
+          "integrations/**",
+          "examples/**",
+          "scripts/**"
+        ]
+      },
+      {
+        "reason": "Contributor policy and the typing assertion test are outside the Python module packaged by Maturin.",
+        "globs": [
+          "AI_POLICY.md",
+          "python/typing_tests/llm_request_content.py"
+        ]
+      },
+      {
+        "reason": "The Python binding is rooted at crates/python; the standalone Rust SDK is not in its path dependency graph.",
+        "globs": [
+          "crates/sdk/**"
+        ]
+      },
+      {
+        "reason": "These crates explicitly exclude their checkout-only documentation tests in Cargo.toml.",
+        "globs": [
+          "crates/adaptive/tests/documentation_examples.rs",
+          "crates/model-pricing/tests/documentation_examples.rs",
+          "crates/types/tests/documentation_examples.rs"
+        ]
+      },
+      {
+        "reason": "The plugin ABI manifest excludes the binary compatibility test and its fixtures, not the other tests.",
+        "globs": [
+          "crates/plugin-abi/tests/binary_compatibility.rs",
+          "crates/plugin-abi/tests/fixtures/**"
+        ]
+      },
+      {
+        "reason": "Cargo omits these nested plugin fixture packages from the host crate.",
+        "globs": [
+          "crates/plugin-host/tests/fixtures/native_plugin/**",
+          "crates/plugin-host/tests/fixtures/worker_plugin/**"
+        ]
+      }
+    ],
+    "transforms": [
+      {
+        "kind": "cargo-readme",
+        "manifest": "crates/model-pricing/Cargo.toml",
+        "reason": "The source distribution makes the implicit sibling README.md explicit in the crate manifest."
+      },
+      {
+        "kind": "cargo-readme",
+        "manifest": "crates/observability/Cargo.toml",
+        "reason": "The source distribution makes the implicit sibling README.md explicit in the crate manifest."
+      },
+      {
+        "kind": "cargo-readme",
+        "manifest": "crates/resource-metrics/Cargo.toml",
+        "reason": "The source distribution makes the implicit sibling README.md explicit in the crate manifest."
+      },
+      {
+        "kind": "cargo-readme",
+        "manifest": "crates/plugin/Cargo.toml",
+        "reason": "The source distribution makes the implicit sibling README.md explicit in the crate manifest."
+      },
+      {
+        "kind": "cargo-readme",
+        "manifest": "crates/types/Cargo.toml",
+        "reason": "The source distribution makes the implicit sibling README.md explicit in the crate manifest."
+      },
+      {
+        "kind": "cargo-readme",
+        "manifest": "crates/worker-proto/Cargo.toml",
+        "reason": "The source distribution makes the implicit sibling README.md explicit in the crate manifest."
+      }
     ]
   },
   {
@@ -862,29 +1516,69 @@
     },
     "floor": "0.19.2",
     "generated": [
-      "numba_cuda-*/setup.cfg"
+      {
+        "reason": "Allow setuptools to write setup.cfg with distribution metadata when assembling the sdist.",
+        "globs": [
+          "numba_cuda-*/setup.cfg"
+        ]
+      }
     ],
     "unshipped": [
-      ".github/**",
-      "ci/**",
-      "conda/**",
-      "docs/**",
-      "testing/**",
-      "conftest.py",
-      "numba_cuda/numba/cuda/tests/test_binary_generation/build.bat",
-      ".gitignore",
-      ".gitattributes",
-      ".git-blame-ignore-revs",
-      ".pre-commit-config.yaml",
-      ".spdx-ignore",
-      "toolshed/**",
-      "greptile.json",
-      "pixi.toml",
-      "pixi.lock",
-      "CLA.md",
-      "CONTRIBUTING.md",
-      "scripts/bench-against.py",
-      "configs/*.yml"
+      {
+        "reason": "The PyPI package need not include CI workflows or recipes for Conda distribution.",
+        "globs": [
+          ".github/**",
+          "ci/**",
+          "conda/**"
+        ]
+      },
+      {
+        "reason": "A documentation source tree is not required in the library distribution.",
+        "globs": [
+          "docs/**"
+        ]
+      },
+      {
+        "reason": "Test helpers, pytest configuration and the Windows test binary build script can stay in the checkout.",
+        "globs": [
+          "testing/**",
+          "conftest.py",
+          "numba_cuda/numba/cuda/tests/test_binary_generation/build.bat"
+        ]
+      },
+      {
+        "reason": "Git settings, commit hooks and license scan configuration are repository tooling.",
+        "globs": [
+          ".gitignore",
+          ".gitattributes",
+          ".git-blame-ignore-revs",
+          ".pre-commit-config.yaml",
+          ".spdx-ignore"
+        ]
+      },
+      {
+        "reason": "Developer tools, review configuration and the Pixi environment need not accompany the library.",
+        "globs": [
+          "toolshed/**",
+          "greptile.json",
+          "pixi.toml",
+          "pixi.lock"
+        ]
+      },
+      {
+        "reason": "Contributor agreements and instructions are checkout documentation.",
+        "globs": [
+          "CLA.md",
+          "CONTRIBUTING.md"
+        ]
+      },
+      {
+        "reason": "Treat the benchmark runner and YAML configurations as development tools rather than library data.",
+        "globs": [
+          "scripts/bench-against.py",
+          "configs/*.yml"
+        ]
+      }
     ]
   },
   {
@@ -915,10 +1609,20 @@
     },
     "floor": "1.28.0",
     "unshipped": [
-      "python/cudnn/**/*.md",
-      "python/cudnn/_cake/VENDORED_*.json",
-      "python/cudnn/_cake/_vendor/**/.gitignore",
-      "python/cudnn/_cake/_vendor/**/.clang-format"
+      {
+        "reason": "The cuDNN Python package need not install Markdown documentation.",
+        "globs": [
+          "python/cudnn/**/*.md"
+        ]
+      },
+      {
+        "reason": "Allow omission of vendoring records and the Git and formatting settings of bundled source trees.",
+        "globs": [
+          "python/cudnn/_cake/VENDORED_*.json",
+          "python/cudnn/_cake/_vendor/**/.gitignore",
+          "python/cudnn/_cake/_vendor/**/.clang-format"
+        ]
+      }
     ]
   },
   {
@@ -936,9 +1640,14 @@
     },
     "floor": "4.2.0.0",
     "unshipped": [
-      "include/**/*.py",
-      "examples/**/*.py",
-      "tools/**/*.py"
+      {
+        "reason": "Treat Python scripts in the bundled CUTLASS header, example and tool trees as optional source utilities.",
+        "globs": [
+          "include/**/*.py",
+          "examples/**/*.py",
+          "tools/**/*.py"
+        ]
+      }
     ]
   },
   {
@@ -951,16 +1660,7 @@
       "v{short}"
     ],
     "floor": "4.3.1",
-    "unshipped": [
-      "python/cutlass_cppgen/**",
-      "operators/**",
-      "python/CuTeDSL/prep_editable_install.py",
-      "python/CuTeDSL/setup.sh",
-      "python/CuTeDSL/requirements*.txt",
-      "python/CuTeDSL/pyproject.toml",
-      "python/CuTeDSL/cutlass/_pth_hook.py",
-      "python/CuTeDSL/**/README.md"
-    ]
+    "policy": "policy/cutlass-dsl"
   },
   {
     "id": "pypi/nvidia-cutlass-dsl-libs-base",
@@ -972,16 +1672,7 @@
       "v{short}"
     ],
     "floor": "4.4.0",
-    "unshipped": [
-      "python/cutlass_cppgen/**",
-      "operators/**",
-      "python/CuTeDSL/prep_editable_install.py",
-      "python/CuTeDSL/setup.sh",
-      "python/CuTeDSL/requirements*.txt",
-      "python/CuTeDSL/pyproject.toml",
-      "python/CuTeDSL/cutlass/_pth_hook.py",
-      "python/CuTeDSL/**/README.md"
-    ]
+    "policy": "policy/cutlass-dsl"
   },
   {
     "id": "pypi/nvidia-cutlass-operators",
@@ -995,8 +1686,13 @@
     },
     "floor": "0.1.0",
     "unshipped": [
-      "operators/cutlass/kernels/README.md",
-      "operators/cutlass/profiler/README.md"
+      {
+        "reason": "The operator package need not install the kernel and profiler READMEs.",
+        "globs": [
+          "operators/cutlass/kernels/README.md",
+          "operators/cutlass/profiler/README.md"
+        ]
+      }
     ]
   },
   {
@@ -1013,40 +1709,14 @@
     },
     "floor": "1.53.0",
     "generated": [
-      "nvidia/dali/.libs/libaws-c-s3-*.so.0unstable",
-      "nvidia/dali/__init__.py",
-      "nvidia/dali/Acknowledgements.txt",
-      "nvidia/dali/COPYRIGHT",
-      "nvidia/dali/LICENSE",
-      "nvidia/dali/fn/**/__init__.pyi",
-      "nvidia/dali/ops/**/__init__.pyi",
-      "nvidia/dali/experimental/dynamic/**/__init__.pyi",
-      "nvidia/dali/include/dali/core/dynlink_cufile.inl",
-      "nvidia/dali/include/dali/util/half.hpp",
-      "nvidia_dali_cuda120-*.data/scripts/tfrecord2idx"
+      {
+        "reason": "Allow script installation to rewrite the tfrecord2idx shebang; the rule covers the entire script.",
+        "globs": [
+          "nvidia_dali_cuda120-*.data/scripts/tfrecord2idx"
+        ]
+      }
     ],
-    "unshipped": [
-      "dali/**/*.cc",
-      "dali/**/*.cu",
-      "dali/**/*.cpp",
-      "dali/**/CMakeLists.txt",
-      "dali/**/*.proto",
-      "dali/**/*test*.h",
-      "dali/kernels/imgproc/convolution/cutlass/**",
-      "dali/kernels/imgproc/warp/**",
-      "dali/kernels/mask/**",
-      "dali/util/fits.h",
-      "dali/util/pybind.h",
-      "dali/python/MANIFEST.in",
-      "dali/python/__init__.py.in",
-      "dali/python/setup.py.in",
-      "dali/python/bundle-wheel.sh",
-      "dali/python/nvidia/__init__.py",
-      "dali/python/nvidia/dali/_autograph/VERSION"
-    ],
-    "varies": [
-      "nvidia/dali/**/__init__.pyi"
-    ]
+    "policy": "policy/dali"
   },
   {
     "id": "pypi/nvidia-dali-cuda130",
@@ -1062,40 +1732,14 @@
     },
     "floor": "2.4.0",
     "generated": [
-      "nvidia/dali/.libs/libaws-c-s3-*.so.0unstable",
-      "nvidia/dali/__init__.py",
-      "nvidia/dali/Acknowledgements.txt",
-      "nvidia/dali/COPYRIGHT",
-      "nvidia/dali/LICENSE",
-      "nvidia/dali/fn/**/__init__.pyi",
-      "nvidia/dali/ops/**/__init__.pyi",
-      "nvidia/dali/experimental/dynamic/**/__init__.pyi",
-      "nvidia/dali/include/dali/core/dynlink_cufile.inl",
-      "nvidia/dali/include/dali/util/half.hpp",
-      "nvidia_dali_cuda130-*.data/scripts/tfrecord2idx"
+      {
+        "reason": "Allow script installation to rewrite the tfrecord2idx shebang; the rule covers the entire script.",
+        "globs": [
+          "nvidia_dali_cuda130-*.data/scripts/tfrecord2idx"
+        ]
+      }
     ],
-    "unshipped": [
-      "dali/**/*.cc",
-      "dali/**/*.cu",
-      "dali/**/*.cpp",
-      "dali/**/CMakeLists.txt",
-      "dali/**/*.proto",
-      "dali/**/*test*.h",
-      "dali/kernels/imgproc/convolution/cutlass/**",
-      "dali/kernels/imgproc/warp/**",
-      "dali/kernels/mask/**",
-      "dali/util/fits.h",
-      "dali/util/pybind.h",
-      "dali/python/MANIFEST.in",
-      "dali/python/__init__.py.in",
-      "dali/python/setup.py.in",
-      "dali/python/bundle-wheel.sh",
-      "dali/python/nvidia/__init__.py",
-      "dali/python/nvidia/dali/_autograph/VERSION"
-    ],
-    "varies": [
-      "nvidia/dali/**/__init__.pyi"
-    ]
+    "policy": "policy/dali"
   },
   {
     "id": "pypi/nvidia-libmathdx-cu13",
@@ -1134,13 +1778,7 @@
       "v{base}"
     ],
     "floor": "0.10.0.9",
-    "generated": [
-      "nvidia/nvimgcodec/__init__.py",
-      "nvidia/nvimgcodec/include/nvimgcodec_version.h"
-    ],
-    "unshipped": [
-      "include/nvimgcodec_version.h.in"
-    ]
+    "policy": "policy/nvimgcodec"
   },
   {
     "id": "pypi/nvidia-nvimgcodec-cu13",
@@ -1151,13 +1789,7 @@
       "v{base}"
     ],
     "floor": "0.10.0.9",
-    "generated": [
-      "nvidia/nvimgcodec/__init__.py",
-      "nvidia/nvimgcodec/include/nvimgcodec_version.h"
-    ],
-    "unshipped": [
-      "include/nvimgcodec_version.h.in"
-    ]
+    "policy": "policy/nvimgcodec"
   },
   {
     "id": "pypi/nvidia-nvimgcodec-tegra-cu12",
@@ -1168,13 +1800,7 @@
       "v{base}"
     ],
     "floor": "0.10.0.9",
-    "generated": [
-      "nvidia/nvimgcodec/__init__.py",
-      "nvidia/nvimgcodec/include/nvimgcodec_version.h"
-    ],
-    "unshipped": [
-      "include/nvimgcodec_version.h.in"
-    ]
+    "policy": "policy/nvimgcodec"
   },
   {
     "id": "pypi/nvidia-nvshmem-cu12",
@@ -1198,13 +1824,28 @@
     ],
     "floor": "0.6.0",
     "generated": [
-      "nvidia_resiliency_ext/shared_utils/proto/*_pb2.py",
-      "nvidia_resiliency_ext/shared_utils/proto/*_pb2.pyi",
-      "nvidia_resiliency_ext/shared_utils/proto/*_pb2_grpc.py"
+      {
+        "reason": "Treat the Python protobuf modules, type stubs and gRPC bindings as outputs of protocol compilation.",
+        "globs": [
+          "nvidia_resiliency_ext/shared_utils/proto/*_pb2.py",
+          "nvidia_resiliency_ext/shared_utils/proto/*_pb2.pyi",
+          "nvidia_resiliency_ext/shared_utils/proto/*_pb2_grpc.py"
+        ]
+      }
     ],
     "unshipped": [
-      "src/nvidia_resiliency_ext/attribution/straggler/cupti_src/*",
-      "src/nvidia_resiliency_ext/attribution/legacy_logsage/**"
+      {
+        "reason": "Allow the compiled straggler instrumentation to ship without the CUPTI extension sources.",
+        "globs": [
+          "src/nvidia_resiliency_ext/attribution/straggler/cupti_src/*"
+        ]
+      },
+      {
+        "reason": "pyproject.toml excludes legacy LogSage, a source-checkout-only option behind --enable-legacy-logsage.",
+        "globs": [
+          "src/nvidia_resiliency_ext/attribution/legacy_logsage/**"
+        ]
+      }
     ]
   },
   {
@@ -1221,10 +1862,25 @@
     },
     "floor": "0.8.0",
     "unshipped": [
-      "nvmath/**/*.pyx",
-      "nvmath/internal/ndbuffer/nd_consts.h",
-      "nvmath/internal/include/*.hpp",
-      "nvmath/tile/README.md"
+      {
+        "reason": "The wheel can ship compiled extensions without the Cython implementation files.",
+        "globs": [
+          "nvmath/**/*.pyx"
+        ]
+      },
+      {
+        "reason": "Internal buffer constants and C++ headers are native build inputs, not required installed headers.",
+        "globs": [
+          "nvmath/internal/ndbuffer/nd_consts.h",
+          "nvmath/internal/include/*.hpp"
+        ]
+      },
+      {
+        "reason": "This README keeps the tile namespace directory in Git; MANIFEST.in and package data omit it from wheels.",
+        "globs": [
+          "nvmath/tile/README.md"
+        ]
+      }
     ]
   },
   {
@@ -1238,31 +1894,7 @@
       "pattern": "^fallback_version = \"([^\"]+)\"$"
     },
     "floor": "0.5.0",
-    "generated": [
-      "nvshmem/bindings/_internal/nvshmem.cpp",
-      "nvshmem/bindings/ask_smem.cpp",
-      "nvshmem/bindings/cynvshmem.cpp",
-      "nvshmem/bindings/device/cute/_cuteast.py",
-      "nvshmem/bindings/device/numba/_numbast.py",
-      "nvshmem/bindings/device/numba_cuda_mlir/_numbast.py",
-      "nvshmem/bindings/nvshmem.cpp",
-      "nvshmem/core/device/tile/amo.py",
-      "nvshmem/core/device/tile/collective.py",
-      "nvshmem/core/device/tile/direct.py",
-      "nvshmem/core/device/tile/generated.py",
-      "nvshmem/core/device/tile/mem.py",
-      "nvshmem/core/device/tile/rma.py",
-      "nvshmem/version.py"
-    ],
-    "varies": [
-      "nvshmem/bindings/_internal/nvshmem.cpp",
-      "nvshmem/bindings/ask_smem.cpp",
-      "nvshmem/bindings/cynvshmem.cpp",
-      "nvshmem/bindings/device/cute/_cuteast.py",
-      "nvshmem/bindings/device/numba/_numbast.py",
-      "nvshmem/bindings/device/numba_cuda_mlir/_numbast.py",
-      "nvshmem/bindings/nvshmem.cpp"
-    ]
+    "policy": "policy/nvshmem4py"
   },
   {
     "id": "pypi/nvshmem4py-cu13",
@@ -1275,31 +1907,7 @@
       "pattern": "^fallback_version = \"([^\"]+)\"$"
     },
     "floor": "0.5.0",
-    "generated": [
-      "nvshmem/bindings/_internal/nvshmem.cpp",
-      "nvshmem/bindings/ask_smem.cpp",
-      "nvshmem/bindings/cynvshmem.cpp",
-      "nvshmem/bindings/device/cute/_cuteast.py",
-      "nvshmem/bindings/device/numba/_numbast.py",
-      "nvshmem/bindings/device/numba_cuda_mlir/_numbast.py",
-      "nvshmem/bindings/nvshmem.cpp",
-      "nvshmem/core/device/tile/amo.py",
-      "nvshmem/core/device/tile/collective.py",
-      "nvshmem/core/device/tile/direct.py",
-      "nvshmem/core/device/tile/generated.py",
-      "nvshmem/core/device/tile/mem.py",
-      "nvshmem/core/device/tile/rma.py",
-      "nvshmem/version.py"
-    ],
-    "varies": [
-      "nvshmem/bindings/_internal/nvshmem.cpp",
-      "nvshmem/bindings/ask_smem.cpp",
-      "nvshmem/bindings/cynvshmem.cpp",
-      "nvshmem/bindings/device/cute/_cuteast.py",
-      "nvshmem/bindings/device/numba/_numbast.py",
-      "nvshmem/bindings/device/numba_cuda_mlir/_numbast.py",
-      "nvshmem/bindings/nvshmem.cpp"
-    ]
+    "policy": "policy/nvshmem4py"
   },
   {
     "id": "pypi/pylibraft-cu12",
@@ -1310,13 +1918,7 @@
       "v{padded}"
     ],
     "floor": "26.12.0",
-    "generated": [
-      "pylibraft/GIT_COMMIT",
-      "pylibraft/VERSION"
-    ],
-    "unshipped": [
-      "python/pylibraft/pylibraft/tests/**"
-    ]
+    "policy": "policy/pylibraft"
   },
   {
     "id": "pypi/pylibraft-cu13",
@@ -1327,13 +1929,7 @@
       "v{padded}"
     ],
     "floor": "26.12.0",
-    "generated": [
-      "pylibraft/GIT_COMMIT",
-      "pylibraft/VERSION"
-    ],
-    "unshipped": [
-      "python/pylibraft/pylibraft/tests/**"
-    ]
+    "policy": "policy/pylibraft"
   },
   {
     "id": "pypi/rmm-cu12",
@@ -1344,14 +1940,7 @@
       "v{padded}"
     ],
     "floor": "26.12.0",
-    "generated": [
-      "rmm/GIT_COMMIT",
-      "rmm/VERSION"
-    ],
-    "unshipped": [
-      "python/rmm/rmm/pylibrmm/tests/**",
-      "python/rmm/rmm/tests/**"
-    ]
+    "policy": "policy/rmm"
   },
   {
     "id": "pypi/rmm-cu13",
@@ -1362,14 +1951,7 @@
       "v{padded}"
     ],
     "floor": "26.12.0",
-    "generated": [
-      "rmm/GIT_COMMIT",
-      "rmm/VERSION"
-    ],
-    "unshipped": [
-      "python/rmm/rmm/pylibrmm/tests/**",
-      "python/rmm/rmm/tests/**"
-    ]
+    "policy": "policy/rmm"
   },
   {
     "id": "pypi/sphinx-llm",
@@ -1382,8 +1964,13 @@
     ],
     "floor": "0.1.4",
     "generated": [
-      "sphinx_llm/_version.py",
-      "sphinx_llm-*/src/sphinx_llm/_version.py"
+      {
+        "reason": "Treat the wheel and sdist copies of the Python version module as release stamps produced during packaging.",
+        "globs": [
+          "sphinx_llm/_version.py",
+          "sphinx_llm-*/src/sphinx_llm/_version.py"
+        ]
+      }
     ]
   },
   {
@@ -1412,7 +1999,15 @@
       "pattern": "\\A[ \\t]*(\\S+)"
     },
     "floor": "2.10.0",
-    "group": "transformer-engine"
+    "group": "transformer-engine",
+    "unshipped": [
+      {
+        "reason": "The sparse attention API guide is checkout documentation, outside the wheel package_data and the Torch sdist MANIFEST.in.",
+        "globs": [
+          "transformer_engine/pytorch/attention/sparse_attention/README.md"
+        ]
+      }
+    ]
   },
   {
     "id": "pypi/transformer-engine-cu12",
@@ -1428,29 +2023,8 @@
       "pattern": "\\A[ \\t]*(\\S+)"
     },
     "floor": "2.10.0",
-    "generated": [
-      "transformer_engine/wheel_lib/nccl_ep/include/nccl_ep/config.h"
-    ],
-    "unshipped": [
-      "transformer_engine/common/CMakeLists.txt",
-      "transformer_engine/common/libtransformer_engine.version",
-      "transformer_engine/common/*.cu",
-      "transformer_engine/common/*.cuh",
-      "transformer_engine/common/*.cpp",
-      "transformer_engine/common/*.h",
-      "transformer_engine/common/[!i]*/**/*.cu",
-      "transformer_engine/common/[!i]*/**/*.cuh",
-      "transformer_engine/common/[!i]*/**/*.cpp",
-      "transformer_engine/common/[!i]*/**/*.cc",
-      "transformer_engine/common/[!i]*/**/*.h",
-      "transformer_engine/common/[!i]*/**/*.hpp",
-      "transformer_engine/common/[!i]*/**/*.h.in",
-      "transformer_engine/common/nvshmem_api/CMakeLists.txt",
-      "3rdparty/nccl-extensions/nccl_ep/device/*.cu",
-      "3rdparty/nccl-extensions/nccl_ep/device/ht_ep_adapter.cuh",
-      "3rdparty/nccl-extensions/nccl_ep/device/jit/**"
-    ],
-    "group": "transformer-engine"
+    "group": "transformer-engine",
+    "policy": "policy/transformer-engine-libs"
   },
   {
     "id": "pypi/transformer-engine-torch",
@@ -1467,7 +2041,12 @@
     },
     "floor": "2.10.0",
     "generated": [
-      "transformer_engine_torch-*/setup.cfg"
+      {
+        "reason": "Allow setuptools to write setup.cfg with distribution metadata when assembling the sdist.",
+        "globs": [
+          "transformer_engine_torch-*/setup.cfg"
+        ]
+      }
     ],
     "group": "transformer-engine"
   },
@@ -1485,29 +2064,8 @@
       "pattern": "\\A[ \\t]*(\\S+)"
     },
     "floor": "2.10.0",
-    "generated": [
-      "transformer_engine/wheel_lib/nccl_ep/include/nccl_ep/config.h"
-    ],
-    "unshipped": [
-      "transformer_engine/common/CMakeLists.txt",
-      "transformer_engine/common/libtransformer_engine.version",
-      "transformer_engine/common/*.cu",
-      "transformer_engine/common/*.cuh",
-      "transformer_engine/common/*.cpp",
-      "transformer_engine/common/*.h",
-      "transformer_engine/common/[!i]*/**/*.cu",
-      "transformer_engine/common/[!i]*/**/*.cuh",
-      "transformer_engine/common/[!i]*/**/*.cpp",
-      "transformer_engine/common/[!i]*/**/*.cc",
-      "transformer_engine/common/[!i]*/**/*.h",
-      "transformer_engine/common/[!i]*/**/*.hpp",
-      "transformer_engine/common/[!i]*/**/*.h.in",
-      "transformer_engine/common/nvshmem_api/CMakeLists.txt",
-      "3rdparty/nccl-extensions/nccl_ep/device/*.cu",
-      "3rdparty/nccl-extensions/nccl_ep/device/ht_ep_adapter.cuh",
-      "3rdparty/nccl-extensions/nccl_ep/device/jit/**"
-    ],
-    "group": "transformer-engine"
+    "group": "transformer-engine",
+    "policy": "policy/transformer-engine-libs"
   },
   {
     "id": "pypi/transformer-engine-jax",
@@ -1524,7 +2082,12 @@
     },
     "floor": "2.10.0",
     "generated": [
-      "transformer_engine_jax-*/setup.cfg"
+      {
+        "reason": "Allow setuptools to write setup.cfg with distribution metadata when assembling the sdist.",
+        "globs": [
+          "transformer_engine_jax-*/setup.cfg"
+        ]
+      }
     ],
     "group": "transformer-engine"
   },
@@ -1543,18 +2106,48 @@
     },
     "floor": "1.10.1",
     "unshipped": [
-      "warp/**/.gitignore",
-      "warp/examples/benchmarks/benchmark.bat",
-      "warp/examples/benchmarks/benchmark.sh",
-      "warp/examples/cpp/**",
-      "warp/native/cuBQL/**",
-      "warp/native/nanovdb/.clang-format",
-      "warp/native/nanovdb/cuda/**",
-      "warp/native/nanovdb/math/**",
-      "warp/native/nanovdb/tools/**",
-      "warp/native/nanovdb/util/**",
-      "warp/native/warp.map",
-      "warp/native/warp-clang.macos.exports"
+      {
+        "reason": "Git ignore files affect only a source checkout.",
+        "globs": [
+          "warp/**/.gitignore"
+        ]
+      },
+      {
+        "reason": "The Python distribution need not include benchmark launchers or the C++ examples.",
+        "globs": [
+          "warp/examples/benchmarks/benchmark.bat",
+          "warp/examples/benchmarks/benchmark.sh",
+          "warp/examples/cpp/**"
+        ]
+      },
+      {
+        "reason": "Treat the vendored cuBQL tree as a native build dependency rather than required wheel contents.",
+        "globs": [
+          "warp/native/cuBQL/**"
+        ]
+      },
+      {
+        "reason": "NanoVDB formatting rules are for source development.",
+        "globs": [
+          "warp/native/nanovdb/.clang-format"
+        ]
+      },
+      {
+        "reason": "Allow the wheel to bundle only a subset of the vendored NanoVDB source and utility directories.",
+        "globs": [
+          "warp/native/nanovdb/cuda/**",
+          "warp/native/nanovdb/math/**",
+          "warp/native/nanovdb/tools/**",
+          "warp/native/nanovdb/util/**"
+        ]
+      },
+      {
+        "reason": "The native linker uses the export map and macOS symbol list; the built library need not ship them.",
+        "globs": [
+          "warp/native/warp.map",
+          "warp/native/warp-clang.macos.exports"
+        ]
+      }
     ]
   },
   {

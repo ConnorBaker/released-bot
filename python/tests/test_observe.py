@@ -504,3 +504,33 @@ def test_pypi_files_are_recorded_by_name(cdn: Server, root: Path) -> None:
     assert run.failures == []
     files = facts.PYPI.validate_json((root / "pypi/pkg.json").read_bytes())
     assert files["pkg-1.0-py3-none-any.whl"].uploaded == "2026-01-02T03:04:05Z"
+
+
+def test_storage_preserves_schema_drift_and_plans_other_versions(
+    cdn: Server, root: Path, tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    git.run(["init", "-q", str(root)])
+    config = sources_json(tmp_path, cuda())
+    args = ["--data", str(root), "--sources", str(config)]
+    publish(cdn, "1.0")
+    assert cli.main([*args, "observe", "--commit"]) == 0
+    base = git.run(["-C", str(root), "rev-parse", "HEAD"]).decode().strip()
+    publish(cdn, "1.0", "1.1", "1.2")
+    changed = manifest("1.0", "c" * 64)
+    drift = manifest("1.1", "b" * 64).replace(b'"size": "10"', b'"size": 10')
+    assert drift != manifest("1.1", "b" * 64)
+    cdn.serve(M, changed)
+    cdn.serve("/cuda/redist/redistrib_1.1.json", drift)
+    cdn.serve("/cuda/redist/redistrib_1.2.json", b'{"x/y":{"relative_path":"1"},"x":{"y":{"relative_path":"2"}}}')
+    assert cli.main([*args, "observe", "--commit"]) == 0
+    assert cli.main([*args, "check", "--storage-only", "--against", base]) == 0
+    for version, body in (("1.0", changed), ("1.1", drift)):
+        assert git.run(["-C", str(root), "show", f"HEAD:redist/nvidia/cuda/{version}/manifest.json"]) == body
+    assert cli.main([*args, "check"]) == 1
+    capsys.readouterr()
+    assert cli.main([*args, "index", "--dry-run", "--json"]) == 1
+    output = capsys.readouterr()
+    assert [a["sha256"] for a in json.loads(output.out)] == ["c" * 64]
+    assert "1.1/manifest.json" in output.err and "1.2/manifest.json" in output.err
+    path(root, "1.0").write_text("[]")
+    assert cli.main([*args, "check", "--storage-only", "--against", base]) == 1

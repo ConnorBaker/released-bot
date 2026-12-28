@@ -289,12 +289,18 @@ with subtest("PyPI files are indexed through Nix and verified against their tags
                     "missing": [],  # the wheel holds every file of python/tool/
                     "unshipped": [],  # the source excuses nothing
                     "generated": [],
+                    "metadata": 3,
+                    "without_tree": 0,
+                    "transformed": {},
+                    "license_findings": [],
                     "unverifiable": [f"{dist}/METADATA", f"{dist}/RECORD", f"{dist}/WHEEL"],
                     "path_map": {"tool/": "python/tool/"},
                 }
             ],
             "tried": [],  # tags come from `tag`, not `declared`
             "disagreements": [],
+            "conflicting_paths": [],
+            "unindexed": [],
             "problems": [],  # nothing yanked, late or rebuilt
             "shared": 0,  # one artifact per version: nothing to agree on
             "findings": findings,
@@ -316,8 +322,8 @@ with subtest("PyPI files are indexed through Nix and verified against their tags
     assert (
         out.splitlines()
         == [
-            f"pypi/tool 1.0.0 [v1.0.0 {passing[:10]}]: PASS 2 same",  # counts that are zero are left out
-            f"pypi/tool 1.1.0 [v1.1.0 {failing[:10]}]: FAIL 1 same, 1 differ",
+            f"pypi/tool 1.0.0 [v1.0.0 {passing[:10]}]: PASS 2 same, 3 metadata",  # counts that are zero are left out
+            f"pypi/tool 1.1.0 [v1.1.0 {failing[:10]}]: FAIL 1 same, 1 differ, 3 metadata",
             f"  findings {findings}",
         ]
     ), out
