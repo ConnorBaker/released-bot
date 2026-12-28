@@ -5,15 +5,15 @@
 | Verdict | Versions | Acknowledged | Known behavior | Blocking |
 |---|--:|--:|--:|--:|
 | pass | 217 | 0 | 0 | 0 |
-| fail | 155 | 106 | 43 | 6 |
+| fail | 157 | 106 | 43 | 8 |
 | unverified | 25 | 7 | 18 | 0 |
 | no-repo | 24 | 0 | 0 | 0 |
-| no-tag | 5 | 3 | 0 | 2 |
+| no-tag | 3 | 3 | 0 | 0 |
 
 ## Failing the run
 
-- pypi/nvidia-cutlass-dsl 4.9.1: no-tag
-- pypi/nvidia-cutlass-dsl-libs-base 4.9.1: no-tag
+- pypi/nvidia-cutlass-dsl 4.9.1: fail
+- pypi/nvidia-cutlass-dsl-libs-base 4.9.1: fail
 - pypi/nvidia-nvimgcodec-cu12 0.10.0.9: fail
 - pypi/nvidia-nvimgcodec-cu12 0.10.1.12: fail
 - pypi/nvidia-nvimgcodec-cu13 0.10.0.9: fail
@@ -1455,7 +1455,7 @@ Counts are per indexed artifact, summed by version. Direct and normalized (LF or
 | 4.8.0 | 1 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
 | 4.8.1 | 1 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
 | 4.9.0 | 1 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
-| 4.9.1 | 0 | 0 | 0 | 0 | 0 | 4 | 2 | 0 | none |
+| 4.9.1 | 1 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
 
 - with findings: 4.3.1, 4.3.2, 4.3.3, 4.3.4, 4.3.5, 4.4.0, 4.4.1, 4.4.2, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.6.0, 4.6.1, 4.6.2, 4.6.3, 4.7.0, 4.7.1, 4.8.0, 4.8.1, 4.9.0, 4.9.1
 
@@ -1648,13 +1648,14 @@ Counts are per indexed artifact, summed by version. Direct and normalized (LF or
 - `nvidia_cutlass_dsl-4.9.0-py3-none-any.whl`: 1 same, 1 not in tag
   - not in tag: `nvidia_cutlass_dsl_packages.pth`
 
-#### 4.9.1: no-tag
+#### 4.9.1: fail
 
 > **Fails the run:** not acknowledged.
 
-1 artifact(s) indexed; no tag: v4.9.1.
+1 artifact(s) indexed, compared with [v4.9.1](https://github.com/NVIDIA/cutlass/tree/v4.9.1) at [`655a0b9c24`](https://github.com/NVIDIA/cutlass/commit/655a0b9c24b365acb530a28cc9e90e7c67f61c7b).
 
-- No source comparison; no shared comparable paths.
+- `nvidia_cutlass_dsl-4.9.1-py3-none-any.whl`: 1 same, 1 not in tag
+  - not in tag: `nvidia_cutlass_dsl_packages.pth`
 
 ### nvidia-cutlass-dsl-libs-base
 
@@ -1679,7 +1680,7 @@ Counts are per indexed artifact, summed by version. Direct and normalized (LF or
 | 4.8.0 | 108 | 54 | 0 | 0 | 48 | 90 | 0 | 96 | 95 / 0 |
 | 4.8.1 | 108 | 54 | 0 | 0 | 48 | 90 | 0 | 96 | 95 / 0 |
 | 4.9.0 | 12 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
-| 4.9.1 | 0 | 0 | 0 | 0 | 0 | 4 | 79 | 0 | none |
+| 4.9.1 | 12 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
 
 - with findings: 4.4.0, 4.4.1, 4.4.2, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.6.0, 4.6.1, 4.6.2, 4.6.3, 4.7.0, 4.7.1, 4.8.0, 4.8.1, 4.9.0, 4.9.1
 
@@ -1860,13 +1861,14 @@ Counts are per indexed artifact, summed by version. Direct and normalized (LF or
 - `nvidia_cutlass_dsl_libs_base-4.9.0-py3-none-any.whl`: 12 same, 67 not in tag
   - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 62 more
 
-#### 4.9.1: no-tag
+#### 4.9.1: fail
 
 > **Fails the run:** not acknowledged.
 
-1 artifact(s) indexed; no tag: v4.9.1.
+1 artifact(s) indexed, compared with [v4.9.1](https://github.com/NVIDIA/cutlass/tree/v4.9.1) at [`655a0b9c24`](https://github.com/NVIDIA/cutlass/commit/655a0b9c24b365acb530a28cc9e90e7c67f61c7b).
 
-- No source comparison; no shared comparable paths.
+- `nvidia_cutlass_dsl_libs_base-4.9.1-py3-none-any.whl`: 12 same, 67 not in tag
+  - not in tag: `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/__init__.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlir/py.typed`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/_mlir_libs/_cutlass_ir/_mlirExecutionEngine.pyi`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_enum_gen.py`, `nvidia_cutlass_dsl/dsl_packages/cutlass/_mlir/dialects/_arith_ops_gen.py`, and 62 more
 
 ### nvidia-cutlass-operators
 
@@ -2893,4 +2895,4 @@ Counts are per indexed artifact, summed by version. Direct and normalized (LF or
 
 - no findings
 
-<!-- released-bot:blockers-v1 {"pypi/nvidia-cutlass-dsl 4.9.1":"6c1f3cbce1c0d90ae66f4bca144d52c4908bb048e06fe1a4f91299826374cbcb","pypi/nvidia-cutlass-dsl-libs-base 4.9.1":"7bf5c52109029154a734b72f3669f58aca39f1a8e32b107a739f7c585df840c5","pypi/nvidia-nvimgcodec-cu12 0.10.0.9":"cc67c5e476ae332bdc6964c78a796aed652c6fcd5af6936247168c9ff7731e71","pypi/nvidia-nvimgcodec-cu12 0.10.1.12":"424904760893d0b768fbcfa7c978ee8a142495b297bde8c7dbb824dd8f02bfda","pypi/nvidia-nvimgcodec-cu13 0.10.0.9":"b7185f919f84b689c3a5c1fe162406c951e9908450005467a3aa5cd35b047a5a","pypi/nvidia-nvimgcodec-cu13 0.10.1.12":"f75846f34b856e72ba8e638928da78d16db2ec6638845cf74960655420407be3","pypi/nvidia-nvimgcodec-tegra-cu12 0.10.0.9":"44d7829dff8a8e89738409f8aa2f2a561e35a1954199020e7cbe9a54279d3297","pypi/nvidia-nvimgcodec-tegra-cu12 0.10.1.12":"61e6183a1b4d72d8cfec08885cc747e8496992bb763c10eeb64da9cff892001b"} -->
+<!-- released-bot:blockers-v1 {"pypi/nvidia-cutlass-dsl 4.9.1":"b9759742db53adcfabea9329f988ca220694689009933cd9d7fbfb66d5e71e74","pypi/nvidia-cutlass-dsl-libs-base 4.9.1":"11a684aa3b4dea3218f80836c77c607f43c3a0bd742d1c690062d119aa309acb","pypi/nvidia-nvimgcodec-cu12 0.10.0.9":"cc67c5e476ae332bdc6964c78a796aed652c6fcd5af6936247168c9ff7731e71","pypi/nvidia-nvimgcodec-cu12 0.10.1.12":"424904760893d0b768fbcfa7c978ee8a142495b297bde8c7dbb824dd8f02bfda","pypi/nvidia-nvimgcodec-cu13 0.10.0.9":"b7185f919f84b689c3a5c1fe162406c951e9908450005467a3aa5cd35b047a5a","pypi/nvidia-nvimgcodec-cu13 0.10.1.12":"f75846f34b856e72ba8e638928da78d16db2ec6638845cf74960655420407be3","pypi/nvidia-nvimgcodec-tegra-cu12 0.10.0.9":"44d7829dff8a8e89738409f8aa2f2a561e35a1954199020e7cbe9a54279d3297","pypi/nvidia-nvimgcodec-tegra-cu12 0.10.1.12":"61e6183a1b4d72d8cfec08885cc747e8496992bb763c10eeb64da9cff892001b"} -->
