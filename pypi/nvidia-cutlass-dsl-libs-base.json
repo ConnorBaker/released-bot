@@ -1552,5 +1552,12 @@
     "uploaded": "2026-11-16T08:55:08Z",
     "url": "https://files.pythonhosted.org/packages/4d/93/b6084a7b9bfe320661df9d588bcebe281b7d4e7af3f8aa17e7a270635c4b/nvidia_cutlass_dsl_libs_base-4.9.0.dev1-py3-none-any.whl",
     "yanked": false
+  },
+  "nvidia_cutlass_dsl_libs_base-4.9.1-py3-none-any.whl": {
+    "sha256": "96adb80dd9ef1d60c922e64543b0745ac33eea6b21852628ee104b1af1b9d31d",
+    "size": 592192,
+    "uploaded": "2026-12-28T03:54:43Z",
+    "url": "https://files.pythonhosted.org/packages/35/0e/4e96998fcf5d5c333265576249ad08427f4fe255f0cdb966aee96056523f/nvidia_cutlass_dsl_libs_base-4.9.1-py3-none-any.whl",
+    "yanked": false
   }
 }

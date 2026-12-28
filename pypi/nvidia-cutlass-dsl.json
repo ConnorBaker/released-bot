@@ -747,5 +747,12 @@
     "uploaded": "2026-11-16T15:52:37Z",
     "url": "https://files.pythonhosted.org/packages/6a/f0/b6dc74c14aff823b7e13e86e03b4d8bdf5746808cd4ff8b0d7df54788507/nvidia_cutlass_dsl-4.9.0.dev1-py3-none-any.whl",
     "yanked": false
+  },
+  "nvidia_cutlass_dsl-4.9.1-py3-none-any.whl": {
+    "sha256": "e14b7b59dd8dd43f01e73a3b82d88a51020af5a37f209ff25777591bab26e9e4",
+    "size": 10582,
+    "uploaded": "2026-12-28T04:19:40Z",
+    "url": "https://files.pythonhosted.org/packages/bb/bd/c1702e2fa7fd6be10f147880ee848e47ae81447ff3d13fbb524151feb9d6/nvidia_cutlass_dsl-4.9.1-py3-none-any.whl",
+    "yanked": false
   }
 }
