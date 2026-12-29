@@ -32,6 +32,8 @@
   "refs/heads/bug_2406_raft_explicit": "563b9925f31332d0f014848dada904c2116dbfab",
   "refs/heads/cjnolet-patch-1": "80e95474b0c0dbaf1de0dd728897799f1fb46f56",
   "refs/heads/cjnolet-patch-2": "b364ae88a20e97afe31f8278c4de3a6ab785912e",
+  "refs/heads/claude/drop-java-native-jars": "ca21a02acd00da68a7fbc0dcaa4133bb3d0aede0",
+  "refs/heads/claude/publish-crates-on-tag": "b9695c1364fe56d3b2c318249a58b71e729a20a3",
   "refs/heads/codex/dedup-ann-outer-add": "1af20c0fe566605fd1ce6a3a9cd223b89d3b6925",
   "refs/heads/codex/dedup-balanced-kmeans-center-adjustment": "f726085df8d8bf8d9005b44156e4478829ab407b",
   "refs/heads/codex/dedup-ball-cover-passes": "e3dcde684f56d65ceb6e8d3aa6693bf14668683a",
