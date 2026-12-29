@@ -1,10 +1,10 @@
 # Provenance
 
-426 version(s) of 55 PyPI project(s), 2911 indexed artifacts. `released-bot verify` compares eligible files with recorded source trees where available, not the provenance of compiled code (the rules are in the [README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them.
+428 version(s) of 55 PyPI project(s), 2913 indexed artifacts. `released-bot verify` compares eligible files with recorded source trees where available, not the provenance of compiled code (the rules are in the [README](../../blob/main/README.md#provenance-verify)). Findings fail the run unless they match a configured known behavior or [`acknowledged.json`](../../blob/main/acknowledged.json) accepts them.
 
 | Verdict | Versions | Acknowledged | Known behavior | Blocking |
 |---|--:|--:|--:|--:|
-| pass | 217 | 0 | 0 | 0 |
+| pass | 219 | 0 | 0 | 0 |
 | fail | 157 | 106 | 43 | 8 |
 | unverified | 25 | 7 | 18 | 0 |
 | no-repo | 24 | 0 | 0 | 0 |
@@ -1874,7 +1874,7 @@ Counts are per indexed artifact, summed by version. Direct and normalized (LF or
 
 [PyPI](https://pypi.org/project/nvidia-cutlass-operators/) · [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass)
 
-- pass: 0.1.0, 0.1.1, 0.2.0, 0.4.0
+- pass: 0.1.0, 0.1.1, 0.2.0, 0.4.0, 0.4.1
 
 | Version | Direct | Normalized | Reconstructed | Generated (unchecked) | Compiled | Metadata | No tree | Unshipped | Shared / differing |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -1883,6 +1883,7 @@ Counts are per indexed artifact, summed by version. Direct and normalized (LF or
 | 0.2.0 | 122 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
 | 0.3.0 | 136 | 0 | 0 | 0 | 0 | 4 | 0 | 1 | none |
 | 0.4.0 | 215 | 0 | 0 | 0 | 0 | 5 | 0 | 2 | none |
+| 0.4.1 | 215 | 0 | 0 | 0 | 0 | 5 | 0 | 2 | none |
 
 - with findings: 0.3.0
 
@@ -2881,7 +2882,7 @@ Counts are per indexed artifact, summed by version. Direct and normalized (LF or
 
 [PyPI](https://pypi.org/project/warp-nn/) · [NVIDIA/warp-nn](https://github.com/NVIDIA/warp-nn)
 
-- pass: 0.1.0, 0.2.0, 0.3.0, 0.3.1, 0.4.0, 0.4.1, 0.5.0
+- pass: 0.1.0, 0.2.0, 0.3.0, 0.3.1, 0.4.0, 0.4.1, 0.5.0, 0.6.0
 
 | Version | Direct | Normalized | Reconstructed | Generated (unchecked) | Compiled | Metadata | No tree | Unshipped | Shared / differing |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -2892,6 +2893,7 @@ Counts are per indexed artifact, summed by version. Direct and normalized (LF or
 | 0.4.0 | 110 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
 | 0.4.1 | 110 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
 | 0.5.0 | 114 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
+| 0.6.0 | 139 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | none |
 
 - no findings
 
