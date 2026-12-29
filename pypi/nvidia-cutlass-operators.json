@@ -54,5 +54,12 @@
     "uploaded": "2026-11-16T18:08:11Z",
     "url": "https://files.pythonhosted.org/packages/24/ea/72047e6cacd66cda4ebf8f6e4e5e42124597b43e491fe4f647cec3c4f0ef/nvidia_cutlass_operators-0.4.0.dev0-py3-none-any.whl",
     "yanked": false
+  },
+  "nvidia_cutlass_operators-0.4.1-py3-none-any.whl": {
+    "sha256": "bbf7d72bcbc0f74369b98b0f201b6116d3177e69903908ac1dee14a1bbeee25e",
+    "size": 1000486,
+    "uploaded": "2026-12-28T18:21:25Z",
+    "url": "https://files.pythonhosted.org/packages/0f/03/97e28a6c2cd3fcf3165c1df06382a63e61d05891590568eb0044e9f977aa/nvidia_cutlass_operators-0.4.1-py3-none-any.whl",
+    "yanked": false
   }
 }
