@@ -2198,5 +2198,164 @@
     "prerelease": false,
     "published": "2026-12-22T16:02:49Z",
     "tag": "v0.1.14"
+  },
+  "503432953": {
+    "assets": {
+      "969443170": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-gateway-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "ffe8d5c079269458be78247da488966653efd87b1df355f86cb84ed9d4bcf1cd",
+        "size": 48755903,
+        "updated": "2026-12-30T04:41:14Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-gateway-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "969443171": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "b1b12974b9f3b63b369208f69277717999321179cb1332fdff98ee7abec6efd7",
+        "size": 11687798,
+        "updated": "2026-12-30T04:41:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "969443173": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "9e6fb80bd2171af0b8f7c09d949bc5df4a93214ce9d51ff403531b5834170b4d",
+        "size": 10781681,
+        "updated": "2026-12-30T04:41:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "969443174": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-aarch64-apple-darwin.tar.gz",
+        "sha256": "9afc2e821ff1b7fcd1c58ef5929e32d06599733fe25f6a73c52d9487e2109d07",
+        "size": 10684255,
+        "updated": "2026-12-30T04:41:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-aarch64-apple-darwin.tar.gz"
+      },
+      "969443175": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-sandbox-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "2063f5398222cbc7797ae4e12ad35a74c2161893aaa58e267caa37a548784d29",
+        "size": 4528997,
+        "updated": "2026-12-30T04:41:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-sandbox-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "969443176": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-gateway-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "26c368635a6757134fa58d1ce6eca8cfdca5926b015e7721b0a0adb0f6b766d4",
+        "size": 47149674,
+        "updated": "2026-12-30T04:41:14Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-gateway-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "969443177": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-sandbox-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "4ce3e0a9568ada3fd7a0f6dda9af6d20d8a491be56b5df6ae9ff82f721351a0f",
+        "size": 4915124,
+        "updated": "2026-12-30T04:41:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-sandbox-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "969443179": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "ed8d9656eaa0ecbd7b763d89093a4edb3cd0ab2cef883185147b177188369897",
+        "size": 26525888,
+        "updated": "2026-12-30T04:41:06Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-supervisor-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "969443180": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "5cd7f84efa72c9cc73be6905270c797bf5556e1e800870826ba92595280f99e3",
+        "size": 24552027,
+        "updated": "2026-12-30T04:41:03Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-supervisor-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "969443182": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-gateway-aarch64-apple-darwin.tar.gz",
+        "sha256": "4817530a1e7b86c16ef3f39bd1f0ba5f4834b21b677de7875d0264efe1b99fed",
+        "size": 40699830,
+        "updated": "2026-12-30T04:41:17Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-gateway-aarch64-apple-darwin.tar.gz"
+      },
+      "969443183": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell.rb",
+        "sha256": "88ba46bd7021be47ccb2a3671b784ed523eb2db2114a07de012ebf023f859794",
+        "size": 5555,
+        "updated": "2026-12-30T04:41:00Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell.rb"
+      },
+      "969443184": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-prover-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "d5e07dec4ff2082c0e7a89be6636925f7ab7cd14da9f3ba8d49561c9a45da875",
+        "size": 14579777,
+        "updated": "2026-12-30T04:41:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-prover-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "969443185": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-prover-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "11e8c44b3e7bef99e7b4337d5ea6309bddc03673b14ed4204c13f105122de057",
+        "size": 14528975,
+        "updated": "2026-12-30T04:41:02Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-prover-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "969443186": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-checksums-sha256.txt",
+        "sha256": "6989d223c9f3b82841b3580ad6ab47e4f9fe8013ba1907131c2e196b5b5827fd",
+        "size": 323,
+        "updated": "2026-12-30T04:41:00Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-checksums-sha256.txt"
+      },
+      "969443187": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-prover-aarch64-apple-darwin.tar.gz",
+        "sha256": "c7d5e1da04cc49de49464c24bb6ed54cb1241ec44a8301a4cb86e62721a34d86",
+        "size": 8713816,
+        "updated": "2026-12-30T04:41:01Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-prover-aarch64-apple-darwin.tar.gz"
+      },
+      "969443188": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-gateway-checksums-sha256.txt",
+        "sha256": "510cbd627a1f063af38bbf1f897b797b3b3f3a6bbd1535b29d8616423f2bc0c3",
+        "size": 345,
+        "updated": "2026-12-30T04:41:00Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-gateway-checksums-sha256.txt"
+      },
+      "969443191": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-sandbox-checksums-sha256.txt",
+        "sha256": "0a9b2c8ce10dcaed898db47d92ac785b60db5fdc40cabe0b28341832bc4582a8",
+        "size": 235,
+        "updated": "2026-12-30T04:41:00Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-sandbox-checksums-sha256.txt"
+      },
+      "969443192": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-supervisor-checksums-sha256.txt",
+        "sha256": "4ae622c0e486d3a85de3299e7b98472af489c60460d93f667f40ef11c39ceb89",
+        "size": 239,
+        "updated": "2026-12-30T04:41:00Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-supervisor-checksums-sha256.txt"
+      },
+      "969443193": {
+        "created": "2026-12-30T04:41:00Z",
+        "name": "openshell-prover-checksums-sha256.txt",
+        "sha256": "7be8dcdfd35ab4d1dfd42a91433369c9860e425c944e237f9f85c4526b17560e",
+        "size": 344,
+        "updated": "2026-12-30T04:41:00Z",
+        "url": "https://github.com/ai-openshell/openshell/releases/download/v0.1.15/openshell-prover-checksums-sha256.txt"
+      }
+    },
+    "prerelease": false,
+    "published": "2026-12-30T04:41:18Z",
+    "tag": "v0.1.15"
   }
 }
