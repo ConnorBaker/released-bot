@@ -145,6 +145,8 @@
   "refs/heads/shurkat/async-ckpt-warmup-shutdown": "1d923477525b6c1a9d01aaf048837cc657e81bea",
   "refs/heads/shurkat/async-ckpt-worker-death": "c64972b4a3b837c14d39db6c8e89ab7f879b834b",
   "refs/heads/shurkat/async-ckpt-worker-restarts": "1762354ba29b706d7c168339f35aa1a030ac8952",
+  "refs/heads/shurkat/attribution-sdist": "a66091d1df3131b5d1209b70b88a45afd361b3ca",
+  "refs/heads/shurkat/metadata-pickler-nanobind": "97e756ab4fc6ba4786cd4fcd32052902c9c7a56e",
   "refs/heads/slurm_monitor": "031252b403c91aa5549ac60f8aa49ab639e5193e",
   "refs/heads/smon-attrsvc-uds": "30a79f3e5ab0b084dfac329297871f6479dca1dc",
   "refs/heads/stable": "3e35e35710264277fe96d3c2de52e1d3cc50d53b",
