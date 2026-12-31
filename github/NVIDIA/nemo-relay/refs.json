@@ -156,8 +156,6 @@
   "refs/tags/0.9.4": "a1aa75ef28ed9976fe6176d3189a9ecd74ed2403",
   "refs/tags/0.9.4^{}": "6c18fd25b442e26ee1d821e909a42a09ff072fee",
   "refs/tags/1.0.0": "53a7857d0d7f017bebab2b4ce5fc3ecf6c10ea50",
-  "refs/tags/1.0.0-alpha.20261130": "927fd79154377d49fd662866ebd698ab354bb8dd",
-  "refs/tags/1.0.0-alpha.20261130^{}": "18af91c278299584de327c26655e13a2ef1d29fe",
   "refs/tags/1.0.0-alpha.20261201": "6b3997e50bb40003f5f1b103c15b3dc0684bdb74",
   "refs/tags/1.0.0-alpha.20261201^{}": "264f3b36241b91fc21c10aaaa2c43e5be2df7e29",
   "refs/tags/1.0.0-alpha.20261202": "da3574e42f41523f51f616717e5c0ca6ef138ac3",
@@ -234,5 +232,7 @@
   "refs/tags/1.1.0-alpha.20261229": "4b725ad291f01509858c4a84a187f903f1e9c81c",
   "refs/tags/1.1.0-alpha.20261229^{}": "ed44e7023ea1521848ec53147f7fb24fa8b27f0e",
   "refs/tags/1.1.0-alpha.20261230": "24f3eb933163bdfdf4f160094001953e08595eae",
-  "refs/tags/1.1.0-alpha.20261230^{}": "058ea36153f9548582fae5d513d79c8851968e4d"
+  "refs/tags/1.1.0-alpha.20261230^{}": "058ea36153f9548582fae5d513d79c8851968e4d",
+  "refs/tags/1.1.0-alpha.20261231": "5bbc039770f3f88fe804c851fca21054c597af42",
+  "refs/tags/1.1.0-alpha.20261231^{}": "ac9fa74c41d04820376ddcd3e6813e21251c23c4"
 }
